@@ -1,0 +1,42 @@
+{
+  "mode": "apply",
+  "records": 401,
+  "uniqueCourseCodes": 401,
+  "sourceRecords": 401,
+  "coursesWithCandidates": 69,
+  "proposedCourses": 62,
+  "reviewOnlyCourses": 7,
+  "emptyCourses": 332,
+  "relationships": 123,
+  "explicitHighProposed": 69,
+  "explicitMediumProposed": 41,
+  "needsReview": 13,
+  "nameConflicts": [],
+  "missingCourses": [],
+  "missingMappingCourses": [],
+  "unverifiableExcerpts": [
+    {
+      "courseCode": "CE421",
+      "technology": "FPGA"
+    },
+    {
+      "courseCode": "CE434",
+      "technology": "FPGA"
+    }
+  ],
+  "unknownTechnologies": [],
+  "published": 68,
+  "duplicateRelationships": [],
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 68,
+  "revoked": 0,
+  "conflicts": [],
+  "relationshipsEligible": 68,
+  "relationshipsPending": 55,
+  "coursesMatched": 401,
+  "coursesWithCandidateMatches": 69,
+  "coursesMissingFromDatabase": [],
+  "technologiesRecognized": 45,
+  "publishedAfterApply": 68
+}

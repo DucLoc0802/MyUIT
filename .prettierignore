@@ -1,0 +1,11 @@
+node_modules
+.next
+playwright-report
+test-results
+.tools
+*.tsbuildinfo
+**/next-env.d.ts
+**/dist
+contracts/openapi.json
+frontend/public/branding/uit-logo.svg
+backend/data/technology-review/sources/

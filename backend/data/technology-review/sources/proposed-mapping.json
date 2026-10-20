@@ -1,0 +1,3060 @@
+[
+ {
+  "course_code": "ACCT3603",
+  "course_name": "Hệ thống thông tin kế toán",
+  "technologies": []
+ },
+ {
+  "course_code": "ACCT5123",
+  "course_name": "Hoạch định nguồn lực doanh nghiệp",
+  "technologies": [
+   {
+    "technology": "SAP",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "thực hành các hệ thống SAP, ECC, Odo",
+    "reason": "Sinh viên thực hành hệ thống SAP",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Odoo",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "thực hành các hệ thống SAP, ECC, Odo",
+    "reason": "Nguồn viết \"Odo\", nhiều khả năng là Odoo - cần xác nhận",
+    "confidence": "MEDIUM",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "CE005",
+  "course_name": "Giới thiệu ngành Kỹ Thuật Máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CE103",
+  "course_name": "Vi xử lý-vi điều khiển",
+  "technologies": []
+ },
+ {
+  "course_code": "CE105",
+  "course_name": "Xử lý tín hiệu số",
+  "technologies": []
+ },
+ {
+  "course_code": "CE118",
+  "course_name": "Thiết kế luận lý số",
+  "technologies": []
+ },
+ {
+  "course_code": "CE119",
+  "course_name": "Thực hành Kiến trúc máy tính",
+  "technologies": [
+   {
+    "technology": "FPGA",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Xây dựng một hệ thống máy tính trên FPGA",
+    "reason": "Nội dung thực hành chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Quartus",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "phần mềm Quartus",
+    "reason": "Phần mềm hỗ trợ thiết kế FPGA",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Assembly",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình ngôn ngữ assembly",
+    "reason": "Thực hành lập trình assembly",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE121",
+  "course_name": "Lý thuyết mạch điện",
+  "technologies": []
+ },
+ {
+  "course_code": "CE124",
+  "course_name": "Các thiết bị và mạch điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "CE201",
+  "course_name": "Đồ án 1",
+  "technologies": []
+ },
+ {
+  "course_code": "CE206",
+  "course_name": "Đồ án 2",
+  "technologies": []
+ },
+ {
+  "course_code": "CE212",
+  "course_name": "Điều khiển tự động",
+  "technologies": []
+ },
+ {
+  "course_code": "CE213",
+  "course_name": "ThiẾT kế hệ thống số với HDL",
+  "technologies": [
+   {
+    "technology": "VHDL",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "VHDL&Verilog",
+    "reason": "Ngôn ngữ mô tả phần cứng",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Verilog",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "VHDL&Verilog",
+    "reason": "Ngôn ngữ mô tả phần cứng",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE222",
+  "course_name": "Thiết kế vi mạch số",
+  "technologies": []
+ },
+ {
+  "course_code": "CE224",
+  "course_name": "ThiẾT kế hệ thống nhúng",
+  "technologies": [
+   {
+    "technology": "C",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình C/C++ cho hệ thống nhúng",
+    "reason": "Viết \"C/C++\" gộp - tách thành C và C++",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình C/C++ cho hệ thống nhúng",
+    "reason": "Viết \"C/C++\" gộp - tách thành C và C++",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE232",
+  "course_name": "ThiẾT kế hệ thống nhúng không dây",
+  "technologies": []
+ },
+ {
+  "course_code": "CE304",
+  "course_name": "Robot công nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "CE313",
+  "course_name": "Xử lý song song và hệ thống phân tán",
+  "technologies": []
+ },
+ {
+  "course_code": "CE315",
+  "course_name": "Lập trình hệ thống với Java",
+  "technologies": [
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ Java như các kiểu dữ liệu",
+    "reason": "Ngôn ngữ chính của môn",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE317",
+  "course_name": "Điều khiển tự động nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CE318",
+  "course_name": "Trình biên dịch",
+  "technologies": []
+ },
+ {
+  "course_code": "CE319",
+  "course_name": "Logic mờ và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CE323",
+  "course_name": "Kỹ thuật thiết kế mạch in",
+  "technologies": []
+ },
+ {
+  "course_code": "CE331",
+  "course_name": "Kỹ thuật chế tạo vi mạch",
+  "technologies": []
+ },
+ {
+  "course_code": "CE332",
+  "course_name": "Thiết kế vi mạch hỗn hợp",
+  "technologies": []
+ },
+ {
+  "course_code": "CE334",
+  "course_name": "Thiết kế vi mạch tương tự",
+  "technologies": []
+ },
+ {
+  "course_code": "CE335",
+  "course_name": "Thiết kế dựa trên vi xử lý",
+  "technologies": []
+ },
+ {
+  "course_code": "CE336",
+  "course_name": "Tự động hóa thiết kế vi mạch",
+  "technologies": []
+ },
+ {
+  "course_code": "CE337",
+  "course_name": "Tối ưu hóa dựa trên FPGA",
+  "technologies": [
+   {
+    "technology": "FPGA",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Field Programmable Gate Arrays (FPGAs)",
+    "reason": "Nền tảng thiết kế chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE338",
+  "course_name": "Hệ thống thời gian thực",
+  "technologies": []
+ },
+ {
+  "course_code": "CE341",
+  "course_name": "Lập trình nhúng trên các thiết bị di động",
+  "technologies": []
+ },
+ {
+  "course_code": "CE406",
+  "course_name": "Tương tác người – Máy",
+  "technologies": []
+ },
+ {
+  "course_code": "CE407",
+  "course_name": "Đồ án chuyên ngành Hệ thống nhúng và Robot",
+  "technologies": []
+ },
+ {
+  "course_code": "CE408",
+  "course_name": "Đồ án chuyên ngành Thiết kế vi mạch và phần cứng",
+  "technologies": []
+ },
+ {
+  "course_code": "CE409",
+  "course_name": "Kỹ thuật thiết kế kiểm tra",
+  "technologies": [
+   {
+    "technology": "FPGA",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "kiểm thử trên FPGA",
+    "reason": "Kiểm thử thiết kế trên FPGA",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ cấp cao (C/C++)",
+    "reason": "C/C++ dùng viết mạch kiểm tra",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ cấp cao (C/C++)",
+    "reason": "C/C++ dùng viết mạch kiểm tra",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE410",
+  "course_name": "Kỹ thuật hệ thống máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CE411",
+  "course_name": "Chuyên đề hệ thống nhúng và robot",
+  "technologies": []
+ },
+ {
+  "course_code": "CE421",
+  "course_name": "Chuyên đề thiết kế vi mạch và phần cứng",
+  "technologies": [
+   {
+    "technology": "FPGA",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "theo hướng FPGA hoặc ASIC",
+    "reason": "FPGA là một trong hai hướng thiết kế",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE430",
+  "course_name": "Lập trình hệ thống",
+  "technologies": [
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ Java như các kiểu dữ liệu",
+    "reason": "Ngôn ngữ chính của môn",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE432",
+  "course_name": "Thiết kế vi mạch hướng ASIC",
+  "technologies": []
+ },
+ {
+  "course_code": "CE433",
+  "course_name": "Thiết kế hệ thống SoC",
+  "technologies": []
+ },
+ {
+  "course_code": "CE434",
+  "course_name": "Chuyên đề thiết kế hệ vi mạch 1",
+  "technologies": [
+   {
+    "technology": "FPGA",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "theo hướng FPGA hoặc ASIC",
+    "reason": "FPGA là một trong hai hướng thiết kế",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE435",
+  "course_name": "Chuyên đề thiết kế hệ vi mạch 2",
+  "technologies": []
+ },
+ {
+  "course_code": "CE436",
+  "course_name": "Xử lý tín hiệu số và ứng dụng",
+  "technologies": [
+   {
+    "technology": "MATLAB",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "hệ thống mô phỏng Matlab",
+    "reason": "Một trong các nền tảng triển khai đồ án",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CE437",
+  "course_name": "Chuyên đề thiết kế hệ thống nhúng 1",
+  "technologies": []
+ },
+ {
+  "course_code": "CE438",
+  "course_name": "Chuyên đề thiết kế hệ thống nhúng 2",
+  "technologies": []
+ },
+ {
+  "course_code": "CE439",
+  "course_name": "Lập trình song song và hệ phân tán",
+  "technologies": []
+ },
+ {
+  "course_code": "CE502",
+  "course_name": "Thực tập doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "CE505",
+  "course_name": "Khóa luận tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "CS005",
+  "course_name": "Giới thiệu ngành Khoa học Máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS105",
+  "course_name": "Đồ họa máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS106",
+  "course_name": "Trí tuệ nhân tạo",
+  "technologies": []
+ },
+ {
+  "course_code": "CS110",
+  "course_name": "Nhập môn công nghệ tri thức & máy học",
+  "technologies": []
+ },
+ {
+  "course_code": "CS111",
+  "course_name": "Nguyên lý và phương pháp lập trình",
+  "technologies": []
+ },
+ {
+  "course_code": "CS1113",
+  "course_name": "Khoa học máy tính I",
+  "technologies": []
+ },
+ {
+  "course_code": "CS112",
+  "course_name": "Phân tích và thiết kế thuật toán",
+  "technologies": []
+ },
+ {
+  "course_code": "CS113",
+  "course_name": "Đồ họa máy tính và Xử lý ảnh",
+  "technologies": []
+ },
+ {
+  "course_code": "CS114",
+  "course_name": "Máy học",
+  "technologies": []
+ },
+ {
+  "course_code": "CS115",
+  "course_name": "Toán cho Khoa học máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS116",
+  "course_name": "Lập trình Python cho Máy học",
+  "technologies": [
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình bằng ngôn ngữ Python",
+    "reason": "Python là nội dung cốt lõi",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS117",
+  "course_name": "Tư duy tính toán",
+  "technologies": []
+ },
+ {
+  "course_code": "CS211",
+  "course_name": "Trí tuệ nhân tạo nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CS2133",
+  "course_name": "Khoa học máy tính II",
+  "technologies": []
+ },
+ {
+  "course_code": "CS214",
+  "course_name": "Biểu diễn tri thức và suy luận",
+  "technologies": []
+ },
+ {
+  "course_code": "CS217",
+  "course_name": "Các hệ cơ sở tri thức",
+  "technologies": []
+ },
+ {
+  "course_code": "CS221",
+  "course_name": "Xử lý ngôn ngữ tự nhiên",
+  "technologies": [
+   {
+    "technology": "Prolog",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "DCG trên Prolog",
+    "reason": "Prolog là ngôn ngữ logic được nhắc; cần quyết định có đưa vào taxonomy không",
+    "confidence": "MEDIUM",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "CS222",
+  "course_name": "Xử lý ngôn ngữ tự nhiên nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CS226",
+  "course_name": "Ngôn ngữ học máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS229",
+  "course_name": "Ngữ nghĩa học tính toán",
+  "technologies": []
+ },
+ {
+  "course_code": "CS231",
+  "course_name": "Nhập môn Thị giác máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS232",
+  "course_name": "Tính toán đa phương tiện",
+  "technologies": []
+ },
+ {
+  "course_code": "CS2433",
+  "course_name": "Lập trình C/C++",
+  "technologies": [
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "using the C++ programming language",
+    "reason": "Ngôn ngữ chính của môn",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS312",
+  "course_name": "Hệ thống đa tác tử",
+  "technologies": []
+ },
+ {
+  "course_code": "CS313",
+  "course_name": "Khai thác dữ liệu và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS314",
+  "course_name": "Lập trình symbolic trong trí tuệ nhân tạo",
+  "technologies": []
+ },
+ {
+  "course_code": "CS315",
+  "course_name": "Máy học nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CS316",
+  "course_name": "Các hệ giải bài toán thông minh",
+  "technologies": []
+ },
+ {
+  "course_code": "CS321",
+  "course_name": "Ngôn ngữ học ngữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "CS323",
+  "course_name": "Các hệ thống hỏi-đáp",
+  "technologies": []
+ },
+ {
+  "course_code": "CS324",
+  "course_name": "Máy học trong xử lý ngôn ngữ tự nhiên",
+  "technologies": []
+ },
+ {
+  "course_code": "CS325",
+  "course_name": "Dịch máy",
+  "technologies": []
+ },
+ {
+  "course_code": "CS326",
+  "course_name": "Các kĩ thuật trong xử lý ngôn ngữ tự nhiên",
+  "technologies": []
+ },
+ {
+  "course_code": "CS331",
+  "course_name": "Thị giác máy tính nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CS332",
+  "course_name": "Máy học trong Thị giác Máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS333",
+  "course_name": "Đồ họa game",
+  "technologies": []
+ },
+ {
+  "course_code": "CS336",
+  "course_name": "Truy vấn thông tin đa phương tiện",
+  "technologies": []
+ },
+ {
+  "course_code": "CS3363",
+  "course_name": "Tổ chức ngôn ngữ lập trình",
+  "technologies": []
+ },
+ {
+  "course_code": "CS337",
+  "course_name": "Xử lý âm thanh và tiếng nói",
+  "technologies": []
+ },
+ {
+  "course_code": "CS3373",
+  "course_name": "Lập trình hướng đối tượng nâng cao cho môi trường windows",
+  "technologies": [
+   {
+    "technology": "Windows",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "môi trường windows",
+    "reason": "Nền tảng phát triển phần mềm",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS338",
+  "course_name": "Nhận dạng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS339",
+  "course_name": "Xử lý văn bản Y khoa",
+  "technologies": []
+ },
+ {
+  "course_code": "CS3423",
+  "course_name": "Cấu trúc tập tin",
+  "technologies": []
+ },
+ {
+  "course_code": "CS3443",
+  "course_name": "Hệ thống máy tính",
+  "technologies": [
+   {
+    "technology": "Assembly",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Lập trình bằng ngôn ngữ assembly",
+    "reason": "Nội dung lập trình assembly",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS3613",
+  "course_name": "Cơ sở tính toán",
+  "technologies": []
+ },
+ {
+  "course_code": "CS3653",
+  "course_name": "Toán rời rạc cho máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS405",
+  "course_name": "Logic mờ và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS406",
+  "course_name": "Xử lý ảnh và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS409",
+  "course_name": "Hệ suy diễn mờ",
+  "technologies": [
+   {
+    "technology": "MATLAB",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Logic mờ trong matlab",
+    "reason": "Ứng dụng logic mờ trong Matlab",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS410",
+  "course_name": "Mạng neural và thuật giải di truyền",
+  "technologies": []
+ },
+ {
+  "course_code": "CS412",
+  "course_name": "Web ngữ nghĩa",
+  "technologies": []
+ },
+ {
+  "course_code": "CS414",
+  "course_name": "Lý thuyết automat và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4143",
+  "course_name": "Đồ họa máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4153",
+  "course_name": "Phát triển ứng dụng trên di động",
+  "technologies": [
+   {
+    "technology": "Android",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "hệ điều hành Android và các phương pháp lập trình trên Android",
+    "reason": "Nền tảng chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "iOS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "iOs, Android",
+    "reason": "iOS chỉ nêu là hệ điều hành đa nền tảng mục tiêu",
+    "confidence": "MEDIUM",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "CS419",
+  "course_name": "Truy xuất thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "CS420",
+  "course_name": "Các vấn đề chọn lọc trong Thị giác máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4243",
+  "course_name": "Thuật toán và tiến trình trong an toàn máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4273",
+  "course_name": "Nhập môn Công nghệ phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4283",
+  "course_name": "Mạng máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS431",
+  "course_name": "Các kĩ thuật học sâu và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4323",
+  "course_name": "Hệ điều hành",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4343",
+  "course_name": "Cấu trúc dữ liệu và giải thuật",
+  "technologies": []
+ },
+ {
+  "course_code": "CS4793",
+  "course_name": "Trí tuệ nhân tạo",
+  "technologies": []
+ },
+ {
+  "course_code": "CS511",
+  "course_name": "Ngôn ngữ lập trình C#",
+  "technologies": [
+   {
+    "technology": "C#",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Nắm được ngôn ngữ lập trình C#",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": ".NET",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Xây dựng ứng dụng trên nền .NET Framework",
+    "reason": "Nền tảng chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS519",
+  "course_name": "Phương pháp luận nghiên cứu khoa học",
+  "technologies": []
+ },
+ {
+  "course_code": "CS521",
+  "course_name": "Toán rời rạc nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "CS522",
+  "course_name": "Đại số máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "CS523",
+  "course_name": "Cấu trúc dữ liệu và giải thuật nâng cao",
+  "technologies": [
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Python",
+    "reason": "Ngôn ngữ minh hoạ thuật toán (danh sách ví dụ)",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Python",
+    "reason": "Ngôn ngữ minh hoạ thuật toán (danh sách ví dụ)",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Python",
+    "reason": "Ngôn ngữ minh hoạ thuật toán (danh sách ví dụ)",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "CS524",
+  "course_name": "Một số ứng dụng của xử lý ngôn ngữ tự nhiên",
+  "technologies": []
+ },
+ {
+  "course_code": "CS527",
+  "course_name": "Thực tại ảo",
+  "technologies": []
+ },
+ {
+  "course_code": "CS528",
+  "course_name": "Trực quan hóa thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "CS532",
+  "course_name": "Thị giác máy tính trong tương tác người-máy",
+  "technologies": []
+ },
+ {
+  "course_code": "CS535",
+  "course_name": "Tổng hợp tiếng nói",
+  "technologies": []
+ },
+ {
+  "course_code": "CS5423",
+  "course_name": "Nguyên lý các hệ cơ sở dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "CS5433",
+  "course_name": "Các hệ cơ sở dữ liệu phân tán",
+  "technologies": [
+   {
+    "technology": "SQL Server",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "SQL server",
+    "reason": "Chỉ nhắc ngắn ở phần cuối mô tả",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "DS005",
+  "course_name": "Giới thiệu ngành Khoa học Dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "DS101",
+  "course_name": "Thống kê và xác suất chuyên sâu",
+  "technologies": []
+ },
+ {
+  "course_code": "DS102",
+  "course_name": "Học máy thống kê",
+  "technologies": []
+ },
+ {
+  "course_code": "DS103",
+  "course_name": "Thu thập và tiền xử lý dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "DS104",
+  "course_name": "Tính toán song song & phân tán",
+  "technologies": []
+ },
+ {
+  "course_code": "DS105",
+  "course_name": "Phân tích và trực quan dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "DS106",
+  "course_name": "Tối ứu hoá và ứng dụng",
+  "technologies": [
+   {
+    "technology": "MATLAB",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "phần mềm MATLAB và MAPLE",
+    "reason": "Công cụ làm quen",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Maple",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "phần mềm MATLAB và MAPLE",
+    "reason": "Công cụ làm quen",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "DS200",
+  "course_name": "Phân tích dữ liệu lớn",
+  "technologies": [
+   {
+    "technology": "Hadoop",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Hadoop framework",
+    "reason": "Nền tảng xử lý dữ liệu lớn",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "DS201",
+  "course_name": "Deep Learning trong khoa học dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "DS202",
+  "course_name": "Đồ án khoa học dữ liệu và ứng dụng 1",
+  "technologies": []
+ },
+ {
+  "course_code": "DS203",
+  "course_name": "Đồ án khoa học dữ liệu và ứng dụng 2",
+  "technologies": []
+ },
+ {
+  "course_code": "DS204",
+  "course_name": "Đồ án khoa học dữ liệu và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "DS300",
+  "course_name": "Hệ khuyến nghị",
+  "technologies": []
+ },
+ {
+  "course_code": "DS301",
+  "course_name": "Các giải thuật khai phá dữ liệu lớn",
+  "technologies": []
+ },
+ {
+  "course_code": "DS302",
+  "course_name": "Phân tích thống kê đa biến",
+  "technologies": [
+   {
+    "technology": "SPSS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "phần mềm chuyên dùng như SPSS",
+    "reason": "Phần mềm thống kê",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "R",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "mã nguồn mở như R",
+    "reason": "Nêu như ví dụ phần mềm mã nguồn mở",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "DS303",
+  "course_name": "Thống kê Bayes",
+  "technologies": []
+ },
+ {
+  "course_code": "DS304",
+  "course_name": "Thiết kế và phân tích thực nghiệm",
+  "technologies": [
+   {
+    "technology": "Excel",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "sử dụng Excel",
+    "reason": "Công cụ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "SPSS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "SPSS hoặc R",
+    "reason": "Lựa chọn thay thế",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "R",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "SPSS hoặc R",
+    "reason": "Lựa chọn thay thế",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "DS305",
+  "course_name": "Phân tích dữ liệu chuỗi thời gian và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "DS306",
+  "course_name": "Phân tích dữ liệu lớn trong tài chính",
+  "technologies": []
+ },
+ {
+  "course_code": "DS307",
+  "course_name": "Phân tích dữ liệu truyền thông xã hội",
+  "technologies": []
+ },
+ {
+  "course_code": "DS308",
+  "course_name": "Mô hình đồ thị xác suất",
+  "technologies": []
+ },
+ {
+  "course_code": "DS505",
+  "course_name": "Khóa luận tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC001",
+  "course_name": "Kinh tế học đại cương",
+  "technologies": []
+ },
+ {
+  "course_code": "EC002",
+  "course_name": "Quản trị doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC003",
+  "course_name": "Tiếp thị căn bản",
+  "technologies": []
+ },
+ {
+  "course_code": "EC005",
+  "course_name": "Giới thiệu ngành Thương mại Điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "EC201",
+  "course_name": "Phân tích thiết kế quy trình nghiệp vụ doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC202",
+  "course_name": "Nhập môn quản trị chuỗi cung ứng",
+  "technologies": []
+ },
+ {
+  "course_code": "EC208",
+  "course_name": "QuẢN trị dự án TMĐT",
+  "technologies": []
+ },
+ {
+  "course_code": "EC212",
+  "course_name": "Thực tập doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC213",
+  "course_name": "Quản trị quan hệ khách hàng và nhà cung cấp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC214",
+  "course_name": "NhẬp môn quản trị cuỗi cung ứng",
+  "technologies": []
+ },
+ {
+  "course_code": "EC229",
+  "course_name": "Pháp luật trong thương mại điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "EC232",
+  "course_name": "Nguyên lý kế toán",
+  "technologies": []
+ },
+ {
+  "course_code": "EC311",
+  "course_name": "Tiếp thị trực tuyến",
+  "technologies": []
+ },
+ {
+  "course_code": "EC312",
+  "course_name": "Thiết kế hệ thống thương mại điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "EC331",
+  "course_name": "Quản trị chiến lược kinh doanh điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "EC332",
+  "course_name": "Quản trị sản xuất",
+  "technologies": []
+ },
+ {
+  "course_code": "EC333",
+  "course_name": "Quản trị tài chính doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "EC334",
+  "course_name": "Quản trị kênh phân phối",
+  "technologies": []
+ },
+ {
+  "course_code": "EC335",
+  "course_name": "An toàn và bảo mật thương mại điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "EC336",
+  "course_name": "Quản trị nhân lực",
+  "technologies": []
+ },
+ {
+  "course_code": "EC337",
+  "course_name": "Hệ thống thanh toán trực tuyến",
+  "technologies": []
+ },
+ {
+  "course_code": "EC338",
+  "course_name": "Quản trị bán hàng",
+  "technologies": []
+ },
+ {
+  "course_code": "ENG01",
+  "course_name": "Anh văn 1",
+  "technologies": []
+ },
+ {
+  "course_code": "ENG02",
+  "course_name": "Anh văn 2",
+  "technologies": []
+ },
+ {
+  "course_code": "ENG03",
+  "course_name": "Anh văn 3",
+  "technologies": []
+ },
+ {
+  "course_code": "ENG04",
+  "course_name": "Anh văn 4",
+  "technologies": []
+ },
+ {
+  "course_code": "ENG05",
+  "course_name": "Anh văn 5",
+  "technologies": []
+ },
+ {
+  "course_code": "ENGL1113",
+  "course_name": "Tiếng Anh I",
+  "technologies": []
+ },
+ {
+  "course_code": "ENGL1213",
+  "course_name": "Tiếng Anh II",
+  "technologies": []
+ },
+ {
+  "course_code": "IE005",
+  "course_name": "Giới thiệu ngành Công nghệ Thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IE101",
+  "course_name": "Cơ sở hạ tầng công nghệ thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IE102",
+  "course_name": "Các công nghệ nền",
+  "technologies": []
+ },
+ {
+  "course_code": "IE103",
+  "course_name": "Quản lý thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IE104",
+  "course_name": "Internet và công nghệ Web",
+  "technologies": [
+   {
+    "technology": "JavaScript",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "CSS, Javascript",
+    "reason": "Liệt kê trong nội dung công nghệ Web",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "CSS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "CSS, Javascript",
+    "reason": "Liệt kê trong nội dung công nghệ Web",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "HTML",
+    "evidence_level": "INFERRED",
+    "evidence_excerpt": "XHTML, XML, SVG, CSS",
+    "reason": "Chỉ có XHTML, không có chữ HTML",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "IE105",
+  "course_name": "Nhập môn bảo đảm và an ninh thông tin",
+  "technologies": [
+   {
+    "technology": "Linux",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Windows và Unix / Linux",
+    "reason": "Chỉ là phạm vi bảo mật hệ điều hành",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "IE106",
+  "course_name": "Thiết kế giao diện người dùng",
+  "technologies": []
+ },
+ {
+  "course_code": "IE201",
+  "course_name": "Xử lý dữ liệu thống kê",
+  "technologies": []
+ },
+ {
+  "course_code": "IE202",
+  "course_name": "Quản trị doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IE203",
+  "course_name": "Hệ thống quản trị qui trình nghiệp vụ",
+  "technologies": []
+ },
+ {
+  "course_code": "IE204",
+  "course_name": "Tối ưu hóa công cụ tìm kiếm",
+  "technologies": [
+   {
+    "technology": "HTML",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "mã nguồn HTML",
+    "reason": "HTML xuất hiện trong ngữ cảnh SEO, có thể chỉ là đối tượng tối ưu",
+    "confidence": "MEDIUM",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "IE205",
+  "course_name": "Xử lý ảnh vệ tinh",
+  "technologies": []
+ },
+ {
+  "course_code": "IE207",
+  "course_name": "Đồ án",
+  "technologies": []
+ },
+ {
+  "course_code": "IE212",
+  "course_name": "Công nghệ Dữ liệu lớn",
+  "technologies": [
+   {
+    "technology": "Hadoop",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Hadoop, MapReduce và Spark",
+    "reason": "Công cụ phổ biến được giới thiệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Spark",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Hadoop, MapReduce và Spark",
+    "reason": "Công cụ phổ biến được giới thiệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE213",
+  "course_name": "Kỹ thuật phát triển hệ thống Web",
+  "technologies": [
+   {
+    "technology": "PHP",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "PHP, ASP.NET, nodejs",
+    "reason": "Ngôn ngữ web được liệt kê",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "ASP.NET",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "PHP, ASP.NET, nodejs",
+    "reason": "Ngôn ngữ web được liệt kê",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Node.js",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "PHP, ASP.NET, nodejs",
+    "reason": "Ngôn ngữ web được liệt kê",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE221",
+  "course_name": "Kỹ thuật lập trình Python",
+  "technologies": [
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Kỹ thuật lập trình Python",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE224",
+  "course_name": "Phân tích dữ liệu",
+  "technologies": [
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Python đóng vai trò chính",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "NumPy",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "NumPy, Pandas",
+    "reason": "Thư viện trọng tâm",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Pandas",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "NumPy, Pandas",
+    "reason": "Thư viện trọng tâm",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE225",
+  "course_name": "Interconnections Networks",
+  "technologies": []
+ },
+ {
+  "course_code": "IE226",
+  "course_name": "Computer Graphics and Visualization",
+  "technologies": []
+ },
+ {
+  "course_code": "IE227",
+  "course_name": "Signal Processing over Networks",
+  "technologies": []
+ },
+ {
+  "course_code": "IE228",
+  "course_name": "Human-Computer Interaction",
+  "technologies": []
+ },
+ {
+  "course_code": "IE229",
+  "course_name": "Artificail Intelligence",
+  "technologies": []
+ },
+ {
+  "course_code": "IE230",
+  "course_name": "Viết báo cáo kỹ thuật bằng tiếng Nhật",
+  "technologies": []
+ },
+ {
+  "course_code": "IE301",
+  "course_name": "Quản trị quan hệ khách hàng",
+  "technologies": []
+ },
+ {
+  "course_code": "IE302",
+  "course_name": "Kiến trúc và tích hợp hệ thống",
+  "technologies": []
+ },
+ {
+  "course_code": "IE303",
+  "course_name": "Công nghệ Java",
+  "technologies": [
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Java SE, Servlet, JSP",
+    "reason": "Công nghệ Java",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE304",
+  "course_name": "Hệ thống định vị toàn cầu",
+  "technologies": []
+ },
+ {
+  "course_code": "IE305",
+  "course_name": "Tin học môi trường",
+  "technologies": []
+ },
+ {
+  "course_code": "IE307",
+  "course_name": "Công nghệ lập trình đa nền tảng cho ứng dụng di động",
+  "technologies": [
+   {
+    "technology": "Xamarin",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "đặc biệt là Xamarin Framework",
+    "reason": "Framework trọng tâm",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "React Native",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "React Native, PhoneGap, Xamarin",
+    "reason": "Chỉ là một trong các framework được liệt kê",
+    "confidence": "MEDIUM",
+    "review_status": "NEEDS_REVIEW"
+   },
+   {
+    "technology": "Android",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "chạy trên iOS, Android",
+    "reason": "Nền tảng mục tiêu",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "iOS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "chạy trên iOS, Android",
+    "reason": "Nền tảng mục tiêu",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IE309",
+  "course_name": "Thực tập doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IE401",
+  "course_name": "Tin-Sinh học",
+  "technologies": []
+ },
+ {
+  "course_code": "IE402",
+  "course_name": "Hệ thống thông tin địa lý 3 chiều",
+  "technologies": []
+ },
+ {
+  "course_code": "IE403",
+  "course_name": "Khai thác dữ liệu truyền thông xã hội",
+  "technologies": []
+ },
+ {
+  "course_code": "IE405",
+  "course_name": "Công nghệ phân tích dữ liệu lớn",
+  "technologies": [
+   {
+    "technology": "Spark",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Apache Spark",
+    "reason": "Công nghệ phân tích dữ liệu lớn",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Python, Java, Scala",
+    "reason": "Ngôn ngữ phân tích dữ liệu lớn",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Python, Java, Scala",
+    "reason": "Ngôn ngữ phân tích dữ liệu lớn",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Scala",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Python, Java, Scala",
+    "reason": "Ngôn ngữ phân tích dữ liệu lớn",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Hadoop",
+    "evidence_level": "INFERRED",
+    "evidence_excerpt": "HDFS, MapReduce",
+    "reason": "HDFS/MapReduce thuộc hệ Hadoop nhưng chữ Hadoop không xuất hiện",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "IE406",
+  "course_name": "Nhập môn ẩn thông tin và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "IE505",
+  "course_name": "Khóa luận tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IEM4733",
+  "course_name": "Tái cấu trúc quy trình doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IEM5723",
+  "course_name": "Mô hình hóa dữ liệu, quy trình và đối tượng",
+  "technologies": []
+ },
+ {
+  "course_code": "IS105",
+  "course_name": "Hệ quản trị cơ sở dữ liệu Oracle",
+  "technologies": [
+   {
+    "technology": "Oracle Database",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "kiến trúc hệ quản trị Oracle",
+    "reason": "DBMS chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IS201",
+  "course_name": "Phân tích thiết kế hệ thống thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IS207",
+  "course_name": "Phát triển ứng dụng web",
+  "technologies": [
+   {
+    "technology": "PHP",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ lập trình PHP và trình quản trị cơ sở dữ liệu MySQL",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "MySQL",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ lập trình PHP và trình quản trị cơ sở dữ liệu MySQL",
+    "reason": "DBMS dùng cùng PHP",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Ajax",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "kỹ thuật lập trình Ajax trong PHP",
+    "reason": "Ajax là kỹ thuật, không đưa vào taxonomy mặc định",
+    "confidence": "HIGH",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "IS208",
+  "course_name": "Quản lý dự án công nghệ thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IS210",
+  "course_name": "Hệ quản trị cơ sở dữ liệu",
+  "technologies": [
+   {
+    "technology": "SQL Server",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "MS SQL Server, DB2, Oracle, MySQL",
+    "reason": "Một trong các DBMS cài đặt cụ thể",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Oracle Database",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "MS SQL Server, DB2, Oracle, MySQL",
+    "reason": "Một trong các DBMS cài đặt cụ thể",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "MySQL",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "MS SQL Server, DB2, Oracle, MySQL",
+    "reason": "Một trong các DBMS cài đặt cụ thể",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IS211",
+  "course_name": "Cơ sở dữ liệu phân tán",
+  "technologies": [
+   {
+    "technology": "Oracle Database",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "bằng Oracle/MS SQL Server",
+    "reason": "DBMS triển khai CSDL phân tán",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "SQL Server",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "bằng Oracle/MS SQL Server",
+    "reason": "DBMS triển khai CSDL phân tán",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IS212",
+  "course_name": "Thực tập tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IS215",
+  "course_name": "Thiết kế hướng đối tượng với UML",
+  "technologies": []
+ },
+ {
+  "course_code": "IS216",
+  "course_name": "Lập trình Java",
+  "technologies": [
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ Java",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "SQL Server",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "trình quản trị CSDL SQL Server",
+    "reason": "DBMS dùng cùng Java",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IS217",
+  "course_name": "Kho dữ liệu và OLAP",
+  "technologies": []
+ },
+ {
+  "course_code": "IS220",
+  "course_name": "Xây dựng HTTT trên các framework",
+  "technologies": []
+ },
+ {
+  "course_code": "IS232",
+  "course_name": "Hệ thống thông tin kế toán",
+  "technologies": []
+ },
+ {
+  "course_code": "IS251",
+  "course_name": "Nhập môn Hệ thống thông tin địa lý",
+  "technologies": []
+ },
+ {
+  "course_code": "IS252",
+  "course_name": "Khai thác dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "IS254",
+  "course_name": "Hệ hỗ trợ quyết định",
+  "technologies": []
+ },
+ {
+  "course_code": "IS332",
+  "course_name": "Hệ thống thông tin quản lý",
+  "technologies": []
+ },
+ {
+  "course_code": "IS334",
+  "course_name": "Thương mại điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "IS335",
+  "course_name": "An toàn và bảo mật hệ thống thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "IS336",
+  "course_name": "Hoạch định nguồn lực doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "IS351",
+  "course_name": "Phân tích không gian",
+  "technologies": []
+ },
+ {
+  "course_code": "IS352",
+  "course_name": "Hệ cơ sở dữ liệu không gian",
+  "technologies": []
+ },
+ {
+  "course_code": "IS353",
+  "course_name": "Mạng xã hội",
+  "technologies": []
+ },
+ {
+  "course_code": "IS402",
+  "course_name": "Điện toán đám mây",
+  "technologies": []
+ },
+ {
+  "course_code": "IS403",
+  "course_name": "Phân tích dữ liệu kinh doanh",
+  "technologies": [
+   {
+    "technology": "SPSS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "EVIEWS, SPSS",
+    "reason": "Thực hành phần mềm",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "EViews",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "EVIEWS, SPSS",
+    "reason": "Thực hành phần mềm",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IS405",
+  "course_name": "Dữ liệu lớn",
+  "technologies": [
+   {
+    "technology": "R",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "R statistics, Hadoop",
+    "reason": "Kỹ thuật phân tích dữ liệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Hadoop",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "R statistics, Hadoop",
+    "reason": "Kỹ thuật phân tích dữ liệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IT001",
+  "course_name": "Nhập môn lập trình",
+  "technologies": []
+ },
+ {
+  "course_code": "IT002",
+  "course_name": "Lập trình hướng đối tượng",
+  "technologies": []
+ },
+ {
+  "course_code": "IT003",
+  "course_name": "Cấu trúc dữ liệu và giải thuật",
+  "technologies": []
+ },
+ {
+  "course_code": "IT004",
+  "course_name": "Cơ sở dữ liệu",
+  "technologies": [
+   {
+    "technology": "SQL Server",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "MS SQL Server",
+    "reason": "DBMS thực hành cụ thể",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IT005",
+  "course_name": "Nhập môn mạng máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "IT006",
+  "course_name": "Kiến trúc máy tính",
+  "technologies": [
+   {
+    "technology": "Assembly",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình hợp ngữ",
+    "reason": "Hợp ngữ là assembly",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IT007",
+  "course_name": "Hệ điều hành",
+  "technologies": []
+ },
+ {
+  "course_code": "IT008",
+  "course_name": "Lập trình trực quan",
+  "technologies": [
+   {
+    "technology": "Windows",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "môi trường Windows",
+    "reason": "Nền tảng lập trình trực quan",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IT010",
+  "course_name": "Tổ chức và cấu trúc máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "IT011",
+  "course_name": "Nhập môn lập trình thi đấu",
+  "technologies": [
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Java, Python",
+    "reason": "Ngôn ngữ thư viện được hướng dẫn (có dấu \"…\")",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Java, Python",
+    "reason": "Ngôn ngữ thư viện được hướng dẫn (có dấu \"…\")",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Java, Python",
+    "reason": "Ngôn ngữ thư viện được hướng dẫn (có dấu \"…\")",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "C/C++, Java, Python",
+    "reason": "Ngôn ngữ thư viện được hướng dẫn (có dấu \"…\")",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "IT012",
+  "course_name": "Tổ chức và Cấu trúc Máy tính II",
+  "technologies": [
+   {
+    "technology": "Assembly",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình hợp ngữ",
+    "reason": "Hợp ngữ là assembly",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "JAN01",
+  "course_name": "Tiếng Nhật 1",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN02",
+  "course_name": "Tiếng Nhật 2",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN03",
+  "course_name": "Tiếng Nhật 3",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN04",
+  "course_name": "Tiếng Nhật 4",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN05",
+  "course_name": "Tiếng Nhật 5",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN06",
+  "course_name": "Tiếng Nhật 6",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN07",
+  "course_name": "Tiếng Nhật 7",
+  "technologies": []
+ },
+ {
+  "course_code": "JAN08",
+  "course_name": "Tiếng Nhật 8",
+  "technologies": []
+ },
+ {
+  "course_code": "MA003",
+  "course_name": "Đại số tuyến tính",
+  "technologies": []
+ },
+ {
+  "course_code": "MA004",
+  "course_name": "Cấu trúc rời rạc",
+  "technologies": []
+ },
+ {
+  "course_code": "MA005",
+  "course_name": "Xác suất thống kê",
+  "technologies": []
+ },
+ {
+  "course_code": "MA006",
+  "course_name": "Giải tích",
+  "technologies": []
+ },
+ {
+  "course_code": "MATH2144",
+  "course_name": "Giải tích I",
+  "technologies": []
+ },
+ {
+  "course_code": "MATH2153",
+  "course_name": "Giải tích II",
+  "technologies": []
+ },
+ {
+  "course_code": "MATH3013",
+  "course_name": "Đại số tuyến tính",
+  "technologies": []
+ },
+ {
+  "course_code": "ME001",
+  "course_name": "Giáo dục quốc phòng",
+  "technologies": []
+ },
+ {
+  "course_code": "MKTG4223",
+  "course_name": "Quản trị chuỗi cung ứng",
+  "technologies": []
+ },
+ {
+  "course_code": "MKTG5883",
+  "course_name": "Khai phá dữ liệu và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS207",
+  "course_name": "Phát triển ứng dụng web",
+  "technologies": [
+   {
+    "technology": "PHP",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ lập trình PHP",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "MSIS2433",
+  "course_name": "Lập trình hướng đối tượng",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS3033",
+  "course_name": "Quản lý dự án hệ thống thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS3233",
+  "course_name": "Management Science Methods",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS3242",
+  "course_name": "Sofware Quality Management",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS3243",
+  "course_name": "Managerial Decision Theory",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS3303",
+  "course_name": "Phân tích thiết kế hệ thống",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS4013",
+  "course_name": "Thiết kế, quản lý và quản trị hệ CSDL",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS402",
+  "course_name": "Điện toán đám mây",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS405",
+  "course_name": "Dữ liệu lớn",
+  "technologies": [
+   {
+    "technology": "R",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "R statistics, Hadoop",
+    "reason": "Kỹ thuật phân tích dữ liệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Hadoop",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "R statistics, Hadoop",
+    "reason": "Kỹ thuật phân tích dữ liệu",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "MSIS4133",
+  "course_name": "Công nghệ thông tin trong thương mại điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS4243",
+  "course_name": "Control and Audit of Information Systems",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS4263",
+  "course_name": "Các ứng dụng thông minh và hỗ trợ ra quyết định",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS4443",
+  "course_name": "Các hệ thống mô phỏng trên máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "MSIS4523",
+  "course_name": "Hệ truyền thông dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "NT005",
+  "course_name": "Giới thiệu ngành Mạng máy tính và Truyền thông dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "NT015",
+  "course_name": "Giới thiệu ngành An toàn Thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "NT101",
+  "course_name": "An toàn mạng máy tính",
+  "technologies": [
+   {
+    "technology": "Linux",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Windows và Unix / Linux",
+    "reason": "Chỉ là phạm vi bảo mật hệ điều hành",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "NT103",
+  "course_name": "Hệ điều hành Linux",
+  "technologies": [
+   {
+    "technology": "Linux",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "hệ điều hành Linux",
+    "reason": "Đối tượng chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT104",
+  "course_name": "Lý thuyết thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "NT105",
+  "course_name": "Truyền dữ liệu",
+  "technologies": []
+ },
+ {
+  "course_code": "NT106",
+  "course_name": "Lập trình mạng căn bản",
+  "technologies": [
+   {
+    "technology": ".NET",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": ".NET remoting",
+    "reason": "Chỉ là ví dụ kỹ thuật, kèm RMI/CORBA",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "NT109",
+  "course_name": "Lập trình ứng dụng mạng",
+  "technologies": [
+   {
+    "technology": "Spring",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Struts/Spring",
+    "reason": "Framework được nêu",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Công nghệ J2EE",
+    "reason": "J2EE là Java EE",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT113",
+  "course_name": "Thiết kế Mạng",
+  "technologies": []
+ },
+ {
+  "course_code": "NT114",
+  "course_name": "Đồ án chuyên ngành",
+  "technologies": []
+ },
+ {
+  "course_code": "NT115",
+  "course_name": "Thực tập doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "NT118",
+  "course_name": "Phát triển ứng dụng trên thiết bị di động",
+  "technologies": [
+   {
+    "technology": "Android",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Google Android",
+    "reason": "Nền tảng chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ lập trình Java để thể hiện chương trình trên Android",
+    "reason": "Ngôn ngữ cho native app",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "HTML",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "HTML và CSS",
+    "reason": "Dùng cho ứng dụng web di động",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "CSS",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "HTML và CSS",
+    "reason": "Dùng cho ứng dụng web di động",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "JavaScript",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "sử dụng JavaScript",
+    "reason": "Dùng cho ứng dụng web di động",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT121",
+  "course_name": "Thiết bị mạng và truyền thông ĐPT",
+  "technologies": []
+ },
+ {
+  "course_code": "NT131",
+  "course_name": "Hệ thống nhúng Mạng không dây",
+  "technologies": [
+   {
+    "technology": "Linux",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Linux OSes",
+    "reason": "Một trong các hệ điều hành mã nguồn mở được dùng",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT132",
+  "course_name": "Quản trị mạng và hệ thống",
+  "technologies": [
+   {
+    "technology": "Windows",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Windows, Linux",
+    "reason": "Hệ điều hành quản trị",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Linux",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Windows, Linux",
+    "reason": "Hệ điều hành quản trị",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT133",
+  "course_name": "An toàn kiến trúc hệ thống",
+  "technologies": []
+ },
+ {
+  "course_code": "NT137",
+  "course_name": "Kỹ thuật phân tích mã độc",
+  "technologies": []
+ },
+ {
+  "course_code": "NT201",
+  "course_name": "Phân tích thiết kế hệ thống truyền thông và mạng",
+  "technologies": []
+ },
+ {
+  "course_code": "NT204",
+  "course_name": "Hệ thống tìm kiếm, phát hiện và ngăn ngừa xâm nhập",
+  "technologies": []
+ },
+ {
+  "course_code": "NT205",
+  "course_name": "Tấn công mạng",
+  "technologies": []
+ },
+ {
+  "course_code": "NT207",
+  "course_name": "Quản lý rủi ro và an toàn thông tin trong doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "NT208",
+  "course_name": "Lập trình ứng dụng Web",
+  "technologies": [
+   {
+    "technology": "JavaScript",
+    "evidence_level": "INFERRED",
+    "evidence_excerpt": "Ajax",
+    "reason": "Ajax ngụ ý JavaScript nhưng nguồn không nêu",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "NT209",
+  "course_name": "Lập trình hệ thống",
+  "technologies": []
+ },
+ {
+  "course_code": "NT210",
+  "course_name": "Thương mại Điện tử và Triển khai ứng dụng",
+  "technologies": [
+   {
+    "technology": "PHP",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "PHP và MySQL",
+    "reason": "Công nghệ web động",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "MySQL",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "PHP và MySQL",
+    "reason": "Công nghệ web động",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT211",
+  "course_name": "An ninh nhân sự, định danh và chứng thực",
+  "technologies": []
+ },
+ {
+  "course_code": "NT212",
+  "course_name": "An toàn dữ liệu, khôi phục thông tin sau sự cố",
+  "technologies": []
+ },
+ {
+  "course_code": "NT213",
+  "course_name": "Bảo mật web và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "NT215",
+  "course_name": "Thực tập doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "NT219",
+  "course_name": "Mật mã học",
+  "technologies": []
+ },
+ {
+  "course_code": "NT230",
+  "course_name": "Cơ chế hoạt động của mã độc",
+  "technologies": []
+ },
+ {
+  "course_code": "NT303",
+  "course_name": "Công nghệ thoại IP",
+  "technologies": [
+   {
+    "technology": "Cisco",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "VoIP của Cisco",
+    "reason": "Tên hãng, không rõ sản phẩm/công cụ cụ thể",
+    "confidence": "LOW",
+    "review_status": "NEEDS_REVIEW"
+   }
+  ]
+ },
+ {
+  "course_code": "NT310",
+  "course_name": "Pháp chứng mạng di động",
+  "technologies": []
+ },
+ {
+  "course_code": "NT311",
+  "course_name": "Công nghệ tường lửa và bảo vệ mạng ngoại vi",
+  "technologies": []
+ },
+ {
+  "course_code": "NT312",
+  "course_name": "Bảo mật với smartcard và NFC",
+  "technologies": []
+ },
+ {
+  "course_code": "NT330",
+  "course_name": "An toàn mạng không dây và di động",
+  "technologies": []
+ },
+ {
+  "course_code": "NT331",
+  "course_name": "Xây dựng chuẩn chính sách an toàn thông tin trong doanh nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "NT332",
+  "course_name": "Xử lý tín hiệu trong truyền thông",
+  "technologies": [
+   {
+    "technology": "MATLAB",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "phần mềm Matlab",
+    "reason": "Thực hành với Matlab",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "NT333",
+  "course_name": "Tính toán lưới",
+  "technologies": []
+ },
+ {
+  "course_code": "NT334",
+  "course_name": "Pháp chứng kỹ thuật số",
+  "technologies": []
+ },
+ {
+  "course_code": "NT402",
+  "course_name": "Công nghệ mạng viễn thông",
+  "technologies": []
+ },
+ {
+  "course_code": "NT405",
+  "course_name": "Bảo mật Internet",
+  "technologies": []
+ },
+ {
+  "course_code": "NT505",
+  "course_name": "Khóa luận tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "NT531",
+  "course_name": "Đánh giá hiệu năng hệ thống mạng máy tính",
+  "technologies": []
+ },
+ {
+  "course_code": "NT532",
+  "course_name": "Công nghệ Internet of things hiện đại",
+  "technologies": []
+ },
+ {
+  "course_code": "NT533",
+  "course_name": "Hệ tính toán phân bố",
+  "technologies": []
+ },
+ {
+  "course_code": "NT534",
+  "course_name": "An toàn mạng máy tính nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "NT535",
+  "course_name": "Bảo mật Internet of things",
+  "technologies": []
+ },
+ {
+  "course_code": "NT536",
+  "course_name": "Công nghệ truyền thông đa phương tiện",
+  "technologies": []
+ },
+ {
+  "course_code": "NT537",
+  "course_name": "Truyền thông xã hội và kinh doanh",
+  "technologies": []
+ },
+ {
+  "course_code": "NT538",
+  "course_name": "Giải thuật xử lý song song và phân bố",
+  "technologies": []
+ },
+ {
+  "course_code": "NT539",
+  "course_name": "AI ứng dụng trong mạng và truyền thông",
+  "technologies": []
+ },
+ {
+  "course_code": "PE001",
+  "course_name": "Giáo dục thể chất 1",
+  "technologies": []
+ },
+ {
+  "course_code": "PE002",
+  "course_name": "Giáo dục thể chất 2",
+  "technologies": []
+ },
+ {
+  "course_code": "PE012",
+  "course_name": "Giáo dục thể chất",
+  "technologies": []
+ },
+ {
+  "course_code": "PH001",
+  "course_name": "Nhập môn điện tử",
+  "technologies": []
+ },
+ {
+  "course_code": "PH002",
+  "course_name": "Nhập môn mạch số",
+  "technologies": []
+ },
+ {
+  "course_code": "PHYS1114",
+  "course_name": "Vật lý đại cương I",
+  "technologies": []
+ },
+ {
+  "course_code": "PHYS1214",
+  "course_name": "Vật lý đại cương II",
+  "technologies": []
+ },
+ {
+  "course_code": "SE005",
+  "course_name": "Giới thiệu ngành Kỹ thuật Phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "SE100",
+  "course_name": "Phương pháp Phát triển phần mềm hướng đối tượng",
+  "technologies": []
+ },
+ {
+  "course_code": "SE101",
+  "course_name": "Phương pháp mô hình hóa",
+  "technologies": []
+ },
+ {
+  "course_code": "SE102",
+  "course_name": "Nhập môn phát triển game",
+  "technologies": [
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình Windows dùng C++ và Windows SDK",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "DirectX",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình DirectX",
+    "reason": "Kỹ thuật lập trình đồ họa game",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Windows",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "lập trình Windows dùng C++ và Windows SDK",
+    "reason": "Windows SDK",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE104",
+  "course_name": "Nhập môn Công nghệ phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "SE106",
+  "course_name": "Đặc tả hình thức",
+  "technologies": []
+ },
+ {
+  "course_code": "SE109",
+  "course_name": "Phát triển, vận hành, bảo trì phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "SE111",
+  "course_name": "Đồ án mã nguồn mở",
+  "technologies": []
+ },
+ {
+  "course_code": "SE112",
+  "course_name": "Đồ án chuyên ngành",
+  "technologies": []
+ },
+ {
+  "course_code": "SE113",
+  "course_name": "Kiểm chứng phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "SE114",
+  "course_name": "Nhập môn ứng dụng di động",
+  "technologies": []
+ },
+ {
+  "course_code": "SE214",
+  "course_name": "Công nghệ phần mềm chuyên sâu",
+  "technologies": []
+ },
+ {
+  "course_code": "SE215",
+  "course_name": "Giao tiếp người máy",
+  "technologies": []
+ },
+ {
+  "course_code": "SE220",
+  "course_name": "Thiết kế Game",
+  "technologies": []
+ },
+ {
+  "course_code": "SE221",
+  "course_name": "Lập trình game nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "SE301",
+  "course_name": "Phát triển phần mềm mã nguồn mở",
+  "technologies": []
+ },
+ {
+  "course_code": "SE310",
+  "course_name": "Công nghệ .NET",
+  "technologies": [
+   {
+    "technology": ".NET",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "công nghệ .Net",
+    "reason": "Công nghệ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "C#",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "(C#)",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE313",
+  "course_name": "Một số thuật toán thông minh",
+  "technologies": []
+ },
+ {
+  "course_code": "SE320",
+  "course_name": "Lập trình đồ họa 3 chiều với Direct3D",
+  "technologies": [
+   {
+    "technology": "DirectX",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Direct3D",
+    "reason": "Direct3D thuộc DirectX - xác nhận alias",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE325",
+  "course_name": "Chuyên đề J2EE",
+  "technologies": [
+   {
+    "technology": "Spring",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Struts, Spring",
+    "reason": "Framework được nêu",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "thành phần của J2EE",
+    "reason": "J2EE là Java EE",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE327",
+  "course_name": "Phát triển và vận hành game",
+  "technologies": []
+ },
+ {
+  "course_code": "SE328",
+  "course_name": "Lập trình TTNT trong Game",
+  "technologies": [
+   {
+    "technology": "Python",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ lập trình Python",
+    "reason": "Giới thiệu ngôn ngữ",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE329",
+  "course_name": "Thiết kế 3D Game Engine",
+  "technologies": []
+ },
+ {
+  "course_code": "SE330",
+  "course_name": "Ngôn ngữ lập trình Java",
+  "technologies": [
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ Java",
+    "reason": "Ngôn ngữ chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE331",
+  "course_name": "Chuyên đề E-commerce",
+  "technologies": []
+ },
+ {
+  "course_code": "SE332",
+  "course_name": "Chuyên đề CSDL nâng cao",
+  "technologies": []
+ },
+ {
+  "course_code": "SE334",
+  "course_name": "Các phương pháp lập trình",
+  "technologies": [
+   {
+    "technology": "C++",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ C++, Java",
+    "reason": "Ngôn ngữ minh hoạ",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Java",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "ngôn ngữ C++, Java",
+    "reason": "Ngôn ngữ minh hoạ",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE340",
+  "course_name": "Quản lý dự án công nghệ thông tin",
+  "technologies": []
+ },
+ {
+  "course_code": "SE343",
+  "course_name": "Công nghệ Portal",
+  "technologies": []
+ },
+ {
+  "course_code": "SE344",
+  "course_name": "Lập trình game trong các thiết bị di động",
+  "technologies": []
+ },
+ {
+  "course_code": "SE346",
+  "course_name": "Lập trình trên thiết bị di động",
+  "technologies": [
+   {
+    "technology": ".NET",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "nền tảng .Net và Window Phone",
+    "reason": "Một trong ba phần chính",
+    "confidence": "MEDIUM",
+    "review_status": "PROPOSED_EXPLICIT"
+   },
+   {
+    "technology": "Android",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "nền tảng Android",
+    "reason": "Một trong ba phần chính",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE347",
+  "course_name": "Công nghệ Web và ứng dụng",
+  "technologies": []
+ },
+ {
+  "course_code": "SE348",
+  "course_name": "Chuyên đề M-commerce",
+  "technologies": []
+ },
+ {
+  "course_code": "SE350",
+  "course_name": "Chuyên đề E-learning",
+  "technologies": []
+ },
+ {
+  "course_code": "SE351",
+  "course_name": "Xử lý song song",
+  "technologies": []
+ },
+ {
+  "course_code": "SE352",
+  "course_name": "Phát triển ứng dụng VR",
+  "technologies": [
+   {
+    "technology": "Unity",
+    "evidence_level": "EXPLICIT",
+    "evidence_excerpt": "Unity 3D",
+    "reason": "Nền tảng xây dựng ứng dụng VR",
+    "confidence": "HIGH",
+    "review_status": "PROPOSED_EXPLICIT"
+   }
+  ]
+ },
+ {
+  "course_code": "SE354",
+  "course_name": "Chuyên đề các quy trình phát triển phần mềm hiện đại",
+  "technologies": []
+ },
+ {
+  "course_code": "SE356",
+  "course_name": "Kiến trúc Phần mềm",
+  "technologies": []
+ },
+ {
+  "course_code": "SE357",
+  "course_name": "Kỹ thuật phân tích yêu cầu",
+  "technologies": []
+ },
+ {
+  "course_code": "SE400",
+  "course_name": "Serminar các vấn đề hiện đại của CNPM",
+  "technologies": []
+ },
+ {
+  "course_code": "SE401",
+  "course_name": "Mẫu thiết kế",
+  "technologies": []
+ },
+ {
+  "course_code": "SE403",
+  "course_name": "Nguyên lý thiết kế thế giới ảo",
+  "technologies": []
+ },
+ {
+  "course_code": "SE404",
+  "course_name": "Chuyên đề E-Government",
+  "technologies": []
+ },
+ {
+  "course_code": "SE405",
+  "course_name": "Chuyên đề Mobile and Pervasive Computing",
+  "technologies": []
+ },
+ {
+  "course_code": "SE417",
+  "course_name": "Đồ án môn học mã nguồn mở",
+  "technologies": []
+ },
+ {
+  "course_code": "SE501",
+  "course_name": "Thực tập tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "SE505",
+  "course_name": "Khóa luận tốt nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "SPCH2713",
+  "course_name": "Kỹ năng giao tiếp",
+  "technologies": []
+ },
+ {
+  "course_code": "SPCH3723",
+  "course_name": "Tiếng Anh chuyên ngành CNTT",
+  "technologies": []
+ },
+ {
+  "course_code": "SPCH3724",
+  "course_name": "Kỹ năng giao tiếp",
+  "technologies": []
+ },
+ {
+  "course_code": "SS001",
+  "course_name": "Những nguyên lý cơ bản của chủ nghĩa Mác Lênin",
+  "technologies": []
+ },
+ {
+  "course_code": "SS002",
+  "course_name": "Đường lối cách mạng của Đảng CS Việt Nam",
+  "technologies": []
+ },
+ {
+  "course_code": "SS003",
+  "course_name": "Tư tưởng Hồ Chí Minh",
+  "technologies": []
+ },
+ {
+  "course_code": "SS004",
+  "course_name": "Kỹ năng nghề nghiệp",
+  "technologies": []
+ },
+ {
+  "course_code": "SS006",
+  "course_name": "Pháp luật đại cương",
+  "technologies": []
+ },
+ {
+  "course_code": "SS007",
+  "course_name": "Triết học Mác – Lênin",
+  "technologies": []
+ },
+ {
+  "course_code": "SS008",
+  "course_name": "Kinh tế chính trị Mác – Lênin",
+  "technologies": []
+ },
+ {
+  "course_code": "SS009",
+  "course_name": "Chủ nghĩa xã hội khoa học",
+  "technologies": []
+ },
+ {
+  "course_code": "SS010",
+  "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+  "technologies": []
+ },
+ {
+  "course_code": "STAT3013",
+  "course_name": "Phân tích thống kê",
+  "technologies": []
+ },
+ {
+  "course_code": "STAT4033",
+  "course_name": "Thống kê",
+  "technologies": []
+ }
+]

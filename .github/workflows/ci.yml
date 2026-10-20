@@ -1,0 +1,43 @@
+name: Validate MyUIT
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: myuit
+          POSTGRES_DB: myuit_test
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ['5432:5432']
+        options: --health-cmd="pg_isready -U myuit -d myuit_test" --health-interval=5s --health-timeout=5s --health-retries=15
+    env:
+      DATABASE_URL: postgresql://myuit@localhost:5432/myuit_test
+      NEXT_PUBLIC_DATA_MODE: demo
+      NODE_ENV: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run db:generate
+      - run: npm run db:migrate
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run test:integration
+      - run: npm run api:export
+      - run: git diff --exit-code -- contracts/openapi.json
+      - run: npm run build
+        env:
+          NODE_ENV: production
+      - run: npm --workspace frontend exec -- playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - name: Start local API for browser integration
+        run: WEB_ORIGIN=http://127.0.0.1:3200 npm run api:start > /tmp/myuit-api.log 2>&1 &
+      - run: node scripts/wait-for-api.mjs
+      - run: npm run test:e2e:api
+      - run: npm run format:check

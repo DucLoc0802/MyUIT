@@ -1,0 +1,88 @@
+.confirmation-sections {
+  padding-left: 20px;
+  max-height: 190px;
+  overflow: auto;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.confirmation-options {
+  display: grid;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+}
+.confirmation-options legend {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 5px;
+}
+.confirmation-options .checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.confirmation-options input[type='radio'] {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  flex: 0 0 18px;
+  padding: 0;
+  margin: 2px 0;
+  accent-color: var(--brand);
+}
+.planner-confirmation-manager {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  display: grid;
+  gap: 12px;
+}
+.planner-confirmation-manager header,
+.planner-confirmation-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.planner-confirmation-manager h2 {
+  font-size: 15px;
+}
+.planner-confirmation-manager p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.planner-confirmation-group {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-size: 13px;
+}
+.class-confirmation-state.retained {
+  color: #ffe3a5;
+}
+.calendar-cancelled-list {
+  display: grid;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 16px;
+  background: white;
+}
+.calendar-cancelled-list h3 {
+  font-size: 14px;
+}
+.calendar-cancelled-list > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12px;
+}

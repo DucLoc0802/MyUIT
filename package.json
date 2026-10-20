@@ -1,0 +1,48 @@
+{
+  "name": "myuit",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.19.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "npm --workspace frontend run dev",
+    "build": "npm --workspace backend run build && npm --workspace frontend run build",
+    "start": "npm --workspace backend start --",
+    "web:start": "npm --workspace frontend start",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm --workspace backend run build && npm --workspace backend test && npm --workspace frontend test",
+    "test:integration": "npm --workspace backend run build && npm --workspace backend run test:integration",
+    "api:start": "npm --workspace backend start",
+    "api:dev": "npm --workspace backend run start:dev",
+    "api:export": "npm --workspace backend run build && npm --workspace backend run api:export",
+    "db:generate": "npm --workspace backend run db:generate",
+    "db:migrate": "npm --workspace backend run db:migrate",
+    "setup:local": "node scripts/setup-local.mjs",
+    "test:e2e": "npm --workspace frontend run test:e2e",
+    "test:e2e:api": "npm --workspace frontend run test:e2e:api",
+    "test:e2e:theme": "npm --workspace frontend run test:e2e:theme --",
+    "test:e2e:appearance": "npm --workspace frontend run test:e2e:appearance --",
+    "test:e2e:theme:api": "npm --workspace frontend run test:e2e:theme:api --",
+    "test:e2e:catalog": "npm --workspace frontend run test:e2e:catalog --",
+    "test:e2e:technology": "npm --workspace frontend run test:e2e:technology --",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "allowScripts": {
+    "@prisma/client@6.19.3": true,
+    "prisma@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "unrs-resolver@1.12.2": true,
+    "@scarf/scarf": false
+  },
+  "devDependencies": {
+    "prettier": "3.9.10"
+  }
+}

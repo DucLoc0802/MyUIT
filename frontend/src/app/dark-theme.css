@@ -1,0 +1,618 @@
+/* Theme values live on html so Radix portals and native controls inherit them. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0b1220;
+  --page-background: #0b1220;
+  --surface: #111e32;
+  --elevated: #182941;
+  --hover-surface: #223754;
+  --sidebar-surface: #101b2e;
+  --input-surface: #101d31;
+  --text: #eaf2ff;
+  --ink: #eaf2ff;
+  --muted: #afc0d7;
+  --line: #2d4561;
+  --brand: #7ba8ff;
+  --brand-deep: #eaf2ff;
+  --brand-hover: #a8c7ff;
+  --brand-active: #234faf;
+  --brand-soft: #1b335c;
+  --brand-line: #54779f;
+  --primary: #295edb;
+  /* Slightly deeper than the suggested hover to retain AA white text. */
+  --primary-hover: #3169e5;
+  --focus: #7ba8ff;
+  --section-background: #182941;
+  --section-border: #2d4561;
+  --outline-border: #54779f;
+  --utility-text: #a8c7ff;
+  --utility-border: #54779f;
+  --success: #1d684f;
+  --success-hover: #23765a;
+  --success-active: #17523f;
+  --success-soft: #12352d;
+  --success-text: #86e0b2;
+  --warning-soft: #3a2b17;
+  --warning-text: #ffc974;
+  --warning-border: #83622d;
+  --streak: #ffb454;
+  --streak-text: #ffb454;
+  --rating-low-bg: #3e2028;
+  --rating-low-text: #ffa3a3;
+  --rating-low-border: #a65b6b;
+  --rating-medium-bg: #3a2b17;
+  --rating-medium-text: #ffc974;
+  --rating-medium-border: #a67c35;
+  --rating-medium-solid: #88500e;
+  --rating-high-bg: #12352d;
+  --rating-high-text: #86e0b2;
+  --rating-high-border: #428c6b;
+  --danger: #b92c41;
+  --danger-hover: #a32337;
+  --danger-text: #ffa3a3;
+  --danger-soft: #3e2028;
+  --studied-bg: #12352d;
+  --studied-text: #86e0b2;
+  --studied-line: #428c6b;
+  --lecture: #17365f;
+  --lecture-border: #547bad;
+  --practice: #49306f;
+  --practice-border: #9275b9;
+  --personal: #14566a;
+  --personal-border: #4796a9;
+  --disabled-text: #9dafc6;
+  --inactive-surface: #162236;
+  scrollbar-color: #536d8e #101b2e;
+}
+
+/* Shell, surfaces and common content. Light styles are untouched. */
+:root[data-theme='dark'] .main-column {
+  background: var(--page-background);
+}
+:root[data-theme='dark'] :is(.sidebar, .topbar) {
+  background: var(--sidebar-surface);
+  border-color: var(--line);
+}
+:root[data-theme='dark'] .brand-mark {
+  /* A small backing preserves the original blue logo without recoloring it. */
+  background: #eaf2ff;
+  border-radius: 50%;
+  padding: 2px;
+}
+:root[data-theme='dark']
+  :is(.workspace-label, .version, .nav-link, .breadcrumb) {
+  color: var(--muted);
+}
+:root[data-theme='dark'] .breadcrumb strong {
+  color: var(--text);
+}
+:root[data-theme='dark'] .nav-link:hover {
+  color: var(--text);
+  background: var(--hover-surface);
+}
+:root[data-theme='dark'] .nav-link.active {
+  background: var(--brand-soft);
+  color: #8fb8ff;
+}
+:root[data-theme='dark']
+  :is(
+    .panel,
+    .goal-card,
+    .journal-history-entry,
+    .calendar-scroll,
+    .skip-link,
+    .auth-layout
+  ) {
+  background: var(--surface);
+}
+:root[data-theme='dark']
+  :is(
+    .dialog-content,
+    .goal-calendar,
+    .academic-major-menu,
+    .calendar-week-popover
+  ) {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+  box-shadow: 0 12px 36px #00000030;
+}
+:root[data-theme='dark'] :is(.dialog-overlay, .navigation-overlay) {
+  background: #030913b8;
+}
+:root[data-theme='dark'] :is(.sidebar-tooltip, .toast) {
+  background: var(--elevated);
+  border: 1px solid var(--brand-line);
+  color: var(--text);
+  box-shadow: none;
+}
+:root[data-theme='dark']
+  :is(.icon-button, .goal-title > svg, .schedule-row > svg) {
+  color: var(--muted);
+}
+:root[data-theme='dark']
+  :is(.button.primary, .month-date[aria-current='date']) {
+  background: var(--primary);
+  color: white;
+}
+:root[data-theme='dark'] .button.primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+:root[data-theme='dark'] .button.primary:active:not(:disabled) {
+  background: var(--brand-active);
+}
+:root[data-theme='dark'] .button.secondary {
+  background: var(--surface);
+  border-color: var(--outline-border);
+  color: var(--utility-text);
+}
+:root[data-theme='dark']
+  :is(.button.secondary-blue, .planner-utilities .planner-code-tools) {
+  background: var(--brand-soft);
+  color: #b8d1ff;
+  border-color: var(--brand-line);
+}
+:root[data-theme='dark']
+  :is(
+    .button.secondary,
+    .button.secondary-blue,
+    .planner-utilities .planner-code-tools,
+    .icon-button
+  ):hover:not(:disabled) {
+  background: var(--hover-surface);
+  color: var(--utility-text);
+  border-color: var(--brand);
+}
+:root[data-theme='dark'] :is(.danger-text, .required) {
+  color: var(--danger-text);
+}
+:root[data-theme='dark'] .danger-text:hover {
+  background: var(--danger-soft);
+}
+:root[data-theme='dark'] :is(.badge, .count-badge, .tabs > button > span) {
+  background: var(--elevated);
+  color: var(--muted);
+}
+:root[data-theme='dark'] .brand-badge {
+  color: var(--utility-text);
+  background: var(--brand-soft);
+}
+:root[data-theme='dark'] .green-badge {
+  color: var(--success-text);
+  background: var(--success-soft);
+}
+:root[data-theme='dark'] :is(.segmented, .loading-bar, .loading-block) {
+  background: var(--elevated);
+  border-color: var(--line);
+}
+:root[data-theme='dark']
+  :is(.segmented > button.selected, .calendar-workspace .segmented .selected) {
+  background: var(--brand-soft);
+  color: var(--utility-text);
+  box-shadow: none;
+}
+:root[data-theme='dark']
+  :is(
+    input:not([type='checkbox']):not([type='radio']),
+    textarea,
+    select,
+    .academic-combobox,
+    .search-input input
+  ) {
+  background: var(--input-surface);
+  color: var(--text);
+  border-color: var(--brand-line);
+}
+:root[data-theme='dark'] :is(input, textarea)::placeholder {
+  color: var(--disabled-text);
+  opacity: 1;
+}
+:root[data-theme='dark']
+  :is(input[readonly], input:disabled, textarea:disabled, select:disabled) {
+  background: var(--inactive-surface);
+  color: var(--disabled-text);
+  opacity: 1;
+}
+:root[data-theme='dark'] :is(.form-error, .api-error, .planner-error) {
+  color: var(--danger-text);
+  background: var(--danger-soft);
+  border-color: var(--rating-low-border);
+}
+:root[data-theme='dark']
+  :is(
+    .warning-callout,
+    .planner-link-warning,
+    .semester-legacy-notice,
+    .semester-exceptions,
+    .semester-unscheduled
+  ) {
+  color: var(--warning-text);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+}
+:root[data-theme='dark']
+  :is(.planner-compatibility, .planner-inline-validation) {
+  color: var(--warning-text);
+}
+:root[data-theme='dark'] th {
+  background: var(--elevated);
+  color: var(--text);
+}
+:root[data-theme='dark']
+  :is(.timetable-import-table th, .timetable-import-table td) {
+  border-color: var(--line);
+}
+
+/* Overview and learning goals. */
+:root[data-theme='dark'] .main-column:has(.overview-page) {
+  --overview-background: var(--page-background);
+}
+:root[data-theme='dark'] .overview-page {
+  --overview-hero: var(--elevated);
+  --overview-hero-border: var(--line);
+  --overview-header: var(--elevated);
+  --overview-header-border: var(--line);
+  --overview-card-border: var(--line);
+  --overview-quote: var(--surface);
+  --overview-quote-text: var(--text);
+  --overview-accent: var(--brand);
+  --overview-count: var(--brand-soft);
+  --overview-streak: var(--streak);
+}
+:root[data-theme='dark'] .goal-mark {
+  color: var(--utility-text);
+  background: var(--brand-soft);
+}
+:root[data-theme='dark'] .goal-mark.violet {
+  color: #d1b5f4;
+  background: #302642;
+}
+:root[data-theme='dark'] .goal-mark.amber {
+  color: var(--warning-text);
+  background: var(--warning-soft);
+}
+:root[data-theme='dark'] :is(.today, .week-cell.today) {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--brand);
+}
+:root[data-theme='dark']
+  :is(.unavailable, .schedule-day.blank, .month .schedule-day.adjacent) {
+  background: var(--inactive-surface);
+  color: var(--disabled-text);
+}
+:root[data-theme='dark'] .missed {
+  background: var(--danger-soft);
+  color: var(--danger-text);
+}
+:root[data-theme='dark'] .mini-check {
+  background: var(--surface);
+  border-color: var(--brand-line);
+}
+:root[data-theme='dark'] .mini-check.checked {
+  background: var(--success);
+  color: white;
+}
+:root[data-theme='dark'] .rating-options > .rating-low.selected {
+  background: var(--danger);
+  border-color: var(--rating-low-text);
+}
+:root[data-theme='dark'] .rating-options > .rating-high.selected {
+  border-color: var(--rating-high-text);
+}
+
+/* Timetable categories remain distinct from empty dark cells. */
+:root[data-theme='dark'] .calendar-workspace {
+  --calendar-header: var(--elevated);
+  --calendar-border: var(--line);
+}
+:root[data-theme='dark']
+  :is(
+    .calendar-workspace .calendar-toolbar,
+    .personal-timetable .semester-scroll,
+    .planner-confirmation-manager,
+    .calendar-cancelled-list
+  ) {
+  background: var(--surface);
+}
+:root[data-theme='dark']
+  :is(
+    .semester-table th,
+    .semester-table td,
+    .semester-exceptions button,
+    .semester-unscheduled button
+  ) {
+  border-color: var(--line);
+}
+:root[data-theme='dark']
+  :is(
+    .calendar-weekday small,
+    .calendar-workspace .calendar-weekday small,
+    .academic-period-label small,
+    .calendar-workspace .academic-period-label small,
+    .semester-shared-label,
+    .timetable-empty
+  ) {
+  color: var(--muted);
+}
+:root[data-theme='dark']
+  :is(
+    .semester-table thead th,
+    .calendar-workspace .personal-period-table thead th
+  ) {
+  background: var(--elevated);
+}
+:root[data-theme='dark']
+  :is(
+    .semester-table tbody th,
+    .calendar-workspace .personal-period-table tbody th,
+    .personal-auxiliary-row > th
+  ) {
+  background: var(--sidebar-surface);
+}
+:root[data-theme='dark']
+  :is(
+    .personal-period-table thead th.current,
+    .calendar-workspace .personal-period-table thead th.current
+  ) {
+  background: var(--brand-soft);
+}
+:root[data-theme='dark'] :is(.semester-lecture, .semester-manualClass) {
+  --semester-bg: var(--lecture);
+  --semester-border: var(--lecture-border);
+}
+:root[data-theme='dark'] .semester-practice {
+  --semester-bg: var(--practice);
+  --semester-border: var(--practice-border);
+}
+:root[data-theme='dark'] .semester-personal {
+  --semester-bg: var(--personal);
+  --semester-border: var(--personal-border);
+}
+:root[data-theme='dark'] .timetable-lecture-dot {
+  background: var(--lecture);
+}
+:root[data-theme='dark'] .timetable-practice-dot {
+  background: var(--practice);
+}
+:root[data-theme='dark'] .timetable-personal-dot {
+  background: var(--personal);
+}
+:root[data-theme='dark'] .month-event-chip {
+  --chip-accent: var(--personal-border);
+  background: var(--elevated);
+  color: var(--text);
+  border-color: var(--line);
+  border-left-color: var(--chip-accent);
+}
+:root[data-theme='dark']
+  :is(.month-event-chip.lecture, .month-event-chip.class) {
+  --chip-accent: var(--lecture-border);
+}
+:root[data-theme='dark']
+  :is(.month-event-chip.practice, .month-event-chip.meeting) {
+  --chip-accent: var(--practice-border);
+}
+:root[data-theme='dark'] .month-event-chip.study {
+  --chip-accent: var(--personal-border);
+}
+:root[data-theme='dark'] .month-event-chip.conflicting {
+  border-bottom-color: var(--danger-text);
+}
+:root[data-theme='dark'] .evening-empty:hover {
+  background: var(--hover-surface);
+}
+
+/* Registration summaries, grouped courses and saved/confirmation states. */
+:root[data-theme='dark'] .planner-controls {
+  background: var(--elevated);
+  border-color: var(--line);
+}
+:root[data-theme='dark']
+  :is(
+    .planner-source-bar,
+    .planner-stat,
+    .planner-selection,
+    .planner-calendar,
+    .planner-result-count,
+    .planner-search > label:first-child,
+    .planner-format,
+    .planner-mobile-tabs
+  ) {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme='dark'] .planner-stat {
+  --stat-text: var(--utility-text);
+  --stat-surface: var(--brand-soft);
+}
+:root[data-theme='dark']
+  :is(
+    .planner-stat[data-tone='credits'],
+    .planner-stat[data-tone='confirmed']
+  ) {
+  --stat-text: var(--success-text);
+  --stat-surface: var(--success-soft);
+}
+:root[data-theme='dark'] .planner-stat[data-tone='warning'] {
+  --stat-text: var(--warning-text);
+  --stat-surface: var(--warning-soft);
+}
+:root[data-theme='dark']
+  :is(
+    .planner-stat dt,
+    .planner-stat small,
+    .planner-selection-heading p,
+    .planner-calendar-heading p
+  ) {
+  color: var(--muted);
+}
+:root[data-theme='dark']
+  :is(.planner-selection-heading h2, .planner-calendar-heading h2) {
+  color: var(--text);
+}
+:root[data-theme='dark']
+  :is(
+    .planner-selection-heading,
+    .planner-calendar-heading,
+    .planner-search,
+    .planner-course-heading
+  ) {
+  background: var(--elevated);
+  border-color: var(--line);
+}
+:root[data-theme='dark']
+  :is(
+    .planner-course-heading[aria-expanded='true'],
+    .planner-course-heading:hover,
+    .planner-section.selected
+  ) {
+  background: var(--brand-soft);
+}
+:root[data-theme='dark']
+  .planner-course[data-selected='true']
+  > .planner-course-heading {
+  color: var(--text);
+  border-left-color: var(--brand);
+}
+:root[data-theme='dark'] .planner-section {
+  border-color: var(--line);
+}
+:root[data-theme='dark'] .planner-section.selected {
+  border-left-color: var(--brand);
+}
+:root[data-theme='dark'] .planner-section.has-conflict {
+  border-left-color: var(--danger-text);
+}
+:root[data-theme='dark'] .planner-conflict-label {
+  color: var(--danger-text);
+}
+:root[data-theme='dark'] .planner-group-state[data-tone='ready'] {
+  color: var(--success-text);
+  background: var(--success-soft);
+}
+:root[data-theme='dark'] .planner-group-state[data-tone='warning'] {
+  color: var(--warning-text);
+  background: var(--warning-soft);
+}
+:root[data-theme='dark'] .planner-calendar-heading .planner-calendar-count {
+  color: var(--utility-text);
+  background: var(--brand-soft);
+}
+
+/* Academic profile, semesters and GPA: preserve the three separate meanings. */
+:root[data-theme='dark'] .academic-workspace .academic-profile-section {
+  background: #173a68;
+  border-color: #5079ab;
+}
+:root[data-theme='dark'] .academic-profile-banner {
+  background: transparent;
+}
+:root[data-theme='dark'] .academic-profile-banner .muted {
+  color: #c9dbf7;
+}
+:root[data-theme='dark'] .academic-profile-banner .button {
+  background: #1b335c;
+  color: #eaf2ff;
+  border-color: #94b5e5;
+}
+:root[data-theme='dark']
+  :is(
+    .academic-profile-section > .form-stack,
+    .academic-profile-section > .info-callout,
+    .academic-major-menu [role='option'],
+    .semester-card,
+    .gpa-summary
+  ) {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme='dark'] .academic-profile-section > .form-error {
+  background: var(--danger-soft);
+}
+:root[data-theme='dark']
+  :is(
+    .academic-major-menu [role='option']:hover,
+    .academic-major-menu [aria-selected='true']
+  ) {
+  background: var(--brand-soft);
+  color: var(--utility-text);
+}
+:root[data-theme='dark'] .profile-danger-zone {
+  background: var(--danger-soft);
+  border-color: var(--rating-low-border);
+}
+:root[data-theme='dark']
+  :is(
+    .profile-danger-zone h3,
+    .profile-danger-zone p,
+    .profile-danger-zone .button
+  ) {
+  color: var(--danger-text);
+}
+:root[data-theme='dark'] .profile-danger-zone .button {
+  background: var(--surface);
+  border-color: var(--rating-low-border);
+}
+:root[data-theme='dark'] .semester-card[data-semester='first'] {
+  --term-bg: #123e3c;
+  --term-text: #86e0c2;
+  --term-border: #428f7d;
+}
+:root[data-theme='dark'] .semester-card[data-semester='second'] {
+  --term-bg: #423016;
+  --term-text: #ffc974;
+  --term-border: #9b763b;
+}
+:root[data-theme='dark'] .semester-card > .panel-heading .button {
+  background: var(--surface);
+  border-color: var(--term-border);
+  color: var(--term-text);
+}
+:root[data-theme='dark'] .semester-card .grade-input {
+  background: var(--input-surface);
+}
+:root[data-theme='dark'] .semester-card .semester-grade-type {
+  color: var(--utility-text);
+}
+:root[data-theme='dark']
+  :is(
+    .semester-empty,
+    .semester-average,
+    .gpa-summary dt,
+    .gpa-summary small,
+    .legacy-result-values dt
+  ) {
+  color: var(--muted);
+}
+:root[data-theme='dark'] :is(.semester-average, .gpa-summary .gpa-secondary) {
+  border-color: var(--line);
+}
+:root[data-theme='dark']
+  :is(.gpa-summary h3, .gpa-summary dd, .gpa-summary .gpa-target input) {
+  color: var(--text);
+}
+:root[data-theme='dark']
+  :is(.gpa-summary .gpa-projected, .semester-grade-editor) {
+  background: var(--elevated);
+  border-color: var(--line);
+}
+:root[data-theme='dark'] .gpa-summary .gpa-projected dd {
+  color: var(--brand);
+}
+:root[data-theme='dark'] .gpa-progression thead th {
+  background: var(--elevated);
+  color: var(--muted);
+}
+:root[data-theme='dark'] .daily-quote {
+  border-left-color: var(--brand);
+}
+:root[data-theme='dark'] .toggle-switch {
+  background: #627a99;
+}
+:root[data-theme='dark'] .toggle-switch[aria-checked='true'] {
+  background: var(--primary);
+}
+:root[data-theme='dark'] .toggle-switch:focus-visible {
+  outline-color: var(--focus);
+}

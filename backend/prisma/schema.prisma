@@ -1,0 +1,221 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Shared reference data is independent of personal records and user deletion.
+model SharedCourse {
+  code String @id @db.VarChar(40)
+  name String @db.VarChar(200)
+  description String?
+  credits Decimal? @db.Decimal(5, 2)
+  sourceReference String
+  creditsSource String?
+  descriptionSource String?
+  requirements Json
+  memberships SharedCourseMembership[]
+}
+
+model SharedCatalogProgram {
+  id String @id @db.VarChar(80)
+  metadata Json
+  memberships SharedCourseMembership[]
+}
+
+model SharedCourseMembership {
+  courseCode String @db.VarChar(40)
+  programId String @db.VarChar(80)
+  metadata Json
+  course SharedCourse @relation(fields: [courseCode], references: [code], onDelete: Restrict, onUpdate: Cascade)
+  program SharedCatalogProgram @relation(fields: [programId], references: [id], onDelete: Restrict, onUpdate: Cascade)
+  @@id([courseCode, programId])
+  @@index([programId])
+}
+
+model User {
+  id               String                @id @default(uuid()) @db.Uuid
+  email            String                @unique @db.VarChar(254)
+  displayName      String                @db.VarChar(60)
+  passwordHash     String
+  timezone         String                @default("Asia/Ho_Chi_Minh")
+  academicProfile  Json?
+  createdAt        DateTime              @default(now()) @db.Timestamptz(3)
+  sessions         Session[]
+  goals            LearningGoal[]
+  events           CalendarEvent[]
+  records          StudentCourseRecord[]
+  plans            RegistrationPlan[]
+  timetableImports TimetableImport[]
+  workspace        PersonalWorkspace?
+}
+
+model PersonalWorkspace {
+  ownerId     String @id @db.Uuid
+  plan        Json
+  preferences Json
+  revision    Int @default(0)
+  owner       User @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+}
+
+model Session {
+  tokenHash String   @id @db.Char(64)
+  csrfToken String   @db.Char(64)
+  userId    String   @db.Uuid
+  expiresAt DateTime @db.Timestamptz(3)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model LearningGoal {
+  id          String           @id @default(uuid()) @db.Uuid
+  ownerId     String           @db.Uuid
+  title       String           @db.VarChar(120)
+  description String           @default("")
+  startDate   DateTime         @db.Date
+  endDate     DateTime         @db.Date
+  status      String           @default("active")
+  completedAt DateTime?        @db.Timestamptz(3)
+  reminder    Boolean          @default(false)
+  color       String           @default("blue")
+  createdAt   DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime         @updatedAt @db.Timestamptz(3)
+  owner       User             @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  entries     GoalDailyEntry[]
+
+  @@index([ownerId, status, createdAt, id])
+}
+
+model GoalDailyEntry {
+  id        String       @id @default(uuid()) @db.Uuid
+  goalId    String       @db.Uuid
+  date      DateTime     @db.Date
+  checkedIn Boolean      @default(false)
+  note      String       @default("")
+  rating    Int?
+  goal      LearningGoal @relation(fields: [goalId], references: [id], onDelete: Cascade)
+
+  @@unique([goalId, date])
+}
+
+model CalendarEvent {
+  id            String                     @id @default(uuid()) @db.Uuid
+  ownerId       String                     @db.Uuid
+  title         String                     @db.VarChar(120)
+  category      String
+  date          DateTime                   @db.Date
+  start         String                     @db.Char(5)
+  end           String                     @db.Char(5)
+  timezone      String
+  location      String                     @default("")
+  description   String                     @default("")
+  weekdays      Int[]                      @default([])
+  recurrenceEnd DateTime?                  @db.Date
+  owner         User                       @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  exceptions    EventRecurrenceException[]
+  importedBinding ImportedCalendarBinding?
+
+  @@index([ownerId, date])
+}
+
+model EventRecurrenceException {
+  id        String        @id @default(uuid()) @db.Uuid
+  eventId   String        @db.Uuid
+  date      DateTime      @db.Date
+  cancelled Boolean       @default(false)
+  title     String?
+  start     String?       @db.Char(5)
+  end       String?       @db.Char(5)
+  location  String?
+  event     CalendarEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+
+  @@unique([eventId, date])
+}
+
+model StudentCourseRecord {
+  id         String   @id @default(uuid()) @db.Uuid
+  ownerId    String   @db.Uuid
+  courseCode String   @db.VarChar(40)
+  courseName String   @db.VarChar(200)
+  credits    Decimal  @db.Decimal(5, 2)
+  grade      Decimal? @db.Decimal(5, 2)
+  semester   String   @db.VarChar(60)
+  owner      User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@index([ownerId, courseCode])
+}
+
+model RegistrationPlan {
+  id        String  @id @default(uuid()) @db.Uuid
+  ownerId   String  @db.Uuid
+  title     String  @db.VarChar(120)
+  confirmed Boolean @default(false)
+  sections  Json
+  owner     User    @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  confirmationGroups RegistrationConfirmationGroup[]
+
+  @@index([ownerId])
+}
+
+model TimetableImport {
+  id            String   @id @default(uuid()) @db.Uuid
+  ownerId       String   @db.Uuid
+  digest        String   @db.Char(64)
+  fileName      String   @db.VarChar(200)
+  periodMinutes Int
+  sections      Json
+  selectedCodes String[] @default([])
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+  owner         User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  calendarBindings ImportedCalendarBinding[]
+  confirmationGroups RegistrationConfirmationGroup[]
+
+  @@unique([ownerId, digest])
+  @@index([ownerId, createdAt])
+}
+
+model ImportedCalendarBinding {
+  eventId String @id @db.Uuid
+  importId String @db.Uuid
+  code String @db.VarChar(80)
+  sourceDate DateTime @db.Date
+  meetingIndex Int
+  retained Boolean @default(false)
+  event CalendarEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  source TimetableImport @relation(fields: [importId], references: [id], onDelete: Cascade)
+  confirmations ConfirmationCalendarBinding[]
+
+  @@index([importId, code])
+}
+
+model RegistrationConfirmationGroup {
+  id String @id @default(uuid()) @db.Uuid
+  planId String @db.Uuid
+  importId String @db.Uuid
+  groupKey String @db.VarChar(160)
+  codes String[]
+  active Boolean @default(true)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  plan RegistrationPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  source TimetableImport @relation(fields: [importId], references: [id], onDelete: Cascade)
+  calendarBindings ConfirmationCalendarBinding[]
+
+  @@unique([planId, importId, groupKey])
+  @@index([planId, active])
+}
+
+model ConfirmationCalendarBinding {
+  groupId String @db.Uuid
+  eventId String @db.Uuid
+  group RegistrationConfirmationGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  binding ImportedCalendarBinding @relation(fields: [eventId], references: [eventId], onDelete: Cascade)
+
+  @@id([groupId, eventId])
+  @@index([eventId])
+}

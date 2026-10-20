@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: myuit
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in root .env}
+      POSTGRES_DB: myuit_nest
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - myuit_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U myuit -d myuit_nest']
+      interval: 5s
+      timeout: 5s
+      retries: 15
+volumes:
+  myuit_pg:

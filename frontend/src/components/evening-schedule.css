@@ -1,0 +1,108 @@
+.personal-timetable .semester-scroll {
+  container-type: inline-size;
+}
+.evening-section {
+  background: var(--brand-soft);
+  border-top: 2px solid var(--brand-line);
+}
+.evening-heading {
+  position: sticky;
+  left: 0;
+  max-width: 100cqw;
+  z-index: 1;
+  background: var(--brand-soft);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px;
+}
+.evening-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--brand-deep);
+  font-size: 14px;
+}
+.evening-heading p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 3px;
+  line-height: 1.5;
+}
+.evening-heading .button {
+  font-size: 12px;
+  min-height: 36px;
+}
+.evening-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+.evening-table tr {
+  height: 96px;
+}
+.evening-table tr:last-child {
+  height: 120px;
+}
+.evening-table td {
+  padding: 4px;
+  border-right: 1px solid var(--brand-line);
+  border-top: 1px solid var(--brand-line);
+  vertical-align: top;
+}
+.evening-table td:last-child {
+  border-right: 0;
+}
+.evening-axis {
+  background: var(--brand-soft);
+  position: sticky;
+  left: 0;
+  z-index: 2;
+}
+.semester-block.evening-card {
+  height: 86px;
+}
+.evening-more {
+  color: var(--brand);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 4px;
+  min-height: 26px;
+  text-decoration: underline;
+}
+.evening-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  height: 86px;
+  border: 1px dashed var(--brand-line);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.evening-empty:hover {
+  background: white;
+  color: var(--brand);
+}
+.evening-overflow-list {
+  display: grid;
+  gap: 8px;
+}
+.evening-overflow-list .semester-block {
+  min-height: 120px;
+}
+.personal-week-grid {
+  min-width: var(--academic-grid-min-width);
+}
+@media (max-width: 600px) {
+  .evening-heading {
+    align-items: flex-start;
+  }
+  .evening-heading .button {
+    min-height: 44px;
+  }
+}

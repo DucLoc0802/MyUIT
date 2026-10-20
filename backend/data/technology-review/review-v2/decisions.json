@@ -1,0 +1,682 @@
+[
+  {
+    "candidateId": "2e0949983e097e92db05129f2ea6ca723f37781eb9df3d466fa7e0002b591e70",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 0,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "9d65ed2a5edeb3b5324d2b360a42d1acf0eb15df094eb56f025e2b69e8821fe5",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 1,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "bf80b67e34bfdb132483c4c1a2d5ad3a4e3042e60d01bbbfcc2ff1d37c5fc294",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 2,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "c7a85faa684777b5b6f26d5978c14a68e7fe991531a8366fd5c4b8f4b2ddf746",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 3,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "74530f0f19aa7fcf001e6b2f2c33296b5c84fe53654d1da366a84f8704c162ac",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 4,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "5ca34679de26bdf71a409ca16f467691962047d2c8e5f746a28d90dfb9098580",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 5,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "9a18dca55f8081c15f36cb109a3d263db96fa6c41a49f1a22b0ab93bf1bab6d8",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 6,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "eef956e1c6705b49dd698e44d61106987fc12e611210b6fd20d9ebc2985889a1",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 7,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "8ce3f93fe1534e158f93bb3632a545b6ae446cc2620e814076f30ef97099face",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 8,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "acede5f038bca2c556e655f85024a910617edd0d319657524cf0d963e5f08496",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 9,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "7d0702d95f2d7934745563a000fbd886c633b2d9399f6135c75aed4968ddfb47",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 10,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ba7b532c8cabc2102d0ee18bde24ebc2a7586143665b655f6dc82e0d2a5020bb",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 11,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "192467380646e9fb9eeb84f7e961a7a9f05baeb4fd259df0d289cba996dbaab5",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 12,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "10fa090751ca5d679e3f37b38ce603952ba4b0188b637818b3df5e990910c7c8",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 13,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "00777cd648e67bc85a6dec72c53ce1b7b5b47b3a97ebeb31d00a3fdc8ef4058a",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 14,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "1b1816510911052531a723d28f69e63462c563b4e8abd5a1fde2459618e183e9",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 15,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "1e9acc1d0b3b262b60f174b7dcb117d5c0fe66839ddad47e87b9343af97e066a",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 16,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "15b9f411a1997e383df5a10211479558928ecab14dc174241697238957cdfaa2",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 17,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "a9bf8e07d263a745d9b2b041a759fd3e8a326433b238026418862714db82ea9d",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 18,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "a697754e0fdb7793138bcd02630201c827e271c282d107e3acabff96dc219251",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 19,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "5cef08173370ac7a7f6e431e9673e13c68e380a30c225adf8de09ab98d2e0436",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 20,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "f986667dfe73e322236d78150636e14258e017851d6d43a4afdf949ccee2ac28",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 21,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "e103344a1226f491ded188546b273cec660da5f4b085b709871b837914521985",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 22,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "251f73d14f7ad88de676829b4d04daf2eb72f0bffc091caac76ac5777af67d34",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 23,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "c373cc1a31ff38829c5a1ff0142fa3e825b8a403bd64fde53221050a4affabf6",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 24,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "61cf2407fd4308ffac90e84e22a9bc2526c7f6c2db2a37456679992134f4a283",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 25,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "092a323f9a6e2fe893fb3d0c29d7cdd461c2e4d5333fc463b9b9d6d8983d1508",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 26,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "c8734f2ad9da2609330115d715a639a07a42e5cf7a7190e9c06b392e1d79a2f2",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 27,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "167f14ce604417d891b671a9e6ce336824aa935868773a80a63a9c9f50da3487",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 28,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ad8c2422955694de62bd8d70a9257cc388e04b14525be90c8f5a899ce8e87397",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 29,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "efa407438a88c1f4d2a825ed64fb5be1d773abc6f5b899bafb010af4470c7140",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 30,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "6425cb978c972d632a5d1bdcd6dff5e0a7aa6e7c9f1822afe00654b489566821",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 31,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ca08f96d31a814691a0b158f0d9c64bc89364d28903771f61c7af06489ca184f",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 32,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "e9b8d0d5e791b76eb85afb601b90e56d9b5b5b543623539b3ff7b194ce220142",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 33,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "2d46f97612c2a8c620ca70e556f2d5940475adeda2af13c945178c04b2ef97ce",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 34,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ec2e116659c92e188c2bea05fbd811c88c021305e355d22b646bec12cf17ba53",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 35,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "0e5f7f0c881d79416c9155ec53ecb0d5f8206edfdba8690d97565388b7ff1f2d",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 36,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "802d5c375b0a3ae87710949dd44e80480bca4073798cc0474ffea4cfdf615170",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 37,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "728027771b89490d257e1b38473a66e5535aba9458d14dada46c70ce81bde879",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 38,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "686d01e626b260efe65bbfa0aa79bed0b1154f01a3bffbd6cbf51d7042931d41",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 39,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "0cd7e40ec2e65168e270d1eaa2f2b0ebadcdd7f24e08a1d17799b16f81b4f2c8",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 40,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "4c3289af3fd40d50f759351a418a427ffe75cddd513b00240943093fcab35c8b",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 41,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "45ecf280757c845eaa529a2535865445253136ac83a248433bbf37d8114b7578",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 42,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "d4d0cc2d6aab221299c7f13600f02b97fe6147159a0330f99b679dcf58f73150",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 43,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "0b10ef851a40eac43e281976066a295b1f0aeb6a58f7461a74a9c4a86f23b4d5",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 44,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "9edb3d1a5123475430789f3b74588f12d2940e83a69039332ff3ed0f37b9effc",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 45,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "7b29288a3d92719ed3bd342bfe59398f893a482f52cc79c9fd63c0b59ed7d577",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 46,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "89f4a5e40dc59eac06827f37dfb48a1d96808dee12579c0999c427494a97b725",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 47,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "75cfd4456b0f6e13e12e2cadeec9ad67a9fd7a60dd183b8b0193e1fb9c5a3f26",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 48,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "196d0fb3b69368f79c41794f240a432fc0d1f3ab3322e327f513da8a2a54d506",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 49,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "4f62018249bc54caa5188ec64413f319783d2d9bd01669c3e730f9ccfa907339",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 50,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "b30826ab6e5809780466447ecb0aaf9a86838aa9b7fa14505a780e7ecdd45cd9",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "emphasized",
+    "priority": 51,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "a58187551416ad0b3268d3019a6ac64bdc0e9be32ed88a098e3b99356a5e8f0a",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 52,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ec4058759dea9217cc2ac5ab7fd315cc08401aaa73e534645fc67163542b2c83",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 53,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "99ecdfac959aee815c91d2f4eced8571af420fcd31eecbff5bc97dd611920712",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 54,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "6d63f3b5617e94c2513c2064253f5e4de6f0b428f10e21430fb16f8aa0377b7b",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 55,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "fb7675fa87e1fe47dc02512845152ac68e3bfc391ef9b8388156a8f421d26763",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 56,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "8000b89741db25210d3562e9b7879a49707d88e512435dc89a0116f926837b89",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 57,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "1f91f18db7bb29ea6e92143f9d15bb426067c0cd988316c898797e44ba505206",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 58,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "d385a51bec3330cbb072f2680f6fe4b8705aa7a93752f0c1d82ec46cc3860b21",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 59,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "a077bb34bdb546ddca6b019aa8f7fd45dcd8bccb23d0d3a7e58a63f7c40dd038",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 60,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "30c0236e9190727fe7d2dcad4073d21074fc83134d112d4915c20ad0f4863b48",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 61,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "a6c68b342e355e69fb8f5578c56920603a08bda5e47f1cf33a0f2121815a5e69",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 62,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "35ca824dfc69186ed2f4cc1c8b64c1ddc1b2e69cdc64ecf349b4c6fe5ac94050",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 63,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "15f37d88618a50349f92ab61030644e559501f53612485943071f58a9fa7e253",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 64,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "ad26a328c8c09484eeca7ec8d7bad973eaffc5a36c718f114ff715782b62ab0c",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 65,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "0ff0d7700713a9e2650613252c47dc459391f99688d5a7a2f5608e67a614bd04",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "supporting",
+    "priority": 66,
+    "acknowledgedIssues": []
+  },
+  {
+    "candidateId": "8c9ec0b1e8a7e3242cca029420dab48e6a21f5f7ac4013be2b33ce773b9e34fd",
+    "status": "approved",
+    "reviewer": "Project owner; explicit conversation approval",
+    "reviewedAt": "2026-10-20T13:19:37+07:00",
+    "reason": "Owner explicitly approved the 68-relationship publication plan after reviewing the complete evidence table; tags identify mentioned technologies, not mandatory tools.",
+    "relevance": "primary",
+    "priority": 67,
+    "acknowledgedIssues": []
+  }
+]

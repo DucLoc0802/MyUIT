@@ -1,0 +1,470 @@
+[
+  {
+    "id": "java",
+    "name": "Java",
+    "slug": "java",
+    "category": "language",
+    "color": "java",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "slug": "nodejs",
+    "category": "runtime",
+    "color": "green",
+    "aliases": ["NodeJS", "Node JS"],
+    "active": true
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "slug": "python",
+    "category": "language",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "sql-server",
+    "name": "SQL Server",
+    "slug": "sql-server",
+    "category": "database-platform",
+    "color": "rose",
+    "aliases": ["MS SQL Server", "Microsoft SQL Server"],
+    "active": true
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "slug": "javascript",
+    "category": "language",
+    "color": "yellow",
+    "aliases": ["Java Script"],
+    "active": true
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "slug": "csharp",
+    "category": "language",
+    "color": "purple",
+    "aliases": ["C Sharp"],
+    "active": true
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "slug": "c",
+    "category": "language",
+    "color": "neutral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "slug": "cpp",
+    "category": "language",
+    "color": "indigo",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "slug": "php",
+    "category": "language",
+    "color": "purple",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "slug": "r",
+    "category": "language",
+    "color": "sky",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "matlab",
+    "name": "MATLAB",
+    "slug": "matlab",
+    "category": "language",
+    "color": "coral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "scala",
+    "name": "Scala",
+    "slug": "scala",
+    "category": "language",
+    "color": "red",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "assembly",
+    "name": "Assembly",
+    "slug": "assembly",
+    "category": "language",
+    "color": "neutral",
+    "aliases": ["hợp ngữ"],
+    "active": true
+  },
+  {
+    "id": "vhdl",
+    "name": "VHDL",
+    "slug": "vhdl",
+    "category": "language",
+    "color": "indigo",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "verilog",
+    "name": "Verilog",
+    "slug": "verilog",
+    "category": "language",
+    "color": "purple",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "spring",
+    "name": "Spring",
+    "slug": "spring",
+    "category": "framework-library",
+    "color": "green",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "spring-boot",
+    "name": "Spring Boot",
+    "slug": "spring-boot",
+    "category": "framework-library",
+    "color": "green",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "aspnet",
+    "name": "ASP.NET",
+    "slug": "aspnet",
+    "category": "framework-library",
+    "color": "purple",
+    "aliases": ["ASP Net"],
+    "active": true
+  },
+  {
+    "id": "dotnet",
+    "name": ".NET",
+    "slug": "dotnet",
+    "category": "development-platform",
+    "color": "purple",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "java-ee",
+    "name": "Java EE",
+    "slug": "java-ee",
+    "category": "enterprise-platform",
+    "color": "java",
+    "aliases": ["J2EE", "Java Enterprise"],
+    "active": true
+  },
+  {
+    "id": "xamarin",
+    "name": "Xamarin",
+    "slug": "xamarin",
+    "category": "framework-library",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "numpy",
+    "name": "NumPy",
+    "slug": "numpy",
+    "category": "framework-library",
+    "color": "sky",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "pandas",
+    "name": "Pandas",
+    "slug": "pandas",
+    "category": "framework-library",
+    "color": "indigo",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "slug": "react",
+    "category": "framework-library",
+    "color": "cyan",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "slug": "react-native",
+    "category": "framework-library",
+    "color": "cyan",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "slug": "sql",
+    "category": "language",
+    "color": "teal",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "slug": "postgresql",
+    "category": "database-platform",
+    "color": "sky",
+    "aliases": ["Postgre SQL"],
+    "active": true
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "slug": "mysql",
+    "category": "database-platform",
+    "color": "teal",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "oracle-database",
+    "name": "Oracle Database",
+    "slug": "oracle-database",
+    "category": "database-platform",
+    "color": "red",
+    "aliases": ["Oracle"],
+    "active": true
+  },
+  {
+    "id": "hadoop",
+    "name": "Hadoop",
+    "slug": "hadoop",
+    "category": "database-platform",
+    "color": "ochre",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "spark",
+    "name": "Spark",
+    "slug": "spark",
+    "category": "database-platform",
+    "color": "coral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "quartus",
+    "name": "Quartus",
+    "slug": "quartus",
+    "category": "development-tool",
+    "color": "indigo",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "maple",
+    "name": "Maple",
+    "slug": "maple",
+    "category": "development-tool",
+    "color": "red",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "eviews",
+    "name": "EViews",
+    "slug": "eviews",
+    "category": "development-tool",
+    "color": "sky",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "spss",
+    "name": "SPSS",
+    "slug": "spss",
+    "category": "development-tool",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "excel",
+    "name": "Excel",
+    "slug": "excel",
+    "category": "development-tool",
+    "color": "green",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "sap",
+    "name": "SAP",
+    "slug": "sap",
+    "category": "enterprise-platform",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "odoo",
+    "name": "Odoo",
+    "slug": "odoo",
+    "category": "enterprise-platform",
+    "color": "purple",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "slug": "android",
+    "category": "operating-system",
+    "color": "lime",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "ios",
+    "name": "iOS",
+    "slug": "ios",
+    "category": "operating-system",
+    "color": "neutral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "slug": "linux",
+    "category": "operating-system",
+    "color": "ochre",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "windows",
+    "name": "Windows",
+    "slug": "windows",
+    "category": "operating-system",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "fpga",
+    "name": "FPGA",
+    "slug": "fpga",
+    "category": "hardware-platform",
+    "color": "magenta",
+    "aliases": ["FPGAs"],
+    "active": true
+  },
+  {
+    "id": "cisco",
+    "name": "Cisco",
+    "slug": "cisco",
+    "category": "vendor",
+    "color": "cyan",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "directx",
+    "name": "DirectX",
+    "slug": "directx",
+    "category": "graphics-platform",
+    "color": "green",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "direct3d",
+    "name": "Direct3D",
+    "slug": "direct3d",
+    "category": "graphics-platform",
+    "color": "green",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "slug": "unity",
+    "category": "graphics-platform",
+    "color": "neutral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "html",
+    "name": "HTML",
+    "slug": "html",
+    "category": "markup-style",
+    "color": "coral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "xhtml",
+    "name": "XHTML",
+    "slug": "xhtml",
+    "category": "markup-style",
+    "color": "coral",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "slug": "css",
+    "category": "markup-style",
+    "color": "blue",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "prolog",
+    "name": "Prolog",
+    "slug": "prolog",
+    "category": "language",
+    "color": "rose",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "id": "ajax",
+    "name": "Ajax",
+    "slug": "ajax",
+    "category": "technique",
+    "color": "teal",
+    "aliases": [],
+    "active": true
+  }
+]

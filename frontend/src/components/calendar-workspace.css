@@ -1,0 +1,135 @@
+.main-column:has(.calendar-workspace) {
+  background: #f4f8ff;
+}
+.calendar-workspace {
+  --calendar-header: #eaf3ff;
+  --calendar-border: #d7e4f5;
+}
+.calendar-workspace .calendar-toolbar {
+  gap: 14px;
+  padding: 14px 16px;
+  background: white;
+  border: 1px solid var(--calendar-border);
+  border-radius: var(--radius);
+}
+.calendar-workspace .calendar-date-nav {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.calendar-workspace .calendar-date-nav h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--brand-deep);
+  margin-inline: 6px;
+}
+.calendar-week-picker {
+  color: var(--brand);
+  background: transparent;
+  font-size: 12px;
+  padding: 6px 8px;
+}
+.calendar-week-picker:hover {
+  background: var(--brand-soft);
+}
+.calendar-week-popover {
+  z-index: 55;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+  display: grid;
+  gap: 12px;
+  max-width: calc(100vw - 24px);
+}
+.calendar-workspace .segmented {
+  background: #f5f8fd;
+  padding: 3px;
+  border-color: var(--calendar-border);
+}
+.calendar-workspace .segmented button {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+.calendar-workspace .segmented .selected {
+  color: var(--brand);
+  background: #e1ecff;
+}
+.calendar-workspace .personal-period-table thead th {
+  background: var(--calendar-header);
+  border-color: var(--calendar-border);
+}
+.calendar-workspace .personal-period-table thead th.current {
+  background: #dce8ff;
+}
+.calendar-workspace .calendar-weekday {
+  gap: 4px;
+}
+.calendar-workspace .calendar-weekday strong {
+  font-size: 15px;
+  font-weight: 700;
+}
+.calendar-workspace .calendar-weekday small {
+  font-size: 12px;
+  color: #52657b;
+}
+.calendar-workspace .academic-period-label strong {
+  font-weight: 700;
+  color: var(--brand-deep);
+}
+.calendar-workspace .academic-period-label small {
+  color: #52657b;
+}
+.calendar-workspace .personal-period-table tbody th {
+  background: #f5f9ff;
+}
+.calendar-workspace .personal-event-card {
+  text-align: center;
+}
+.weekly-event-form .weekday-options {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+.weekly-event-form .weekday-options label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 4px;
+}
+.weekly-event-form {
+  gap: 14px;
+}
+.weekly-event-form .weekday-options small {
+  color: var(--muted);
+  font-size: 11px;
+}
+.weekly-event-form .weekday-options label:has(input:checked) {
+  background: var(--brand-soft);
+  border-color: var(--brand-line);
+  color: var(--brand-deep);
+}
+.weekly-event-form fieldset {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .weekly-event-form .weekday-options {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .calendar-workspace .calendar-toolbar {
+    padding: 12px;
+  }
+  .calendar-workspace .calendar-date-nav h2 {
+    order: 2;
+    flex-basis: 100%;
+    margin: 4px 0;
+    font-size: 15px;
+  }
+  .calendar-workspace .calendar-date-nav {
+    width: 100%;
+  }
+  .calendar-week-picker {
+    margin-left: auto;
+  }
+}

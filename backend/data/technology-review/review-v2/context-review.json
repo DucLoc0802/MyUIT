@@ -1,0 +1,93 @@
+{
+  "status": "reviewed-candidates-not-publication-approval",
+  "notes": [
+    {
+      "courses": ["IS216"],
+      "technology": "SQL Server",
+      "finding": "The full source says SQL Server or MySQL. This is a supported alternative, not a mandatory tool. HIGH proposal is held for explicit contextual acknowledgement.",
+      "suggestedRelevance": "supporting"
+    },
+    {
+      "courses": ["DS106"],
+      "technologies": ["MATLAB", "Maple"],
+      "finding": "Named tools are introduced as examples for optimization practice. Valid explicit mentions; supporting relevance is more accurate than claiming mandatory or central languages.",
+      "suggestedRelevance": "supporting"
+    },
+    {
+      "courses": ["IE212"],
+      "technologies": ["Hadoop", "Spark"],
+      "finding": "Explicit big-data tool examples. Preserve supporting relevance; no claim of required tooling.",
+      "suggestedRelevance": "supporting"
+    },
+    {
+      "courses": ["SE328"],
+      "technology": "Python",
+      "finding": "Python is introduced alongside the game-AI methods; a supporting technology mention, not a universal AI-course inference.",
+      "suggestedRelevance": "supporting"
+    },
+    {
+      "courses": ["NT118"],
+      "technologies": ["Android", "Java", "HTML", "CSS", "JavaScript"],
+      "finding": "All five names are explicitly supported. Android platform first, Java emphasized next, then the supporting web technologies. Show all five with wrapping, not a +N menu."
+    },
+    {
+      "courses": ["CE224", "CE409", "IT011", "CS523"],
+      "technologies": ["C", "C++"],
+      "finding": "Source combines C/C++; do not publish separate mandatory-language claims. Both relationships remain pending explicit acknowledgement or a separately reviewed combined taxonomy decision."
+    },
+    {
+      "courses": ["CE421", "CE434"],
+      "technology": "FPGA",
+      "finding": "Provided excerpt differs in wording/punctuation from the actual source. Do not repair the proposal silently; preserve it and require a revised proposal with a fresh candidate identity."
+    },
+    {
+      "courses": ["ACCT5123"],
+      "technology": "Odoo",
+      "finding": "Source writes Odo. Do not silently treat this as a canonical alias for Odoo."
+    },
+    {
+      "courses": ["NT109", "SE325"],
+      "technology": "Java",
+      "finding": "J2EE is not direct evidence of the generic Java proposal. Java EE exists as a distinct taxonomy entry, but these proposals are not automatically retargeted."
+    },
+    {
+      "courses": ["SE320"],
+      "technology": "DirectX",
+      "finding": "Direct3D is kept as a separate taxonomy identity and not silently aliased to DirectX."
+    },
+    {
+      "courses": ["IE104"],
+      "technology": "HTML",
+      "finding": "XHTML does not validate HTML; keep the original proposal pending."
+    },
+    {
+      "courses": ["IE405"],
+      "technology": "Hadoop",
+      "finding": "HDFS/MapReduce do not explicitly name Hadoop. Inferred relationship remains unpublished."
+    },
+    {
+      "courses": ["NT208"],
+      "technology": "JavaScript",
+      "finding": "Ajax is a technique, not sufficient explicit evidence of JavaScript. Keep inference pending."
+    },
+    {
+      "courses": ["CS221"],
+      "technology": "Prolog",
+      "finding": "Prolog is a valid programming language. Keep proposal review state; occurrence frequency is not a rejection criterion."
+    },
+    {
+      "courses": ["IE307"],
+      "technology": "React Native",
+      "finding": "Mentioned among alternatives, while Xamarin is emphasized. No automatic promotion from pending review."
+    },
+    {
+      "courses": ["NT303"],
+      "technology": "Cisco",
+      "finding": "Vendor mention does not establish a specific product/tool. Remains reviewable."
+    },
+    {
+      "courses": ["IE105", "NT101", "NT106", "IE204", "CS4153"],
+      "finding": "Original low/medium-context proposals remain pending; platform/example/SEO context does not imply central course tools."
+    }
+  ]
+}

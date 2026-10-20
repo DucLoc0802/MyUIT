@@ -1,0 +1,159 @@
+.academic-profile-section .panel-heading {
+  align-items: start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.academic-profile-section .panel-heading p {
+  margin-top: 8px;
+}
+.academic-profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.academic-profile-fields label,
+.academic-field {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  font-size: 13px;
+  min-width: 0;
+}
+.academic-combobox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  background: white;
+  border: 1px solid #cbd3db;
+  border-radius: 6px;
+  padding: 10px 12px;
+  min-height: 42px;
+  font-size: 14px;
+}
+.academic-major-menu {
+  z-index: 80;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  width: min(360px, calc(100vw - 32px));
+  box-shadow: 0 8px 24px #17212d20;
+}
+.academic-major-menu [role='listbox'] {
+  max-height: 260px;
+  overflow: auto;
+  margin-top: 8px;
+}
+.academic-major-menu [role='option'] {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  background: white;
+  border: 0;
+}
+.academic-major-menu [role='option']:hover,
+.academic-major-menu [aria-selected='true'] {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+.legacy-profile-values {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+.legacy-profile-values dt {
+  font-weight: 600;
+}
+.legacy-profile-values dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.academic-profile-section .info-callout {
+  display: block;
+}
+
+.academic-workspace .academic-profile-section {
+  padding: 0;
+  overflow: hidden;
+  background: #15386d;
+  border: 1px solid #28518a;
+  border-radius: 12px;
+}
+.academic-profile-banner {
+  padding: 16px 18px;
+  border-bottom: 0;
+}
+.academic-profile-section .academic-profile-banner {
+  background: transparent;
+}
+.academic-profile-banner > div {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+.academic-profile-banner h2 {
+  color: white;
+}
+.academic-profile-banner .muted {
+  color: #dae8ff;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.academic-profile-banner .button {
+  background: white;
+  color: #15386d;
+  border-color: white;
+}
+.academic-profile-section > .form-stack {
+  margin: 0 12px 12px;
+  padding: 18px;
+  border-radius: 10px;
+  background: white;
+}
+.academic-profile-section > .info-callout,
+.academic-profile-section > .form-error {
+  margin: 0 12px 12px;
+  padding: 12px;
+  background: white;
+  border-radius: 8px;
+}
+.profile-danger-zone {
+  margin-top: 6px;
+  padding: 14px;
+  border: 1px solid #f0c8d0;
+  border-radius: 8px;
+  background: #fff8f9;
+}
+.profile-danger-zone h3 {
+  color: #8c2340;
+  font-size: 13px;
+}
+.profile-danger-zone p {
+  font-size: 12px;
+  color: #644450;
+  margin: 6px 0 10px;
+}
+.profile-danger-zone .button {
+  background: white;
+  border: 1px solid #d5a1ad;
+  color: #9f1239;
+}
+@media (max-width: 600px) {
+  .academic-profile-fields {
+    grid-template-columns: 1fr;
+  }
+  .academic-combobox {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .academic-profile-section > .form-stack {
+    padding: 14px;
+    margin-inline: 8px;
+  }
+}

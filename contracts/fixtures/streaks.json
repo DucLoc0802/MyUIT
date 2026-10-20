@@ -1,0 +1,74 @@
+[
+  {
+    "name": "yesterday-grace",
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "today": "2026-10-17",
+    "checked": ["2026-10-14", "2026-10-15", "2026-10-16"],
+    "expected": { "currentStreak": 3, "totalStudyDays": 3, "remainingDays": 15 }
+  },
+  {
+    "name": "missed-complete-day",
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "today": "2026-10-17",
+    "checked": ["2026-10-14", "2026-10-15"],
+    "expected": { "currentStreak": 0, "totalStudyDays": 2, "remainingDays": 15 }
+  },
+  {
+    "name": "backfilled-gap",
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "today": "2026-10-17",
+    "checked": ["2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17"],
+    "expected": { "currentStreak": 4, "totalStudyDays": 4, "remainingDays": 15 }
+  },
+  {
+    "name": "removed-interior-day",
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "today": "2026-10-17",
+    "checked": ["2026-10-14", "2026-10-16", "2026-10-17"],
+    "expected": { "currentStreak": 2, "totalStudyDays": 3, "remainingDays": 15 }
+  },
+  {
+    "name": "period-and-future-boundaries",
+    "start": "2026-10-16",
+    "end": "2026-10-17",
+    "today": "2026-10-17",
+    "checked": ["2026-10-15", "2026-10-16", "2026-10-18"],
+    "expected": { "currentStreak": 1, "totalStudyDays": 1, "remainingDays": 1 }
+  },
+  {
+    "name": "ended-goal",
+    "start": "2026-10-01",
+    "end": "2026-10-15",
+    "today": "2026-10-17",
+    "checked": ["2026-10-15"],
+    "expected": { "currentStreak": 0, "totalStudyDays": 1, "remainingDays": 0 }
+  },
+  {
+    "name": "future-goal",
+    "start": "2026-10-20",
+    "end": "2026-10-22",
+    "today": "2026-10-17",
+    "checked": ["2026-10-20"],
+    "expected": { "currentStreak": 0, "totalStudyDays": 0, "remainingDays": 3 }
+  },
+  {
+    "name": "leap-month-boundary",
+    "start": "2024-02-28",
+    "end": "2024-03-31",
+    "today": "2024-03-01",
+    "checked": ["2024-02-28", "2024-02-29", "2024-03-01"],
+    "expected": { "currentStreak": 3, "totalStudyDays": 3, "remainingDays": 31 }
+  },
+  {
+    "name": "year-boundary",
+    "start": "2025-12-30",
+    "end": "2026-01-31",
+    "today": "2026-01-01",
+    "checked": ["2025-12-30", "2025-12-31", "2026-01-01"],
+    "expected": { "currentStreak": 3, "totalStudyDays": 3, "remainingDays": 31 }
+  }
+]

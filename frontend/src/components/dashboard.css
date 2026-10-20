@@ -1,0 +1,99 @@
+/* Keep the surface route-scoped even when Next retains this stylesheet after navigation. */
+.main-column:has(.overview-page) {
+  --overview-background: #f4f8ff;
+  background: var(--overview-background);
+}
+
+.overview-page {
+  --overview-hero: #eaf3ff;
+  --overview-hero-border: #d7e7ff;
+  --overview-header: #f1f6ff;
+  --overview-header-border: #dce8f8;
+  --overview-card-border: #dce5f1;
+  --overview-quote: #f7faff;
+  --overview-quote-text: #29456d;
+  --overview-accent: #1646c8;
+  --overview-count: #e1ecff;
+  /* Darker than the suggested amber to maintain AA contrast at 12px on white. */
+  --overview-streak: #a6550b;
+}
+
+.overview-page .overview-hero {
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  border: 1px solid var(--overview-hero-border);
+  border-radius: 18px;
+  background: var(--overview-hero);
+}
+
+.overview-hero .page-heading {
+  margin-bottom: 14px;
+}
+
+.overview-hero h1 {
+  color: var(--brand-deep);
+}
+
+.overview-hero .daily-quote {
+  margin: 0;
+  padding: 10px 14px;
+  border-left: 4px solid var(--overview-accent);
+  border-radius: 4px 8px 8px 4px;
+  background: var(--overview-quote);
+  color: var(--overview-quote-text);
+}
+
+.overview-hero .daily-quote footer {
+  color: var(--muted);
+}
+
+.overview-page .dashboard-grid > .panel {
+  background: var(--surface);
+  border-color: var(--overview-card-border);
+}
+
+.overview-page .dashboard-grid > .panel > .panel-heading {
+  background: var(--overview-header);
+  border-bottom-color: var(--overview-header-border);
+}
+
+.overview-page .panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--brand-deep);
+}
+
+.overview-page .count-badge {
+  padding: 2px 7px;
+  border-radius: 7px;
+  background: var(--overview-count);
+  color: var(--overview-accent);
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.overview-page .count-badge[data-empty='true'] {
+  background: var(--overview-header-border);
+  color: var(--overview-quote-text);
+}
+
+.overview-page .mini-streak {
+  color: var(--overview-streak);
+}
+
+.overview-page .mini-streak[data-inactive='true'] {
+  color: var(--muted);
+}
+
+.overview-page .panel-heading .text-link:hover {
+  color: var(--brand-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .overview-page .overview-hero {
+    padding: 18px 16px;
+  }
+}

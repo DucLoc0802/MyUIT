@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "university": {
+    "id": "uit",
+    "name": "Trường Đại học Công nghệ Thông tin – ĐHQG-HCM"
+  },
+  "trainingModes": [
+    {
+      "id": "regular",
+      "name": "Chính quy"
+    }
+  ],
+  "majors": [
+    {
+      "id": "information-systems",
+      "name": "Hệ thống thông tin",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "information-technology",
+      "name": "Công nghệ thông tin",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "software-engineering",
+      "name": "Kỹ thuật phần mềm",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "computer-science",
+      "name": "Khoa học máy tính",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "data-science",
+      "name": "Khoa học dữ liệu",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "information-security",
+      "name": "An toàn thông tin",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "computer-networks",
+      "name": "Mạng máy tính và truyền thông dữ liệu",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "computer-engineering",
+      "name": "Kỹ thuật máy tính",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "e-commerce",
+      "name": "Thương mại điện tử",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Trí tuệ nhân tạo",
+      "verifiedCohorts": [2021, 2022, 2023, 2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "ic-design",
+      "name": "Thiết kế vi mạch",
+      "verifiedCohorts": [2024, 2025],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    },
+    {
+      "id": "multimedia",
+      "name": "Truyền thông đa phương tiện",
+      "verifiedCohorts": [2025, 2026],
+      "sourceReference": "https://portal.uit.edu.vn/chuong-trinh-dao-tao"
+    }
+  ],
+  "specializations": [
+    {
+      "id": "is-management",
+      "name": "Hệ thống thông tin quản lý",
+      "majorId": "information-systems",
+      "admissionYears": [2024],
+      "sourceReference": "https://student.uit.edu.vn/content/cu-nhan-nganh-he-thong-thong-tin-ap-dung-tu-khoa-19-2024"
+    },
+    {
+      "id": "is-healthcare",
+      "name": "Hệ thống thông tin y tế",
+      "majorId": "information-systems",
+      "admissionYears": [2024],
+      "sourceReference": "https://student.uit.edu.vn/content/cu-nhan-nganh-he-thong-thong-tin-ap-dung-tu-khoa-19-2024"
+    }
+  ],
+  "programs": [
+    {
+      "id": "uit-is-2024-common",
+      "universityId": "uit",
+      "majorId": "information-systems",
+      "admissionYear": 2024,
+      "trainingModeId": "regular",
+      "specializationId": null,
+      "label": "Hệ thống thông tin · Khóa 2024 · Chưa chọn chuyên ngành",
+      "curriculumVersion": "IS-K19-2024",
+      "coverage": "common-only",
+      "creditRequirements": [
+        "Tối thiểu 132 tín chỉ toàn khóa theo nguồn; chưa phải tín chỉ đã tích lũy của bạn.",
+        "Đại cương: 45 tín chỉ; cơ sở ngành: 23 tín chỉ; chuyên ngành: 45 tín chỉ.",
+        "Tự chọn tự do: chọn để tích lũy tối thiểu 7 tín chỉ; không phải học tất cả môn gợi ý.",
+        "Tốt nghiệp: thực tập 2 tín chỉ và chọn một lộ trình 10 tín chỉ. Đồ án 6 tín chỉ cần thêm 4 tín chỉ chuyên đề; hai lộ trình khác là khóa luận 10 tín chỉ hoặc đồ án tại doanh nghiệp 10 tín chỉ."
+      ],
+      "sourceReference": "https://student.uit.edu.vn/content/cu-nhan-nganh-he-thong-thong-tin-ap-dung-tu-khoa-19-2024"
+    },
+    {
+      "id": "uit-is-2024-management",
+      "universityId": "uit",
+      "majorId": "information-systems",
+      "admissionYear": 2024,
+      "trainingModeId": "regular",
+      "specializationId": "is-management",
+      "label": "Hệ thống thông tin · Khóa 2024 · HTTT quản lý",
+      "curriculumVersion": "IS-K19-2024",
+      "coverage": "reviewed-course-list",
+      "creditRequirements": [
+        "Tối thiểu 132 tín chỉ toàn khóa theo nguồn; chưa phải tín chỉ đã tích lũy của bạn.",
+        "Đại cương: 45 tín chỉ; cơ sở ngành: 23 tín chỉ; chuyên ngành: 45 tín chỉ.",
+        "Tự chọn tự do: chọn để tích lũy tối thiểu 7 tín chỉ; không phải học tất cả môn gợi ý.",
+        "Tốt nghiệp: thực tập 2 tín chỉ và chọn một lộ trình 10 tín chỉ. Đồ án 6 tín chỉ cần thêm 4 tín chỉ chuyên đề; hai lộ trình khác là khóa luận 10 tín chỉ hoặc đồ án tại doanh nghiệp 10 tín chỉ."
+      ],
+      "sourceReference": "https://student.uit.edu.vn/content/cu-nhan-nganh-he-thong-thong-tin-ap-dung-tu-khoa-19-2024"
+    },
+    {
+      "id": "uit-is-2024-healthcare",
+      "universityId": "uit",
+      "majorId": "information-systems",
+      "admissionYear": 2024,
+      "trainingModeId": "regular",
+      "specializationId": "is-healthcare",
+      "label": "Hệ thống thông tin · Khóa 2024 · HTTT y tế",
+      "curriculumVersion": "IS-K19-2024",
+      "coverage": "reviewed-course-list",
+      "creditRequirements": [
+        "Tối thiểu 132 tín chỉ toàn khóa theo nguồn; chưa phải tín chỉ đã tích lũy của bạn.",
+        "Đại cương: 45 tín chỉ; cơ sở ngành: 23 tín chỉ; chuyên ngành: 45 tín chỉ.",
+        "Tự chọn tự do: chọn để tích lũy tối thiểu 7 tín chỉ; không phải học tất cả môn gợi ý.",
+        "Tốt nghiệp: thực tập 2 tín chỉ và chọn một lộ trình 10 tín chỉ. Đồ án 6 tín chỉ cần thêm 4 tín chỉ chuyên đề; hai lộ trình khác là khóa luận 10 tín chỉ hoặc đồ án tại doanh nghiệp 10 tín chỉ."
+      ],
+      "sourceReference": "https://student.uit.edu.vn/content/cu-nhan-nganh-he-thong-thong-tin-ap-dung-tu-khoa-19-2024"
+    }
+  ]
+}

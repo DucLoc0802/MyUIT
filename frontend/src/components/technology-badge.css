@@ -1,0 +1,34 @@
+.technology-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0;
+  margin: 12px 0 0;
+  list-style: none;
+  max-width: 100%;
+}
+.technology-tags li {
+  min-width: 0;
+  max-width: 100%;
+}
+.technology-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 25px;
+  max-width: 100%;
+  padding: 3px 10px;
+  border-radius: 7px;
+  background: var(--technology-light-bg);
+  color: var(--technology-light-fg);
+  border: 1px solid transparent;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  overflow-wrap: anywhere;
+  cursor: inherit;
+}
+:root[data-theme='dark'] .technology-badge {
+  background: var(--technology-dark-bg);
+  color: var(--technology-dark-fg);
+  border-color: color-mix(in srgb, var(--technology-dark-bg), white 22%);
+}

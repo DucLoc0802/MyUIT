@@ -1,0 +1,16 @@
+ALTER TABLE "User" ADD CONSTRAINT "user_email_normalized" CHECK ("email" = lower(btrim("email")));
+ALTER TABLE "User" ADD CONSTRAINT "user_name_nonblank" CHECK (char_length(btrim("displayName")) BETWEEN 1 AND 60);
+ALTER TABLE "LearningGoal" ADD CONSTRAINT "goal_period_valid" CHECK ("startDate" <= "endDate");
+ALTER TABLE "LearningGoal" ADD CONSTRAINT "goal_status_valid" CHECK ("status" IN ('active','completed','archived'));
+ALTER TABLE "LearningGoal" ADD CONSTRAINT "goal_color_valid" CHECK ("color" IN ('blue','violet','amber'));
+ALTER TABLE "LearningGoal" ADD CONSTRAINT "goal_title_valid" CHECK (char_length(btrim("title")) BETWEEN 1 AND 120);
+ALTER TABLE "LearningGoal" ADD CONSTRAINT "goal_description_length" CHECK (char_length("description") <= 2000);
+ALTER TABLE "GoalDailyEntry" ADD CONSTRAINT "entry_rating_valid" CHECK ("rating" IS NULL OR "rating" BETWEEN 1 AND 10);
+ALTER TABLE "GoalDailyEntry" ADD CONSTRAINT "entry_note_length" CHECK (char_length("note") <= 10000);
+ALTER TABLE "CalendarEvent" ADD CONSTRAINT "event_time_valid" CHECK ("start" ~ '^([01][0-9]|2[0-3]):[0-5][0-9]$' AND "end" ~ '^([01][0-9]|2[0-3]):[0-5][0-9]$' AND "start" < "end");
+ALTER TABLE "CalendarEvent" ADD CONSTRAINT "event_category_valid" CHECK ("category" IN ('personal','study','meeting','class'));
+ALTER TABLE "CalendarEvent" ADD CONSTRAINT "event_weekdays_valid" CHECK ("weekdays" <@ ARRAY[1,2,3,4,5,6,7]);
+ALTER TABLE "CalendarEvent" ADD CONSTRAINT "event_recurrence_valid" CHECK ((cardinality("weekdays") = 0 AND "recurrenceEnd" IS NULL) OR (cardinality("weekdays") > 0 AND "recurrenceEnd" >= "date" AND "recurrenceEnd" <= "date" + 730));
+ALTER TABLE "EventRecurrenceException" ADD CONSTRAINT "exception_times_valid" CHECK (("start" IS NULL OR "start" ~ '^([01][0-9]|2[0-3]):[0-5][0-9]$') AND ("end" IS NULL OR "end" ~ '^([01][0-9]|2[0-3]):[0-5][0-9]$') AND ("start" IS NULL OR "end" IS NULL OR "start" < "end"));
+ALTER TABLE "StudentCourseRecord" ADD CONSTRAINT "record_credits_valid" CHECK ("credits" BETWEEN 0 AND 100);
+ALTER TABLE "StudentCourseRecord" ADD CONSTRAINT "record_grade_valid" CHECK ("grade" IS NULL OR "grade" BETWEEN 0 AND 100);

@@ -1,0 +1,49 @@
+.code-tools-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  gap: 4px;
+}
+.code-tools-tabs button {
+  padding: 10px 14px;
+  min-height: 44px;
+  border-bottom: 3px solid transparent;
+}
+.code-tools-tabs button[aria-selected='true'] {
+  color: var(--brand-deep);
+  background: var(--brand-soft);
+  border-bottom-color: var(--brand);
+  font-weight: 600;
+}
+.code-tools textarea {
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.code-review {
+  display: grid;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.code-review h3 {
+  font-size: 14px;
+}
+.code-review ul {
+  padding-left: 18px;
+  max-height: 180px;
+  overflow: auto;
+}
+.code-review li {
+  overflow-wrap: anywhere;
+}
+.code-script-notice {
+  font-size: 13px;
+  line-height: 1.7;
+  background: var(--brand-soft);
+  padding: 12px;
+  border-radius: 6px;
+}

@@ -1,0 +1,391 @@
+.main-column:has(.academic-workspace) {
+  background: #f4f8ff;
+}
+.main-content:has(.academic-workspace) {
+  max-width: 1800px;
+  padding: 24px;
+}
+.academic-workspace {
+  min-width: 0;
+}
+.semester-planner {
+  margin-block: 20px;
+  min-width: 0;
+}
+.semester-planner > .panel-heading {
+  margin-bottom: 6px;
+}
+.semester-policy {
+  margin: 8px 0 16px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.semester-legacy-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 1px solid #efdaa9;
+  background: #fff8e9;
+  color: #815110;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+.semester-legacy-notice p {
+  flex: 1 1 300px;
+}
+.semester-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 28%);
+  gap: 16px;
+  align-items: start;
+}
+.semester-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.semester-card {
+  min-width: 0;
+  overflow: hidden;
+  background: white;
+}
+.semester-card > .panel-heading {
+  padding: 12px;
+  min-height: 74px;
+  gap: 8px;
+  border-bottom: 1px solid var(--term-border);
+  background: var(--term-bg);
+  color: var(--term-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.semester-card[data-semester='first'] {
+  --term-bg: #def4f0;
+  --term-text: #0d6259;
+  --term-border: #80cfc0;
+}
+.semester-card[data-semester='second'] {
+  --term-bg: #fff0cd;
+  --term-text: #875613;
+  --term-border: #e4bc68;
+}
+.semester-card h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: inherit;
+}
+.semester-card > .panel-heading .button {
+  background: white;
+  border-color: var(--term-border);
+  color: var(--term-text);
+  min-height: 36px;
+  padding: 7px 9px;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+.semester-card table {
+  width: 100%;
+  table-layout: fixed;
+}
+.semester-card th,
+.semester-card td {
+  padding: 10px 6px;
+  font-size: 12px;
+  white-space: normal;
+  vertical-align: top;
+}
+.semester-card th:first-child {
+  width: auto;
+}
+.semester-card td:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.semester-card th:nth-child(2),
+.semester-card td:nth-child(2) {
+  width: 34px;
+  min-width: 0;
+  text-align: center;
+}
+.semester-card th:nth-child(3) {
+  width: 88px;
+}
+.semester-card th:last-child {
+  width: 36px;
+}
+.semester-card td small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 3px;
+}
+.semester-card .grade-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 5px;
+  font-size: 13px;
+  background: white;
+}
+.semester-card .semester-grade-type {
+  display: block;
+  font-size: 10px;
+  color: #315780;
+  padding: 3px 0;
+  text-align: left;
+}
+.semester-card .semester-grade-type:hover {
+  text-decoration: underline;
+}
+.semester-card .semester-grade-cell {
+  padding-inline: 4px;
+}
+.semester-card select {
+  min-width: 0;
+  width: 100%;
+  min-height: 36px;
+  font-size: 11px;
+  padding: 6px 2px;
+}
+.semester-empty,
+.semester-average {
+  padding: 12px;
+  margin: 0;
+  font-size: 12px;
+  color: #526783;
+  line-height: 1.6;
+}
+.semester-average {
+  border-top: 1px solid #e6ecf4;
+}
+.gpa-summary {
+  padding: 18px;
+  min-width: 0;
+  background: white;
+  border-color: #dce5f1;
+}
+.gpa-summary h3 {
+  font-size: 17px;
+  color: #173b68;
+  margin-bottom: 14px;
+}
+.gpa-summary dl {
+  margin: 0;
+}
+.gpa-summary dt {
+  font-size: 12px;
+  color: #526783;
+  line-height: 1.6;
+}
+.gpa-summary dd {
+  margin: 3px 0 0;
+  font-weight: 700;
+  font-size: 27px;
+  color: #173b68;
+  line-height: 1.4;
+}
+.gpa-summary dl > div {
+  margin-bottom: 12px;
+}
+.gpa-summary .gpa-secondary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #e6ecf4;
+}
+.gpa-summary .gpa-secondary dd {
+  font-size: 18px;
+  white-space: nowrap;
+}
+.gpa-summary .gpa-projected {
+  padding: 12px;
+  background: #eaf3ff;
+  border-radius: 8px;
+}
+.gpa-summary .gpa-projected dd {
+  color: #1646c8;
+}
+.gpa-summary small {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #526783;
+}
+.gpa-summary label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.gpa-summary .gpa-target input {
+  font-size: 22px;
+  color: #173b68;
+  font-weight: 700;
+}
+.gpa-summary p {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+.gpa-summary h4 {
+  margin: 18px 0 8px;
+  font-size: 13px;
+}
+.gpa-progression {
+  width: 100%;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+.gpa-progression th,
+.gpa-progression td {
+  min-width: 0;
+  white-space: normal;
+  font-size: 11px;
+  padding: 8px 5px;
+}
+.gpa-progression thead th {
+  background: #f1f6ff;
+  color: #29456d;
+}
+.gpa-progression tbody th {
+  font-weight: 500;
+}
+.gpa-progression td {
+  text-align: right;
+}
+.gpa-progression-scroll {
+  overflow-x: auto;
+}
+.semester-grade-editor {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d8e6ff;
+  border-radius: 8px;
+  background: #f4f8ff;
+}
+.semester-grade-editor legend {
+  font-size: 13px;
+  font-weight: 600;
+  padding-inline: 5px;
+}
+.semester-grade-editor .field-help {
+  font-size: 12px;
+  margin-top: 8px;
+}
+.semester-grade-editor > .button {
+  margin-top: 10px;
+}
+.legacy-result-values {
+  display: grid;
+  gap: 12px;
+}
+.legacy-result-values dt {
+  font-size: 12px;
+  color: #526783;
+}
+.legacy-result-values dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.course-picker-list {
+  max-height: 45dvh;
+  overflow: auto;
+  display: grid;
+  gap: 14px;
+}
+.course-picker-list small {
+  display: block;
+}
+.daily-quote {
+  margin: 0 0 24px;
+  padding: 14px 18px;
+  border-left: 3px solid #1766bc;
+  color: var(--muted);
+}
+.daily-quote footer {
+  font-size: 11px;
+  margin-top: 7px;
+}
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding-block: 12px;
+}
+.toggle-row small {
+  display: block;
+  color: var(--muted);
+}
+.toggle-switch {
+  width: 46px;
+  height: 26px;
+  border: 0;
+  border-radius: 20px;
+  background: #a4afbd;
+  padding: 3px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.toggle-switch[aria-checked='true'] {
+  background: #1766bc;
+}
+.toggle-switch span {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  transform: translateX(0);
+  transition: transform 0.15s;
+}
+.toggle-switch[aria-checked='true'] span {
+  transform: translateX(20px);
+}
+.toggle-switch:focus-visible {
+  outline: 3px solid #70b4fb;
+  outline-offset: 3px;
+}
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (max-width: 1280px) {
+  .semester-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gpa-summary {
+    position: static;
+  }
+}
+@media (max-width: 760px) {
+  .main-content:has(.academic-workspace) {
+    padding: 16px 12px;
+  }
+  .semester-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .semester-planner > .panel-heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .semester-card .grade-input {
+    min-height: 40px;
+    font-size: 16px;
+  }
+  .semester-card > .panel-heading {
+    min-height: 68px;
+  }
+}
