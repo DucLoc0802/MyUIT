@@ -1,5 +1,7 @@
 # MyUIT
 
+Thư mục `docs/` được giữ cục bộ và không còn được theo dõi trên GitHub. Các liên kết đến `docs/` trong README chỉ dùng được khi máy có bản tài liệu này.
+
 **Giao diện sáng/tối:** vào **Cài đặt → Giao diện → Chế độ hiển thị**, chọn **Sáng**, **Tối** hoặc **Theo hệ thống**. Lựa chọn được lưu trên trình duyệt này, giữ khi tải lại và đăng xuất; mặc định theo giao diện thiết bị. Xem [theme Dark Navy và ảnh minh họa](docs/ui-ux/DARK_NAVY_THEME.md).
 
 **Cập nhật v1 ngày 19/10/2026:** Trong **Kế hoạch học tập**, chọn **Thêm môn học** ở kỳ cần lập, tìm/chọn nhiều môn theo chương trình hoặc nhập thủ công. Có thể thêm năm học, tùy chỉnh tín chỉ LT/TH, thêm lần học lại/cải thiện và nhập điểm cuối môn thực tế hoặc dự kiến. Bấm **Lưu kế hoạch** trước khi chuyển trang. Môn GDTC/GDQP dùng qua/không qua và không góp GPA; kết quả hè nhập vào kỳ 2. Khi nhiều lần học cùng môn có tín chỉ mâu thuẫn, ứng dụng yêu cầu kiểm tra thay vì tự chọn tín chỉ. Bản ghi điểm thô cũ được giữ riêng, không tự chuyển hoặc tính vào kế hoạch mới.
