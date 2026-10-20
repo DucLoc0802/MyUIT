@@ -34,6 +34,19 @@ export const catalogCourseSchema = obj({
         specializationId: nullableText,
         recommendedSemester: { type: 'integer', nullable: true },
         electiveGroup: nullableText,
+        knowledgeGroups: strings,
+        specializations: {
+          type: 'array',
+          items: obj({
+            id: text,
+            name: text,
+            requirementType: {
+              type: 'string',
+              nullable: true,
+              enum: ['required', 'elective', 'optional', null],
+            },
+          }),
+        },
       }),
       required: ['programId', 'knowledgeGroup', 'requirementType'],
     },

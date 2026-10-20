@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s | MyUIT',
   },
   description:
-    'Thời gian biểu cá nhân, mục tiêu học tập và góc nhìn học vụ từ dữ liệu bạn cung cấp.',
+    'Thời gian biểu cá nhân, mục tiêu học tập và góc nhìn học tập từ dữ liệu bạn cung cấp.',
 };
 export const dynamic = 'force-dynamic';
 export default function RootLayout({

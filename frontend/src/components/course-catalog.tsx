@@ -371,6 +371,16 @@ function CourseCard({
             </span>
           )}
         </p>
+        {!!context?.specializations?.length && (
+          <details className="field-help">
+            <summary>Yêu cầu theo chuyên ngành</summary>
+            {context.specializations.map((s) => (
+              <p key={s.id}>
+                {s.name}: {requirementLabel(s.requirementType)}
+              </p>
+            ))}
+          </details>
+        )}
       </header>
       <p
         ref={description}
@@ -529,13 +539,44 @@ export function CourseDetail({ code }: { code: string }) {
           </div>
           <div>
             <dt>Nhóm kiến thức</dt>
-            <dd>{classification?.knowledgeGroup ?? 'Chưa có thông tin'}</dd>
+            <dd>
+              {classification?.knowledgeGroups?.join(' · ') ||
+                classification?.knowledgeGroup ||
+                'Chưa có thông tin'}
+            </dd>
           </div>
           <div>
             <dt>Tính chất môn học</dt>
-            <dd>{requirementLabel(classification?.requirementType)}</dd>
+            <dd>
+              {classification?.specializations?.length
+                ? 'Phụ thuộc chuyên ngành'
+                : requirementLabel(classification?.requirementType)}
+            </dd>
           </div>
         </dl>
+        {!!classification?.specializations?.length && (
+          <div>
+            <h3>Yêu cầu theo chuyên ngành</h3>
+            {classification.specializations.map((s) => (
+              <p key={s.id}>
+                {s.name}: {requirementLabel(s.requirementType)}
+              </p>
+            ))}
+          </div>
+        )}
+        <details className="field-help">
+          <summary>Chương trình có môn này</summary>
+          <ul>
+            {course.classifications.map((c) => {
+              const p = options.programs.find((p) => p.id === c.programId);
+              return p ? (
+                <li key={c.programId}>
+                  {p.major} · {p.curriculumVersion}
+                </li>
+              ) : null;
+            })}
+          </ul>
+        </details>
       </section>
       <section>
         <h2>Điều kiện học phần</h2>

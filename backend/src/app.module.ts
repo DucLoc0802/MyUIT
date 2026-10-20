@@ -8,6 +8,7 @@ import { AcademicModule } from './academic/academic.controller';
 import { PlansModule } from './registration-plans/plans.controller';
 import { CatalogModule } from './course-catalog/catalog.controller';
 import { PersonalWorkspaceModule } from './academic/personal-workspace.controller';
+import { CurriculumModule } from './curricula/curriculum.controller';
 @ApiTags('Health')
 @Controller('health')
 export class HealthController {
@@ -27,6 +28,7 @@ export class HealthController {
     PlansModule,
     CatalogModule,
     PersonalWorkspaceModule,
+    CurriculumModule,
   ],
   controllers: [HealthController],
 })

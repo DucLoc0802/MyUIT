@@ -16,6 +16,8 @@ import {
 } from './catalog.rules';
 import { PrismaService } from '../prisma/prisma.service';
 import { readStoredCatalog } from './catalog-store';
+import { readCurrentCurricula } from '../curricula/curriculum.store';
+import { mergeCurriculaCatalog } from '../curricula/curriculum.rules';
 import {
   publicTechnologies,
   validateApproved,
@@ -63,6 +65,11 @@ export class CatalogService implements OnModuleInit {
     if (process.env.COURSE_CATALOG_FILE || !this.prisma) return;
     try {
       this.data = (await readStoredCatalog(this.prisma)) ?? this.data;
+      if (this.data)
+        this.data = mergeCurriculaCatalog(
+          this.data,
+          (await readCurrentCurricula(this.prisma)).map((v) => v.document),
+        );
     } catch {
       this.data = null;
     }

@@ -3,10 +3,20 @@ import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { type CatalogDataset } from '../../backend/src/course-catalog/catalog.rules';
+import { mergeCurriculaCatalog } from '../../backend/src/curricula/curriculum.rules';
+import { readdirSync } from 'node:fs';
 
-const data = JSON.parse(
+const originalData = JSON.parse(
   readFileSync(resolve('../backend/data/course-catalog.json'), 'utf8'),
 ) as CatalogDataset;
+const data = mergeCurriculaCatalog(
+  originalData,
+  readdirSync(resolve('../data/current/curricula'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) =>
+      JSON.parse(readFileSync(resolve('../data/current/curricula', f), 'utf8')),
+    ),
+);
 async function search(page: Page, query: string) {
   await page.getByRole('searchbox').fill(query);
   const response = page.waitForResponse(

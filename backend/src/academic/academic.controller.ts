@@ -165,7 +165,7 @@ export class AcademicController {
       ],
       findings: [],
       message:
-        'Chưa thể tính GPA, tín chỉ tích lũy hoặc đề xuất học phần khi thiếu nguồn chính thức. Dữ liệu đã nhập không phải kết quả học vụ chính thức.',
+        'Chưa thể tính GPA, tín chỉ tích lũy hoặc đề xuất học phần khi thiếu nguồn chính thức. Dữ liệu đã nhập không phải kết quả học tập chính thức.',
     };
   }
 }

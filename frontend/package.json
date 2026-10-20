@@ -16,7 +16,9 @@
     "test:e2e:appearance": "playwright test --config playwright.appearance-demo.config.ts",
     "test:e2e:theme:api": "playwright test --config playwright.theme-api.config.ts",
     "test:e2e:catalog": "playwright test --config playwright.catalog.config.ts",
-    "test:e2e:technology": "playwright test --config playwright.technology.config.ts"
+    "test:e2e:curriculum": "node --env-file-if-exists=../backend/.env ../node_modules/@playwright/test/cli.js test --config playwright.curriculum.config.ts",
+    "test:e2e:technology": "playwright test --config playwright.technology.config.ts",
+    "test:e2e:study-resources": "playwright test --config playwright.study-resources.config.ts"
   },
   "dependencies": {
     "next": "16.4.2",

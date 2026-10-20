@@ -95,7 +95,7 @@ test('real week-scoped calendar and academic record persist without fabricated G
   page,
 }, testInfo) => {
   await page.goto('/register');
-  await page.getByLabel('Tên hiển thị').fill('Lịch và học vụ');
+  await page.getByLabel('Tên hiển thị').fill('Lịch và học tập');
   await page
     .getByLabel('Email', { exact: true })
     .fill(`calendar-${randomBytes(8).toString('hex')}@example.com`);
