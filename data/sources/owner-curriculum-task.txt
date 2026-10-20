@@ -1,0 +1,1595 @@
+# MyUIT — Curriculum Data Correction, Integration & Academic Planner Implementation
+
+## ROLE
+
+You are a Senior Full-Stack Engineer, Academic Information Systems Architect, Data Migration Specialist, and UI/UX Engineer working directly inside the existing **MyUIT** repository.
+
+Your responsibility is to:
+
+1. Inspect the existing MyUIT architecture.
+2. Review the curriculum datasets that I have added to the project.
+3. Correct the datasets according to the newly confirmed academic information.
+4. Safely integrate all 12 curricula into the existing backend and database.
+5. Integrate curriculum information into the Course Catalog and Academic Planner.
+6. Preserve existing user data and application functionality.
+7. Perform real validation, automated tests, and browser-based verification.
+8. Update the project's technical documentation.
+
+**This is an implementation task. Do not stop after writing a plan or merely summarizing the files.**
+
+Work through the implementation, tests, and documentation. If a genuinely blocking ambiguity prevents a specific operation, report it rather than inventing an academic rule.
+
+Communicate progress and final results in Vietnamese. Write technical documentation in the existing language conventions of the repository.
+
+---
+
+# 1. PROJECT CONTEXT
+
+MyUIT is an independent academic planning platform for students at the University of Information Technology (UIT), VNU-HCM.
+
+The application includes:
+
+- Overview Dashboard — Tổng quan.
+- Personal Calendar — Lịch của tôi.
+- Course Registration Planning — Đăng ký học phần.
+- Course Catalog — Tra cứu môn học.
+- Academic Planner — Kế hoạch học tập.
+- Learning Goals — Mục tiêu học tập.
+- Account / Settings — Cài đặt.
+
+The current technical architecture uses:
+
+- Next.js / React / TypeScript frontend.
+- NestJS backend.
+- PostgreSQL.
+- Prisma ORM.
+- REST APIs and OpenAPI documentation.
+
+The user intends to develop a Java Spring Boot backend later.
+
+**Do not migrate the backend to Java in this task.** Preserve the existing NestJS implementation and update the Java Spring Boot handoff documentation where necessary.
+
+## Primary Objective
+
+Convert MyUIT from an application with a general course catalog and manually managed academic plans into an application that understands the actual curriculum structures of 12 UIT academic programs.
+
+Students should be able to:
+
+- Select a curriculum.
+- Select a specialization when the curriculum requires it.
+- Browse knowledge groups.
+- See compulsory and elective courses.
+- Understand declared credit requirements.
+- Add curriculum courses to their personal academic plan.
+- Organize those courses into semesters.
+- Distinguish curriculum requirements from personal planning decisions.
+
+Do not misrepresent incomplete academic information as verified graduation eligibility.
+
+---
+
+# 2. INSPECT THE REPOSITORY FIRST
+
+Before modifying anything:
+
+1. Read the root `README.md`.
+2. Read `docs/IMPLEMENTATION_LOG.md`, if present.
+3. Read existing project guidelines and agent instructions.
+4. Inspect frontend routes, shared components, hooks, and services.
+5. Inspect NestJS modules and existing course-related APIs.
+6. Inspect the Prisma schema and migration history.
+7. Inspect existing seed/import scripts.
+8. Inspect current course catalog data and course descriptions.
+9. Inspect current technology-tag relationships.
+10. Inspect Academic Planner entities, semester planning, grades, and GPA calculations.
+11. Inspect how student profiles and academic programs are currently represented.
+12. Inspect existing automated tests and browser testing setup.
+
+Reuse the existing architecture and naming conventions.
+
+Do not create parallel implementations of features that already exist.
+
+Do not unnecessarily rewrite stable modules.
+
+Report the detected architecture before introducing significant changes.
+
+---
+
+# 3. LOCATE ALL CURRICULUM INPUT FILES
+
+I have placed the cleaned curriculum datasets and updated academic documents inside this project.
+
+Locate them by filename and content. Do not assume their exact folder paths.
+
+## A. Twelve Curriculum JSON Files
+
+Expected filenames:
+
+- `an-toan-thong-tin.json`
+- `cong-nghe-thong-tin.json`
+- `he-thong-thong-tin.json`
+- `khoa-hoc-du-lieu.json`
+- `khoa-hoc-may-tinh.json`
+- `ky-thuat-may-tinh.json`
+- `ky-thuat-phan-mem.json`
+- `mang-may-tinh-va-truyen-thong-du-lieu.json`
+- `thiet-ke-vi-mach.json`
+- `thuong-mai-dien-tu.json`
+- `tri-tue-nhan-tao.json`
+- `truyen-thong-da-phuong-tien.json`
+
+These are normalized datasets generated from the original curriculum TXT files.
+
+## B. Shared JSON Files
+
+- `courses.json`
+- `curriculum-requirements.json`
+- `unresolved-issues.json`
+- `validation-summary.json`
+
+There may also be other generated supporting artifacts, such as:
+
+- Data quality reports.
+- Source traceability.
+- Curriculum statistics.
+- Import or validation scripts.
+- Original TXT files.
+
+Use these files when present.
+
+## C. Two UPDATED Academic Documents
+
+I have provided two newer documents:
+
+**Updated Information Systems curriculum**
+
+Contains sections describing:
+
+- 3.4 Professional education knowledge.
+- Two Information Systems specializations.
+- Free electives.
+- Graduation requirements.
+
+**Updated Multimedia Communications curriculum**
+
+Contains sections describing:
+
+- 5.3 General education.
+- 5.4 Foundation knowledge.
+- 5.5 Specialized electives.
+- 5.6 Other/free electives.
+- 5.7 Graduation requirements.
+
+The documents may have generic filenames such as `Pasted markdown(8).md` and `Pasted markdown (2).md`, or may have been renamed.
+
+Identify them by their actual content.
+
+Do not accidentally reverse or misidentify the two documents.
+
+## Source Priority
+
+For **Information Systems** and **Multimedia Communications**:
+
+1. The two newly supplied documents are the authoritative working sources for corrections.
+2. The original normalized JSON files are the previous dataset state.
+3. Original TXT documents are retained for historical reference.
+4. Explicit user decisions in this prompt also apply.
+
+For the remaining 10 curricula:
+
+- Preserve existing normalized data.
+- Do not infer new academic rules.
+- Only make changes required for technical compatibility, integrity, or safe integration.
+
+For **Software Engineering**, apply the explicit user clarification in Section 6.
+
+**Do not discard original files. Preserve source history and traceability.**
+
+---
+
+# 4. BASELINE DATA AUDIT
+
+Before making changes, establish a reproducible baseline.
+
+The previous dataset reported approximately:
+
+- 12 curricula.
+- 464 unique curriculum course codes.
+- 840 course-to-curriculum memberships.
+- 866 source occurrences.
+- 161 structured curriculum requirements.
+- 61 remaining unresolved issues.
+- 62/62 previously reported validation checks passing.
+
+These values describe the **old dataset**, not necessarily the expected final result.
+
+The updated documents may add courses, change memberships, change credit totals, or resolve issues.
+
+Do not force the new dataset to retain the old counts.
+
+Calculate the actual counts from files.
+
+Record:
+
+- All curricula found.
+- Number of courses per curriculum.
+- Number of distinct course codes.
+- Membership counts.
+- Knowledge-group counts.
+- Requirement counts.
+- Graduation pathway counts.
+- Missing-credit records.
+- Open issues.
+- Current database entities and existing data.
+
+Generate a before/after comparison after implementation.
+
+---
+
+# 5. CRITICAL CORRECTION — INFORMATION SYSTEMS
+
+Curriculum ID:
+
+`he-thong-thong-tin`
+
+Related issues include:
+
+- `ISS-HTTT-002`
+- `ISS-HTTT-003`
+- `ISS-HTTT-006`
+- `ISS-HTTT-007`
+- `ISS-HTTT-008`
+
+Use the newly supplied Information Systems curriculum document as the primary source.
+
+## 5.1 Professional Education Structure
+
+The updated source confirms:
+
+**Total professional education: 75 credits.**
+
+This consists of:
+
+| Requirement | Credits |
+|---|---:|
+| Foundation knowledge | 23 |
+| One selected specialization | 45 |
+| Free electives | 7 |
+| Total | 75 |
+
+Do not preserve the previous interpretation that the specialized knowledge block only requires 15 credits.
+
+That value came from the earlier source and is superseded for this curriculum by the newly provided document.
+
+Do not solve the old contradiction by treating all 22 specialized courses as compulsory for every student.
+
+## 5.2 Two Specializations
+
+Students must select **one of two specializations**:
+
+1. `Hệ thống thông tin quản lý`
+2. `Hệ thống thông tin y tế`
+
+Each specialization contains its own compulsory course requirements totaling 45 credits.
+
+Some courses appear in both specializations.
+
+This is legitimate and must not result in duplicate course identities.
+
+Represent:
+
+- The parent curriculum.
+- The two specialization options.
+- The student's selected specialization.
+- The compulsory courses for each specialization.
+- Source-supported credit requirements.
+
+Do not create two completely unrelated degree programs unless the existing architecture explicitly requires it.
+
+Prefer:
+
+`Curriculum → Specialization → Requirements / Course Memberships`
+
+The actual model should follow the existing repository architecture.
+
+### Important
+
+A course compulsory for the Management specialization is not automatically compulsory for the Healthcare specialization.
+
+Courses appearing in both may satisfy their respective requirements.
+
+Do not add the credit requirements of both specializations together.
+
+## 5.3 Validate Specialization Course Lists
+
+Read the updated document and extract all course rows.
+
+Management specialization:
+
+- 12 listed courses.
+- 45 listed credits.
+
+Healthcare specialization:
+
+- 14 listed courses.
+- 45 listed credits.
+
+Validate both sums directly from source values.
+
+Preserve source names, theory credits, practice credits, and course codes.
+
+Do not use the course prefix to infer specialization membership.
+
+## 5.4 Free Electives
+
+The updated document specifies:
+
+**Minimum 7 free-elective credits for both specializations.**
+
+The eligible course set is broader than the suggested course list.
+
+It may include eligible professional-education courses from other programs or institutions subject to the conditions stated in the source.
+
+The source also provides suggested elective courses.
+
+Implement this distinction:
+
+- Minimum credit requirement.
+- Explicitly suggested courses.
+- Broader eligibility policy.
+- Restrictions against counting equivalent courses twice.
+
+Do not treat suggested courses as the complete eligible set.
+
+Do not require every suggested course.
+
+Do not automatically approve courses from external institutions without sufficient information.
+
+## 5.5 Graduation Requirements
+
+The updated source confirms:
+
+**Graduation knowledge block: 12 credits.**
+
+This includes:
+
+- Required internship `IS502`: 2 credits.
+- One graduation pathway: 10 credits.
+
+There are three alternative graduation pathways:
+
+### Path A — Thesis
+
+- `IS401`: 10 credits.
+
+### Path B — Enterprise Graduation Project
+
+- `IS503`: 10 credits.
+
+### Path C — Graduation Project + Specialized Graduation Courses
+
+- `IS407`: 6 credits.
+- An additional 4 credits of eligible graduation-specialization courses, according to the source.
+
+The graduation project plus seminar requirements must be associated with the selected specialization.
+
+The updated document provides separate eligible seminar lists for:
+
+- Information Systems Management.
+- Healthcare Information Systems.
+
+Extract those lists accurately.
+
+### Academic Safety
+
+Do not assume that a single 3-credit seminar satisfies a 4-credit requirement.
+
+Do not invent a one-course-only rule or allow insufficient credits.
+
+Represent the source's actual credit requirement and eligibility conditions.
+
+If the precise rule for combining multiple seminars remains ambiguous, preserve that ambiguity and require review for automated completion assessment.
+
+## 5.6 Course Memberships and Requirements
+
+Rebuild the affected:
+
+- Knowledge-group hierarchy.
+- Course memberships.
+- Specialization relationships.
+- Credit requirements.
+- Free-elective suggestions.
+- Graduation pathways.
+- Source references.
+- Validation metadata.
+
+Resolve the old 15-versus-75 issue based on the newer document.
+
+Update related issues only when the new source actually resolves them.
+
+Do not silently dismiss unrelated issues.
+
+---
+
+# 6. CRITICAL CORRECTION — SOFTWARE ENGINEERING
+
+Curriculum ID:
+
+`ky-thuat-phan-mem`
+
+Issue:
+
+`ISS-KTPM-005`
+
+The user has explicitly confirmed the interpretation of the graduation-specialized-course table.
+
+## 6.1 Approved Specialized Graduation Courses
+
+For the graduation pathway combining:
+
+- `SE507` — Đồ án tốt nghiệp, 6 credits.
+- Specialized graduation course(s).
+
+Only table entries with **STT 2 through STT 5** are eligible.
+
+The approved set is:
+
+| STT | Code | Credits |
+|---|---|---:|
+| 2 | SE400 | 4 |
+| 3 | SE406 | 4 |
+| 4 | SE407 | 4 |
+| 5 | SE408 | 4 |
+
+The user confirms that **SE409 is NOT eligible for this graduation seminar requirement**.
+
+This is an explicit user decision.
+
+## 6.2 Required Correction
+
+Update:
+
+- The `project_and_seminar` graduation pathway.
+- Its eligible course list.
+- Structured selection requirements.
+- Related validation logic.
+- Source/decision traceability.
+- Issue status for `ISS-KTPM-005`.
+
+Preserve the requirement involving `SE507` and at least one valid specialized graduation course, as stated in the source.
+
+## 6.3 Do Not Delete SE409
+
+`SE409` may still exist as a legitimate course in the dataset.
+
+Do not:
+
+- Delete the course.
+- Remove it from unrelated academic groups without evidence.
+- Remove its description.
+- Remove course catalog references.
+- Treat it as a data error.
+
+Only exclude SE409 from the specific graduation seminar eligibility set.
+
+Preserve the original table as historical evidence.
+
+Record that this resolution is based on explicit owner confirmation.
+
+---
+
+# 7. CRITICAL CORRECTION — MULTIMEDIA COMMUNICATIONS
+
+Curriculum ID:
+
+`truyen-thong-da-phuong-tien`
+
+Related issues include:
+
+- `ISS-TTDPT-004`
+- `ISS-TTDPT-002`
+- `ISS-TTDPT-005`
+
+Use the newly supplied Multimedia Communications document as the primary source.
+
+**Important: this document changes more than one number.**
+
+Do not perform a simplistic patch of `32 → 28` while leaving the old curriculum structure unchanged.
+
+## 7.1 Correct Overall Structure
+
+The updated document establishes the following structure:
+
+| Knowledge Block | Credits |
+|---|---:|
+| General education | 45 |
+| Foundation knowledge | 31 |
+| Specialized electives | 28 |
+| Free electives | 6 |
+| Graduation requirements | 10 |
+| Total | 120 |
+
+Validate these values against the new document.
+
+The previous normalized JSON used older values such as:
+
+- General education: 43.
+- Foundation: 27.
+- Specialized electives: 32.
+- Graduation block: 12.
+
+These values must be reviewed and replaced where superseded by the updated source.
+
+## 7.2 General Education
+
+Rebuild the general education group using the new document.
+
+Preserve:
+
+- Political/legal knowledge.
+- Physical education and national defense.
+- English.
+- Mathematics, IT, and natural sciences.
+- Social sciences, arts, economics, and management.
+
+The updated document lists English courses:
+
+- `ENG01`
+- `ENG02`
+- `ENG03`
+
+Do not retain the previous PET/IEL alternative requirements as active requirements for this updated Multimedia curriculum if they are no longer part of the newer source.
+
+Remove or supersede only the obsolete **curriculum-specific relationships**, not globally valid PET/IEL course identities.
+
+Reconcile the new source course rows instead of assuming the old membership list remains valid.
+
+## 7.3 Foundation Knowledge
+
+The updated document specifies:
+
+- Total foundation credits: 31.
+- Compulsory foundation credits: 27.
+- Elective foundation credits: 4.
+
+Preserve the actual course lists and the minimum elective requirement.
+
+Do not classify the entire foundation-elective pool as compulsory.
+
+## 7.4 Specialized Electives
+
+The official working requirement from the updated document is:
+
+**Minimum 28 credits.**
+
+The courses are organized under three directions:
+
+- Applied AI in Multimedia Communications.
+- Multimedia Design.
+- Marketing Technology.
+
+These directions are organizational groupings.
+
+The source does not automatically require the student to select one exclusive direction.
+
+Do not invent mandatory specialization selection for these three groups.
+
+Preserve the entire eligible list.
+
+Allow for additional faculty-approved courses where the source explicitly permits them, without automatically treating unknown courses as approved.
+
+## 7.5 Free Electives
+
+Minimum:
+
+**6 credits.**
+
+Preserve the source-defined eligibility rules.
+
+Courses may include appropriate options from other knowledge groups or approved programs, subject to the restrictions stated in the updated document.
+
+Do not double-count the same course in incompatible credit requirements.
+
+## 7.6 Graduation Pathways
+
+The updated source confirms three alternatives:
+
+### Path A — Graduation Project + Seminar
+
+- `MM504`: 6 credits.
+- One eligible graduation seminar: 4 credits.
+- Total: 10 credits.
+
+### Path B — Enterprise Graduation Project
+
+- `MM506`: 10 credits.
+
+### Path C — Thesis
+
+- `MM505`: 10 credits.
+
+Preserve the eligible seminar course list given in the updated document.
+
+## 7.7 Prevent Double Counting
+
+The updated source explicitly states that a course selected as a graduation seminar **must not also count toward the 28 specialized elective credits**.
+
+This is an important academic constraint.
+
+For example:
+
+If `MM205` is selected as the 4-credit graduation seminar, those same credits must not also satisfy the 28-credit specialized elective requirement.
+
+The system must support this rule in its data model.
+
+Do not count the same course toward both requirements.
+
+## 7.8 Internship and Other Courses
+
+The previous JSON includes `MM302` as a mandatory graduation companion.
+
+The newer document places `MM302` in the free-elective suggested-course section.
+
+Re-evaluate this relationship from the updated source.
+
+Do not continue treating `MM302` as a mandatory internship merely because the old JSON did.
+
+Similarly, preserve legitimate elective/project courses such as `MM301`, `INI01`, and other courses according to the updated source.
+
+Do not infer compulsory status based on course names alone.
+
+## 7.9 Complete Reconciliation
+
+For this curriculum, compare the old JSON and new document comprehensively:
+
+- Knowledge groups.
+- Course membership.
+- New and removed curriculum-specific relationships.
+- Course types.
+- Credit values.
+- Alternative language courses.
+- Elective requirements.
+- Graduation requirements.
+- Graduation companions.
+- Total credits.
+- Source evidence.
+- Unresolved issues.
+
+Generate a readable before/after change report.
+
+Do not delete global course entities merely because they are no longer included in this specific curriculum version.
+
+---
+
+# 8. DATA CORRECTION STRATEGY
+
+## 8.1 Preserve Original Inputs
+
+Do not destructively overwrite historical source documents.
+
+Keep original files accessible for traceability.
+
+If practical, create a versioned or clearly identified normalized output directory within the existing data organization.
+
+Do not create an unnecessary duplicate data pipeline.
+
+## 8.2 Update Derived Indexes
+
+When editing curriculum JSON files, also update all applicable derived data:
+
+- `courses.json`
+- `curriculum-requirements.json`
+- `unresolved-issues.json`
+- Data quality reports, if present.
+- Curriculum statistics.
+- Validation summaries.
+- Source traceability.
+
+Do not hand-edit counts without deriving them from the corrected dataset.
+
+Avoid inconsistent representations of the same requirement across multiple JSON files.
+
+## 8.3 Issue Resolution
+
+For every resolved issue, record:
+
+- Issue ID.
+- Previous status.
+- New status.
+- Source or user confirmation.
+- Exact change made.
+- Affected data objects.
+- Date or change identifier, following repository conventions.
+
+At minimum, specifically review:
+
+- `ISS-HTTT-002`
+- `ISS-KTPM-005`
+- `ISS-TTDPT-004`
+
+Also review other directly affected issues, including HTTT graduation and Multimedia double-counting or structural issues.
+
+An issue may be resolved only when the updated source or explicit user decision addresses it.
+
+Do not automatically close all HIGH or MEDIUM issues.
+
+Preserve every unrelated unresolved issue.
+
+---
+
+# 9. CURRICULUM DATABASE DESIGN
+
+Inspect the current Prisma schema before making any changes.
+
+Introduce or extend the necessary entities to support structured curricula.
+
+Possible concepts include:
+
+- `Curriculum`
+- `CurriculumSpecialization`
+- `CurriculumKnowledgeGroup`
+- `CurriculumCourse`
+- `CurriculumRequirement`
+- `GraduationPathway`
+- `GraduationPathwayCourse`
+- Student curriculum selection.
+
+These names are suggestions, not mandatory exact table names.
+
+Prefer modifying existing compatible entities.
+
+## Essential Relationships
+
+Support:
+
+1. One course appearing in many curricula.
+2. One curriculum having multiple knowledge groups.
+3. Nested knowledge groups.
+4. Compulsory and elective classifications per curriculum.
+5. Specialization-specific requirements.
+6. Courses belonging to multiple eligible groups.
+7. Open elective pools.
+8. Alternative course choices.
+9. Alternative graduation pathways.
+10. Special credit-handling rules.
+11. Requirement verification status.
+12. Source provenance.
+13. Unknown curriculum cohort and version.
+14. Personal academic plans tied to a selected curriculum.
+15. Future curriculum versions.
+
+## Critical Data Principle
+
+A global course identity is not the same as a curriculum-specific course record.
+
+Do not store all academic requirements directly on the global `Course` entity.
+
+For example:
+
+- A course may be compulsory in one curriculum.
+- The same course may be elective in another.
+- Credits or course titles may vary between sources or curriculum versions.
+
+Preserve those distinctions.
+
+## Student Data
+
+A student's selected curriculum must be saved separately from the global curriculum data.
+
+Do not silently migrate a student's existing academic plan to a new program.
+
+---
+
+# 10. SAFE DATABASE IMPORT
+
+Implement a repeatable, idempotent curriculum import process.
+
+Requirements:
+
+- Deterministic identifiers.
+- Transactional operations where appropriate.
+- Upsert or other safe conflict handling.
+- No duplicate curricula.
+- No duplicate course identities.
+- No duplicate course-to-curriculum memberships.
+- Referential integrity.
+- Source-version tracking.
+- Clear import logs.
+- Failure recovery.
+- Dry-run validation if feasible.
+
+## Data Protection
+
+Never destructively reset the database.
+
+Do not delete:
+
+- Existing student accounts.
+- Personal semester plans.
+- Saved GPA records.
+- Completed course records.
+- Timetable events.
+- Course registration plans.
+- Course descriptions.
+- Technology tags.
+- Learning goals.
+- Existing unrelated course data.
+
+If a migration could remove or reinterpret existing user relationships, implement a compatibility strategy instead of proceeding blindly.
+
+Do not use `prisma migrate reset`.
+
+Do not introduce destructive migrations.
+
+Before potentially risky data changes, provide an appropriate backup or rollback strategy.
+
+---
+
+# 11. INTEGRATE WITH THE EXISTING COURSE CATALOG
+
+The Course Catalog already contains course metadata and descriptions.
+
+The curriculum import must enrich it, not replace it.
+
+## 11.1 Merge Course Information Safely
+
+Compare the imported curriculum course codes against the existing database catalog.
+
+Preserve:
+
+- Existing descriptions.
+- Technology tags.
+- Existing verified course metadata.
+- Existing user relationships.
+
+For new course codes, create missing course identities using the supplied curriculum data.
+
+Do not generate fictional descriptions.
+
+If a course has no summary, show an appropriate missing-information state.
+
+## 11.2 Credit Display
+
+If credit values differ across curricula, preserve their source-specific meanings.
+
+When a curriculum context is selected, show the credit information relevant to that curriculum.
+
+Do not overwrite globally verified credits with unreviewed values.
+
+Missing credit values must remain unknown, not become zero.
+
+## 11.3 Curriculum Information
+
+In the Course Catalog, allow students to understand:
+
+- Which curricula include a course.
+- Whether the course is compulsory or elective within a selected curriculum.
+- Which knowledge group it belongs to.
+- Whether it belongs to a specialization.
+- Its source-supported credit information.
+
+Use compact, understandable UI.
+
+Do not display irrelevant academic metadata or raw internal identifiers.
+
+## 11.4 Preserve Current Search Behavior
+
+Course Catalog search must continue searching by:
+
+- Course code.
+- Course name.
+
+Preserve accent-insensitive search behavior if already implemented.
+
+Do not introduce class-section-code search.
+
+An optional program filter may be added, but it must not hide all other courses by default.
+
+Do not remove the existing pagination, descriptions, technology tags, or document-placeholder behavior.
+
+---
+
+# 12. INTEGRATE WITH THE ACADEMIC PLANNER
+
+The Academic Planner is the primary place where students should use curriculum information.
+
+## 12.1 Curriculum Selection
+
+Add or integrate a clear curriculum selector within the existing Academic Planner workflow.
+
+The user should be able to:
+
+1. Select one of the 12 curricula.
+2. Select a specialization when applicable.
+3. Review program information.
+4. Load the relevant course groups.
+5. Begin planning courses across semesters.
+
+Do not create a large onboarding wizard unless absolutely necessary.
+
+Reuse existing profile and planner conventions.
+
+### Curriculum Version
+
+All currently supplied curricula have unresolved cohort/version metadata.
+
+Do not present them as verified curricula for a particular admission year.
+
+Show a concise status such as:
+
+`Chương trình tham khảo — chưa xác minh khóa áp dụng`
+
+Do not ask the student to select from invented cohorts.
+
+## 12.2 Knowledge Group Browser
+
+Display a clear hierarchy of:
+
+- General education.
+- Foundation knowledge.
+- Specialized knowledge.
+- Compulsory courses.
+- Elective groups.
+- Free electives.
+- Internship.
+- Graduation pathways.
+
+Respect the actual structure of each curriculum.
+
+Do not force all 12 programs into an identical hierarchy.
+
+Where relevant, use expandable groups and readable course tables.
+
+## 12.3 Academic Planning
+
+Students should be able to add courses from a curriculum to their personal plan.
+
+The application should support:
+
+- Adding a course to a planned semester.
+- Moving courses between semesters.
+- Removing a planned course.
+- Viewing planned credits.
+- Distinguishing planned courses from completed courses.
+- Preserving previously entered grades.
+- Preserving existing course registrations and schedules.
+
+Do not automatically assign courses to semesters.
+
+We do not yet have reliable official semester-by-semester study plans.
+
+The curriculum determines **what students may need to complete**.
+
+The personal Academic Planner determines **when students intend to study those courses**.
+
+These are different concepts and must remain separate.
+
+## 12.4 Compulsory and Elective Requirements
+
+Provide a clear view of:
+
+- Compulsory course lists.
+- Elective candidate lists.
+- Minimum elective credits.
+- Credit requirements by knowledge group.
+- Specialization-specific requirements.
+
+Use only reliable data for computed progress.
+
+When a requirement is unresolved, display the requirement with an appropriate warning or explanation.
+
+Do not present an uncertain result as final.
+
+## 12.5 Graduation Planning
+
+Allow students to browse graduation pathways.
+
+For a verified pathway, display its required courses and credits.
+
+For pathways with incomplete information, mark the unresolved part clearly.
+
+Do not automatically announce that a student is eligible to graduate.
+
+Do not automatically approve thesis eligibility based on GPA or completed credits unless an explicit, verified rule has been implemented.
+
+## 12.6 Curriculum Changes
+
+If a student changes their selected curriculum:
+
+- Do not delete their existing academic plan.
+- Do not rewrite historical grades.
+- Do not silently reclassify completed courses.
+- Clearly explain how the new curriculum affects the displayed requirements.
+- Preserve personal planning data.
+
+Changing a curriculum should be a deliberate user action.
+
+---
+
+# 13. ACADEMIC RULE ENGINE SAFETY
+
+Treat curriculum requirement evaluation as a separate responsibility from course catalog display.
+
+Only compute a requirement when:
+
+1. Its relevant source data is available.
+2. Its interpretation is reliable.
+3. No blocking unresolved issue affects that calculation.
+4. All necessary student data exists.
+5. Relevant alternative-course and double-counting rules are respected.
+
+## Required Safeguards
+
+### Compulsory Courses
+
+Do not treat all elective candidates as compulsory.
+
+### Minimum Elective Credits
+
+Do not require every elective course.
+
+### Specializations
+
+Do not add all specialization requirements together when the student selects only one.
+
+### Graduation Pathways
+
+Do not add thesis, enterprise project, and project-plus-seminar credits together.
+
+### Reused Courses
+
+Do not double-count the same completed course across incompatible requirements.
+
+### Equivalencies
+
+Do not automatically apply course-code equivalencies when their cohort applicability remains unverified.
+
+### Physical Education and National Defense
+
+Preserve special completion and GPA handling consistent with existing MyUIT academic policies.
+
+Do not invent ordinary numeric grades or GPA contributions for those courses.
+
+### Unresolved Requirements
+
+Return an explicit unknown/unverified state.
+
+Do not use a fabricated zero, false completion, or arbitrary percentage.
+
+If the existing Academic Planner displays overall completion progress, distinguish calculated progress from incomplete or unverified program requirements.
+
+---
+
+# 14. USER INTERFACE REQUIREMENTS
+
+Preserve MyUIT's existing visual identity.
+
+## Design
+
+- UIT-inspired blue and white.
+- Soft-blue light mode.
+- Deep navy dark mode.
+- Clear contrast.
+- Readable text.
+- Distinct, sufficiently saturated primary actions.
+- Responsive desktop and mobile layouts.
+- Accessible forms and dialogs.
+
+Avoid generic AI-generated dashboard styling.
+
+Use existing design tokens and reusable components.
+
+## Academic Planner Experience
+
+Prioritize:
+
+1. Curriculum selector.
+2. Specialization selector when required.
+3. Credit/requirement overview.
+4. Knowledge-group navigation.
+5. Course list.
+6. Personal semester planning.
+
+Do not overwhelm the interface with technical validation metadata.
+
+Use compact labels and tooltips or disclosures for academic source uncertainty.
+
+## Course Status
+
+Clearly differentiate:
+
+- Bắt buộc.
+- Tự chọn.
+- Tự chọn tự do.
+- Đã hoàn thành.
+- Đang học.
+- Dự kiến.
+- Chưa có thông tin đầy đủ.
+
+Do not use color alone to communicate status.
+
+## Special States
+
+Implement:
+
+- No curriculum selected.
+- Curriculum without verified cohort.
+- Curriculum with unresolved requirements.
+- Specialization not yet selected.
+- Course without credit information.
+- No matching courses.
+- Import/data loading failure.
+
+Preserve the existing Light/Dark/System appearance setting.
+
+---
+
+# 15. API INTEGRATION
+
+Follow the current NestJS module architecture and conventions.
+
+Implement or extend APIs needed to:
+
+- List available curricula.
+- Retrieve curriculum detail.
+- Retrieve knowledge groups.
+- Retrieve course memberships.
+- Retrieve specializations.
+- Retrieve requirements.
+- Retrieve graduation pathways.
+- Retrieve verification metadata appropriate for users.
+- Save a student's selected curriculum.
+- Save or retrieve the student's selected specialization.
+- Retrieve the student's curriculum-aware academic plan.
+
+Use existing authentication and authorization patterns.
+
+Do not create redundant endpoints if the existing APIs already support these operations.
+
+Do not expose raw internal reports containing unnecessary implementation details.
+
+Validate all input values.
+
+Prevent a user from modifying another student's academic selection or plan.
+
+Update OpenAPI documentation to match implemented endpoints and DTOs.
+
+---
+
+# 16. SOURCE AND VERIFICATION MODEL
+
+Preserve source provenance for academic data.
+
+Each important rule should be traceable to:
+
+- Source document.
+- Curriculum.
+- Source section.
+- Relevant excerpt or line reference.
+- Verification status.
+- Related issue IDs.
+- Owner-confirmed correction, when applicable.
+
+Suggested statuses:
+
+- `source_supported`
+- `user_confirmed`
+- `needs_review`
+- `unresolved`
+
+Follow existing schema conventions where possible.
+
+For updated source data, distinguish:
+
+- Data directly supported by the new documents.
+- The explicit Software Engineering decision confirmed by the user.
+- Historical superseded values.
+- Remaining uncertain interpretations.
+
+Do not label an entire curriculum officially verified simply because a subset of its issues was resolved.
+
+---
+
+# 17. UPDATE ALL 12 CURRICULA
+
+Although only three curricula require explicit corrections, import support must work for **all 12 programs**.
+
+Make sure every curriculum can:
+
+- Be listed.
+- Be selected.
+- Display its identity.
+- Display its knowledge groups.
+- Display its course memberships.
+- Display its compulsory/elective classifications where available.
+- Display declared credit requirements.
+- Preserve special requirements.
+- Display unresolved academic data honestly.
+
+Some programs use:
+
+- PET/IEL alternative course choices.
+- ENG01–ENG03 courses.
+- Nested elective groups.
+- Specializations.
+- Equivalence tables.
+- Free elective pools.
+- Multiple graduation pathways.
+
+Do not write import logic that works only for Information Systems or Multimedia Communications.
+
+Use a generic curriculum model with program-specific data.
+
+---
+
+# 18. DATA VALIDATION AND TESTING
+
+Implement automated tests and validation for the corrected dataset.
+
+## Dataset Integrity
+
+Verify:
+
+- All 12 curricula parse successfully.
+- All curriculum IDs are unique.
+- Course memberships reference valid courses.
+- Group references are valid.
+- Parent groups exist.
+- All requirement references are valid.
+- Graduation pathway references are valid.
+- Alternative-course references are valid.
+- Missing credits remain null.
+- No semester values were invented.
+- Correct source references exist.
+- No invalid duplicate relationships were introduced.
+
+## Corrected Academic Rules
+
+### Information Systems
+
+Test:
+
+- Professional education = 75 credits.
+- Foundation = 23 credits.
+- Management specialization = 45 credits.
+- Healthcare specialization = 45 credits.
+- Free elective minimum = 7 credits.
+- Exactly one selected specialization contributes its requirements.
+- Mandatory internship IS502 = 2 credits.
+- Graduation pathways provide alternatives totaling 10 credits each when requirements are satisfied.
+- IS407 + seminar credit requirements are represented correctly.
+- The obsolete 15-credit specialized interpretation is inactive.
+- Shared specialization courses are not double-counted.
+
+### Software Engineering
+
+Test:
+
+- The project-plus-seminar eligible set contains SE400, SE406, SE407, and SE408.
+- SE409 is excluded from that specific set.
+- SE409 remains in the course catalog where appropriate.
+- Graduation pathway alternatives are not added together.
+
+### Multimedia Communications
+
+Test:
+
+- General education = 45 credits.
+- Foundation = 31 credits.
+- Specialized elective minimum = 28 credits.
+- Free elective minimum = 6 credits.
+- Graduation requirement = 10 credits.
+- Program total = 120 credits.
+- Three graduation pathways are represented.
+- MM504 + one eligible 4-credit seminar can satisfy the project-plus-seminar pathway.
+- The same seminar cannot simultaneously count toward specialized elective credits.
+- MM302 is not automatically required as a graduation companion if the new source only lists it as an elective suggestion.
+- Obsolete PET/IEL curriculum-specific requirements are not active if the newer source replaces them with ENG01–ENG03.
+
+## Import Tests
+
+Verify:
+
+- Fresh database import.
+- Repeat import without duplication.
+- Re-import after updating source data.
+- Existing course preservation.
+- Existing user-data preservation.
+- Proper rollback on failure.
+- Foreign key integrity.
+- Correct API response shapes.
+
+## Academic Planner Tests
+
+Verify:
+
+- Selecting a curriculum.
+- Selecting a specialization.
+- Switching specializations.
+- Viewing compulsory and elective groups.
+- Adding a course to a semester.
+- Moving a course.
+- Removing a planned course.
+- Preserving existing plans.
+- Preserving completed courses and grades.
+- Handling missing credit values.
+- Displaying unverified requirements.
+- Preventing invalid progress claims.
+
+---
+
+# 19. BROWSER VERIFICATION
+
+If browser testing tools are available in the environment, run actual browser checks.
+
+Do not rely exclusively on unit tests.
+
+Test at least:
+
+1. Course Catalog with the new imported courses.
+2. Academic Planner without a selected curriculum.
+3. Curriculum selection.
+4. Information Systems specialization selection.
+5. Multimedia Communications elective groups.
+6. Software Engineering graduation pathway display.
+7. Personal semester planning.
+8. Data persistence after reload.
+9. Light mode.
+10. Dark mode.
+11. Desktop layout.
+12. Mobile layout.
+
+Check for:
+
+- Broken navigation.
+- Overflow.
+- Unreadable buttons.
+- Incorrect colors.
+- Missing states.
+- Unexpected empty course lists.
+- Incorrect course counts.
+- Broken plan persistence.
+- Runtime errors.
+- Console errors.
+
+If browser tooling is unavailable, state this explicitly and run the strongest available automated alternatives.
+
+Do not claim browser verification occurred unless it actually did.
+
+---
+
+# 20. DOCUMENTATION
+
+Update documentation after implementation.
+
+## `docs/IMPLEMENTATION_LOG.md`
+
+Write in English.
+
+Document:
+
+- The original curriculum dataset.
+- The two updated source documents.
+- The Software Engineering user decision.
+- Data corrections.
+- Database changes.
+- Import design.
+- API changes.
+- UI changes.
+- Tests executed.
+- Remaining limitations.
+
+## Root `README.md`
+
+Keep the current Vietnamese README structure.
+
+Update the features and setup instructions only where necessary.
+
+Do not replace the existing README with a generic template.
+
+## API and Java Backend Handoff
+
+Update OpenAPI specifications and relevant Java Spring Boot handoff documentation.
+
+Explain the curriculum entities, import model, and requirement semantics.
+
+Do not implement Spring Boot in this task.
+
+## Data Quality Documentation
+
+Add a concise change report covering:
+
+- Before/after course counts.
+- Changed curricula.
+- New course memberships.
+- Superseded relationships.
+- Resolved issues.
+- Remaining issues.
+- Academic calculations that remain blocked.
+
+---
+
+# 21. STRICT SCOPE AND SAFETY RULES
+
+Do NOT:
+
+- Rewrite the whole frontend.
+- Replace the existing UI design system.
+- Migrate the backend to Spring Boot.
+- Delete existing student plans.
+- Delete course descriptions.
+- Delete technology tags.
+- Invent academic years or semester assignments.
+- Invent cohort/version metadata.
+- Fabricate course credits.
+- Fabricate prerequisites.
+- Invent graduation eligibility rules.
+- Silently close unresolved issues.
+- Count one course twice in incompatible requirements.
+- Require all elective candidates.
+- Merge different curricula.
+- Replace global course data with unverified curriculum-specific data.
+- Reset the database.
+- Introduce destructive migrations.
+- Hardcode the 12 curricula directly into UI components as the primary data source.
+- Treat AI-generated academic interpretations as official university policy.
+
+Prioritize safe, maintainable implementation over adding unrelated features.
+
+---
+
+# 22. IMPLEMENTATION WORKFLOW
+
+Execute the work in the following order.
+
+## Phase A — Repository and Dataset Inspection
+
+- Inspect architecture.
+- Locate all source files.
+- Inspect existing curriculum/course models.
+- Establish baseline statistics.
+- Identify migration risks.
+
+## Phase B — Academic Data Correction
+
+- Rebuild affected Information Systems curriculum structures.
+- Correct Software Engineering graduation seminar eligibility.
+- Reconcile the entire Multimedia Communications curriculum with the updated document.
+- Preserve unchanged curricula.
+- Update derived indexes and issue states.
+
+## Phase C — Data Model and Import
+
+- Extend the current database model only as necessary.
+- Implement safe migrations.
+- Implement repeatable import.
+- Preserve existing course and student data.
+
+## Phase D — Backend Integration
+
+- Integrate curriculum APIs.
+- Integrate specialization selection.
+- Implement source/verification handling.
+- Integrate curriculum data with existing Academic Planner APIs.
+
+## Phase E — Frontend Integration
+
+- Enhance Course Catalog.
+- Add curriculum selection.
+- Add specialization selection.
+- Display knowledge groups and credit requirements.
+- Connect curriculum course selection to personal semester planning.
+- Preserve the existing MyUIT design language.
+
+## Phase F — Validation
+
+- Validate JSON data.
+- Run migration and import tests.
+- Run existing regression tests.
+- Run new curriculum tests.
+- Perform browser verification.
+
+## Phase G — Documentation and Final Review
+
+- Update implementation log.
+- Update README where appropriate.
+- Update API and Java handoff documentation.
+- Produce final change summary.
+- List unresolved issues.
+
+Do not stop after Phase B.
+
+The expected output is a working integration of all 12 curricula into MyUIT.
+
+---
+
+# 23. FINAL DELIVERABLES
+
+When finished, report in Vietnamese:
+
+### 1. Tổng quan triển khai
+
+What was changed and why.
+
+### 2. Dữ liệu chương trình đào tạo
+
+For each of the three corrected curricula, explain:
+
+- Original problem.
+- New interpretation.
+- Exact changes.
+- Validation result.
+
+### 3. Tích hợp hệ thống
+
+Explain:
+
+- Database entities and migrations.
+- Import process.
+- APIs.
+- Course Catalog changes.
+- Academic Planner changes.
+- Specialization handling.
+
+### 4. Kiểm thử
+
+Include:
+
+- Commands executed.
+- Tests passed/failed.
+- Data validation results.
+- Browser verification results.
+- Any tests that could not be executed.
+
+### 5. Dữ liệu còn chưa xác minh
+
+List remaining issues affecting academic calculations.
+
+Do not hide unresolved limitations.
+
+### 6. Hướng dẫn sử dụng
+
+Explain how to:
+
+- Import curriculum data.
+- Re-run imports safely.
+- Select a curriculum.
+- Select a specialization.
+- Create a semester plan.
+- Review unresolved curriculum requirements.
+
+### 7. Modified Files
+
+List major files added or changed.
+
+### 8. Readiness Assessment
+
+Distinguish between:
+
+- Implemented and tested.
+- Implemented but not fully verified.
+- Pending academic-source confirmation.
+
+---
+
+# ACCEPTANCE CRITERIA
+
+The implementation is considered complete only when:
+
+- All 12 curricula are available in the application.
+- The three agreed corrections are accurately reflected.
+- The two updated academic documents override the affected old data.
+- Information Systems has two correctly modeled specialization options.
+- Software Engineering excludes SE409 from the confirmed graduation seminar list.
+- Multimedia Communications reflects the updated 120-credit structure and prevents seminar credit double counting.
+- Existing Course Catalog information is preserved.
+- Students can select curricula and browse their knowledge groups.
+- Students can use curriculum courses in the Academic Planner.
+- Existing personal plans, grades, goals, and timetable data remain safe.
+- Import is repeatable and does not duplicate records.
+- Unresolved academic rules are not used for unsupported completion claims.
+- Automated tests and available browser checks have been executed.
+- OpenAPI and project documentation are updated.
+- The final response accurately reports what was implemented, tested, and still unresolved.
+
+**Begin by inspecting the repository and identifying the actual location of the curriculum files, then proceed through the implementation phases.**

@@ -1,0 +1,3099 @@
+{
+  "issues": [
+    {
+      "issue_id": "ISS-GLB-001",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "title": "Không file nào có định danh khóa/phiên bản chương trình",
+      "description": "Cả 12 file không nêu khóa tuyển sinh hoặc phiên bản CTĐT của chính chương trình (KHDL/CNTT chỉ nhắc \"khóa 2023/2025 trở về trước\" cho quy đổi). cohort/version = null; curriculum_id là provisional theo tên file.",
+      "affected_curricula": [
+        "thuong-mai-dien-tu",
+        "he-thong-thong-tin",
+        "ky-thuat-may-tinh",
+        "khoa-hoc-du-lieu",
+        "truyen-thong-da-phuong-tien",
+        "mang-may-tinh-va-truyen-thong-du-lieu",
+        "an-toan-thong-tin",
+        "ky-thuat-phan-mem",
+        "cong-nghe-thong-tin",
+        "thiet-ke-vi-mach",
+        "tri-tue-nhan-tao",
+        "khoa-hoc-may-tinh"
+      ],
+      "suggested_action": "Bổ sung khóa/phiên bản khi import.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "cohort_specific_logic"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-002",
+      "severity": "MEDIUM",
+      "category": "special_courses",
+      "title": "Quy tắc GPA/tín chỉ cho GDTC, GDQP chưa có trong nguồn",
+      "description": "ME001, PE231, PE232 ghi 0 TC hoặc \"Tính riêng\". Nguồn không nêu có tính vào khối hay GPA không. Giữ nguyên giá trị gốc; cần theo dõi hoàn thành riêng.",
+      "affected_curricula": [
+        "thuong-mai-dien-tu",
+        "he-thong-thong-tin",
+        "ky-thuat-may-tinh",
+        "khoa-hoc-du-lieu",
+        "truyen-thong-da-phuong-tien",
+        "mang-may-tinh-va-truyen-thong-du-lieu",
+        "an-toan-thong-tin",
+        "ky-thuat-phan-mem",
+        "cong-nghe-thong-tin",
+        "thiet-ke-vi-mach",
+        "tri-tue-nhan-tao",
+        "khoa-hoc-may-tinh"
+      ],
+      "suggested_action": "Xác nhận quy chế GPA.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "gpa_calculation_for_special_courses"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-003",
+      "severity": "LOW",
+      "category": "formatting",
+      "title": "Chuẩn hóa Unicode NFC và xuống dòng CRLF",
+      "description": "6/12 file không ở dạng NFC (dấu tiếng Việt tách rời) và tất cả dùng CRLF. Đã chuẩn hóa NFC và LF; số dòng không đổi nên line_start/line_end vẫn khớp file gốc.",
+      "affected_curricula": [
+        "khoa-hoc-du-lieu",
+        "truyen-thong-da-phuong-tien",
+        "mang-may-tinh-va-truyen-thong-du-lieu",
+        "an-toan-thong-tin",
+        "ky-thuat-phan-mem",
+        "cong-nghe-thong-tin"
+      ],
+      "suggested_action": "Không cần.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-004",
+      "severity": "LOW",
+      "category": "formatting",
+      "title": "Tên file có dấu gạch dưới thay khoảng trắng",
+      "description": "Tên file trên đĩa dùng \"_\" (ví dụ Mạng_máy__tính_...), khác tên hiển thị trong tài liệu. Lưu cả source_file và source_file_display_name.",
+      "affected_curricula": [],
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-005",
+      "severity": "MEDIUM",
+      "category": "cross_program",
+      "title": "Tín chỉ INI01 khác nhau giữa chương trình: theory_practice_split_conflict",
+      "description": "INI01 được ghi 2/2/0 ở 7 chương trình, 2/0/2 ở TTDPT, và chỉ 2 TC (không LT/TH) trong đoạn văn của MMTTTDL, ATTT, KTPM. Tổng 2 TC nhất quán; chỉ khác LT/TH. Giữ theo từng chương trình.",
+      "affected_curricula": [],
+      "suggested_action": "Xác nhận cơ cấu LT/TH của INI01.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "lt_th_split_only"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-006",
+      "severity": "MEDIUM",
+      "category": "cross_program",
+      "title": "Cùng mã môn nhưng tên khác nội dung giữa chương trình",
+      "description": "IT012: Tổ chức và cấu trúc máy tính 2 | Tổ chức và cấu trúc máy tính II; NT120: Nhập môn TTNT cho MMT&ATTT | Nhập môn trí tuệ nhân tạo cho mạng máy tính và an toàn thông tin",
+      "affected_curricula": [],
+      "suggested_action": "Chọn tên chuẩn khi import vào catalog toàn cục; giữ tên theo chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-007",
+      "severity": "LOW",
+      "category": "cross_program",
+      "title": "Khác biệt hoa/thường, khoảng trắng hoặc ký tự gạch ngang trong tên",
+      "description": "Mã: INI01, IT001, ME001, MM225, NT535, SE104, SS007, SS008. Ví dụ SS007/SS008 dùng “‒” (U+2012) ở KHDL và “–” (U+2013) ở các file còn lại.",
+      "affected_curricula": [],
+      "suggested_action": "Dùng proposed_canonical_name; giữ nguyên tên gốc theo chương trình.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-008",
+      "severity": "LOW",
+      "category": "cross_program",
+      "title": "MM225 thiếu tín chỉ ở KTPM nhưng có 4/3/1 ở TTDPT",
+      "description": "Không điền giá trị từ chương trình khác. Chỉ gợi ý để người duyệt đối chiếu.",
+      "affected_curricula": [
+        "ky-thuat-phan-mem"
+      ],
+      "suggested_action": "Xác minh từ nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-009",
+      "severity": "MEDIUM",
+      "category": "cross_program",
+      "title": "Một số chương trình còn liệt kê mã cũ đã có trong bảng quy đổi của chương trình khác",
+      "description": "IS211 (HTTT, TTNT); DS103 (TTNT); IE207 (CNTT); DS201 (TTNT); IS353 (HTTT); DS322 (KHDL). Ví dụ DS322 là mã mới ở KHDL nhưng là mã cũ trong bảng của CNTT. Chưa xác minh phạm vi áp dụng; không tự đổi mã.",
+      "affected_curricula": [],
+      "suggested_action": "Xác minh theo khóa/phiên bản từng chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "course_identity_across_cohorts"
+      ]
+    },
+    {
+      "issue_id": "ISS-GLB-010",
+      "severity": "LOW",
+      "category": "cross_program",
+      "title": "Cùng tên môn nhưng mã khác nhau",
+      "description": "Ví dụ \"Học sâu\": DS209 (CNTT) và DS337 (KHDL); \"Lập trình theo cảm hứng\": IE235 và IE312. Tên đồ án/khóa luận/thực tập khác mã theo ngành là bình thường. Không gộp.",
+      "affected_curricula": [],
+      "suggested_action": "Không cần, trừ khi muốn liên kết tương đương.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Phân loại bắt buộc được suy ra từ cấu trúc nguồn",
+      "description": "15 môn không có nhãn \"Bắt buộc/Tự chọn\" trong nguồn; được gán course_type theo khối chứa chúng (classification_basis = inferred_from_structure). Với các khối đại cương, tổng tín chỉ khai báo trùng với tổng tín chỉ liệt kê nên suy luận có cơ sở số học.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IT001",
+        "MA003",
+        "MA004",
+        "MA005",
+        "MA006",
+        "NT114",
+        "NT215",
+        "PH002",
+        "SS003",
+        "SS004",
+        "SS006",
+        "SS007",
+        "SS008",
+        "SS009",
+        "SS010"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "cac-mon-ly-luan-chinh-tri",
+        "general_other",
+        "graduation_internship_project",
+        "toan-tin-hoc-khoa-hoc-tu-nhien"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận phân loại khi review; MyUIT nên coi các bản ghi này là provisional.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-002",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Nhóm “Nhóm môn học tự chọn (tự chọn tự do)” yêu cầu 6 TC nhưng không liệt kê môn nào",
+      "description": "Yêu cầu tối thiểu được giữ nguyên; tập môn đủ điều kiện chưa xác định trong nguồn.",
+      "source_excerpts": [
+        {
+          "line": 102,
+          "text": "Nhóm môn học tự chọn"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Bổ sung danh mục tự chọn tự do nếu có.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-003",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Dòng chuyên đề tốt nghiệp không có mã môn (placeholder)",
+      "description": "Dòng \"2 — Chuyên đề tốt nghiệp tự chọn\" không có mã/TC; lưu trong placeholders, không phải môn học.",
+      "source_excerpts": [
+        {
+          "line": 127,
+          "text": "2 Chuyên đề tốt nghiệp tự chọn"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-004",
+      "severity": "LOW",
+      "category": "naming",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Tên khối \"Đồ án thực tập tại doanh nghiệp\" khác tên môn NT506 \"Đồ án tốt nghiệp tại doanh nghiệp\"",
+      "description": "Giữ nguyên cả hai tên.",
+      "source_excerpts": [
+        {
+          "line": 113,
+          "text": "Sinh viên đủ điều kiện làm khóa luận tốt nghiệp theo qui chế của trường có thể đăng ký thực hiện Khóa luận tốt nghiệp với số tín chỉ là 10. Sinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không muốn làm khóa luận thì có thể thực hiện Đồ án thực tập tại doanh nghiệp với số tín chỉ là 10 hoặc thực hiện Đồ án tốt nghiệp (6 tín chỉ) và đăng ký học các môn chuyên đề tốt nghiệp thay thế."
+        }
+      ],
+      "affected_course_codes": [
+        "NT506"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-005",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Số tín chỉ chuyên đề tốt nghiệp suy ra từ \"10 TC − NT508 (6 TC)\"",
+      "description": "Nguồn nói nhóm chuyên đề tốt nghiệp là 10 TC gồm NT508 (6) + chuyên đề tự chọn; số 4 TC của phần chuyên đề là suy diễn số học, các môn gợi ý đều 4 TC.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "NT508"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "pathway_project_seminar"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-006",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Nhóm tự chọn dùng chữ \"Để để\" (lỗi gõ) và tham chiếu mục không có trong file",
+      "description": "Giữ nguyên văn bản gốc.",
+      "source_excerpts": [
+        {
+          "line": 103,
+          "text": "Để để tích lũy tối thiểu 6 tín chỉ tự chọn:"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-007",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Môn NT114, NT215 trong \"Thực tập doanh nghiệp, đồ án\" không có nhãn loại",
+      "description": "Phân loại bắt buộc là suy luận từ tiêu đề nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "NT114",
+        "NT215"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-008",
+      "severity": "MEDIUM",
+      "category": "cohort_rule",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "NT140 và NT101 tương đương theo khóa",
+      "description": "Khóa 2022 trở về trước có thể học NT140 (tương đương NT101); khóa 2023 trở đi bắt buộc NT140. NT101 không có trong bảng của file này.",
+      "source_excerpts": [
+        {
+          "line": 67,
+          "text": "Lưu ý: Các khóa 2022 trở về trước có thể học NT140 – An toàn mạng (tương đương với NT101 – An toàn mạng máy tính). Khóa 2023 trở đi bắt buộc học NT140 – An toàn mạng."
+        }
+      ],
+      "affected_course_codes": [
+        "NT140"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [
+        "NT101"
+      ],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "equivalence_by_cohort"
+      ]
+    },
+    {
+      "issue_id": "ISS-ATTT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "an-toan-thong-tin",
+      "source_file": "An_toàn_thông_tin.txt",
+      "title": "Nhóm tự chọn tham chiếu \"mục 6.4.2\" không có trong file",
+      "description": "Giữ nguyên.",
+      "source_excerpts": [
+        {
+          "line": 105,
+          "text": "SV có thể chọn các môn học trong Nhóm các môn học chuyên ngành (mục 6.4.2) nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành."
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-CNTT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "title": "Phân loại bắt buộc được suy ra từ cấu trúc nguồn",
+      "description": "12 môn không có nhãn \"Bắt buộc/Tự chọn\" trong nguồn; được gán course_type theo khối chứa chúng (classification_basis = inferred_from_structure). Với các khối đại cương, tổng tín chỉ khai báo trùng với tổng tín chỉ liệt kê nên suy luận có cơ sở số học.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IT001",
+        "MA003",
+        "MA004",
+        "MA005",
+        "MA006",
+        "SS003",
+        "SS004",
+        "SS006",
+        "SS007",
+        "SS008",
+        "SS009",
+        "SS010"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "cac-mon-hoc-khac",
+        "cac-mon-ly-luan-chinh-tri-va-phap-luat",
+        "toan-tin-hoc-khoa-hoc-tu-nhien"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận phân loại khi review; MyUIT nên coi các bản ghi này là provisional.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-CNTT-002",
+      "severity": "MEDIUM",
+      "category": "missing_rule",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "title": "Công thức ràng buộc X và Y bị thiếu trong nguồn",
+      "description": "Văn bản nói \"Hai giá trị X và Y phải thoả mãn công thức sau:\" nhưng không có công thức. Số tối thiểu 6.4.2.2 và tự chọn tự do 6.4.2.3 vẫn được ghi theo nguồn (14 + 6 = 20). Không suy công thức.",
+      "source_excerpts": [
+        {
+          "line": 60,
+          "text": "Sinh viên phải chọn học các môn học chuyên ngành tự chọn (trong danh mục 6.4.2.2) để tích luỹ số tín chỉ là X. Sinh viên có thể chọn học các môn tự chọn tự do (trong danh mục 6.4.2.3) để tích luỹ số tín chỉ là Y. Hai giá trị X và Y phải thoả mãn công thức sau:"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "specialization_xy_relation"
+      ]
+    },
+    {
+      "issue_id": "ISS-CNTT-003",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "title": "Bảng quy đổi mục 6.6 (7 dòng) lưu riêng, không tạo membership",
+      "description": "Các mã cũ chỉ nằm trong equivalence_rules; việc áp dụng cho khóa nào chưa được xác minh.",
+      "source_excerpts": [
+        {
+          "line": 160,
+          "text": "1 IT009 Giới thiệu ngành IE005 Giới thiệu ngành Công nghệ Thông tin"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-CNTT-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "title": "Một số ánh xạ quy đổi có nội dung khác nhau về ngữ nghĩa",
+      "description": "Ví dụ IE101 (Cơ sở hạ tầng công nghệ thông tin) → IE109 (Quản lý dự án); IE224 → IE313. Giữ nguyên như nguồn, chưa xác minh.",
+      "source_excerpts": [
+        {
+          "line": 164,
+          "text": "5 IE101 Cơ sở hạ tầng công nghệ thông tin IE109 Quản lý dự án"
+        }
+      ],
+      "affected_course_codes": [
+        "IE109"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [
+        "IE101"
+      ],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IS353",
+        "IS355",
+        "IS402",
+        "IS406",
+        "IS407"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "none"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 186,
+          "line_end": 222,
+          "raw_text": "## 3.5 Khối kiến thức tốt nghiệp\n\nTổng cộng **12** tín chỉ.\n\n### 3.5.1 Thực tập doanh nghiệp\n\nSinh viên bắt buộc phải đi thực tập thực tế tại các doanh nghiệp và thực hiện báo cáo thực tập nộp về Khoa.\n\n\\- Thực tập doanh nghiệp (IS502): 2 tín chỉ\n\n### 3.5.2 Khóa luận tốt nghiệp\n\nTheo qui chế đào tạo, sinh viên đủ điều kiện có thể đăng ký làm khóa luận tốt nghiệp với số tín chỉ là 10.\n\n\\- Khóa luận tốt nghiệp (IS401, Thesis): 10 tín chỉ\n\nSinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không muốn làm khóa luận có thể lựa chọn một trong hai hình thức sau để thay thế cho khóa luận tốt nghiệp:\n\no Đồ án tốt nghiệp (IS407, Capstone Project - 06 tín chỉ) + học thêm 04 tín chỉ chuyên đề tốt nghiệp (SV chọn các môn chuyên đề tốt nghiệp thuộc chuyên ngành đã chọn để tích lũy đủ số tín chỉ yêu cầu).\n\no Đồ án tốt nghiệp tại doanh nghiệp (IS503, Industry Capstone Project - 10 tín chỉ)\n\n### 3.5.3 Nhóm các môn chuyên đề tốt nghiệp cho chuyên ngành HTTT quản lý\n\n| **STT**                                                                                                         | **Mã môn học** | **Tên môn học**      | **TC** | **LT** | **TH** |\n| --------------------------------------------------------------------------------------------------------------- | -------------- | -------------------- | ------ | ------ | ------ |\n| 1                                                                                                               | IS402          | Điện toán đám mây    | 3      | 3      | 0      |\n| 2                                                                                                               | IS355          | Công nghệ Blockchain | 4      | 3      | 1      |\n| 3                                                                                                               | IS353          | Mạng xã hội          | 3      | 3      | 0      |\n| *(\\*) Khoa quản lý có thể đề xuất danh sách môn chuyên đề tốt nghiệp theo nhu cầu cập nhật cho các khóa tuyển.* |                |                      |        |        |        |\n\n### 3.5.4 Nhóm các môn chuyên đề tốt nghiệp cho chuyên ngành HTTT y tế\n\n| **STT** | **Mã môn học** | **Tên môn học**                        | **TC** | **LT** | **TH** |\n| ------- | -------------- | -------------------------------------- | ------ | ------ | ------ |\n| 1       | IS406          | Điện toán đám mây và xử lý dữ liệu lớn | 3      | 3      | 0      |\n| 2       | IS355          | Công nghệ Blockchain                   | 4      | 3      | 1      |"
+        },
+        "change": "Updated sections 3.5.2–3.5.4 explicitly classify IS407 and IS353/IS355/IS402/IS406 as project/seminar graduation alternatives. They are not universally compulsory courses.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-002",
+      "severity": "HIGH",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Nhóm “Khối kiến thức chuyên ngành”: khai báo 15 TC nhưng tổng liệt kê 75 TC",
+      "description": "Nguồn khai báo \"Khối kiến thức chuyên ngành\" yêu cầu 15 TC; các môn Bắt buộc trong khối cộng lại được 75 TC. Giữ nguyên giá trị khai báo (15), ghi riêng giá trị tính toán (75); khối này KHÔNG được dùng làm quy tắc hoàn thành đã xác minh.",
+      "source_excerpts": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 15 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "DS312",
+        "IS201",
+        "IS207",
+        "IS208",
+        "IS210",
+        "IS211",
+        "IS216",
+        "IS217",
+        "IS252",
+        "IS336",
+        "IS344",
+        "IS345",
+        "IS346",
+        "IS347",
+        "IS348",
+        "IS349",
+        "IS360",
+        "IS361",
+        "IS362",
+        "IS403",
+        "IS405",
+        "NT118"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [
+        "Số khai báo trong tiêu đề là số lỗi thời hoặc gõ sai",
+        "Danh sách trộn nhiều hướng/nhóm nhưng toàn bộ bị gắn nhãn \"Bắt buộc\"",
+        "Lỗi khi trích xuất cột \"Loại\"",
+        "Một phần tín chỉ nằm ở khối khác không có trong file"
+      ],
+      "suggested_action": "Đối chiếu với văn bản chương trình đào tạo chính thức trước khi dùng khối này để tính tiến độ.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "block_completion_calculation",
+        "program_total_credits"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 19,
+          "line_end": 24,
+          "raw_text": "### 3.4.2 Nhóm các môn học chuyên ngành\n\nSinh viên lựa chọn một trong hai chuyên ngành sau:\n\n**a) Chuyên ngành HTTT quản lý**\n"
+        },
+        "change": "Replaced superseded mixed-specialization block and graduation interpretation using updated sections 3.4–3.5. External approval and seminar combinations remain unverified.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-003",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 7 TC nhưng danh sách chỉ có 2 TC",
+      "description": "Danh sách liệt kê chỉ là ví dụ/gợi ý; yêu cầu tối thiểu được giữ riêng, không coi danh sách là toàn bộ tập môn hợp lệ.",
+      "source_excerpts": [
+        {
+          "line": 67,
+          "text": "Tự chọn tự do — yêu cầu 7 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận tập môn tự chọn tự do hợp lệ (có thể gồm môn của chương trình khác).",
+      "resolution_status": "resolved",
+      "blocks": [
+        "eligible_course_list"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 19,
+          "line_end": 24,
+          "raw_text": "### 3.4.2 Nhóm các môn học chuyên ngành\n\nSinh viên lựa chọn một trong hai chuyên ngành sau:\n\n**a) Chuyên ngành HTTT quản lý**\n"
+        },
+        "change": "Replaced superseded mixed-specialization block and graduation interpretation using updated sections 3.4–3.5. External approval and seminar combinations remain unverified.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-004",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "IS503",
+          "line": 83
+        },
+        {
+          "course_code": "IS401",
+          "line": 87
+        }
+      ],
+      "affected_course_codes": [
+        "IS401",
+        "IS503"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 7 môn (5 môn không xuất hiện ở khối khác: IS407, IS402, IS353, IS355, IS406) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 81,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "IS353",
+        "IS355",
+        "IS402",
+        "IS406",
+        "IS407"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 19,
+          "line_end": 24,
+          "raw_text": "### 3.4.2 Nhóm các môn học chuyên ngành\n\nSinh viên lựa chọn một trong hai chuyên ngành sau:\n\n**a) Chuyên ngành HTTT quản lý**\n"
+        },
+        "change": "Replaced superseded mixed-specialization block and graduation interpretation using updated sections 3.4–3.5. External approval and seminar combinations remain unverified.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-007",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "graduation_pathway_selection"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 19,
+          "line_end": 24,
+          "raw_text": "### 3.4.2 Nhóm các môn học chuyên ngành\n\nSinh viên lựa chọn một trong hai chuyên ngành sau:\n\n**a) Chuyên ngành HTTT quản lý**\n"
+        },
+        "change": "Replaced superseded mixed-specialization block and graduation interpretation using updated sections 3.4–3.5. External approval and seminar combinations remain unverified.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-008",
+      "severity": "MEDIUM",
+      "category": "structure",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Khối CN trộn nhiều nhóm nội dung (CNTT y tế, dữ liệu, ERP, web) cùng nhãn Bắt buộc",
+      "description": "Danh sách 22 môn gồm nhóm y tế (IS344–IS349, IS360–IS362, IS345, DS312), dữ liệu (IS217, IS211, IS252, IS403, IS405) và các môn khác. Quan sát cấu trúc, không kết luận nguyên nhân.",
+      "source_excerpts": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 15 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "DS312",
+        "IS201",
+        "IS207",
+        "IS208",
+        "IS210",
+        "IS211",
+        "IS216",
+        "IS217",
+        "IS252",
+        "IS336",
+        "IS344",
+        "IS345",
+        "IS346",
+        "IS347",
+        "IS348",
+        "IS349",
+        "IS360",
+        "IS361",
+        "IS362",
+        "IS403",
+        "IS405",
+        "NT118"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "none"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/information-systems.updated.md",
+          "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+          "line_start": 19,
+          "line_end": 24,
+          "raw_text": "### 3.4.2 Nhóm các môn học chuyên ngành\n\nSinh viên lựa chọn một trong hai chuyên ngành sau:\n\n**a) Chuyên ngành HTTT quản lý**\n"
+        },
+        "change": "Replaced superseded mixed-specialization block and graduation interpretation using updated sections 3.4–3.5. External approval and seminar combinations remain unverified.",
+        "affected_objects": [
+          "he-thong-thong-tin"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-HTTT-009",
+      "curriculum_id": "he-thong-thong-tin",
+      "severity": "MEDIUM",
+      "title": "Cách phối hợp nhiều chuyên đề 3 tín chỉ cần đối chiếu",
+      "description": "Yêu cầu tối thiểu 4 TC được giữ nguyên; một môn 3 TC không đủ. Chưa tự công nhận cách phối hợp hoặc môn ngoài danh sách.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "seminar_combination_approval"
+      ],
+      "source": {
+        "file": "data/sources/information-systems.updated.md",
+        "sha256": "1e3bff7bf85aca7336cd25652be561f345b735dfb905c72eb6d13078efa99e40",
+        "line_start": 204,
+        "line_end": 209,
+        "raw_text": "o Đồ án tốt nghiệp (IS407, Capstone Project - 06 tín chỉ) + học thêm 04 tín chỉ chuyên đề tốt nghiệp (SV chọn các môn chuyên đề tốt nghiệp thuộc chuyên ngành đã chọn để tích lũy đủ số tín chỉ yêu cầu).\n\no Đồ án tốt nghiệp tại doanh nghiệp (IS503, Industry Capstone Project - 10 tín chỉ)\n\n### 3.5.3 Nhóm các môn chuyên đề tốt nghiệp cho chuyên ngành HTTT quản lý\n"
+      }
+    },
+    {
+      "issue_id": "ISS-KHDL-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "Phân loại bắt buộc được suy ra từ cấu trúc nguồn",
+      "description": "12 môn không có nhãn \"Bắt buộc/Tự chọn\" trong nguồn; được gán course_type theo khối chứa chúng (classification_basis = inferred_from_structure). Với các khối đại cương, tổng tín chỉ khai báo trùng với tổng tín chỉ liệt kê nên suy luận có cơ sở số học.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IT001",
+        "MA003",
+        "MA004",
+        "MA005",
+        "MA006",
+        "SS003",
+        "SS004",
+        "SS006",
+        "SS007",
+        "SS008",
+        "SS009",
+        "SS010"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "ky-nang-nghe-nghiep",
+        "ly-luan-chinh-tri-va-phap-luat",
+        "toan-tin-hoc-khoa-hoc-tu-nhien"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận phân loại khi review; MyUIT nên coi các bản ghi này là provisional.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHDL-002",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "8 mã môn xuất hiện nhiều lần trong cùng chương trình",
+      "description": "Mỗi mã môn chỉ có MỘT course_membership; mọi lần xuất hiện được giữ trong occurrences (kèm nhóm và dòng nguồn). Không tính trùng tín chỉ.",
+      "source_excerpts": [
+        {
+          "course_code": "DS304",
+          "lines": [
+            85,
+            101
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS104",
+          "lines": [
+            90,
+            105
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS317",
+          "lines": [
+            91,
+            112
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS322",
+          "lines": [
+            92,
+            110
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS318",
+          "lines": [
+            93,
+            111
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "IE403",
+          "lines": [
+            96,
+            118
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS204",
+          "lines": [
+            98,
+            120
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        },
+        {
+          "course_code": "DS207",
+          "lines": [
+            99,
+            121
+          ],
+          "groups": [
+            "se_data_analysis",
+            "se_data_modeling"
+          ]
+        }
+      ],
+      "affected_course_codes": [
+        "DS104",
+        "DS204",
+        "DS207",
+        "DS304",
+        "DS317",
+        "DS318",
+        "DS322",
+        "IE403"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "se_data_analysis",
+        "se_data_modeling"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHDL-003",
+      "severity": "MEDIUM",
+      "category": "missing_rule",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "Công thức ràng buộc X và Y bị thiếu trong nguồn",
+      "description": "Văn bản nói \"Hai giá trị X và Y phải thoả mãn công thức sau:\" nhưng không có công thức. Số tối thiểu 6.4.2.2 và tự chọn tự do 6.4.2.3 vẫn được ghi theo nguồn (24 + 6 = 30). Không suy công thức.",
+      "source_excerpts": [
+        {
+          "line": 78,
+          "text": "Sinh viên phải chọn học các môn học chuyên ngành tự chọn (trong danh mục 6.4.2.2) để tích luỹ số tín chỉ là X. Sinh viên có thể chọn học các môn tự chọn tự do (trong danh mục 6.4.2.3) để tích luỹ số tín chỉ là Y. Hai giá trị X và Y phải thoả mãn công thức sau:"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "specialization_xy_relation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHDL-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "Bảng quy đổi mục 6.6 (7 dòng) lưu riêng, không tạo membership",
+      "description": "Các mã cũ chỉ nằm trong equivalence_rules; việc áp dụng cho khóa nào chưa được xác minh.",
+      "source_excerpts": [
+        {
+          "line": 222,
+          "text": "1 IS211 Cơ sở dữ liệu phân tán IE103 Quản lý thông tin"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHDL-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "Dòng 8 của bảng quy đổi chứa quy tắc Anh văn dạng văn bản",
+      "description": "Dòng số 8 trống mã; nội dung Anh văn nằm trong đoạn văn kế tiếp. Đã trích thành language_rules, giữ nguyên văn bản.",
+      "source_excerpts": [
+        {
+          "line": 231,
+          "text": "8"
+        },
+        {
+          "line": 232,
+          "text": "Công nhận tương đương các môn Anh văn như sau:"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHDL-006",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "title": "Môn xuất hiện ở nhiều nhóm tự chọn chuyên ngành",
+      "description": "DS304, DS104, DS322, DS318, DS317, IE403, DS204, DS207 được liệt kê ở hai nhóm; đã gộp một membership, giữ cả hai occurrence. Không có yêu cầu tối thiểu riêng cho từng nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS410",
+        "CS412",
+        "CS419",
+        "CS420",
+        "CS431",
+        "CS553"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Nhóm “Khối kiến thức cơ sở ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức cơ sở ngành TC; các môn Bắt buộc liệt kê chỉ có 33 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (12 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 58,
+          "text": "CSN — yêu cầu 45 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "CS505",
+          "line": 120
+        },
+        {
+          "course_code": "CS554",
+          "line": 121
+        }
+      ],
+      "affected_course_codes": [
+        "CS505",
+        "CS554"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-005",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 11 môn (9 môn không xuất hiện ở khối khác: CS405, CS406, CS409, CS410, CS412, CS419, CS420, CS431, CS553) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 110,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS410",
+        "CS412",
+        "CS419",
+        "CS420",
+        "CS431",
+        "CS553"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-007",
+      "severity": "LOW",
+      "category": "completeness",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Nguồn không có khối thực tập tốt nghiệp bắt buộc (TTTN)",
+      "description": "File không có khối TTTN; môn thực tập (nếu có) chỉ xuất hiện trong danh mục tự chọn tự do.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CS551",
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation_elective_group_1",
+        "foundation_elective_group_2",
+        "foundation_elective_group_3"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KHMT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "title": "Môn Trí tuệ nhân tạo/Máy học có loại khác nhau giữa các chương trình",
+      "description": "Ví dụ CS106, CS114 là Bắt buộc ở TTNT nhưng Tự chọn ở KHMT: sai khác hợp lệ giữa chương trình, được giữ theo từng chương trình.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CE508",
+        "CE510",
+        "CE511"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Nhóm “Khối kiến thức chuyên ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức chuyên ngành TC; các môn Bắt buộc liệt kê chỉ có 4 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (8 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 26,
+          "text": "CN — yêu cầu 12 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-003",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 6 TC nhưng danh sách chỉ có 2 TC",
+      "description": "Danh sách liệt kê chỉ là ví dụ/gợi ý; yêu cầu tối thiểu được giữ riêng, không coi danh sách là toàn bộ tập môn hợp lệ.",
+      "source_excerpts": [
+        {
+          "line": 55,
+          "text": "Tự chọn tự do — yêu cầu 6 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận tập môn tự chọn tự do hợp lệ (có thể gồm môn của chương trình khác).",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-004",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "CE505",
+          "line": 91
+        },
+        {
+          "course_code": "CE507",
+          "line": 92
+        }
+      ],
+      "affected_course_codes": [
+        "CE505",
+        "CE507"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 5 môn (3 môn không xuất hiện ở khối khác: CE508, CE510, CE511) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 89,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "CE508",
+        "CE510",
+        "CE511"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-007",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Chỉ có \"Chuyên ngành (nhóm 1)\"",
+      "description": "Nhãn \"nhóm 1\" gợi ý có nhóm khác nhưng nguồn chỉ có một nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Phân loại bắt buộc được suy ra từ cấu trúc nguồn",
+      "description": "13 môn không có nhãn \"Bắt buộc/Tự chọn\" trong nguồn; được gán course_type theo khối chứa chúng (classification_basis = inferred_from_structure). Với các khối đại cương, tổng tín chỉ khai báo trùng với tổng tín chỉ liệt kê nên suy luận có cơ sở số học.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IT001",
+        "MA003",
+        "MA004",
+        "MA005",
+        "MA006",
+        "SE502",
+        "SS003",
+        "SS004",
+        "SS006",
+        "SS007",
+        "SS008",
+        "SS009",
+        "SS010"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "cac-mon-ly-luan-chinh-tri",
+        "graduation_internship",
+        "other_courses",
+        "toan-tin-hoc-khoa-hoc-tu-nhien"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận phân loại khi review; MyUIT nên coi các bản ghi này là provisional.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-002",
+      "severity": "MEDIUM",
+      "category": "classification",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "SE503"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_project_group"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-003",
+      "severity": "MEDIUM",
+      "category": "missing_credits",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Thiếu tín chỉ: MM225",
+      "description": "Dòng nguồn không có giá trị TC/LT/TH. Giữ null, credit_status = \"missing\"; không suy ra từ môn khác.",
+      "source_excerpts": [
+        {
+          "line": 92,
+          "text": "31 MM225 Thiết kế Đồ họa Game"
+        }
+      ],
+      "affected_course_codes": [
+        "MM225"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Bổ sung tín chỉ từ nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "credit_totals_involving_this_course"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-004",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 6 TC nhưng không liệt kê môn nào",
+      "description": "Yêu cầu tối thiểu được giữ nguyên; tập môn đủ điều kiện chưa xác định trong nguồn.",
+      "source_excerpts": [
+        {
+          "line": 96,
+          "text": "2 * Tự chọn tự do 6 * *"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Bổ sung danh mục tự chọn tự do nếu có.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-005",
+      "severity": "HIGH",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Đoạn văn nói chuyên đề tốt nghiệp có STT từ 2 đến 5 nhưng bảng có STT 2 đến 6",
+      "description": "Đoạn mô tả: \"STT từ 2 đến 5\" (SE400, SE406, SE407, SE408). Bảng có thêm STT 6 = SE409 (Phát triển dự án Game). Giữ nguyên cả đoạn văn và toàn bộ bảng; không xóa SE409.",
+      "source_excerpts": [
+        {
+          "line": 117,
+          "text": "Sinh viên học môn Đồ án tốt nghiệp (6TC, bắt buộc) và tối thiểu 01 trong các môn học chuyên đề tốt nghiệp trong danh sách ở bảng bên dưới có STT từ 2 đến 5."
+        },
+        {
+          "line": 125,
+          "text": "6 SE409 Phát triển dự án Game 4 3 1"
+        }
+      ],
+      "affected_course_codes": [
+        "SE400",
+        "SE406",
+        "SE407",
+        "SE408",
+        "SE409"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "pathway_project_seminar"
+      ],
+      "possible_causes_unverified": [
+        "Bảng được bổ sung SE409 sau khi đoạn văn viết",
+        "Đoạn văn lỗi thời",
+        "SE409 cố ý bị loại khỏi danh sách chuyên đề"
+      ],
+      "suggested_action": "Xác nhận SE409 có được tính là chuyên đề tốt nghiệp không.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "graduation_pathway_c_eligible_courses"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/owner-curriculum-task.txt",
+          "sha256": "377c4e7282f7ce9dc1cdc713cda0ade6b0b0383c1eb904c6ddba26c058e12d34",
+          "line_start": 444,
+          "line_end": 449,
+          "raw_text": "The user confirms that **SE409 is NOT eligible for this graduation seminar requirement**.\n\nThis is an explicit user decision.\n\n## 6.2 Required Correction\n"
+        },
+        "change": "Only STT 2–5 may satisfy this seminar requirement; SE409 retained as a course and historical table row.",
+        "affected_objects": [
+          "ky-thuat-phan-mem"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-KTPM-006",
+      "severity": "MEDIUM",
+      "category": "classification",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "SE503 \"Đồ án\" (2 TC) trong \"Nhóm các môn học đồ án\" không có quy tắc",
+      "description": "Nguồn không nói môn này bắt buộc hay tự chọn và không nằm trong các đường tốt nghiệp.",
+      "source_excerpts": [
+        {
+          "line": 105,
+          "text": "1 SE503 Đồ án 2 2 0"
+        }
+      ],
+      "affected_course_codes": [
+        "SE503"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_project_group"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_total_credits"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-007",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Dòng \"Tự chọn tự do\" là placeholder (* * )",
+      "description": "Dòng có \"*\" ở cột LT/TH. Chuyển thành yêu cầu tối thiểu 6 TC; \"*\" không phải 0.",
+      "source_excerpts": [
+        {
+          "line": 96,
+          "text": "2 * Tự chọn tự do 6 * *"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-008",
+      "severity": "LOW",
+      "category": "completeness",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Danh sách tự chọn chuyên ngành/cơ sở ngành mở (“hoặc các môn do Khoa đề nghị”)",
+      "description": "Tập môn đủ điều kiện không đóng hoàn toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTPM-009",
+      "severity": "LOW",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "title": "Điều kiện KLTN/Đồ án doanh nghiệp tham chiếu quy chế của Trường",
+      "description": "\"đủ điều kiện theo quy chế\" là tham chiếu ngoài; không tính toán. Có ghi chú tối đa 2 SV/đề tài (KLTN), 1 SV/đề tài (ĐA doanh nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "pathway_thesis",
+        "pathway_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Phân loại bắt buộc được suy ra từ cấu trúc nguồn",
+      "description": "15 môn không có nhãn \"Bắt buộc/Tự chọn\" trong nguồn; được gán course_type theo khối chứa chúng (classification_basis = inferred_from_structure). Với các khối đại cương, tổng tín chỉ khai báo trùng với tổng tín chỉ liệt kê nên suy luận có cơ sở số học.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IT001",
+        "MA003",
+        "MA004",
+        "MA005",
+        "MA006",
+        "NT114",
+        "NT215",
+        "PH002",
+        "SS003",
+        "SS004",
+        "SS006",
+        "SS007",
+        "SS008",
+        "SS009",
+        "SS010"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "cac-mon-ly-luan-chinh-tri",
+        "general_other",
+        "graduation_internship_project",
+        "toan-tin-hoc-khoa-hoc-tu-nhien"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận phân loại khi review; MyUIT nên coi các bản ghi này là provisional.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-002",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Dòng chuyên đề tốt nghiệp không có mã môn (placeholder)",
+      "description": "Dòng \"2 — Chuyên đề tốt nghiệp tự chọn\" không có mã/TC; lưu trong placeholders, không phải môn học.",
+      "source_excerpts": [
+        {
+          "line": 125,
+          "text": "2 Chuyên đề tốt nghiệp tự chọn"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-003",
+      "severity": "LOW",
+      "category": "naming",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Tên khối \"Đồ án thực tập tại doanh nghiệp\" khác tên môn NT506 \"Đồ án tốt nghiệp tại doanh nghiệp\"",
+      "description": "Giữ nguyên cả hai tên.",
+      "source_excerpts": [
+        {
+          "line": 111,
+          "text": "Sinh viên đủ điều kiện làm khóa luận tốt nghiệp theo qui chế của trường có thể đăng ký thực hiện Khóa luận tốt nghiệp với số tín chỉ là 10. Sinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không muốn làm khóa luận thì có thể thực hiện Đồ án thực tập tại doanh nghiệp với số tín chỉ là 10 hoặc thực hiện Đồ án tốt nghiệp (6 tín chỉ) và đăng ký học các môn chuyên đề tốt nghiệp thay thế."
+        }
+      ],
+      "affected_course_codes": [
+        "NT506"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-004",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Số tín chỉ chuyên đề tốt nghiệp suy ra từ \"10 TC − NT508 (6 TC)\"",
+      "description": "Nguồn nói nhóm chuyên đề tốt nghiệp là 10 TC gồm NT508 (6) + chuyên đề tự chọn; số 4 TC của phần chuyên đề là suy diễn số học, các môn gợi ý đều 4 TC.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "NT508"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "pathway_project_seminar"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Nhóm tự chọn dùng chữ \"Để để\" (lỗi gõ) và tham chiếu mục không có trong file",
+      "description": "Giữ nguyên văn bản gốc.",
+      "source_excerpts": [
+        {
+          "line": 86,
+          "text": "Để để tích lũy tối thiểu 6 tín chỉ tự chọn:"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-006",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Môn NT114, NT215 trong \"Thực tập doanh nghiệp, đồ án\" không có nhãn loại",
+      "description": "Phân loại bắt buộc là suy luận từ tiêu đề nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "NT114",
+        "NT215"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-MMTTTDL-007",
+      "severity": "MEDIUM",
+      "category": "elective_rule",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "title": "Yêu cầu chuyên ngành: \"4 môn (12TC)\" nhưng NT549 có 4 TC",
+      "description": "Có 14 môn 3 TC và NT549 (4 TC). Nếu chọn NT549 thì 4 môn = 13 TC. Giữ cả hai ràng buộc (4 môn, 12 TC) ở dạng nguồn, không chọn một.",
+      "source_excerpts": [
+        {
+          "line": 67,
+          "text": "Sinh viên chọn 4 môn (12TC) trong các môn học sau"
+        }
+      ],
+      "affected_course_codes": [
+        "NT549"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "specialization_requirement_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CE508",
+        "CE512"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Nhóm “Khối kiến thức chuyên ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức chuyên ngành TC; các môn Bắt buộc liệt kê chỉ có 4 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (8 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 28,
+          "text": "CN — yêu cầu 12 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-003",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 6 TC nhưng danh sách chỉ có 2 TC",
+      "description": "Danh sách liệt kê chỉ là ví dụ/gợi ý; yêu cầu tối thiểu được giữ riêng, không coi danh sách là toàn bộ tập môn hợp lệ.",
+      "source_excerpts": [
+        {
+          "line": 56,
+          "text": "Tự chọn tự do — yêu cầu 6 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận tập môn tự chọn tự do hợp lệ (có thể gồm môn của chương trình khác).",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-004",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "CE505",
+          "line": 87
+        },
+        {
+          "course_code": "CE507",
+          "line": 88
+        }
+      ],
+      "affected_course_codes": [
+        "CE505",
+        "CE507"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 4 môn (2 môn không xuất hiện ở khối khác: CE508, CE512) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 85,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "CE508",
+        "CE512"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-007",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TKVM-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "title": "Chỉ có \"Chuyên ngành (nhóm 1)\"",
+      "description": "Nhãn \"nhóm 1\" gợi ý có nhóm khác nhưng nguồn chỉ có một nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "EC331",
+        "EC402",
+        "EC403",
+        "EC404",
+        "IS355",
+        "IS403"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-002",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 9 TC nhưng không liệt kê môn nào",
+      "description": "Yêu cầu tối thiểu được giữ nguyên; tập môn đủ điều kiện chưa xác định trong nguồn.",
+      "source_excerpts": [
+        {
+          "line": 56,
+          "text": "Tự chọn tự do — yêu cầu 9 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Bổ sung danh mục tự chọn tự do nếu có.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "EC401",
+          "line": 71
+        },
+        {
+          "course_code": "EC405",
+          "line": 78
+        }
+      ],
+      "affected_course_codes": [
+        "EC401",
+        "EC405"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-005",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 8 môn (6 môn không xuất hiện ở khối khác: EC331, IS403, EC402, EC403, IS355, EC404) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 69,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "EC331",
+        "EC402",
+        "EC403",
+        "EC404",
+        "IS355",
+        "IS403"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TMDT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "AI503",
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS412",
+        "CS419"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Nhóm “Khối kiến thức cơ sở ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức cơ sở ngành TC; các môn Bắt buộc liệt kê chỉ có 45 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (12 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 52,
+          "text": "CSN — yêu cầu 57 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "AI504",
+          "line": 127
+        },
+        {
+          "course_code": "AI505",
+          "line": 129
+        }
+      ],
+      "affected_course_codes": [
+        "AI504",
+        "AI505"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-005",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 8 môn (6 môn không xuất hiện ở khối khác: CS405, CS406, CS409, CS412, CS419, AI503) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 120,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "AI503",
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS412",
+        "CS419"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-007",
+      "severity": "LOW",
+      "category": "completeness",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Nguồn không có khối thực tập tốt nghiệp bắt buộc (TTTN)",
+      "description": "File không có khối TTTN; môn thực tập (nếu có) chỉ xuất hiện trong danh mục tự chọn tự do.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CS551",
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation_elective_group_1",
+        "foundation_elective_group_2",
+        "foundation_elective_group_3"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Môn Trí tuệ nhân tạo/Máy học có loại khác nhau giữa các chương trình",
+      "description": "Ví dụ CS106, CS114 là Bắt buộc ở TTNT nhưng Tự chọn ở KHMT: sai khác hợp lệ giữa chương trình, được giữ theo từng chương trình.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-001",
+      "severity": "MEDIUM",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "TC khác LT + TH: MM222",
+      "description": "Dòng MM222 có TC=4, LT=3, TH=0 nên TC ≠ LT+TH. Giữ nguyên cả ba giá trị gốc, không tự sửa.",
+      "source_excerpts": [
+        {
+          "line": 230,
+          "text": "38 MM222 An ninh thông tin trong truyền thông đa phương tiện"
+        }
+      ],
+      "affected_course_codes": [
+        "MM222"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [
+        "Lỗi nhập liệu ở LT/TH hoặc TC",
+        "Môn có quy ước tín chỉ đặc biệt (ví dụ giờ tự học)"
+      ],
+      "suggested_action": "Đối chiếu với đề cương chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "credit_lt_th_split_only"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng \"Tổng số tín chỉ\" không khớp khai báo khối",
+      "description": "Tổng khai báo trong bảng khác số khai báo ở tiêu đề.",
+      "source_excerpts": [
+        {
+          "line": 394,
+          "text": "Tổng số tín chỉ 120"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "none"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "6 mã môn xuất hiện nhiều lần trong cùng chương trình",
+      "description": "Mỗi mã môn chỉ có MỘT course_membership; mọi lần xuất hiện được giữ trong occurrences (kèm nhóm và dòng nguồn). Không tính trùng tín chỉ.",
+      "source_excerpts": [
+        {
+          "course_code": "MM205",
+          "lines": [
+            222,
+            416
+          ],
+          "groups": [
+            "direction_ai",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM207",
+          "lines": [
+            226,
+            418
+          ],
+          "groups": [
+            "direction_ai",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM210",
+          "lines": [
+            241,
+            420
+          ],
+          "groups": [
+            "direction_design",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM213",
+          "lines": [
+            247,
+            422
+          ],
+          "groups": [
+            "direction_design",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM219",
+          "lines": [
+            282,
+            424
+          ],
+          "groups": [
+            "direction_marketing",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM220",
+          "lines": [
+            284,
+            426
+          ],
+          "groups": [
+            "direction_marketing",
+            "seminar_list"
+          ]
+        }
+      ],
+      "affected_course_codes": [
+        "MM205",
+        "MM207",
+        "MM210",
+        "MM213",
+        "MM219",
+        "MM220"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "direction_ai",
+        "direction_design",
+        "direction_marketing",
+        "seminar_list"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-004",
+      "severity": "HIGH",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Yêu cầu chuyên ngành tự chọn: 32 TC ở mục 5.5 nhưng 28 TC ở mục 5.7",
+      "description": "Mục 5.5 nói tích lũy tối thiểu 32 TC; mục 5.7 nói chuyên đề \"không được tính trong 28 tín chỉ môn chuyên ngành tự chọn\". Cộng các khối với 32 cho đúng 120 TC; với 28 chỉ 116.",
+      "source_excerpts": [
+        {
+          "line": 195,
+          "text": "Sinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 32 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong Truyền thông Đa phương tiện, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13."
+        },
+        {
+          "line": 395,
+          "text": "Các môn chuyên đề là các môn chuyên ngành yêu cầu kiến thức tổng quan và chuyên sâu của 3 hướng ngành được quy định trong chương trình đào tạo. Sinh viên có thể đăng ký học một môn trong Bảng 16 để hoàn thành 4 tín chỉ môn chuyên đề. Môn được đăng ký làm môn chuyên đề sẽ không được tính trong 28 tín chỉ môn chuyên ngành tự chọn."
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [
+        "Con số 28 là phiên bản cũ",
+        "Con số 28 dành cho cách tính khác (chuyên đề tách riêng)"
+      ],
+      "suggested_action": "Xác nhận số TC tối thiểu chuyên ngành tự chọn.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "specialization_elective_calculation",
+        "program_total_credits"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-005",
+      "severity": "MEDIUM",
+      "category": "elective_rule",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Môn chuyên đề (Bảng 16) cũng nằm trong danh sách chuyên ngành tự chọn (Bảng 13)",
+      "description": "6 môn xuất hiện hai lần; nguồn nói môn đăng ký làm chuyên đề không tính vào chuyên ngành tự chọn. Một membership, hai occurrence; quy tắc không tính trùng được ghi thành special_requirement.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "MM205",
+        "MM207",
+        "MM210",
+        "MM213",
+        "MM219",
+        "MM220"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective",
+        "seminar_list"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "double_counting"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-006",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Môn chuyên đề placeholder \"MM***\" (4 TC) không phải mã môn thật",
+      "description": "Lưu trong placeholders.",
+      "source_excerpts": [
+        {
+          "line": 370,
+          "text": "64 MM***"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-007",
+      "severity": "LOW",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "MM225 có ký hiệu TH bất thường \"1(1)*\"",
+      "description": "Đã đọc TH = 1, giữ raw trong credit_raw và credit_notes.",
+      "source_excerpts": [
+        {
+          "line": 263,
+          "text": "50 MM225"
+        }
+      ],
+      "affected_course_codes": [
+        "MM225"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng \"Tổng số tín chỉ 120\" nằm cuối Bảng 15",
+      "description": "Được ghi là tổng khai báo toàn chương trình (120). Tổng các khối cấp cao nhất cũng bằng 120.",
+      "source_excerpts": [
+        {
+          "line": 394,
+          "text": "Tổng số tín chỉ 120"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-009",
+      "severity": "LOW",
+      "category": "naming",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Tên nhóm đại cương khác nhau giữa đoạn mô tả và bảng; lỗi chính tả tiếng Anh",
+      "description": "“Khoa học xã hội – Kinh tế - Quản lý” vs “… – Nghệ thuật - …”; \"Marketting\", \"Insdustry\". Giữ nguyên.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-010",
+      "severity": "LOW",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng Ngoại ngữ có cột phòng TN chứa văn bản mã môn",
+      "description": "Đã bỏ qua cột đó, giữ raw_text.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-011",
+      "severity": "MEDIUM",
+      "category": "cross_program",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Hướng ngành chỉ là phân nhóm tổ chức",
+      "description": "Nguồn không bắt buộc chọn một hướng; tối thiểu 32 TC áp dụng cho toàn danh sách.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-012",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "severity": "MEDIUM",
+      "title": "LT/TH của MM213 khác nhau giữa hai bảng",
+      "description": "Bảng 13 ghi 4/2/1, Bảng 16 ghi 4/3/1. Giữ từng lần xuất hiện; không tự sửa thành phần tín chỉ.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "credit_lt_th_split_only"
+      ],
+      "source": [
+        {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 93,
+          "line_end": 93,
+          "raw_text": "| 49      | MM213                                           | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                                | tự chọn                                 | 4             | 2             | 1                                        |   |              |   |"
+        },
+        {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 171,
+          "line_end": 171,
+          "raw_text": "| 4      | MM213     | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                               |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+        }
+      ]
+    }
+  ]
+}

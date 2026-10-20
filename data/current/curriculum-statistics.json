@@ -1,0 +1,143 @@
+{
+  "curricula": 12,
+  "unique_course_codes": 472,
+  "memberships": 856,
+  "occurrences": 885,
+  "groups": 184,
+  "requirements": 156,
+  "per_curriculum": [
+    {
+      "id": "an-toan-thong-tin",
+      "courses": 65,
+      "occurrences": 65,
+      "groups": 18,
+      "requirements": 15,
+      "pathways": 3,
+      "missing_credit_records": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ]
+    },
+    {
+      "id": "cong-nghe-thong-tin",
+      "courses": 78,
+      "occurrences": 78,
+      "groups": 23,
+      "requirements": 20,
+      "pathways": 3,
+      "missing_credit_records": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ]
+    },
+    {
+      "id": "he-thong-thong-tin",
+      "courses": 75,
+      "occurrences": 80,
+      "groups": 14,
+      "requirements": 11,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "khoa-hoc-du-lieu",
+      "courses": 90,
+      "occurrences": 98,
+      "groups": 28,
+      "requirements": 24,
+      "pathways": 3,
+      "missing_credit_records": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ]
+    },
+    {
+      "id": "khoa-hoc-may-tinh",
+      "courses": 81,
+      "occurrences": 83,
+      "groups": 10,
+      "requirements": 10,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "ky-thuat-may-tinh",
+      "courses": 58,
+      "occurrences": 60,
+      "groups": 9,
+      "requirements": 9,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "ky-thuat-phan-mem",
+      "courses": 84,
+      "occurrences": 84,
+      "groups": 19,
+      "requirements": 15,
+      "pathways": 3,
+      "missing_credit_records": [
+        "ME001",
+        "PE231",
+        "PE232",
+        "MM225"
+      ]
+    },
+    {
+      "id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "courses": 74,
+      "occurrences": 74,
+      "groups": 17,
+      "requirements": 13,
+      "pathways": 3,
+      "missing_credit_records": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ]
+    },
+    {
+      "id": "thiet-ke-vi-mach",
+      "courses": 53,
+      "occurrences": 55,
+      "groups": 9,
+      "requirements": 9,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "thuong-mai-dien-tu",
+      "courses": 45,
+      "occurrences": 47,
+      "groups": 8,
+      "requirements": 8,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "tri-tue-nhan-tao",
+      "courses": 88,
+      "occurrences": 90,
+      "groups": 10,
+      "requirements": 10,
+      "pathways": 3,
+      "missing_credit_records": []
+    },
+    {
+      "id": "truyen-thong-da-phuong-tien",
+      "courses": 65,
+      "occurrences": 71,
+      "groups": 19,
+      "requirements": 12,
+      "pathways": 3,
+      "missing_credit_records": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ]
+    }
+  ]
+}

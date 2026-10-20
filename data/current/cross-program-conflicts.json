@@ -1,0 +1,1295 @@
+{
+  "note": "Source observations are preserved; differences do not imply course equivalence or a globally verified replacement.",
+  "courses": [
+    {
+      "course_code": "CS410",
+      "memberships": [
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Mạng neural và thuật giải di truyền",
+          "type": "unknown",
+          "group_ids": [
+            "graduation_summary"
+          ],
+          "credits": 4,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Mạng neural và thuật giải di truyền",
+          "type": "elective",
+          "group_ids": [
+            "specialized"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "CS431",
+      "memberships": [
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Các kĩ thuật học sâu và ứng dụng",
+          "type": "unknown",
+          "group_ids": [
+            "graduation_summary"
+          ],
+          "credits": 3,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Các kĩ thuật học sâu và ứng dụng",
+          "type": "elective",
+          "group_ids": [
+            "specialized"
+          ],
+          "credits": 3,
+          "theory": 2,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "DS312",
+      "memberships": [
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Xử lý ảnh Y khoa",
+          "type": "compulsory",
+          "group_ids": [
+            "is-healthcare"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Xử lý ảnh y khoa",
+          "type": "elective",
+          "group_ids": [
+            "se_data_modeling"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        }
+      ]
+    },
+    {
+      "course_code": "EC331",
+      "memberships": [
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Quản trị chiến lược kinh doanh điện tử",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Quản trị chiến lược kinh doanh điện tử",
+          "type": "unknown",
+          "group_ids": [
+            "graduation_summary"
+          ],
+          "credits": 3,
+          "theory": null,
+          "practice": null
+        }
+      ]
+    },
+    {
+      "course_code": "INI01",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Thực tập Quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Thực tập quốc tế",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 2,
+          "theory": 0,
+          "practice": 2
+        }
+      ]
+    },
+    {
+      "course_code": "IS355",
+      "memberships": [
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Công nghệ Blockchain",
+          "type": "graduation_option",
+          "group_ids": [
+            "seminars-is-management",
+            "seminars-is-healthcare"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Công nghệ Blockchain",
+          "type": "unknown",
+          "group_ids": [
+            "graduation_summary"
+          ],
+          "credits": 4,
+          "theory": null,
+          "practice": null
+        }
+      ]
+    },
+    {
+      "course_code": "IS403",
+      "memberships": [
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Phân tích dữ liệu kinh doanh",
+          "type": "compulsory",
+          "group_ids": [
+            "is-management"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Phân tích dữ liệu kinh doanh",
+          "type": "unknown",
+          "group_ids": [
+            "graduation_summary"
+          ],
+          "credits": 3,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Phân tích dữ liệu kinh doanh",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        }
+      ]
+    },
+    {
+      "course_code": "IT001",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Nhập môn Lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "toan-tin-hoc-khoa-hoc-tu-nhien"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "toan-tin-hoc-khoa-hoc-tu-nhien"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Nhập môn Lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "toan-tin-hoc-khoa-hoc-tu-nhien"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Nhập môn Lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "toan-tin-hoc-khoa-hoc-tu-nhien"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "toan-tin-hoc-khoa-hoc-tu-nhien"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Nhập môn lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Nhập môn Lập trình",
+          "type": "compulsory",
+          "group_ids": [
+            "math_it_science"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "IT012",
+      "memberships": [
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Tổ chức và cấu trúc máy tính II",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation_part1"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Tổ chức và cấu trúc máy tính 2",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Tổ chức và cấu trúc máy tính 2",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation_required"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Tổ chức và cấu trúc máy tính 2",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "ME001",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Giáo dục Quốc phòng",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Giáo dục Quốc phòng",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Giáo dục quốc phòng",
+          "type": "special_separate",
+          "group_ids": [
+            "giao-duc-the-chat-giao-duc-quoc-phong"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Giáo dục Quốc phòng",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Giáo dục Quốc phòng",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Giáo dục quốc phòng",
+          "type": "compulsory",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        }
+      ]
+    },
+    {
+      "course_code": "NT120",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Nhập môn trí tuệ nhân tạo cho mạng máy tính và an toàn thông tin",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Nhập môn TTNT cho MMT&ATTT",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        }
+      ]
+    },
+    {
+      "course_code": "NT532",
+      "memberships": [
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Công nghệ Internet of things hiện đại",
+          "type": "free_elective",
+          "group_ids": [
+            "free_elective"
+          ],
+          "credits": 3,
+          "theory": 2,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Công nghệ Internet of Things hiện đại",
+          "type": "elective",
+          "group_ids": [
+            "specialization"
+          ],
+          "credits": 3,
+          "theory": 2,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "NT535",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Bảo mật Internet of things",
+          "type": "elective",
+          "group_ids": [
+            "spec_network_security"
+          ],
+          "credits": 3,
+          "theory": 2,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Bảo mật Internet of Things",
+          "type": "elective",
+          "group_ids": [
+            "specialization"
+          ],
+          "credits": 3,
+          "theory": 2,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "PE231",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Giáo dục thể chất 1",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Giáo dục thể chất 1",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Giáo dục thể chất 1",
+          "type": "special_separate",
+          "group_ids": [
+            "giao-duc-the-chat-giao-duc-quoc-phong"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Giáo dục thể chất 1",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Giáo dục thể chất 1",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Giáo dục thể chất 1",
+          "type": "compulsory",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        }
+      ]
+    },
+    {
+      "course_code": "PE232",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Giáo dục thể chất 2",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Giáo dục thể chất 2",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Giáo dục thể chất 2",
+          "type": "special_separate",
+          "group_ids": [
+            "giao-duc-the-chat-giao-duc-quoc-phong"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Giáo dục thể chất 2",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Giáo dục thể chất 2",
+          "type": "special_separate",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 0,
+          "theory": 0,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Giáo dục thể chất 2",
+          "type": "compulsory",
+          "group_ids": [
+            "pe_defense"
+          ],
+          "credits": null,
+          "theory": null,
+          "practice": null
+        }
+      ]
+    },
+    {
+      "course_code": "SE104",
+      "memberships": [
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Nhập môn Công nghệ phần mềm",
+          "type": "elective",
+          "group_ids": [
+            "foundation_elective_group_1"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Nhập môn công nghệ phần mềm",
+          "type": "compulsory",
+          "group_ids": [
+            "foundation_required"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Nhập môn Công nghệ phần mềm",
+          "type": "elective",
+          "group_ids": [
+            "foundation_elective_group_1"
+          ],
+          "credits": 4,
+          "theory": 3,
+          "practice": 1
+        }
+      ]
+    },
+    {
+      "course_code": "SS007",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri-va-phap-luat"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Triết học Mác ‒ Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "ly-luan-chinh-tri-va-phap-luat"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Triết học Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "political_law"
+          ],
+          "credits": 3,
+          "theory": 3,
+          "practice": 0
+        }
+      ]
+    },
+    {
+      "course_code": "SS008",
+      "memberships": [
+        {
+          "curriculum_id": "an-toan-thong-tin",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "cong-nghe-thong-tin",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri-va-phap-luat"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "he-thong-thong-tin",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-du-lieu",
+          "name": "Kinh tế chính trị Mác ‒ Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "ly-luan-chinh-tri-va-phap-luat"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "khoa-hoc-may-tinh",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-may-tinh",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "ky-thuat-phan-mem",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "cac-mon-ly-luan-chinh-tri"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thiet-ke-vi-mach",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "thuong-mai-dien-tu",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "tri-tue-nhan-tao",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "general_education"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        },
+        {
+          "curriculum_id": "truyen-thong-da-phuong-tien",
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "type": "compulsory",
+          "group_ids": [
+            "political_law"
+          ],
+          "credits": 2,
+          "theory": 2,
+          "practice": 0
+        }
+      ]
+    }
+  ]
+}
