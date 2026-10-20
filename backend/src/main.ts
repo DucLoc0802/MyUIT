@@ -1,7 +1,9 @@
 import { createApp } from './bootstrap';
+import { runtimeConfig } from './config';
 async function main() {
+  const { port, host } = runtimeConfig();
   const { app } = await createApp();
-  await app.listen(Number(process.env.PORT ?? 3001), '127.0.0.1');
+  await app.listen(port, host);
 }
 main().catch((error) => {
   console.error(error instanceof Error ? error.message : 'Startup failed');

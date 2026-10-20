@@ -13,6 +13,7 @@ import { Request, Response, NextFunction } from 'express';
 import { AppModule } from './app.module';
 import { ApiErrorFilter } from './common/http';
 import { enrichOpenApi } from './openapi';
+import { runtimeConfig } from './config';
 class RejectNullPipe implements PipeTransform {
   transform(value: unknown) {
     if (value && typeof value === 'object' && !Array.isArray(value)) {
@@ -27,6 +28,7 @@ class RejectNullPipe implements PipeTransform {
   }
 }
 export async function createApp() {
+  const { webOrigin: origin } = runtimeConfig();
   const app = await NestFactory.create(AppModule, {
     logger: process.env.NODE_ENV === 'test' ? false : ['error', 'warn', 'log'],
   });
@@ -49,12 +51,6 @@ export async function createApp() {
     }),
   );
   app.use(cookieParser());
-  const origin = process.env.WEB_ORIGIN ?? 'http://localhost:3000';
-  if (
-    process.env.NODE_ENV === 'production' &&
-    (!origin.startsWith('https://') || !process.env.DATABASE_URL)
-  )
-    throw new Error('Production requires HTTPS WEB_ORIGIN and DATABASE_URL');
   app.enableCors({
     origin,
     credentials: true,
