@@ -1,4 +1,29 @@
 services:
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - 3000:3000
+    env_file:
+      - ./frontend/.env
+    depends_on:
+      - server
+
+  server:
+    environment:
+      NODE_ENV: development
+    build:
+      context: ./backend
+    ports:
+      - 4000:4000
+    env_file:
+      - ./backend/.env
+    depends_on:
+      postgres:
+        condition: 'service_healthy'
+    command: >
+      sh -c "prisma migrate deploy && node dist/seed/prisma/seed.js && exec node dist/main.js"
+
   postgres:
     image: postgres:17-alpine
     environment:

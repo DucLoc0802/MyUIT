@@ -185,7 +185,7 @@ test('academic profile retains its approved navy surface in light and dark at al
         'rgba(0, 0, 0, 0)',
       );
       await expect(
-        profile.getByRole('heading', { name: 'Hồ sơ học vụ', exact: true }),
+        profile.getByRole('heading', { name: 'Hồ sơ học tập', exact: true }),
       ).toHaveCSS('color', 'rgb(255, 255, 255)');
       await expect(page.locator('.gpa-summary')).toBeVisible();
       await capture(page, `${name}-${theme}--academic`);

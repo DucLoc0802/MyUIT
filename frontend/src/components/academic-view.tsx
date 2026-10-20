@@ -37,13 +37,13 @@ export function AcademicView() {
         </p>
         <Link href="/settings" className="button primary">
           {academicProfile
-            ? 'Xem hồ sơ học vụ mẫu'
+            ? 'Xem hồ sơ học tập mẫu'
             : 'Thiết lập hồ sơ tùy chọn'}
           <ArrowRight size={17} />
         </Link>
         <small>
           Bạn vẫn có thể sử dụng đầy đủ giao diện Lịch và Mục tiêu mà không cần
-          hồ sơ học vụ.
+          hồ sơ học tạp.
         </small>
       </section>
       <div className="academic-requirements">
@@ -90,7 +90,7 @@ export function AcademicView() {
         <p id="analysis-reason" className="field-help">
           <CircleHelp size={14} />
           Bản trải nghiệm không chạy phân tích. Chế độ tài khoản có thể kiểm tra
-          dữ liệu còn thiếu; phép tính cần quy định học vụ đã xác minh.
+          dữ liệu còn thiếu; phép tính cần quy định học tập đã xác minh.
         </p>
       </section>
     </>

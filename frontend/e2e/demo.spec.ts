@@ -189,7 +189,7 @@ test('settings optional academic summary and simulated authentication are truthf
     'Kế hoạch hôm nay là gì?',
   );
   await expect(
-    page.getByRole('heading', { name: 'Góc nhìn học vụ' }),
+    page.getByRole('heading', { name: 'Góc nhìn học tập' }),
   ).toHaveCount(0);
   await navigate(page, 'Kế hoạch học tập');
   await expect(

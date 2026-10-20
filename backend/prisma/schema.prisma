@@ -18,6 +18,50 @@ model SharedCourse {
   descriptionSource String?
   requirements Json
   memberships SharedCourseMembership[]
+  curriculumMemberships CurriculumCourse[]
+}
+
+// Operator-owned immutable snapshots: a source hash is a data revision, never an academic cohort.
+model Curriculum {
+  id String @id @db.VarChar(80)
+  name String @db.VarChar(200)
+  currentVersionId String
+  versions CurriculumVersion[] @relation("CurriculumHistory")
+  currentVersion CurriculumVersion @relation("ActiveCurriculumVersion", fields: [currentVersionId], references: [id], onDelete: Restrict, onUpdate: Restrict)
+}
+
+model CurriculumVersion {
+  id String @id
+  curriculumId String @db.VarChar(80)
+  sourceHash String @db.Char(64)
+  document Json
+  curriculum Curriculum @relation("CurriculumHistory", fields: [curriculumId], references: [id], onDelete: Restrict, onUpdate: NoAction)
+  activeFor Curriculum[] @relation("ActiveCurriculumVersion")
+  courses CurriculumCourse[]
+  selections StudentCurriculumSelection[]
+  @@unique([curriculumId, sourceHash])
+}
+
+model CurriculumCourse {
+  versionId String
+  courseCode String @db.VarChar(40)
+  metadata Json
+  version CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict, onUpdate: NoAction)
+  course SharedCourse @relation(fields: [courseCode], references: [code], onDelete: Restrict, onUpdate: NoAction)
+  @@id([versionId, courseCode])
+  @@index([courseCode])
+}
+
+model StudentCurriculumSelection {
+  ownerId String @id @db.Uuid
+  versionId String?
+  specializationId String @default("") @db.VarChar(80)
+  pathwayId String @default("") @db.VarChar(80)
+  seminarCourseCodes String[] @default([])
+  allocations Json @default("[]")
+  revision Int @default(0)
+  owner User @relation(fields: [ownerId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  version CurriculumVersion? @relation(fields: [versionId], references: [id], onDelete: Restrict, onUpdate: NoAction)
 }
 
 model SharedCatalogProgram {
@@ -51,6 +95,7 @@ model User {
   plans            RegistrationPlan[]
   timetableImports TimetableImport[]
   workspace        PersonalWorkspace?
+  curriculumSelection StudentCurriculumSelection?
 }
 
 model PersonalWorkspace {

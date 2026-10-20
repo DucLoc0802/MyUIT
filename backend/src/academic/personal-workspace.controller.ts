@@ -274,6 +274,10 @@ export class PersonalWorkspaceController {
         const stored = await tx.personalWorkspace.findUnique({
           where: { ownerId: r.user.id },
         });
+        const curriculumSelection =
+          await tx.studentCurriculumSelection.findUnique({
+            where: { ownerId: r.user.id },
+          });
         const events =
           scope === 'all'
             ? await tx.calendarEvent.findMany({
@@ -304,6 +308,7 @@ export class PersonalWorkspaceController {
           goals,
           records,
           stored,
+          curriculumSelection,
           events,
           registrations,
           timetableImports,
@@ -446,7 +451,23 @@ export class PersonalWorkspaceController {
             ? { account: snapshot.user }
             : {}),
           ...(scope !== 'goals'
-            ? { academicProfile: profile, plan, calculation, legacyRecords }
+            ? {
+                academicProfile: profile,
+                plan,
+                calculation,
+                legacyRecords,
+                curriculumSelection: snapshot.curriculumSelection
+                  ? {
+                      versionId: snapshot.curriculumSelection.versionId,
+                      specializationId:
+                        snapshot.curriculumSelection.specializationId,
+                      pathwayId: snapshot.curriculumSelection.pathwayId,
+                      seminarCourseCodes:
+                        snapshot.curriculumSelection.seminarCourseCodes,
+                      allocations: snapshot.curriculumSelection.allocations,
+                    }
+                  : null,
+              }
             : {}),
           ...(scope !== 'academic' ? { goals } : {}),
           ...(scope === 'all'
@@ -496,6 +517,18 @@ export class PersonalWorkspaceController {
       await tx.learningGoal.deleteMany({ where: { ownerId: r.user.id } });
       await tx.studentCourseRecord.deleteMany({
         where: { ownerId: r.user.id },
+      });
+      await tx.studentCurriculumSelection.upsert({
+        where: { ownerId: r.user.id },
+        create: { ownerId: r.user.id, revision: 1 },
+        update: {
+          versionId: null,
+          specializationId: '',
+          pathwayId: '',
+          seminarCourseCodes: [],
+          allocations: [],
+          revision: { increment: 1 },
+        },
       });
       // Retain only a monotonic empty revision tombstone: a stale tab cannot resurrect deleted data.
       await tx.personalWorkspace.upsert({

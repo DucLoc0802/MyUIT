@@ -213,7 +213,7 @@ export function AcademicProfilePanel({
   )?.name;
   const summary = profile.profile
     ? `${saved.universityId === 'uit' ? 'UIT' : 'Trường cần đối chiếu'} · ${savedMajor ?? String(profile.profile.major ?? 'Ngành cần đối chiếu')} · ${savedSpecialization ? savedSpecialization + ' · ' : ''}Khóa ${saved.admissionYear}`
-    : 'Thiết lập hồ sơ học vụ tùy chọn';
+    : 'Thiết lập hồ sơ học tập tùy chọn';
   function revise(values: Partial<ProfileSelection>) {
     const next = { ...draft!, ...values, programId: '' };
     if (
@@ -287,7 +287,7 @@ export function AcademicProfilePanel({
       <section className="panel live-panel academic-profile-section">
         <div className="panel-heading academic-profile-banner">
           <div>
-            <h2>Hồ sơ học vụ</h2>
+            <h2>Hồ sơ học tập</h2>
             <p className="muted">{summary}</p>
           </div>
           {!editing && (
@@ -490,7 +490,7 @@ export function AcademicProfilePanel({
                 className="button primary"
                 disabled={pending || !draft.majorId || !draft.universityId}
               >
-                Lưu hồ sơ học vụ
+                Lưu hồ sơ học tập
               </button>
             </div>
             {!!profile.profile && (
@@ -506,7 +506,7 @@ export function AcademicProfilePanel({
                   onClick={async () => {
                     if (
                       !window.confirm(
-                        'Xóa hồ sơ học vụ? Kết quả học tập vẫn được giữ.',
+                        'Xóa hồ sơ học tập? Kết quả học tập vẫn được giữ.',
                       )
                     )
                       return;
@@ -532,7 +532,7 @@ export function AcademicProfilePanel({
                     }
                   }}
                 >
-                  Xóa hồ sơ học vụ
+                  Xóa hồ sơ học tập
                 </button>
               </div>
             )}

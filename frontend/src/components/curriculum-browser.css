@@ -1,0 +1,103 @@
+.curriculum-browser {
+  margin-block: 1.25rem;
+  min-width: 0;
+  padding: 20px;
+}
+.curriculum-browser h2,
+.curriculum-browser h3 {
+  margin-block: 0.5rem;
+}
+.curriculum-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+.curriculum-controls label {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+.curriculum-browser select,
+.curriculum-browser input[type='search'] {
+  width: 100%;
+  min-width: 0;
+}
+.curriculum-group {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-block: 0.65rem;
+  padding: 0.65rem;
+}
+.curriculum-browser summary {
+  cursor: pointer;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.curriculum-group summary span {
+  font-weight: 400;
+  margin-left: 0.5rem;
+}
+.curriculum-browser table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.curriculum-browser th,
+.curriculum-browser td {
+  padding: 0.65rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.curriculum-browser td:first-child {
+  min-width: 210px;
+}
+.curriculum-browser td select {
+  width: 160px;
+}
+.curriculum-browser small {
+  display: block;
+}
+.curriculum-rule,
+.curriculum-pathways {
+  border-top: 1px solid var(--line);
+  padding-block: 0.75rem;
+}
+.curriculum-source {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+.curriculum-source p {
+  white-space: pre-wrap;
+}
+.curriculum-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-block: 0.5rem;
+}
+.curriculum-browser fieldset {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+@media (max-width: 600px) {
+  .curriculum-browser {
+    padding: 12px;
+  }
+  .curriculum-group {
+    padding: 0.45rem;
+  }
+  .curriculum-controls {
+    display: block;
+  }
+  .curriculum-controls label {
+    display: block;
+    margin-block: 0.65rem;
+  }
+  .curriculum-controls button {
+    width: 100%;
+  }
+}

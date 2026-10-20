@@ -19,7 +19,7 @@ test('v1 semester simulation, saved switches, private exports and confirmed pers
     'Kế hoạch hôm nay là gì?',
   );
   await expect(
-    page.getByRole('heading', { name: 'Góc nhìn học vụ' }),
+    page.getByRole('heading', { name: 'Góc nhìn học tập' }),
   ).toHaveCount(0);
   await expect(
     page.getByRole('heading', { name: 'Lịch hôm nay' }),

@@ -12,3 +12,5 @@ next-env.d.ts
 *.log
 dist/
 /docs/
+README_example.md
+data/

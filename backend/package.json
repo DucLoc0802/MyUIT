@@ -19,7 +19,8 @@
     "catalog:ingest": "npm run build && node dist/src/course-catalog/ingest-catalog.js",
     "catalog:summaries": "npm run build && node --env-file-if-exists=.env dist/src/course-catalog/import-summaries.js",
     "catalog:store": "npm run build && node --env-file-if-exists=.env dist/src/course-catalog/store-catalog.js",
-    "technology:review": "npm run build && node --env-file-if-exists=.env dist/src/course-catalog/technology-cli.js"
+    "technology:review": "npm run build && node --env-file-if-exists=.env dist/src/course-catalog/technology-cli.js",
+    "curriculum:import": "npm run build && node --env-file-if-exists=.env dist/src/curricula/curriculum.cli.js"
   },
   "dependencies": {
     "@nestjs/common": "11.2.7",

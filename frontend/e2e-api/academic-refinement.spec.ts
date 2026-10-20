@@ -408,14 +408,14 @@ test('single grade column preserves both grade fields, legacy history, curriculu
   await expect(save).toBeDisabled();
   const profile = page.locator('.academic-profile-section');
   await expect(
-    profile.getByRole('button', { name: 'Xóa hồ sơ học vụ', exact: true }),
+    profile.getByRole('button', { name: 'Xóa hồ sơ học tập', exact: true }),
   ).toHaveCount(0);
   await profile
     .getByRole('button', { name: 'Chỉnh sửa hồ sơ', exact: true })
     .click();
   page.once('dialog', (d) => d.dismiss());
   await profile
-    .getByRole('button', { name: 'Xóa hồ sơ học vụ', exact: true })
+    .getByRole('button', { name: 'Xóa hồ sơ học tập', exact: true })
     .click();
   await expect(
     profile.getByRole('combobox', { name: 'Chuyên ngành', exact: true }),

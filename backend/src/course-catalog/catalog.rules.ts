@@ -14,6 +14,12 @@ export interface CatalogClassification {
   specializationId?: string | null;
   recommendedSemester?: number | null;
   electiveGroup?: string | null;
+  knowledgeGroups?: string[];
+  specializations?: {
+    id: string;
+    name: string;
+    requirementType: RequirementType | null;
+  }[];
 }
 export interface CatalogRequirement {
   programId: string;
@@ -96,6 +102,8 @@ export function publicCourse(
               'specializationId',
               'recommendedSemester',
               'electiveGroup',
+              'knowledgeGroups',
+              'specializations',
             ].includes(key),
           ),
         ),
@@ -150,7 +158,9 @@ export function searchCatalog(
       return (
         contexts.some(
           (c) =>
-            (!knowledgeGroup || c.knowledgeGroup === knowledgeGroup) &&
+            (!knowledgeGroup ||
+              c.knowledgeGroup === knowledgeGroup ||
+              c.knowledgeGroups?.includes(knowledgeGroup)) &&
             (requirementType === 'all' ||
               c.requirementType === requirementType),
         ) ||
@@ -276,7 +286,14 @@ export function parseCatalog(value: unknown): CatalogDataset {
       const c = record(
         v,
         ['programId', 'knowledgeGroup', 'requirementType', 'sourceReference'],
-        ['credits', 'specializationId', 'recommendedSemester', 'electiveGroup'],
+        [
+          'credits',
+          'specializationId',
+          'recommendedSemester',
+          'electiveGroup',
+          'knowledgeGroups',
+          'specializations',
+        ],
       );
       const programId = program(c.programId),
         knowledgeGroup = optional(c.knowledgeGroup, 100);
@@ -311,6 +328,40 @@ export function parseCatalog(value: unknown): CatalogDataset {
           Number(c.recommendedSemester) > 80)
       )
         fail('invalid recommended semester');
+      const knowledgeGroups =
+        c.knowledgeGroups === undefined
+          ? undefined
+          : list(c.knowledgeGroups).map((g) => string(g, 100));
+      if (knowledgeGroups) {
+        unique(knowledgeGroups);
+        if (
+          knowledgeGroups.some(
+            (g) =>
+              !programs
+                .find((p) => p.id === programId)!
+                .knowledgeGroups.includes(g),
+          )
+        )
+          fail('unknown contextual group');
+      }
+      const specializations =
+        c.specializations === undefined
+          ? undefined
+          : list(c.specializations).map((v) => {
+              const s = record(v, ['id', 'name', 'requirementType']);
+              if (
+                ![null, 'required', 'elective', 'optional'].includes(
+                  s.requirementType as string | null,
+                )
+              )
+                fail('invalid specialization requirement');
+              return {
+                id: string(s.id, 80),
+                name: string(s.name, 120),
+                requirementType: s.requirementType as RequirementType | null,
+              };
+            });
+      if (specializations) unique(specializations.map((s) => s.id));
       return {
         programId,
         knowledgeGroup,
@@ -328,6 +379,8 @@ export function parseCatalog(value: unknown): CatalogDataset {
         ...(c.electiveGroup !== undefined
           ? { electiveGroup: optional(c.electiveGroup, 100) }
           : {}),
+        ...(knowledgeGroups ? { knowledgeGroups } : {}),
+        ...(specializations ? { specializations } : {}),
       };
     });
     unique(classifications.map((c) => c.programId));

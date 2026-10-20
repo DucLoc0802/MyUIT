@@ -54,7 +54,7 @@ test('structured academic profile loads the exact curriculum without creating re
     style: '.skip-link,.toast{visibility:hidden!important}',
   });
   await profile
-    .getByRole('button', { name: 'Lưu hồ sơ học vụ', exact: true })
+    .getByRole('button', { name: 'Lưu hồ sơ học tập', exact: true })
     .click();
   await expect(
     profile.getByRole('button', { name: 'Chỉnh sửa hồ sơ' }),
@@ -110,7 +110,7 @@ test('structured academic profile loads the exact curriculum without creating re
     .selectOption('is-healthcare');
   page.once('dialog', (d) => d.dismiss());
   await profile
-    .getByRole('button', { name: 'Lưu hồ sơ học vụ', exact: true })
+    .getByRole('button', { name: 'Lưu hồ sơ học tập', exact: true })
     .click();
   expect(
     (await (await page.request.get('/api/v1/academic/profile')).json()).profile
@@ -118,7 +118,7 @@ test('structured academic profile loads the exact curriculum without creating re
   ).toBe('uit-is-2024-management');
   page.once('dialog', (d) => d.accept());
   await profile
-    .getByRole('button', { name: 'Lưu hồ sơ học vụ', exact: true })
+    .getByRole('button', { name: 'Lưu hồ sơ học tập', exact: true })
     .click();
   await inspectCourse('IS344', true);
   await inspectCourse('IS336', false);
@@ -149,7 +149,7 @@ test('structured academic profile loads the exact curriculum without creating re
   });
   page.once('dialog', (d) => d.accept());
   await profile
-    .getByRole('button', { name: 'Lưu hồ sơ học vụ', exact: true })
+    .getByRole('button', { name: 'Lưu hồ sơ học tập', exact: true })
     .click();
   await page
     .getByRole('region', { name: 'Kỳ 1 – Năm 1', exact: true })
