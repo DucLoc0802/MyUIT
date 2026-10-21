@@ -1,0 +1,1498 @@
+{
+  "schema_version": "1.0",
+  "curricula": [
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "short_code": "TMDT",
+      "source_file": "Thương_mại_điện_tử.txt",
+      "unique_course_codes": 45,
+      "course_rows_table": 39,
+      "occurrences_total": 47,
+      "summary_listing_occurrences": 8,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 37,
+        "graduation_option": 2,
+        "unknown": 6
+      },
+      "listed_compulsory_credits_distinct_courses": 106,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 8,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 24,
+          "calculated": 24,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 35,
+          "calculated": 35,
+          "status": "match"
+        },
+        {
+          "group_id": "internship",
+          "name": "TTTN",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 9,
+          "calculated": 0,
+          "status": "no_courses_listed"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 125,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 3,
+        "MEDIUM": 3
+      },
+      "requirement_count": 8
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "short_code": "HTTT",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "unique_course_codes": 56,
+      "course_rows_table": 51,
+      "occurrences_total": 58,
+      "summary_listing_occurrences": 7,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 48,
+        "free_elective": 1,
+        "graduation_option": 2,
+        "unknown": 5
+      },
+      "listed_compulsory_credits_distinct_courses": 145,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 8,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 15,
+          "calculated": 75,
+          "status": "mismatch"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 23,
+          "calculated": 23,
+          "status": "match"
+        },
+        {
+          "group_id": "internship",
+          "name": "TTTN",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 7,
+          "calculated": 2,
+          "status": "pool_insufficient"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 102,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 3,
+        "HIGH": 1,
+        "MEDIUM": 4
+      },
+      "requirement_count": 8
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "short_code": "KTMT",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "unique_course_codes": 58,
+      "course_rows_table": 55,
+      "occurrences_total": 60,
+      "summary_listing_occurrences": 5,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 36,
+        "free_elective": 1,
+        "graduation_option": 2,
+        "elective": 16,
+        "unknown": 3
+      },
+      "listed_compulsory_credits_distinct_courses": 104,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 9,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 49,
+          "calculated": 49,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match_only_if_inferred_children_included"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 49,
+          "calculated": 49,
+          "status": "match"
+        },
+        {
+          "group_id": "internship",
+          "name": "TTTN",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 6,
+          "calculated": 2,
+          "status": "pool_insufficient"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "specialized_elective_group_1",
+          "name": "Chuyên ngành (nhóm 1)",
+          "declared_credits": 8,
+          "calculated": 64,
+          "status": "pool_sufficient"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 128,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 5,
+        "MEDIUM": 4
+      },
+      "requirement_count": 9
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "short_code": "KHDL",
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "unique_course_codes": 90,
+      "course_rows_table": 98,
+      "occurrences_total": 98,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 25,
+        "conditional": 4,
+        "special_separate": 3,
+        "elective": 50,
+        "free_elective": 4,
+        "graduation_option": 4
+      },
+      "listed_compulsory_credits_distinct_courses": 77,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 28,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "6.3 Khối kiến thức giáo dục đại cương",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "ly-luan-chinh-tri-va-phap-luat",
+          "name": "Lý luận chính trị và pháp luật",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+          "name": "Toán – Tin học – Khoa học tự nhiên",
+          "declared_credits": 18,
+          "calculated": 18,
+          "status": "match"
+        },
+        {
+          "group_id": "ngoai-ngu",
+          "name": "Ngoại ngữ",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "ky-nang-nghe-nghiep",
+          "name": "Kỹ năng nghề nghiệp",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "professional",
+          "name": "6.4 Khối kiến thức giáo dục chuyên nghiệp",
+          "declared_credits": 72,
+          "calculated": 72,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "6.4.1 Nhóm các môn học cơ sở ngành",
+          "declared_credits": 42,
+          "calculated": 42,
+          "status": "match"
+        },
+        {
+          "group_id": "gioi-thieu-nganh",
+          "name": "Giới thiệu ngành",
+          "declared_credits": 1,
+          "calculated": 1,
+          "status": "match"
+        },
+        {
+          "group_id": "kien-thuc-ve-lap-trinh",
+          "name": "Kiến thức về lập trình",
+          "declared_credits": 8,
+          "calculated": 8,
+          "status": "match"
+        },
+        {
+          "group_id": "kien-thuc-ve-co-so-du-lieu",
+          "name": "Kiến thức về cơ sở dữ liệu",
+          "declared_credits": 4,
+          "calculated": 4,
+          "status": "match"
+        },
+        {
+          "group_id": "kien-thuc-ve-mang-may-tinh",
+          "name": "Kiến thức về mạng máy tính",
+          "declared_credits": 4,
+          "calculated": 4,
+          "status": "match"
+        },
+        {
+          "group_id": "kien-thuc-ve-phan-cung-may-tinh",
+          "name": "Kiến thức về phần cứng máy tính",
+          "declared_credits": 6,
+          "calculated": 6,
+          "status": "match"
+        },
+        {
+          "group_id": "kien-thuc-nen-tang-ve-khoa-hoc-du-lieu",
+          "name": "Kiến thức nền tảng về Khoa học Dữ liệu",
+          "declared_credits": 19,
+          "calculated": 19,
+          "status": "match"
+        },
+        {
+          "group_id": "specialization",
+          "name": "6.4.2 Nhóm các môn học chuyên ngành",
+          "declared_credits": 30,
+          "calculated": 186,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "specialization_elective",
+          "name": "6.4.2.2 Nhóm các môn học chuyên ngành tự chọn",
+          "declared_credits": 24,
+          "calculated": 175,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "6.4.2.3 Nhóm các môn học tự chọn tự do",
+          "declared_credits": 6,
+          "calculated": 11,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "graduation",
+          "name": "6.5 Khối kiến thức tốt nghiệp",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "graduation_internship",
+          "name": "6.5.1 Thực tập tốt nghiệp",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "6.5.2 Hình thức 1: Khóa luận tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_project_seminar",
+          "name": "6.5.3 Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "6.5.4 Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 129,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "thesis",
+        "project_and_seminar",
+        "enterprise_project"
+      ],
+      "issues_by_severity": {
+        "LOW": 5,
+        "MEDIUM": 1
+      },
+      "requirement_count": 24
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "short_code": "TTDPT",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "unique_course_codes": 68,
+      "course_rows_table": 74,
+      "occurrences_total": 74,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 26,
+        "conditional": 4,
+        "elective": 35,
+        "free_elective": 3
+      },
+      "listed_compulsory_credits_distinct_courses": 56,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 21,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "5.3 Khối kiến thức giáo dục đại cương",
+          "declared_credits": 43,
+          "calculated": 43,
+          "status": "match"
+        },
+        {
+          "group_id": "political_law",
+          "name": "Chính trị pháp luật (13 TC)",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "foreign_language",
+          "name": "Ngoại ngữ (12 TC)",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "math_it_science",
+          "name": "Toán – Tin học – Khoa học tự nhiên (10 TC)",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "match"
+        },
+        {
+          "group_id": "social_arts_econ_mgmt",
+          "name": "Khoa học xã hội – Nghệ thuật - Kinh tế - Quản lý (8 TC)",
+          "declared_credits": 8,
+          "calculated": 8,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "5.4 Khối kiến thức cơ sở ngành",
+          "declared_credits": 27,
+          "calculated": 27,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_required",
+          "name": "Bắt buộc cơ sở ngành 23",
+          "declared_credits": 23,
+          "calculated": 23,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_elective",
+          "name": "Tự chọn cơ sở ngành (SV tích lũy tối thiểu 4 tín chỉ) 4",
+          "declared_credits": 4,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "specialization_elective",
+          "name": "5.5 Khối kiến thức chuyên ngành",
+          "declared_credits": 32,
+          "calculated": 112,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "5.6 Khối kiến thức khác và tự chọn tự do",
+          "declared_credits": 6,
+          "calculated": 6,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "graduation",
+          "name": "5.7 Khối kiến thức tốt nghiệp",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "seminar_list",
+          "name": "Bảng 16: Danh sách các môn học Chuyên đề tốt nghiệp",
+          "declared_credits": 4,
+          "calculated": null,
+          "status": "table_total_declared"
+        },
+        {
+          "group_id": "graduation_internship",
+          "name": "Thực tập (bảng 15)",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "pathway_project_seminar",
+          "name": "Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)",
+          "declared_credits": 10,
+          "calculated": 6,
+          "status": "pathway_listed_sum_differs"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "Đăng ký thực hiện Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "Đăng ký thực hiện Khóa luận tốt nghiệp (10 tín chỉ)",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": 120,
+      "derived_sum_of_declared_top_level_blocks": 120,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "declared_in_source",
+      "special_separate_courses": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [
+        "MM222"
+      ],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "project_and_seminar",
+        "enterprise_project",
+        "thesis"
+      ],
+      "issues_by_severity": {
+        "MEDIUM": 4,
+        "LOW": 6,
+        "HIGH": 1
+      },
+      "requirement_count": 20
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "short_code": "MMTTTDL",
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "unique_course_codes": 74,
+      "course_rows_table": 73,
+      "occurrences_total": 74,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 1,
+      "membership_by_type": {
+        "compulsory": 30,
+        "conditional": 4,
+        "special_separate": 3,
+        "elective": 15,
+        "free_elective": 13,
+        "graduation_option": 9
+      },
+      "listed_compulsory_credits_distinct_courses": 92,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 17,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "Khối kiến thức giáo dục đại cương",
+          "declared_credits": 49,
+          "calculated": 49,
+          "status": "match"
+        },
+        {
+          "group_id": "cac-mon-ly-luan-chinh-tri",
+          "name": "Các môn lý luận chính trị",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+          "name": "Toán – Tin học – Khoa học tự nhiên",
+          "declared_credits": 22,
+          "calculated": 22,
+          "status": "match"
+        },
+        {
+          "group_id": "ngoai-ngu",
+          "name": "Ngoại ngữ",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "Nhóm các môn học cơ sở ngành",
+          "declared_credits": 51,
+          "calculated": 51,
+          "status": "match"
+        },
+        {
+          "group_id": "specialization",
+          "name": "Nhóm các môn học chuyên ngành",
+          "declared_credits": 12,
+          "calculated": 46,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Nhóm môn học tự chọn",
+          "declared_credits": 6,
+          "calculated": 36,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "Khóa luận tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "Đồ án thực tập tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_project_seminar",
+          "name": "Nhóm các môn học chuyên đề tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 6,
+          "status": "pathway_listed_sum_differs"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": null,
+      "derived_sum_method": null,
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_and_seminar"
+      ],
+      "issues_by_severity": {
+        "LOW": 5,
+        "MEDIUM": 2
+      },
+      "requirement_count": 13
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "short_code": "ATTT",
+      "source_file": "An_toàn_thông_tin.txt",
+      "unique_course_codes": 65,
+      "course_rows_table": 64,
+      "occurrences_total": 65,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 1,
+      "membership_by_type": {
+        "compulsory": 31,
+        "conditional": 4,
+        "special_separate": 3,
+        "elective": 20,
+        "free_elective": 1,
+        "graduation_option": 6
+      },
+      "listed_compulsory_credits_distinct_courses": 94,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 18,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "Khối kiến thức giáo dục đại cương",
+          "declared_credits": 49,
+          "calculated": 49,
+          "status": "match"
+        },
+        {
+          "group_id": "cac-mon-ly-luan-chinh-tri",
+          "name": "Các môn lý luận chính trị",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+          "name": "Toán – Tin học – Khoa học tự nhiên",
+          "declared_credits": 22,
+          "calculated": 22,
+          "status": "match"
+        },
+        {
+          "group_id": "ngoai-ngu",
+          "name": "Ngoại ngữ",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "Nhóm các môn học cơ sở ngành",
+          "declared_credits": 53,
+          "calculated": 53,
+          "status": "match"
+        },
+        {
+          "group_id": "spec_network_security",
+          "name": "Chuyên ngành An ninh mạng",
+          "declared_credits": 9,
+          "calculated": 45,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "spec_quantum_security",
+          "name": "Chuyên ngành An ninh lượng tử",
+          "declared_credits": 9,
+          "calculated": 16,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Nhóm môn học tự chọn",
+          "declared_credits": 6,
+          "calculated": 0,
+          "status": "no_courses_listed"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "Khóa luận tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "Đồ án thực tập tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_project_seminar",
+          "name": "Nhóm các môn học chuyên đề tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 6,
+          "status": "pathway_listed_sum_differs"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": null,
+      "derived_sum_method": null,
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_and_seminar"
+      ],
+      "issues_by_severity": {
+        "LOW": 6,
+        "MEDIUM": 3
+      },
+      "requirement_count": 15
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "short_code": "KTPM",
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "unique_course_codes": 84,
+      "course_rows_table": 83,
+      "occurrences_total": 84,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 1,
+      "membership_by_type": {
+        "compulsory": 24,
+        "conditional": 4,
+        "special_separate": 3,
+        "elective": 43,
+        "free_elective": 1,
+        "unknown": 1,
+        "graduation_option": 8
+      },
+      "listed_compulsory_credits_distinct_courses": 76,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 19,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "Khối kiến thức giáo dục đại cương",
+          "declared_credits": 43,
+          "calculated": 43,
+          "status": "match"
+        },
+        {
+          "group_id": "cac-mon-ly-luan-chinh-tri",
+          "name": "Các môn lý luận chính trị",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+          "name": "Toán – Tin học – Khoa học tự nhiên",
+          "declared_credits": 18,
+          "calculated": 18,
+          "status": "match"
+        },
+        {
+          "group_id": "ngoai-ngu",
+          "name": "Ngoại ngữ",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "Nhóm các môn học cơ sở ngành",
+          "declared_credits": 49,
+          "calculated": 49,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_required",
+          "name": "Bắt buộc: 41 TC 41",
+          "declared_credits": 41,
+          "calculated": 41,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_elective",
+          "name": "Tự chọn: sinh viên tích lũy tối thiểu 8TC trong danh sách các học phần sau 8",
+          "declared_credits": 8,
+          "calculated": 44,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "specialization_elective",
+          "name": "Nhóm các môn học tự chọn chuyên ngành: 16TC",
+          "declared_credits": 16,
+          "calculated": 106,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "2\t*\tTự chọn tự do\t6\t*\t*",
+          "declared_credits": 6,
+          "calculated": 0,
+          "status": "no_courses_listed"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "Khóa luận tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": null,
+      "derived_sum_method": null,
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [
+        "MM225"
+      ],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_and_seminar"
+      ],
+      "issues_by_severity": {
+        "LOW": 4,
+        "MEDIUM": 4,
+        "HIGH": 1
+      },
+      "requirement_count": 15
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "short_code": "CNTT",
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "unique_course_codes": 78,
+      "course_rows_table": 78,
+      "occurrences_total": 78,
+      "summary_listing_occurrences": 0,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 27,
+        "conditional": 4,
+        "special_separate": 3,
+        "elective": 37,
+        "free_elective": 3,
+        "graduation_option": 4
+      },
+      "listed_compulsory_credits_distinct_courses": 88,
+      "alternative_slot_credits_counted_once": 12,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 23,
+      "declared_group_requirements": [
+        {
+          "group_id": "general",
+          "name": "6.3. Khối kiến thức giáo dục đại cương",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "cac-mon-ly-luan-chinh-tri-va-phap-luat",
+          "name": "Các môn lý luận chính trị và pháp luật",
+          "declared_credits": 13,
+          "calculated": 13,
+          "status": "match"
+        },
+        {
+          "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+          "name": "Toán – Tin học – Khoa học tự nhiên",
+          "declared_credits": 18,
+          "calculated": 18,
+          "status": "match"
+        },
+        {
+          "group_id": "ngoai-ngu",
+          "name": "Ngoại ngữ",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "cac-mon-hoc-khac",
+          "name": "Các môn học khác",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "professional",
+          "name": "6.4. Khối kiến thức giáo dục chuyên nghiệp",
+          "declared_credits": 73,
+          "calculated": 73,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation",
+          "name": "6.4.1. Nhóm các môn học cơ sở ngành",
+          "declared_credits": 53,
+          "calculated": 53,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_part1",
+          "name": "Phần 1: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về lập trình, cơ sở dữ liệu, mạng máy tính, phần cứng máy tính. Tổng cộng 25 tín chỉ, bao gồm các môn học trong bảng sau:",
+          "declared_credits": 25,
+          "calculated": 25,
+          "status": "match"
+        },
+        {
+          "group_id": "foundation_part2",
+          "name": "Phần 2: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về Công nghệ Thông tin. Tổng cộng 28 tín chỉ, bao gồm các môn học trong bảng sau:",
+          "declared_credits": 28,
+          "calculated": 28,
+          "status": "match"
+        },
+        {
+          "group_id": "specialization",
+          "name": "6.4.2. Nhóm các môn học chuyên ngành",
+          "declared_credits": 20,
+          "calculated": 137,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "specialization_elective",
+          "name": "6.4.2.2. Nhóm các môn học chuyên ngành tự chọn",
+          "declared_credits": 14,
+          "calculated": 129,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "6.4.2.3. Tự chọn tự do",
+          "declared_credits": 6,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "graduation",
+          "name": "6.5. Khối kiến thức tốt nghiệp",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match"
+        },
+        {
+          "group_id": "graduation_internship",
+          "name": "6.5.1. Thực tập tốt nghiệp",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "pathway_thesis",
+          "name": "6.5.2. Hình thức 1: Khóa luận tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_project_seminar",
+          "name": "6.5.3. Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "pathway_enterprise_project",
+          "name": "6.5.4. Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 130,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 2,
+      "graduation_pathways": [
+        "thesis",
+        "project_and_seminar",
+        "enterprise_project"
+      ],
+      "issues_by_severity": {
+        "LOW": 3,
+        "MEDIUM": 1
+      },
+      "requirement_count": 20
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "short_code": "TKVM",
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "unique_course_codes": 53,
+      "course_rows_table": 51,
+      "occurrences_total": 55,
+      "summary_listing_occurrences": 4,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 37,
+        "free_elective": 1,
+        "graduation_option": 2,
+        "elective": 11,
+        "unknown": 2
+      },
+      "listed_compulsory_credits_distinct_courses": 108,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 9,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 56,
+          "calculated": 56,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 12,
+          "calculated": 12,
+          "status": "match_only_if_inferred_children_included"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 46,
+          "calculated": 46,
+          "status": "match"
+        },
+        {
+          "group_id": "internship",
+          "name": "TTTN",
+          "declared_credits": 2,
+          "calculated": 2,
+          "status": "match"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 6,
+          "calculated": 2,
+          "status": "pool_insufficient"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "specialized_elective_group_1",
+          "name": "Chuyên ngành (nhóm 1)",
+          "declared_credits": 8,
+          "calculated": 44,
+          "status": "pool_sufficient"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 132,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 5,
+        "MEDIUM": 4
+      },
+      "requirement_count": 9
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "short_code": "TTNT",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "unique_course_codes": 88,
+      "course_rows_table": 82,
+      "occurrences_total": 90,
+      "summary_listing_occurrences": 8,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 30,
+        "elective": 31,
+        "free_elective": 19,
+        "graduation_option": 2,
+        "unknown": 6
+      },
+      "listed_compulsory_credits_distinct_courses": 90,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 10,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 8,
+          "calculated": 87,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 57,
+          "calculated": 57,
+          "status": "match_only_if_inferred_children_included"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 8,
+          "calculated": 67,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "foundation_elective_group_1",
+          "name": "Cơ sở ngành (nhóm 1)",
+          "declared_credits": 4,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation_elective_group_2",
+          "name": "Cơ sở ngành (nhóm 2)",
+          "declared_credits": 4,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation_elective_group_3",
+          "name": "Cơ sở ngành (nhóm 3)",
+          "declared_credits": 4,
+          "calculated": 16,
+          "status": "pool_sufficient"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 128,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 6,
+        "MEDIUM": 3
+      },
+      "requirement_count": 10
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "short_code": "KHMT",
+      "source_file": "Khoa_học_máy_tính.txt",
+      "unique_course_codes": 81,
+      "course_rows_table": 72,
+      "occurrences_total": 83,
+      "summary_listing_occurrences": 11,
+      "narrative_mention_occurrences": 0,
+      "membership_by_type": {
+        "compulsory": 27,
+        "elective": 36,
+        "free_elective": 7,
+        "graduation_option": 2,
+        "unknown": 9
+      },
+      "listed_compulsory_credits_distinct_courses": 78,
+      "alternative_slot_credits_counted_once": 0,
+      "note_listed_compulsory": "Chỉ là tổng liệt kê, không phải tổng tín chỉ chương trình.",
+      "knowledge_groups": 10,
+      "declared_group_requirements": [
+        {
+          "group_id": "general_education",
+          "name": "ĐC",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match"
+        },
+        {
+          "group_id": "specialized",
+          "name": "CN",
+          "declared_credits": 16,
+          "calculated": 115,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation",
+          "name": "CSN",
+          "declared_credits": 45,
+          "calculated": 45,
+          "status": "match_only_if_inferred_children_included"
+        },
+        {
+          "group_id": "free_elective",
+          "name": "Tự chọn tự do",
+          "declared_credits": 10,
+          "calculated": 23,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "graduation_thesis",
+          "name": "KLTN",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "graduation_enterprise_project",
+          "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+          "declared_credits": 10,
+          "calculated": 10,
+          "status": "pathway_listed_sum_equals_declared"
+        },
+        {
+          "group_id": "foundation_elective_group_1",
+          "name": "Cơ sở ngành (nhóm 1)",
+          "declared_credits": 4,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation_elective_group_2",
+          "name": "Cơ sở ngành (nhóm 2)",
+          "declared_credits": 4,
+          "calculated": 12,
+          "status": "pool_sufficient"
+        },
+        {
+          "group_id": "foundation_elective_group_3",
+          "name": "Cơ sở ngành (nhóm 3)",
+          "declared_credits": 4,
+          "calculated": 8,
+          "status": "pool_sufficient"
+        }
+      ],
+      "declared_program_total": null,
+      "derived_sum_of_declared_top_level_blocks": 126,
+      "derived_sum_method": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+      "official_total_status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có.",
+      "special_separate_courses": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "missing_credit_records": [],
+      "tc_ne_lt_plus_th": [],
+      "alternative_slots": 0,
+      "graduation_pathways": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "issues_by_severity": {
+        "LOW": 6,
+        "MEDIUM": 3
+      },
+      "requirement_count": 10
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "unique_course_codes": 464,
+    "course_memberships": 840,
+    "occurrences": 866
+  }
+}

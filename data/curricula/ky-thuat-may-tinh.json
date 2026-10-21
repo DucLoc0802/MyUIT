@@ -1,0 +1,4211 @@
+{
+  "schema_version": "1.0",
+  "curriculum_id": "ky-thuat-may-tinh",
+  "program": {
+    "name": "Kỹ thuật máy tính",
+    "name_status": "provisional_from_filename",
+    "name_corroboration": {
+      "course_code": "CE005",
+      "course_name": "Giới thiệu ngành Kỹ Thuật Máy tính"
+    },
+    "specialization": null,
+    "cohort": null,
+    "version": null,
+    "identity_status": "provisional",
+    "source_file": "Kỹ_thuật_máy_tính.txt",
+    "source_file_display_name": "Kỹ thuật máy tính.txt",
+    "source_format": "table_blocks_dc_cn_csn"
+  },
+  "source_file_stats": {
+    "bytes": 4800,
+    "total_lines": 95,
+    "was_nfc": true,
+    "had_crlf": true
+  },
+  "normalization": {
+    "unicode": "NFC",
+    "line_endings": "LF",
+    "whitespace": "collapsed in names; raw_text keeps source row text (NFC)",
+    "line_numbers": "1-based, identical to original file"
+  },
+  "knowledge_groups": [
+    {
+      "group_id": "general_education",
+      "name": "Khối kiến thức giáo dục đại cương",
+      "original_name": "ĐC",
+      "abbreviation_label": "ĐC",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 49,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức giáo dục đại cương"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 3,
+        "raw_text": "ĐC"
+      },
+      "calculated": {
+        "direct_rows": 19,
+        "compulsory_credits_direct": 49,
+        "compulsory_lt_direct": 47,
+        "compulsory_th_direct": 2,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 49
+      },
+      "credit_check": {
+        "group_id": "general_education",
+        "kind": "block",
+        "declared": 49,
+        "declared_basis": "heading_text",
+        "expected_with_children": 49,
+        "expected_without_inferred_children": 49,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "specialized",
+      "name": "Khối kiến thức chuyên ngành",
+      "original_name": "CN",
+      "abbreviation_label": "CN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 12,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức chuyên ngành"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 26,
+        "raw_text": "CN"
+      },
+      "calculated": {
+        "direct_rows": 2,
+        "compulsory_credits_direct": 4,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 4,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 4
+      },
+      "credit_check": {
+        "group_id": "specialized",
+        "kind": "block",
+        "declared": 12,
+        "declared_basis": "heading_text",
+        "expected_with_children": 12,
+        "expected_without_inferred_children": 4,
+        "alt_values": [],
+        "status": "match_only_if_inferred_children_included"
+      }
+    },
+    {
+      "group_id": "foundation",
+      "name": "Khối kiến thức cơ sở ngành",
+      "original_name": "CSN",
+      "abbreviation_label": "CSN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 49,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 32,
+        "raw_text": "CSN"
+      },
+      "calculated": {
+        "direct_rows": 14,
+        "compulsory_credits_direct": 49,
+        "compulsory_lt_direct": 37,
+        "compulsory_th_direct": 12,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 49
+      },
+      "credit_check": {
+        "group_id": "foundation",
+        "kind": "block",
+        "declared": 49,
+        "declared_basis": "heading_text",
+        "expected_with_children": 49,
+        "expected_without_inferred_children": 49,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "internship",
+      "name": "Thực tập tốt nghiệp",
+      "original_name": "TTTN",
+      "abbreviation_label": "TTTN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 2,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Thực tập tốt nghiệp"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 50,
+        "raw_text": "TTTN"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 2,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 2,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 2
+      },
+      "credit_check": {
+        "group_id": "internship",
+        "kind": "block",
+        "declared": 2,
+        "declared_basis": "heading_text",
+        "expected_with_children": 2,
+        "expected_without_inferred_children": 2,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "free_elective",
+      "name": "Tự chọn tự do",
+      "original_name": "Tự chọn tự do",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "pool",
+      "default_course_type": "free_elective",
+      "default_type_basis": "section_heading",
+      "declared_credits": 6,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Tự chọn tự do"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 55,
+        "raw_text": "Tự chọn tự do"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 2
+      },
+      "credit_check": {
+        "group_id": "free_elective",
+        "kind": "pool",
+        "declared": 6,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 2,
+        "pool_distinct_courses": 1,
+        "status": "pool_insufficient"
+      }
+    },
+    {
+      "group_id": "graduation_thesis",
+      "name": "Khóa luận tốt nghiệp",
+      "original_name": "KLTN",
+      "abbreviation_label": "KLTN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khóa luận tốt nghiệp"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 60,
+        "raw_text": "KLTN"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_thesis",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "graduation_enterprise_project",
+      "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "original_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Đồ án tốt nghiệp tại doanh nghiệp"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 65,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_enterprise_project",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "specialized_elective_group_1",
+      "name": "Chuyên ngành (nhóm 1)",
+      "original_name": "Chuyên ngành (nhóm 1)",
+      "abbreviation_label": null,
+      "parent_group_id": "specialized",
+      "parent_inferred": true,
+      "role": "elective_group",
+      "structural_kind": "pool",
+      "default_course_type": "elective",
+      "default_type_basis": "explicit_label",
+      "declared_credits": 8,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức chuyên ngành",
+        "Chuyên ngành (nhóm 1)"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 70,
+        "raw_text": "Chuyên ngành (nhóm 1)"
+      },
+      "calculated": {
+        "direct_rows": 16,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 64
+      },
+      "credit_check": {
+        "group_id": "specialized_elective_group_1",
+        "kind": "pool",
+        "declared": 8,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 64,
+        "pool_distinct_courses": 16,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "graduation_summary",
+      "name": "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)",
+      "original_name": "3.5. Khối kiến thức tốt nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "summary_listing",
+      "structural_kind": "summary_listing",
+      "default_course_type": "unknown",
+      "default_type_basis": "not_stated",
+      "declared_credits": null,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": null,
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+      ],
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 89,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 0,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 0
+      },
+      "credit_check": {
+        "group_id": "graduation_summary",
+        "kind": "summary_listing",
+        "declared": null,
+        "declared_basis": null
+      }
+    }
+  ],
+  "course_memberships": [
+    {
+      "membership_id": "ky-thuat-may-tinh:ENG01",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "ENG01",
+      "course_name": "Anh văn 1",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0001",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "raw_text": "1\tENG01\tAnh văn 1\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT001",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT001",
+      "course_name": "Nhập môn lập trình",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0002",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "raw_text": "2\tIT001\tNhập môn lập trình\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:MA003",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "MA003",
+      "course_name": "Đại số tuyến tính",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0003",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 8,
+            "line_end": 8,
+            "raw_text": "3\tMA003\tĐại số tuyến tính\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:MA006",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "MA006",
+      "course_name": "Giải tích",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0004",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 9,
+            "line_end": 9,
+            "raw_text": "4\tMA006\tGiải tích\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:ME001",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "ME001",
+      "course_name": "Giáo dục quốc phòng",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0005",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 10,
+            "line_end": 10,
+            "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS007",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS007",
+      "course_name": "Triết học Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0006",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 11,
+            "line_end": 11,
+            "raw_text": "6\tSS007\tTriết học Mác – Lênin\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:PH002",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "PH002",
+      "course_name": "Nhập môn mạch số",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0007",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 12,
+            "line_end": 12,
+            "raw_text": "7\tPH002\tNhập môn mạch số\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:ENG02",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "ENG02",
+      "course_name": "Anh văn 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0008",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 13,
+            "line_end": 13,
+            "raw_text": "8\tENG02\tAnh văn 2\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:MA004",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "MA004",
+      "course_name": "Cấu trúc rời rạc",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0009",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 14,
+            "line_end": 14,
+            "raw_text": "9\tMA004\tCấu trúc rời rạc\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:MA005",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "MA005",
+      "course_name": "Xác suất thống kê",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0010",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 15,
+            "line_end": 15,
+            "raw_text": "10\tMA005\tXác suất thống kê\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:ENG03",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "ENG03",
+      "course_name": "Anh văn 3",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0011",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 16,
+            "line_end": 16,
+            "raw_text": "11\tENG03\tAnh văn 3\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS003",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS003",
+      "course_name": "Tư tưởng Hồ Chí Minh",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0012",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 17,
+            "line_end": 17,
+            "raw_text": "12\tSS003\tTư tưởng Hồ Chí Minh\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS009",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS009",
+      "course_name": "Chủ nghĩa xã hội khoa học",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0013",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 18,
+            "line_end": 18,
+            "raw_text": "13\tSS009\tChủ nghĩa xã hội khoa học\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS010",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS010",
+      "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0014",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 19,
+            "line_end": 19,
+            "raw_text": "14\tSS010\tLịch sử Đảng Cộng sản Việt Nam\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:PE231",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "PE231",
+      "course_name": "Giáo dục thể chất 1",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0015",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 20,
+            "line_end": 20,
+            "raw_text": "15\tPE231\tGiáo dục thể chất 1\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS008",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS008",
+      "course_name": "Kinh tế chính trị Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0016",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 21,
+            "line_end": 21,
+            "raw_text": "16\tSS008\tKinh tế chính trị Mác – Lênin\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:PE232",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "PE232",
+      "course_name": "Giáo dục thể chất 2",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0017",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 22,
+            "line_end": 22,
+            "raw_text": "17\tPE232\tGiáo dục thể chất 2\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS006",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS006",
+      "course_name": "Pháp luật đại cương",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0018",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 23,
+            "line_end": 23,
+            "raw_text": "18\tSS006\tPháp luật đại cương\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:SS004",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "SS004",
+      "course_name": "Kỹ năng nghề nghiệp",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0019",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 24,
+            "line_end": 24,
+            "raw_text": "19\tSS004\tKỹ năng nghề nghiệp\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE201",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE201",
+      "course_name": "Đồ án 1",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0020",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "0",
+            "th": "2.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 29,
+            "line_end": 29,
+            "raw_text": "1\tCE201\tĐồ án 1\t2.0\t0\t2.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE206",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE206",
+      "course_name": "Đồ án 2",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0021",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "0",
+            "th": "2.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 30,
+            "line_end": 30,
+            "raw_text": "2\tCE206\tĐồ án 2\t2.0\t0\t2.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE005",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE005",
+      "course_name": "Giới thiệu ngành Kỹ Thuật Máy tính",
+      "course_name_en": null,
+      "credits_total": 1,
+      "credits_theory": 1,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0022",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 1,
+          "credits_theory": 1,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "1.0",
+            "lt": "1.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 35,
+            "line_end": 35,
+            "raw_text": "1\tCE005\tGiới thiệu ngành Kỹ Thuật Máy tính\t1.0\t1.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT002",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT002",
+      "course_name": "Lập trình hướng đối tượng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0023",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 36,
+            "line_end": 36,
+            "raw_text": "2\tIT002\tLập trình hướng đối tượng\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE119",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE119",
+      "course_name": "Thực hành kiến trúc máy tính",
+      "course_name_en": null,
+      "credits_total": 1,
+      "credits_theory": 0,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0024",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 1,
+          "credits_theory": 0,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "1.0",
+            "lt": "0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 37,
+            "line_end": 37,
+            "raw_text": "3\tCE119\tThực hành kiến trúc máy tính\t1.0\t0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT003",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT003",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0025",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 38,
+            "line_end": 38,
+            "raw_text": "4\tIT003\tCấu trúc dữ liệu và giải thuật\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT006",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT006",
+      "course_name": "Kiến trúc máy tính",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0026",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 39,
+            "line_end": 39,
+            "raw_text": "5\tIT006\tKiến trúc máy tính\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT005",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT005",
+      "course_name": "Nhập môn mạng máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0027",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 40,
+            "line_end": 40,
+            "raw_text": "6\tIT005\tNhập môn mạng máy tính\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT007",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT007",
+      "course_name": "Hệ điều hành",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0028",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 41,
+            "line_end": 41,
+            "raw_text": "7\tIT007\tHệ điều hành\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE103",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE103",
+      "course_name": "Vi xử lý-vi điều khiển",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0029",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 42,
+            "line_end": 42,
+            "raw_text": "8\tCE103\tVi xử lý-vi điều khiển\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE122",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE122",
+      "course_name": "Phân tích mạch kỹ thuật",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0030",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 43,
+            "line_end": 43,
+            "raw_text": "9\tCE122\tPhân tích mạch kỹ thuật\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:IT004",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "IT004",
+      "course_name": "Cơ sở dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0031",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 44,
+            "line_end": 44,
+            "raw_text": "10\tIT004\tCơ sở dữ liệu\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE118",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE118",
+      "course_name": "Thiết kế luận lý số",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0032",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 45,
+            "line_end": 45,
+            "raw_text": "11\tCE118\tThiết kế luận lý số\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE124",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE124",
+      "course_name": "Các thiết bị và mạch điện tử",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0033",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 46,
+            "line_end": 46,
+            "raw_text": "12\tCE124\tCác thiết bị và mạch điện tử\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE224",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE224",
+      "course_name": "Thiết kế hệ thống nhúng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0034",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 47,
+            "line_end": 47,
+            "raw_text": "13\tCE224\tThiết kế hệ thống nhúng\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE212",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE212",
+      "course_name": "Điều khiển tự động",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0035",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 48,
+            "line_end": 48,
+            "raw_text": "14\tCE212\tĐiều khiển tự động\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE502",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE502",
+      "course_name": "Thực tập doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "internship",
+      "group_ids": [
+        "internship"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0036",
+          "group_id": "internship",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "0",
+            "th": "2.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Thực tập tốt nghiệp"
+            ],
+            "line_start": 53,
+            "line_end": 53,
+            "raw_text": "1\tCE502\tThực tập doanh nghiệp\t2.0\t0\t2.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:INI01",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "INI01",
+      "course_name": "Thực tập quốc tế",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0037",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 58,
+            "line_end": 58,
+            "raw_text": "1\tINI01\tThực tập quốc tế\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE505",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE505",
+      "course_name": "Khóa luận tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 10,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_thesis",
+      "group_ids": [
+        "graduation_thesis",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0038",
+          "group_id": "graduation_thesis",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 10,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "10.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khóa luận tốt nghiệp"
+            ],
+            "line_start": 63,
+            "line_end": 63,
+            "raw_text": "1\tCE505\tKhóa luận tốt nghiệp\t10.0\t10.0\t0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0056",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "ky-thuat-may-tinh:occ:0038",
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 91,
+            "line_end": 91,
+            "raw_text": "CE505\tKhóa luận tốt nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE507",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE507",
+      "course_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 0,
+      "credits_practice": 10,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_enterprise_project",
+      "group_ids": [
+        "graduation_enterprise_project",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0039",
+          "group_id": "graduation_enterprise_project",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 0,
+          "credits_practice": 10,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "0",
+            "th": "10.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Đồ án tốt nghiệp tại doanh nghiệp"
+            ],
+            "line_start": 68,
+            "line_end": 68,
+            "raw_text": "1\tCE507\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0\t0\t10.0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0057",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "ky-thuat-may-tinh:occ:0039",
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 92,
+            "line_end": 92,
+            "raw_text": "CE507\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE410",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE410",
+      "course_name": "Kỹ thuật hệ thống máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0040",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 73,
+            "line_end": 73,
+            "raw_text": "1\tCE410\tKỹ thuật hệ thống máy tính\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE232",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE232",
+      "course_name": "Thiết kế hệ thống nhúng không dây",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0041",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 74,
+            "line_end": 74,
+            "raw_text": "2\tCE232\tThiết kế hệ thống nhúng không dây\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE340",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE340",
+      "course_name": "Trí tuệ nhân tạo cho hệ thống nhúng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0042",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 75,
+            "line_end": 75,
+            "raw_text": "3\tCE340\tTrí tuệ nhân tạo cho hệ thống nhúng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE342",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE342",
+      "course_name": "Hệ thống thông minh",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0043",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 76,
+            "line_end": 76,
+            "raw_text": "4\tCE342\tHệ thống thông minh\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE406",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE406",
+      "course_name": "Tương tác người-máy",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0044",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 77,
+            "line_end": 77,
+            "raw_text": "5\tCE406\tTương tác người-máy\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE437",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE437",
+      "course_name": "Chuyên đề thiết kế hệ thống nhúng 1",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0045",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 78,
+            "line_end": 78,
+            "raw_text": "6\tCE437\tChuyên đề thiết kế hệ thống nhúng 1\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE438",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE438",
+      "course_name": "Chuyên đề thiết kế hệ thống nhúng 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0046",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 79,
+            "line_end": 79,
+            "raw_text": "7\tCE438\tChuyên đề thiết kế hệ thống nhúng 2\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE339",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE339",
+      "course_name": "Công nghệ IoT và ứng dụng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0047",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 80,
+            "line_end": 80,
+            "raw_text": "8\tCE339\tCông nghệ IoT và ứng dụng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE439",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE439",
+      "course_name": "Lập trình song song và hệ thống phân tán",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0048",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 81,
+            "line_end": 81,
+            "raw_text": "9\tCE439\tLập trình song song và hệ thống phân tán\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE347",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE347",
+      "course_name": "Điều khiển thông minh cho robot",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0049",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 82,
+            "line_end": 82,
+            "raw_text": "10\tCE347\tĐiều khiển thông minh cho robot\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE440",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE440",
+      "course_name": "Hệ thống định vị với ứng dụng Artificial Intelligence",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0050",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 83,
+            "line_end": 83,
+            "raw_text": "11\tCE440\tHệ thống định vị với ứng dụng Artificial Intelligence\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE441",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE441",
+      "course_name": "Chuyên đề thiết kế Robotics và Artificial Intelligence 1",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0051",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 84,
+            "line_end": 84,
+            "raw_text": "12\tCE441\tChuyên đề thiết kế Robotics và Artificial Intelligence 1\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE442",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE442",
+      "course_name": "Chuyên đề thiết kế Robotics và Artificial Intelligence 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0052",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 85,
+            "line_end": 85,
+            "raw_text": "13\tCE442\tChuyên đề thiết kế Robotics và Artificial Intelligence 2\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE233",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE233",
+      "course_name": "Kỹ thuật Robot",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0053",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 86,
+            "line_end": 86,
+            "raw_text": "14\tCE233\tKỹ thuật Robot\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE320",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE320",
+      "course_name": "Logic mờ cho ứng dụng hệ thống nhúng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0054",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 87,
+            "line_end": 87,
+            "raw_text": "15\tCE320\tLogic mờ cho ứng dụng hệ thống nhúng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE348",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE348",
+      "course_name": "Công nghệ cảm biến trong IoT",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized_elective_group_1",
+      "group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0055",
+          "group_id": "specialized_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành",
+              "Chuyên ngành (nhóm 1)"
+            ],
+            "line_start": 88,
+            "line_end": 88,
+            "raw_text": "16\tCE348\tCông nghệ cảm biến trong IoT\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE508",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE508",
+      "course_name": "Đồ án tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 6,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0058",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 6,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "6.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 93,
+            "line_end": 93,
+            "raw_text": "CE508\tĐồ án tốt nghiệp\t6.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE510",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE510",
+      "course_name": "Chuyên đề tốt nghiệp định hướng hệ thống nhúng và IoT",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0059",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 94,
+            "line_end": 94,
+            "raw_text": "CE510\tChuyên đề tốt nghiệp định hướng hệ thống nhúng và IoT\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "ky-thuat-may-tinh:CE511",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "course_code": "CE511",
+      "course_name": "Chuyên đề tốt nghiệp định hướng Robotic và trí tuệ nhân tạo",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "ky-thuat-may-tinh:occ:0060",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Kỹ_thuật_máy_tính.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 95,
+            "line_end": 95,
+            "raw_text": "CE511\tChuyên đề tốt nghiệp định hướng Robotic và trí tuệ nhân tạo\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "alternative_slots": [],
+  "requirements": [
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 49,
+      "eligible_group_ids": [
+        "general_education"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 49 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 12,
+      "eligible_group_ids": [
+        "specialized"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 26,
+        "line_end": 26,
+        "raw_text": "CN — yêu cầu 12 TC"
+      },
+      "verification_status": "needs_review",
+      "notes": [
+        "khớp chỉ khi gộp nhóm con suy ra"
+      ],
+      "issue_ids": [
+        "ISS-KTMT-002"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 49,
+      "eligible_group_ids": [
+        "foundation"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 32,
+        "line_end": 32,
+        "raw_text": "CSN — yêu cầu 49 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 2,
+      "eligible_group_ids": [
+        "internship"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "free_elective"
+      ],
+      "eligible_course_codes": [
+        "INI01"
+      ],
+      "eligible_set_status": "incomplete_listing",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 55,
+        "line_end": 55,
+        "raw_text": "Tự chọn tự do — yêu cầu 6 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": [
+        "ISS-KTMT-003"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "specialized_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 8,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "eligible_course_codes": [
+        "CE410",
+        "CE232",
+        "CE340",
+        "CE342",
+        "CE406",
+        "CE437",
+        "CE438",
+        "CE339",
+        "CE439",
+        "CE347",
+        "CE440",
+        "CE441",
+        "CE442",
+        "CE233",
+        "CE320",
+        "CE348"
+      ],
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 70,
+        "line_end": 70,
+        "raw_text": "Chuyên ngành (nhóm 1) — yêu cầu 8 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": [
+        "ISS-KTMT-009"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_course_codes": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "credit_as_stated": {
+        "ME001": 0,
+        "PE231": 0,
+        "PE232": 0
+      },
+      "description": "Giáo dục thể chất/quốc phòng được nguồn xử lý riêng (\"Tính riêng\" hoặc 0 TC). Theo dõi hoàn thành riêng; không bỏ qua; không dùng quy tắc GPA thông thường.",
+      "counts_toward_declared_block": "not_established_in_source",
+      "gpa_exclusion": "unresolved (không có trong nguồn)",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "pathway_ids": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "mandatory_companions": [
+        {
+          "group_id": "internship",
+          "course_codes": [
+            "CE502"
+          ],
+          "credits": 2,
+          "role": "mandatory_companion"
+        }
+      ],
+      "scope": "graduation",
+      "description": "Các đường tốt nghiệp là phương án thay thế; không cộng tín chỉ của tất cả đường.",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "scope_group_id": "graduation_summary",
+      "description": "Bảng 3.5 không nêu loại môn/quy tắc chọn.",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 89,
+        "line_end": 89,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "issue_ids": [
+        "ISS-KTMT-001",
+        "ISS-KTMT-006"
+      ]
+    }
+  ],
+  "graduation_pathways": {
+    "requirement_id": "ky-thuat-may-tinh:req:graduation_pathway_choice",
+    "mode": "choose_one_pathway",
+    "pathways": [
+      {
+        "pathway_id": "thesis",
+        "label": "Khóa luận tốt nghiệp",
+        "group_id": "graduation_thesis",
+        "required_course_codes": [
+          "CE505"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Kỹ_thuật_máy_tính.txt",
+          "line_start": 60,
+          "line_end": 60,
+          "raw_text": "KLTN — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "enterprise_project",
+        "label": "Đồ án tốt nghiệp tại doanh nghiệp",
+        "group_id": "graduation_enterprise_project",
+        "required_course_codes": [
+          "CE507"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Kỹ_thuật_máy_tính.txt",
+          "line_start": 65,
+          "line_end": 65,
+          "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "project_with_seminars_candidate",
+        "label": "Đồ án tốt nghiệp + chuyên đề (ứng viên, chưa có quy tắc trong nguồn)",
+        "group_id": "graduation_summary",
+        "required_course_codes": [],
+        "project_course_name_match": [
+          "CE508"
+        ],
+        "candidate_course_codes": [
+          "CE510",
+          "CE511"
+        ],
+        "choose_courses": null,
+        "credits_required": null,
+        "conditions": [],
+        "source": {
+          "file": "Kỹ_thuật_máy_tính.txt",
+          "line_start": 89,
+          "line_end": 89,
+          "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+        },
+        "verification_status": "unresolved",
+        "notes": [
+          "Chỉ dựa trên tên môn \"Đồ án tốt nghiệp\" trong bảng 3.5; nguồn không nêu quy tắc."
+        ]
+      }
+    ],
+    "mandatory_companions": [
+      {
+        "group_id": "internship",
+        "course_codes": [
+          "CE502"
+        ],
+        "credits": 2,
+        "role": "mandatory_companion"
+      }
+    ]
+  },
+  "equivalence_rules": {
+    "code_mappings": [],
+    "language_rules": []
+  },
+  "placeholders": {
+    "code_less_rows": [],
+    "free_elective_placeholder_row": null
+  },
+  "notes": [],
+  "totals": {
+    "declared_program_total": null,
+    "derived_sum_of_declared_top_level_blocks": 128,
+    "derived_note": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+    "status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có."
+  },
+  "validation": {
+    "status": "provisional_ok",
+    "issue_ids": [
+      "ISS-KTMT-001",
+      "ISS-KTMT-002",
+      "ISS-KTMT-003",
+      "ISS-KTMT-004",
+      "ISS-KTMT-005",
+      "ISS-KTMT-006",
+      "ISS-KTMT-007",
+      "ISS-KTMT-008",
+      "ISS-KTMT-009"
+    ],
+    "global_issue_ids": [
+      "ISS-GLB-001",
+      "ISS-GLB-002"
+    ],
+    "reconciliation": {
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "source_file_display_name": "Kỹ thuật máy tính.txt",
+      "file_stats": {
+        "bytes": 4800,
+        "total_lines": 95,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 87,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 8,
+        "group_heading": 9,
+        "blank": 8,
+        "table_header": 9,
+        "course_row": 60
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 60,
+      "row_start_lines_classified_as_rows": 60,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 55,
+        "summary_listing": 5,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    }
+  },
+  "issues": [
+    {
+      "issue_id": "ISS-KTMT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CE508",
+        "CE510",
+        "CE511"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Nhóm “Khối kiến thức chuyên ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức chuyên ngành TC; các môn Bắt buộc liệt kê chỉ có 4 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (8 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 26,
+          "text": "CN — yêu cầu 12 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-003",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 6 TC nhưng danh sách chỉ có 2 TC",
+      "description": "Danh sách liệt kê chỉ là ví dụ/gợi ý; yêu cầu tối thiểu được giữ riêng, không coi danh sách là toàn bộ tập môn hợp lệ.",
+      "source_excerpts": [
+        {
+          "line": 55,
+          "text": "Tự chọn tự do — yêu cầu 6 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận tập môn tự chọn tự do hợp lệ (có thể gồm môn của chương trình khác).",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-004",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "CE505",
+          "line": 91
+        },
+        {
+          "course_code": "CE507",
+          "line": 92
+        }
+      ],
+      "affected_course_codes": [
+        "CE505",
+        "CE507"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 5 môn (3 môn không xuất hiện ở khối khác: CE508, CE510, CE511) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 89,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "CE508",
+        "CE510",
+        "CE511"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-007",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-KTMT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "title": "Chỉ có \"Chuyên ngành (nhóm 1)\"",
+      "description": "Nhãn \"nhóm 1\" gợi ý có nhóm khác nhưng nguồn chỉ có một nhóm.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized_elective_group_1"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    }
+  ]
+}

@@ -67,13 +67,24 @@ export function CourseCatalog() {
     message: string;
   } | null>(null);
   const [retry, setRetry] = useState(0);
+  const optionsCache = useRef<{
+    mode: typeof mode;
+    value: Promise<CatalogOptions>;
+  } | null>(null);
   useEffect(() => {
     let active = true;
+    if (mode !== 'demo' && optionsCache.current?.mode !== mode) {
+      const value = api<CatalogOptions>('/courses/options');
+      optionsCache.current = { mode, value };
+      void value.catch(() => {
+        if (optionsCache.current?.value === value) optionsCache.current = null;
+      });
+    }
     const read =
       mode === 'demo'
         ? Promise.resolve([emptyOptions, emptyResult] as const)
         : Promise.all([
-            api<CatalogOptions>('/courses/options'),
+            optionsCache.current!.value,
             api<CatalogResult>(`/courses?${query}`),
           ]);
     read

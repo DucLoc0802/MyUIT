@@ -1,0 +1,6842 @@
+{
+  "schema_version": "1.0",
+  "courses": [
+    {
+      "course_code": "AI001",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "AI002",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "AI301",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "AI302",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "AI503",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "AI504",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "AI505",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "BUS1125",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "free_elective"
+        ],
+        "CNTT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE005",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE006",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE103",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE118",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE119",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE122",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE124",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE125",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE126",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE201",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE206",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE207",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE208",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE212",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE213",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE224",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE226",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE232",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE233",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE320",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE332",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE334",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE336",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE337",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE339",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE340",
+      "programs": [
+        "KTMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE342",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE344",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE347",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE348",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE349",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE350",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE351",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE352",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE353",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE406",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE409",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE410",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE433",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE434",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE435",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE436",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE437",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE438",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE439",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE440",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE441",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE442",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CE502",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CE505",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "graduation_option"
+        ],
+        "TKVM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "CE507",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "graduation_option"
+        ],
+        "TKVM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "CE508",
+      "programs": [
+        "KTMT",
+        "TKVM"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CE510",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CE511",
+      "programs": [
+        "KTMT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CE512",
+      "programs": [
+        "TKVM"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS005",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CS105",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS106",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS111",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS112",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CS114",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS115",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "CS116",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS117",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS211",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS214",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS217",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS221",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS222",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS226",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS229",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS231",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS232",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS311",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS312",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS313",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS314",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS315",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS316",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS317",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS321",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS323",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS324",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS325",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS331",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS332",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS333",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS336",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS337",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS338",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS405",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS406",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS409",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS410",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS412",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS419",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS420",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS431",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS505",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "CS519",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS523",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS526",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS527",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS528",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS529",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS532",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS535",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS551",
+      "programs": [
+        "KHMT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS553",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "CS554",
+      "programs": [
+        "KHMT"
+      ],
+      "course_type_by_program": {
+        "KHMT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "DS005",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS101",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS102",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS103",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS104",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS106",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS107",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS108",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS111",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS200",
+      "programs": [
+        "KHDL",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS201",
+      "programs": [
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS204",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS207",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS209",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS300",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS302",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS303",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS304",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS305",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS306",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS307",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS308",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS309",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "DS310",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS311",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS312",
+      "programs": [
+        "HTTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS313",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS314",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS315",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS317",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS318",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS319",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS320",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS321",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS322",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS323",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS324",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS325",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS326",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS327",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS328",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS329",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS330",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS331",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS332",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS333",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS334",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS335",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS336",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS337",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS400",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "DS501",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "DS502",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "DS505",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "EC001",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC005",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC101",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC201",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC204",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC208",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC213",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC222",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC229",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC312",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC331",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "EC335",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC337",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "EC401",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "EC402",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "EC403",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "EC404",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "EC405",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "ENG01",
+      "programs": [
+        "HTTT",
+        "KHMT",
+        "KTMT",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "ENG02",
+      "programs": [
+        "HTTT",
+        "KHMT",
+        "KTMT",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "ENG03",
+      "programs": [
+        "HTTT",
+        "KHMT",
+        "KTMT",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE005",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE102",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE103",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE104",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE105",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE106",
+      "programs": [
+        "CNTT",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE108",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE109",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE110",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE201",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE203",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE204",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE207",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE212",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE213",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE221",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE231",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE233",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE234",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE235",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE236",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE237",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE238",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE301",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE302",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE303",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE307",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE309",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE310",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE312",
+      "programs": [
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE313",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE314",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE315",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE400",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IE402",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE403",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE501",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IE502",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IE505",
+      "programs": [
+        "CNTT"
+      ],
+      "course_type_by_program": {
+        "CNTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IEL01",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "KHDL",
+        "KTPM",
+        "MMTTTDL",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "conditional"
+        ],
+        "TTDPT": [
+          "conditional"
+        ],
+        "MMTTTDL": [
+          "conditional"
+        ],
+        "ATTT": [
+          "conditional"
+        ],
+        "KTPM": [
+          "conditional"
+        ],
+        "CNTT": [
+          "conditional"
+        ]
+      }
+    },
+    {
+      "course_code": "IEL02",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "KHDL",
+        "KTPM",
+        "MMTTTDL",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "conditional"
+        ],
+        "TTDPT": [
+          "conditional"
+        ],
+        "MMTTTDL": [
+          "conditional"
+        ],
+        "ATTT": [
+          "conditional"
+        ],
+        "KTPM": [
+          "conditional"
+        ],
+        "CNTT": [
+          "conditional"
+        ]
+      }
+    },
+    {
+      "course_code": "INI01",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "free_elective"
+        ],
+        "KTMT": [
+          "free_elective"
+        ],
+        "KHDL": [
+          "free_elective"
+        ],
+        "TTDPT": [
+          "free_elective"
+        ],
+        "CNTT": [
+          "free_elective"
+        ],
+        "TKVM": [
+          "free_elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IS005",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS201",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS207",
+      "programs": [
+        "HTTT",
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS208",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS210",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS211",
+      "programs": [
+        "HTTT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IS216",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS217",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS252",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS334",
+      "programs": [
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS336",
+      "programs": [
+        "HTTT",
+        "TMDT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS344",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS345",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS346",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS347",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS348",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS349",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS353",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "IS355",
+      "programs": [
+        "HTTT",
+        "TMDT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "IS360",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS361",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS362",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS401",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IS402",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "IS403",
+      "programs": [
+        "HTTT",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IS405",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS406",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "IS407",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {}
+    },
+    {
+      "course_code": "IS502",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS503",
+      "programs": [
+        "HTTT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "IT001",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT002",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "elective"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT003",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT004",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT005",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT006",
+      "programs": [
+        "ATTT",
+        "KTMT",
+        "MMTTTDL",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT007",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT008",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT010",
+      "programs": [
+        "HTTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IT012",
+      "programs": [
+        "CNTT",
+        "KHMT",
+        "KTPM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MA003",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MA004",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MA005",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MA006",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "ME001",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM003",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM005",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM006",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM007",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM008",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM010",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM011",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM012",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM101",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM102",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM103",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM104",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM105",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM106",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM107",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM108",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM109",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM110",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM201",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM202",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM203",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM204",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM205",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM206",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM207",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM208",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM209",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM210",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM211",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM212",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM213",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM214",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM215",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM216",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM217",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM218",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM219",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM220",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective",
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "MM221",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM222",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM223",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM224",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM225",
+      "programs": [
+        "KTPM",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ],
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM226",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM301",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM302",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "MM304",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM504",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM505",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "MM506",
+      "programs": [
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT005",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT015",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT101",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT105",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT106",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT109",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT113",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT114",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT118",
+      "programs": [
+        "ATTT",
+        "HTTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT120",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT121",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT131",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT132",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT133",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT137",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT140",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT201",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT204",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT205",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT207",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT208",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT209",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT210",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT211",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT212",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT213",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT215",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT219",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT230",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT330",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT332",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT334",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT402",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT405",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT409",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT505",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT506",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT508",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT521",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT522",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT524",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT525",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT526",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT527",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT528",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT531",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT532",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT533",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT534",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT535",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT536",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT538",
+      "programs": [
+        "MMTTTDL",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT539",
+      "programs": [
+        "MMTTTDL",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT540",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT541",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT542",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT543",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT544",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT545",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT546",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT547",
+      "programs": [
+        "ATTT"
+      ],
+      "course_type_by_program": {
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT548",
+      "programs": [
+        "ATTT",
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "ATTT": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "NT549",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT551",
+      "programs": [
+        "MMTTTDL"
+      ],
+      "course_type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "PE231",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "PE232",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "PET01",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "KHDL",
+        "KTPM",
+        "MMTTTDL",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "conditional"
+        ],
+        "TTDPT": [
+          "conditional"
+        ],
+        "MMTTTDL": [
+          "conditional"
+        ],
+        "ATTT": [
+          "conditional"
+        ],
+        "KTPM": [
+          "conditional"
+        ],
+        "CNTT": [
+          "conditional"
+        ]
+      }
+    },
+    {
+      "course_code": "PET02",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "KHDL",
+        "KTPM",
+        "MMTTTDL",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "conditional"
+        ],
+        "TTDPT": [
+          "conditional"
+        ],
+        "MMTTTDL": [
+          "conditional"
+        ],
+        "ATTT": [
+          "conditional"
+        ],
+        "KTPM": [
+          "conditional"
+        ],
+        "CNTT": [
+          "conditional"
+        ]
+      }
+    },
+    {
+      "course_code": "PH002",
+      "programs": [
+        "ATTT",
+        "KTMT",
+        "MMTTTDL",
+        "TKVM"
+      ],
+      "course_type_by_program": {
+        "KTMT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE005",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE100",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE102",
+      "programs": [
+        "KTPM",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ],
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE104",
+      "programs": [
+        "KHMT",
+        "KTPM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE109",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE113",
+      "programs": [
+        "KTPM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE114",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE115",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE116",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE117",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE118",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE120",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE214",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE215",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE220",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE310",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE313",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE314",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE315",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE316",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE317",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE327",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE330",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE332",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE334",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE344",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE346",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE347",
+      "programs": [
+        "KTPM",
+        "TTDPT"
+      ],
+      "course_type_by_program": {
+        "TTDPT": [
+          "elective"
+        ],
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE352",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE356",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE357",
+      "programs": [
+        "KTPM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE358",
+      "programs": [
+        "KTPM",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE359",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE360",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE361",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE362",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE363",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE364",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE365",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE366",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE367",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE368",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE370",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE373",
+      "programs": [
+        "CNTT",
+        "KHDL",
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "KTPM": [
+          "elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE374",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE375",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE400",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE406",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE407",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE408",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE409",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE502",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE503",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "unknown"
+        ]
+      }
+    },
+    {
+      "course_code": "SE505",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE506",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SE507",
+      "programs": [
+        "KTPM"
+      ],
+      "course_type_by_program": {
+        "KTPM": [
+          "graduation_option"
+        ]
+      }
+    },
+    {
+      "course_code": "SS003",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS004",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS006",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS007",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS008",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS009",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS010",
+      "programs": [
+        "ATTT",
+        "CNTT",
+        "HTTT",
+        "KHDL",
+        "KHMT",
+        "KTMT",
+        "KTPM",
+        "MMTTTDL",
+        "TKVM",
+        "TMDT",
+        "TTDPT",
+        "TTNT"
+      ],
+      "course_type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SS011",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "free_elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "TLH025",
+      "programs": [
+        "CNTT",
+        "KHDL"
+      ],
+      "course_type_by_program": {
+        "KHDL": [
+          "free_elective"
+        ],
+        "CNTT": [
+          "free_elective"
+        ]
+      }
+    }
+  ],
+  "same_name_different_codes": [
+    {
+      "name_casefold": "chuyên đề tốt nghiệp",
+      "codes": {
+        "DS400": [
+          "KHDL"
+        ],
+        "IE400": [
+          "CNTT"
+        ]
+      }
+    },
+    {
+      "name_casefold": "học sâu",
+      "codes": {
+        "DS209": [
+          "CNTT"
+        ],
+        "DS337": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "khoá luận tốt nghiệp",
+      "codes": {
+        "AI505": [
+          "TTNT"
+        ],
+        "CS505": [
+          "KHMT"
+        ],
+        "DS505": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "khóa luận tốt nghiệp",
+      "codes": {
+        "CE505": [
+          "KTMT",
+          "TKVM"
+        ],
+        "EC401": [
+          "TMDT"
+        ],
+        "IE505": [
+          "CNTT"
+        ],
+        "IS401": [
+          "HTTT"
+        ],
+        "MM505": [
+          "TTDPT"
+        ],
+        "NT505": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE505": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "lập trình theo cảm hứng",
+      "codes": {
+        "IE235": [
+          "CNTT"
+        ],
+        "IE312": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "thực tập",
+      "codes": {
+        "CS551": [
+          "TTNT",
+          "KHMT"
+        ],
+        "MM302": [
+          "TTDPT"
+        ],
+        "SE502": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "thực tập doanh nghiệp",
+      "codes": {
+        "CE502": [
+          "KTMT",
+          "TKVM"
+        ],
+        "DS309": [
+          "KHDL"
+        ],
+        "EC222": [
+          "TMDT"
+        ],
+        "IE309": [
+          "CNTT"
+        ],
+        "IS502": [
+          "HTTT"
+        ],
+        "NT215": [
+          "MMTTTDL",
+          "ATTT"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án",
+      "codes": {
+        "DS207": [
+          "KHDL"
+        ],
+        "IE207": [
+          "CNTT"
+        ],
+        "SE503": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án tốt nghiệp",
+      "codes": {
+        "AI503": [
+          "TTNT"
+        ],
+        "CE508": [
+          "KTMT",
+          "TKVM"
+        ],
+        "CS553": [
+          "KHMT"
+        ],
+        "DS501": [
+          "KHDL"
+        ],
+        "EC404": [
+          "TMDT"
+        ],
+        "IE501": [
+          "CNTT"
+        ],
+        "IS407": [
+          "HTTT"
+        ],
+        "MM504": [
+          "TTDPT"
+        ],
+        "NT508": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE507": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án tốt nghiệp tại doanh nghiệp",
+      "codes": {
+        "AI504": [
+          "TTNT"
+        ],
+        "CE507": [
+          "KTMT",
+          "TKVM"
+        ],
+        "CS554": [
+          "KHMT"
+        ],
+        "DS502": [
+          "KHDL"
+        ],
+        "EC405": [
+          "TMDT"
+        ],
+        "IE502": [
+          "CNTT"
+        ],
+        "IS503": [
+          "HTTT"
+        ],
+        "MM506": [
+          "TTDPT"
+        ],
+        "NT506": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE506": [
+          "KTPM"
+        ]
+      }
+    }
+  ],
+  "superseded_code_references": [
+    {
+      "old_code": "IS211",
+      "old_name": "Cơ sở dữ liệu phân tán",
+      "new": [
+        {
+          "course_code": "IE103",
+          "course_name": "Quản lý thông tin"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "HTTT",
+          "occurrence_lines": [
+            41
+          ]
+        },
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            81
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS103",
+      "old_name": "Thu thập và tiền xử lý dữ liệu",
+      "new": [
+        {
+          "course_code": "DS108",
+          "course_name": "Tiền xử lý và xây dựng bộ dữ liệu"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            76
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "IE207",
+      "old_name": "Đồ án",
+      "new": [
+        {
+          "course_code": "DS207",
+          "course_name": "Đồ án"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "CNTT",
+          "occurrence_lines": [
+            105
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS201",
+      "old_name": "Học sâu trong Khoa học dữ liệu",
+      "new": [
+        {
+          "course_code": "DS337",
+          "course_name": "Học sâu"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            78
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "IS353",
+      "old_name": "Mạng xã hội",
+      "new": [
+        {
+          "course_code": "IE233",
+          "course_name": "Phân tích và mô hình mạng xã hội"
+        }
+      ],
+      "declared_in": [
+        "CNTT"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "HTTT",
+          "occurrence_lines": [
+            86
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS322",
+      "old_name": "Thiết kế hệ thống học máy",
+      "new": [
+        {
+          "course_code": "IE110",
+          "course_name": "Phân tích và thiết kế hệ thống học máy"
+        }
+      ],
+      "declared_in": [
+        "CNTT"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "KHDL",
+          "occurrence_lines": [
+            92,
+            110
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    }
+  ]
+}

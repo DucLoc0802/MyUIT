@@ -1,0 +1,3813 @@
+{
+  "schema_version": "1.0",
+  "curriculum_id": "truyen-thong-da-phuong-tien",
+  "program": {
+    "name": "Truyền thông đa phương tiện",
+    "name_status": "provisional_from_filename",
+    "name_corroboration": {
+      "course_code": "MM101",
+      "course_name": "Giới thiệu ngành Truyền thông Đa phương tiện"
+    },
+    "specialization": null,
+    "cohort": null,
+    "version": null,
+    "identity_status": "provisional",
+    "source_file": "Truyền_thông_đa_phương_tiện.txt",
+    "source_file_display_name": "Truyền thông đa phương tiện.txt",
+    "source_format": "bilingual_multiline_tables"
+  },
+  "source_file_stats": {
+    "bytes": 14823,
+    "total_lines": 428,
+    "was_nfc": false,
+    "had_crlf": true
+  },
+  "normalization": {
+    "unicode": "NFC",
+    "line_endings": "LF",
+    "whitespace": "collapsed in names; raw_text keeps source row text (NFC)",
+    "line_numbers": "1-based, identical to original file"
+  },
+  "knowledge_groups": [
+    {
+      "group_id": "general",
+      "name": "Khối kiến thức giáo dục đại cương",
+      "declared_credits": 45,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 1,
+        "line_end": 1,
+        "raw_text": "## **5.3 Khối kiến thức giáo dục đại cương**"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "political_law",
+      "name": "Chính trị pháp luật",
+      "declared_credits": 13,
+      "parent_group_id": "general",
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 11,
+        "line_end": 11,
+        "raw_text": "|        |                                  | **Chính trị pháp luật (13 TC)**                                                                |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "pe_defense",
+      "name": "Giáo dục thể chất và quốc phòng",
+      "declared_credits": null,
+      "parent_group_id": "general",
+      "parent_inferred": false,
+      "structural_kind": "special_separate",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 18,
+        "line_end": 18,
+        "raw_text": "|        |                                  | **Giáo dục thể chất – Giáo dục quốc phòng**                                                    |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "foreign_language",
+      "name": "Ngoại ngữ",
+      "declared_credits": 12,
+      "parent_group_id": "general",
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 22,
+        "line_end": 22,
+        "raw_text": "|        |                                  | Ngoại ngữ (12 TC)                                                                              |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "math_it_science",
+      "name": "Toán – Tin học – Khoa học tự nhiên",
+      "declared_credits": 10,
+      "parent_group_id": "general",
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 26,
+        "line_end": 26,
+        "raw_text": "|        |                                  | **Toán – Tin học – Khoa học tự nhiên (10 TC)**                                                 |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "social_arts_econ_mgmt",
+      "name": "Khoa học xã hội – Nghệ thuật – Kinh tế – Quản lý",
+      "declared_credits": 10,
+      "parent_group_id": "general",
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 30,
+        "line_end": 30,
+        "raw_text": "|        |                                  | **Khoa học xã hội – Nghệ thuật - Kinh tế - Quản lý (10 TC)**                                   |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "foundation",
+      "name": "Cơ sở ngành",
+      "declared_credits": 31,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 40,
+        "line_end": 40,
+        "raw_text": "## **5.4 Khối kiến thức cơ sở ngành**"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "foundation_required",
+      "name": "Cơ sở ngành bắt buộc",
+      "declared_credits": 27,
+      "parent_group_id": "foundation",
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "|        | **Bắt buộc cơ sở ngành**                                  |                                                                                                                  |                                         | **27**        |               |                                          |                      |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "foundation_elective",
+      "name": "Cơ sở ngành tự chọn",
+      "declared_credits": 4,
+      "parent_group_id": "foundation",
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 61,
+        "line_end": 61,
+        "raw_text": "|        | **Tự chọn cơ sở ngành (SV tích lũy tối thiểu 4 tín chỉ)** |                                                                                                                  |                                         | **4**         |               |                                          |                      |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "specialization_elective",
+      "name": "Chuyên ngành tự chọn",
+      "declared_credits": 28,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 65,
+        "line_end": 65,
+        "raw_text": "## **5.5 Khối kiến thức chuyên ngành**"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "direction_ai",
+      "name": "AI ứng dụng trong TTĐPT",
+      "declared_credits": null,
+      "parent_group_id": "specialization_elective",
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 75,
+        "line_end": 75,
+        "raw_text": "|         | **Hướng ngành AI ứng dụng trong TTĐPT**         |                                                                                                           |                                         |               |               |                                          |   |              |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "direction_design",
+      "name": "Thiết kế đa phương tiện",
+      "declared_credits": null,
+      "parent_group_id": "specialization_elective",
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 85,
+        "line_end": 85,
+        "raw_text": "|         | **Hướng ngành Thiết kế đa phương tiện**         |                                                                                                           |                                         |               |               |                                          |   |              |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "direction_marketing",
+      "name": "Công nghệ marketing",
+      "declared_credits": null,
+      "parent_group_id": "specialization_elective",
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 95,
+        "line_end": 95,
+        "raw_text": "|         | **Hướng ngành Công nghệ marketing**             |                                                                                                           |                                         |               |               |                                          |   |              |   |"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "free_elective",
+      "name": "Tự chọn tự do (danh sách gợi ý)",
+      "declared_credits": 6,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "## **5.6 Khối kiến thức khác và tự chọn tự do**"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "graduation",
+      "name": "Khối kiến thức tốt nghiệp",
+      "declared_credits": 10,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "structural_kind": "block",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 139,
+        "line_end": 139,
+        "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "seminar_list",
+      "name": "Chuyên đề tốt nghiệp",
+      "declared_credits": null,
+      "parent_group_id": "graduation",
+      "parent_inferred": false,
+      "structural_kind": "pool",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 163,
+        "line_end": 163,
+        "raw_text": "Bảng16: Danh sách các môn học Chuyên đề tốt nghiệp"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "pathway_project_and_seminar",
+      "name": "Đồ án 6 TC và một chuyên đề 4 TC",
+      "declared_credits": null,
+      "parent_group_id": "graduation",
+      "parent_inferred": false,
+      "structural_kind": "pathway",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 139,
+        "line_end": 144,
+        "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "pathway_enterprise_project",
+      "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "declared_credits": null,
+      "parent_group_id": "graduation",
+      "parent_inferred": false,
+      "structural_kind": "pathway",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 139,
+        "line_end": 144,
+        "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+      },
+      "verification_status": "source_supported"
+    },
+    {
+      "group_id": "pathway_thesis",
+      "name": "Khóa luận tốt nghiệp",
+      "declared_credits": null,
+      "parent_group_id": "graduation",
+      "parent_inferred": false,
+      "structural_kind": "pathway",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 139,
+        "line_end": 144,
+        "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+      },
+      "verification_status": "source_supported"
+    }
+  ],
+  "course_memberships": [
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS003",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS003",
+      "course_name": "Tư tưởng Hồ Chí Minh",
+      "course_name_en": "Ho Chi Minh's ideology",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:12",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 12,
+            "line_end": 12,
+            "raw_text": "| 1      | SS003                            | Tư tưởng Hồ Chí Minh<br>Ho Chi Minh's ideology                                                 | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS006",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS006",
+      "course_name": "Pháp luật đại cương",
+      "course_name_en": "Introduction to Law",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:13",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 13,
+            "line_end": 13,
+            "raw_text": "| 2      | SS006                            | Pháp luật đại cương<br>Introduction to Law                                                     | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS007",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS007",
+      "course_name": "Triết học Mác – Lênin",
+      "course_name_en": "Philosophy Marx-Lenin",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:14",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 14,
+            "line_end": 14,
+            "raw_text": "| 3      | SS007                            | Triết học Mác – Lênin<br>Philosophy Marx-Lenin                                                 | bắt buộc                                | 3             | 3             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS008",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS008",
+      "course_name": "Kinh tế chính trị Mác – Lênin",
+      "course_name_en": "Marxist Leninist political economy",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:15",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 15,
+            "line_end": 15,
+            "raw_text": "| 4      | SS008                            | Kinh tế chính trị Mác – Lênin<br>Marxist Leninist political economy                            | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS009",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS009",
+      "course_name": "Chủ nghĩa xã hội khoa học",
+      "course_name_en": "Scientific socialism",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:16",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 16,
+            "line_end": 16,
+            "raw_text": "| 5      | SS009                            | Chủ nghĩa xã hội khoa học<br>Scientific socialism                                              | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS010",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS010",
+      "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+      "course_name_en": "History of Vietnamese communist party",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "political_law",
+      "group_ids": [
+        "political_law"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:17",
+          "group_id": "political_law",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 17,
+            "line_end": 17,
+            "raw_text": "| 6      | SS010                            | Lịch sử Đảng Cộng sản Việt Nam<br>History of Vietnamese communist party                        | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:PE231",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "PE231",
+      "course_name": "Giáo dục thể chất 1",
+      "course_name_en": "Physical Education 1",
+      "credits_total": null,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "special_separate",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "pe_defense",
+      "group_ids": [
+        "pe_defense"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:19",
+          "group_id": "pe_defense",
+          "course_type": "compulsory",
+          "credits_total": null,
+          "credits_theory": null,
+          "credits_practice": null,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 19,
+            "line_end": 19,
+            "raw_text": "| 7      | PE231                            | Giáo dục thể chất 1<br>Physical Education 1                                                    | bắt buộc                                | Tính riêng    |               |                                          |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:PE232",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "PE232",
+      "course_name": "Giáo dục thể chất 2",
+      "course_name_en": "Physical Education 2",
+      "credits_total": null,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "special_separate",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "pe_defense",
+      "group_ids": [
+        "pe_defense"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:20",
+          "group_id": "pe_defense",
+          "course_type": "compulsory",
+          "credits_total": null,
+          "credits_theory": null,
+          "credits_practice": null,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 20,
+            "line_end": 20,
+            "raw_text": "| 8      | PE232                            | Giáo dục thể chất 2<br>Physical Education 2                                                    | bắt buộc                                | Tính riêng    |               |                                          |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:ME001",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "ME001",
+      "course_name": "Giáo dục quốc phòng",
+      "course_name_en": "National Defense and Security Education",
+      "credits_total": null,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "special_separate",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "pe_defense",
+      "group_ids": [
+        "pe_defense"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:21",
+          "group_id": "pe_defense",
+          "course_type": "compulsory",
+          "credits_total": null,
+          "credits_theory": null,
+          "credits_practice": null,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 21,
+            "line_end": 21,
+            "raw_text": "| 9      | ME001                            | Giáo dục quốc phòng<br>National Defense and Security Education                                 | bắt buộc                                | Tính riêng    |               |                                          |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:ENG01",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "ENG01",
+      "course_name": "Anh văn 1",
+      "course_name_en": "English 1",
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foreign_language",
+      "group_ids": [
+        "foreign_language"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:23",
+          "group_id": "foreign_language",
+          "course_type": "compulsory",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 23,
+            "line_end": 23,
+            "raw_text": "| 10     | ENG01                            | Anh văn 1<br>English 1                                                                         | bắt buộc                                | 4             | 4             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:ENG02",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "ENG02",
+      "course_name": "Anh văn 2",
+      "course_name_en": "English 2",
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foreign_language",
+      "group_ids": [
+        "foreign_language"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:24",
+          "group_id": "foreign_language",
+          "course_type": "compulsory",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 24,
+            "line_end": 24,
+            "raw_text": "| 11     | ENG02                            | Anh văn 2<br>English 2                                                                         | bắt buộc                                | 4             | 4             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:ENG03",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "ENG03",
+      "course_name": "Anh văn 3",
+      "course_name_en": "English 3",
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foreign_language",
+      "group_ids": [
+        "foreign_language"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:25",
+          "group_id": "foreign_language",
+          "course_type": "compulsory",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 25,
+            "line_end": 25,
+            "raw_text": "| 12     | ENG03                            | Anh văn 3<br>English 3                                                                         | bắt buộc                                | 4             | 4             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MA003",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MA003",
+      "course_name": "Đại số tuyến tính",
+      "course_name_en": "Linear algebra",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "math_it_science",
+      "group_ids": [
+        "math_it_science"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:27",
+          "group_id": "math_it_science",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 27,
+            "line_end": 27,
+            "raw_text": "| 13     | MA003                            | Đại số tuyến tính<br>Linear algebra                                                            | bắt buộc                                | 3             | 3             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MA005",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MA005",
+      "course_name": "Xác suất thống kê",
+      "course_name_en": "Statistical Probability",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "math_it_science",
+      "group_ids": [
+        "math_it_science"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:28",
+          "group_id": "math_it_science",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 28,
+            "line_end": 28,
+            "raw_text": "| 14     | MA005                            | Xác suất thống kê<br>Statistical Probability                                                | bắt buộc                                | 3             | 3             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:IT001",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "IT001",
+      "course_name": "Nhập môn Lập trình",
+      "course_name_en": "Introduction to Programming",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "math_it_science",
+      "group_ids": [
+        "math_it_science"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:29",
+          "group_id": "math_it_science",
+          "course_type": "compulsory",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 29,
+            "line_end": 29,
+            "raw_text": "| 15     | IT001                            | Nhập môn Lập trình<br>Introduction to Programming                                              | bắt buộc                                | 4             | 3             | 1                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM005",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM005",
+      "course_name": "Nhập môn marketing",
+      "course_name_en": "Introduction to marketting",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "social_arts_econ_mgmt",
+      "group_ids": [
+        "social_arts_econ_mgmt"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:31",
+          "group_id": "social_arts_econ_mgmt",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 31,
+            "line_end": 31,
+            "raw_text": "| 16     | MM005                            | Nhập môn marketing<br>Introduction to marketting                                               | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM006",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM006",
+      "course_name": "Tâm lý học đại cương",
+      "course_name_en": "Introduction to psychology",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "social_arts_econ_mgmt",
+      "group_ids": [
+        "social_arts_econ_mgmt"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:32",
+          "group_id": "social_arts_econ_mgmt",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 32,
+            "line_end": 32,
+            "raw_text": "| 17     | MM006                            | Tâm lý học đại cương<br>Introduction to psychology                                             | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM007",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM007",
+      "course_name": "Tư duy sáng tạo và xu hướng thiết kế truyền thông",
+      "course_name_en": "Creative Thinking and Media Design Trends",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "social_arts_econ_mgmt",
+      "group_ids": [
+        "social_arts_econ_mgmt"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:33",
+          "group_id": "social_arts_econ_mgmt",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 33,
+            "line_end": 33,
+            "raw_text": "| 18     | MM007                            | Tư duy sáng tạo và xu hướng thiết kế truyền thông<br>Creative Thinking and Media Design Trends | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM008",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM008",
+      "course_name": "Kỹ năng truyền thông giao tiếp",
+      "course_name_en": "Communication Skills",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "social_arts_econ_mgmt",
+      "group_ids": [
+        "social_arts_econ_mgmt"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:34",
+          "group_id": "social_arts_econ_mgmt",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 34,
+            "line_end": 34,
+            "raw_text": "| 19     | MM008                            | Kỹ năng truyền thông giao tiếp<br>Communication Skills                                         | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SS004",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SS004",
+      "course_name": "Kỹ năng nghề nghiệp",
+      "course_name_en": "Professional Skill",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "social_arts_econ_mgmt",
+      "group_ids": [
+        "social_arts_econ_mgmt"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:35",
+          "group_id": "social_arts_econ_mgmt",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 35,
+            "line_end": 35,
+            "raw_text": "| 20     | SS004                            | Kỹ năng nghề nghiệp<br>Professional Skill                                                      | bắt buộc                                | 2             | 2             | 0                                        |              |   |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM101",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM101",
+      "course_name": "Giới thiệu ngành TTĐPT",
+      "course_name_en": "Introduction to Multimedia",
+      "credits_total": 1,
+      "credits_theory": 1,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:51",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 1,
+          "credits_theory": 1,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 51,
+            "line_end": 51,
+            "raw_text": "| 21     | MM101                                                     | Giới thiệu ngành TTĐPT<br>Introduction to Multimedia                                                             | bắt buộc                                | 1             | 1             | 0                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:IT004",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "IT004",
+      "course_name": "Cơ sở dữ liệu",
+      "course_name_en": "Database",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:52",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 52,
+            "line_end": 52,
+            "raw_text": "| 22     | IT004                                                     | Cơ sở dữ liệu<br>Database                                                                                        | bắt buộc                                | 4             | 3             | 1                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM102",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM102",
+      "course_name": "Lý luận truyền thông đại chúng",
+      "course_name_en": "Foundation of mass communication",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:53",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 53,
+            "line_end": 53,
+            "raw_text": "| 23     | MM102                                                     | Lý luận truyền thông đại chúng<br>Foundation of mass communication                                               | bắt buộc                                | 3             | 3             | 0                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM103",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM103",
+      "course_name": "Cơ sở tạo hình và nguyên lý thị giác",
+      "course_name_en": "Basics of form creation and visual principle",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:54",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 54,
+            "line_end": 54,
+            "raw_text": "| 24     | MM103                                                     | Cơ sở tạo hình và nguyên lý thị giác<br>Basics of form creation and visual principle                             | bắt buộc                                | 2             | 2             | 0                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM110",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM110",
+      "course_name": "Màu sắc và tâm lý thị giác trong thiết kế truyền thông",
+      "course_name_en": "Color and visual perception psychology in media design",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:55",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 55,
+            "line_end": 55,
+            "raw_text": "| 25     | MM110                                                     | Màu sắc và tâm lý thị giác trong thiết kế truyền thông<br>Color and visual perception psychology in media design | bắt buộc                                | 2             | 2             | 0                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM104",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM104",
+      "course_name": "Viết nội dung đa phương tiện",
+      "course_name_en": "Multimedia content writing​",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:56",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 56,
+            "line_end": 56,
+            "raw_text": "| 26     | MM104                                                     | Viết nội dung đa phương tiện<br>Multimedia content writing​                                                      | bắt buộc                                | 3             | 3             | 0                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM105",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM105",
+      "course_name": "Nhập môn kỹ thuật sản xuất nội dung đa phương tiện",
+      "course_name_en": "Introduction to multimedia production",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:57",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 57,
+            "line_end": 57,
+            "raw_text": "| 27     | MM105                                                     | Nhập môn kỹ thuật sản xuất nội dung đa phương tiện<br>Introduction to multimedia production                      | bắt buộc                                | 3             | 2             | 1(\\*)                                    |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM106",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM106",
+      "course_name": "Thu thập và phân tích khám phá dữ liệu TTĐPT",
+      "course_name_en": "Data collection and exploratory analysis for multimedia",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:58",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 58,
+            "line_end": 58,
+            "raw_text": "| 28     | MM106                                                     | Thu thập và phân tích khám phá dữ liệu TTĐPT<br>Data collection and exploratory analysis for multimedia          | bắt buộc                                | 3             | 2             | 1(\\*)                                    |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM107",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM107",
+      "course_name": "Học máy ứng dụng trong TTĐPT",
+      "course_name_en": "Applied machine learning for multimedia",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:59",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 59,
+            "line_end": 59,
+            "raw_text": "| 29     | MM107                                                     | Học máy ứng dụng trong TTĐPT<br>Applied machine learning for multimedia                                          | bắt buộc                                | 3             | 2             | 1(\\*)                                    |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM108",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM108",
+      "course_name": "Tiếp thị số",
+      "course_name_en": "Digital marketting",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_required",
+      "group_ids": [
+        "foundation_required"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:60",
+          "group_id": "foundation_required",
+          "course_type": "compulsory",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 60,
+            "line_end": 60,
+            "raw_text": "| 30     | MM108                                                     | Tiếp thị số<br>Digital marketting                                                                                | bắt buộc                                | 3             | 2             | 1                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:IT002",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "IT002",
+      "course_name": "Lập trình hướng đối tượng",
+      "course_name_en": "Object oriented programming",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective",
+      "group_ids": [
+        "foundation_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:62",
+          "group_id": "foundation_elective",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 62,
+            "line_end": 62,
+            "raw_text": "| 31     | IT002                                                     | Lập trình hướng đối tượng<br>Object oriented programming                                                         | tự chọn                                 | 4             | 3             | 1                                        |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM109",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM109",
+      "course_name": "Thiết kế đồ họa",
+      "course_name_en": "Graphic design ​principles",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective",
+      "group_ids": [
+        "foundation_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:63",
+          "group_id": "foundation_elective",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 63,
+            "line_end": 63,
+            "raw_text": "| 32     | MM109                                                     | Thiết kế đồ họa<br>Graphic design ​principles                                                                    | tự chọn                                 | 4             | 3             | 1(\\*)                                    |                      |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM201",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM201",
+      "course_name": "Truyền thông và dư luận xã hội",
+      "course_name_en": "Media and public discourse",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:76",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 76,
+            "line_end": 76,
+            "raw_text": "| 33      | MM201                                           | Truyền thông và dư luận xã hội<br>Media and public discourse                                              | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM202",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM202",
+      "course_name": "Học sâu ứng dụng trong truyền thông đa phương tiện",
+      "course_name_en": "Applied deep learning for multimedia",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:77",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 77,
+            "line_end": 77,
+            "raw_text": "| 34      | MM202                                           | Học sâu ứng dụng trong truyền thông đa phương tiện<br>Applied deep learning for multimedia                | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM203",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM203",
+      "course_name": "Xử lý ngôn ngữ tự nhiên cho truyền thông đa phương tiện",
+      "course_name_en": "Natural Language Processing​ for multimedia",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:78",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 78,
+            "line_end": 78,
+            "raw_text": "| 35      | MM203                                           | Xử lý ngôn ngữ tự nhiên cho truyền thông đa phương tiện<br>Natural Language Processing​ for multimedia    | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM204",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM204",
+      "course_name": "Xử lý ảnh số và video trong TTĐPT",
+      "course_name_en": "Digital image and video processing for multimedia",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:79",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 79,
+            "line_end": 79,
+            "raw_text": "| 36      | MM204                                           | Xử lý ảnh số và video trong TTĐPT<br>Digital image and video processing for multimedia                    | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM205",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM205",
+      "course_name": "Phân tích và hiểu nội dung đa phương thức",
+      "course_name_en": "Multimodal data analysis and understanding",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:80",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 80,
+            "line_end": 80,
+            "raw_text": "| 37      | MM205                                           | Phân tích và hiểu nội dung đa phương thức<br>Multimodal data analysis and understanding                   | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:168",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 168,
+            "line_end": 168,
+            "raw_text": "| 1      | MM205     | Phân tích và hiểu nội dung đa phương thức<br>Multimodal data analysis and understanding                  |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM206",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM206",
+      "course_name": "Dữ liệu lớn ứng dụng trong truyền thông đa phương tiện",
+      "course_name_en": "Big data applied in multimedia",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:81",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 81,
+            "line_end": 81,
+            "raw_text": "| 38      | MM206                                           | Dữ liệu lớn ứng dụng trong truyền thông đa phương tiện<br>Big data applied in multimedia                  | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM207",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM207",
+      "course_name": "Hệ thống khai phá dữ liệu mạng xã hội",
+      "course_name_en": "Developing social network data mining system",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:82",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 82,
+            "line_end": 82,
+            "raw_text": "| 39      | MM207                                           | Hệ thống khai phá dữ liệu mạng xã hội<br>Developing social network data mining system                     | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:169",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 169,
+            "line_end": 169,
+            "raw_text": "| 2      | MM207     | Hệ thống khai phá dữ liệu mạng xã hội<br>Developing social network data mining system                    |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM221",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM221",
+      "course_name": "Chuyên đề các vấn đề hiện đại trong TTĐPT",
+      "course_name_en": "Seminar on modern topics in multimedia",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:83",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 83,
+            "line_end": 83,
+            "raw_text": "| 40      | MM221                                           | Chuyên đề các vấn đề hiện đại trong TTĐPT<br>Seminar on modern topics in multimedia                       | tự chọn                                 | 3             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM222",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM222",
+      "course_name": "An ninh thông tin trong truyền thông đa phương tiện",
+      "course_name_en": "Information security in multimedia",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_ai",
+      "group_ids": [
+        "direction_ai"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:84",
+          "group_id": "direction_ai",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 84,
+            "line_end": 84,
+            "raw_text": "| 41      | MM222                                           | An ninh thông tin trong truyền thông đa phương tiện<br>Information security in multimedia                 | tự chọn                                 | 4             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:IE106",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "IE106",
+      "course_name": "Thiết kế giao diện người dùng",
+      "course_name_en": "User interface design",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:86",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 86,
+            "line_end": 86,
+            "raw_text": "| 42      | IE106                                           | Thiết kế giao diện người dùng<br>User interface design                                                    | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SE347",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SE347",
+      "course_name": "Công nghệ Web và ứng dụng",
+      "course_name_en": "Web technology and application",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:87",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 87,
+            "line_end": 87,
+            "raw_text": "| 43      | SE347                                           | Công nghệ Web và ứng dụng<br>Web technology and application                                               | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM208",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM208",
+      "course_name": "Thiết kế và sản xuất ấn phẩm",
+      "course_name_en": "Publication design & production",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:88",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 88,
+            "line_end": 88,
+            "raw_text": "| 44      | MM208                                           | Thiết kế và sản xuất ấn phẩm<br>Publication design & production                                           | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM209",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM209",
+      "course_name": "Nghiệp vụ truyền và thông báo chí",
+      "course_name_en": "Press communication profession",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:89",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 89,
+            "line_end": 89,
+            "raw_text": "| 45      | MM209                                           | Nghiệp vụ truyền và thông báo chí<br>Press communication profession                                       | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM210",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM210",
+      "course_name": "Kỹ thuật quay phim biên kịch và hậu kỳ",
+      "course_name_en": "Video recording, screen writing and post processing techniques)",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:90",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 90,
+            "line_end": 90,
+            "raw_text": "| 46      | MM210                                           | Kỹ thuật quay phim biên kịch và hậu kỳ<br>Video recording, screen writing and post processing techniques) | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:170",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 170,
+            "line_end": 170,
+            "raw_text": "| 3      | MM210     | Kỹ thuật quay phim biên kịch và hậu kỳ<br>Video recording, screen writing and post processing techniques |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM211",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM211",
+      "course_name": "Thực tế ảo và thực tế tăng cường",
+      "course_name_en": "Virtual and Augmented Reality",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:91",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 91,
+            "line_end": 91,
+            "raw_text": "| 47      | MM211                                           | Thực tế ảo và thực tế tăng cường<br>Virtual and Augmented Reality                                         | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM212",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM212",
+      "course_name": "Hoạt hình",
+      "course_name_en": "Animation",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:92",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 92,
+            "line_end": 92,
+            "raw_text": "| 48      | MM212                                           | Hoạt hình<br>Animation                                                                                    | tự chọn                                 | 3             | 2             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM213",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM213",
+      "course_name": "Quản lý dự án truyền thông đa phương tiện",
+      "course_name_en": "Multimedia project management",
+      "credits_total": 4,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:93",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 93,
+            "line_end": 93,
+            "raw_text": "| 49      | MM213                                           | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                                | tự chọn                                 | 4             | 2             | 1                                        |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:171",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 171,
+            "line_end": 171,
+            "raw_text": "| 4      | MM213     | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                               |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:SE102",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "SE102",
+      "course_name": "Nhập môn phát triển game",
+      "course_name_en": "Introduction to game programming",
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_design",
+      "group_ids": [
+        "direction_design"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:94",
+          "group_id": "direction_design",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 94,
+            "line_end": 94,
+            "raw_text": "| 50      | SE102                                           | Nhập môn phát triển game<br>Introduction to game programming                                              | tự chọn                                 | 3             | 2             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM003",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM003",
+      "course_name": "Quản trị sự kiện",
+      "course_name_en": "Event management",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:96",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 96,
+            "line_end": 96,
+            "raw_text": "| 51      | MM003                                           | Quản trị sự kiện<br>Event management                                                                      | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM214",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM214",
+      "course_name": "Chiến lược phát triển thương hiệu",
+      "course_name_en": "Brand Development Strategy",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:97",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 97,
+            "line_end": 97,
+            "raw_text": "| 52      | MM214                                           | Chiến lược phát triển thương hiệu<br>Brand Development Strategy                                           | tự chọn                                 | 3             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM215",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM215",
+      "course_name": "Quan hệ công chúng trong marketing",
+      "course_name_en": "Public relation for marketing",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:98",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 98,
+            "line_end": 98,
+            "raw_text": "| 53      | MM215                                           | Quan hệ công chúng trong marketing<br>Public relation for marketing                                       | tự chọn                                 | 3             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM216",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM216",
+      "course_name": "Tối ưu hóa và tiếp thị trên công cụ tìm kiếm",
+      "course_name_en": "Search engine optimization and marketing",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:99",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 99,
+            "line_end": 99,
+            "raw_text": "| 54      | MM216                                           | Tối ưu hóa và tiếp thị trên công cụ tìm kiếm<br>Search engine optimization and marketing                  | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM217",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM217",
+      "course_name": "Tiếp thị cho sản phẩm dịch vụ",
+      "course_name_en": "Marketing for service products",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:100",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 100,
+            "line_end": 100,
+            "raw_text": "| 55      | MM217                                           | Tiếp thị cho sản phẩm dịch vụ<br>Marketing for service products                                           | tự chọn                                 | 3             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM218",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM218",
+      "course_name": "Xây dựng kênh tiếp thị trực tuyến",
+      "course_name_en": "Building online marketing channel",
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:101",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 101,
+            "line_end": 101,
+            "raw_text": "| 56      | MM218                                           | Xây dựng kênh tiếp thị trực tuyến<br>Building online marketing channel                                    | tự chọn                                 | 3             | 3             | 0                                        |   |              |   |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM219",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM219",
+      "course_name": "Quản trị mối quan hệ khách hàng định hướng dữ liệu",
+      "course_name_en": "Data driven customer relationship management",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:102",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 102,
+            "line_end": 102,
+            "raw_text": "| 57      | MM219                                           | Quản trị mối quan hệ khách hàng định hướng dữ liệu<br>Data driven customer relationship management        | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:172",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 172,
+            "line_end": 172,
+            "raw_text": "| 5      | MM219     | Quản trị mối quan hệ khách hàng định hướng dữ liệu<br>Data driven customer relationship management       |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM220",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM220",
+      "course_name": "Phân tích dữ liệu truyền thông số",
+      "course_name_en": "Digital media data analytics",
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "direction_marketing",
+      "group_ids": [
+        "direction_marketing",
+        "seminar_list"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:103",
+          "group_id": "direction_marketing",
+          "course_type": "elective",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 103,
+            "line_end": 103,
+            "raw_text": "| 58      | MM220                                           | Phân tích dữ liệu truyền thông số<br>Digital media data analytics                                         | tự chọn                                 | 4             | 3             | 1(\\*)                                    |   |              |   |"
+          }
+        },
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:173",
+          "group_id": "seminar_list",
+          "course_type": "graduation_option",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 173,
+            "line_end": 173,
+            "raw_text": "| 6      | MM220     | Phân tích dữ liệu truyền thông số<br>Digital media data analytics                                        |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM301",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM301",
+      "course_name": "Đồ án TTĐPT",
+      "course_name_en": "Multimedia projects",
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:130",
+          "group_id": "free_elective",
+          "course_type": "free_elective",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 130,
+            "line_end": 130,
+            "raw_text": "| 59     | MM301                                         | Đồ án TTĐPT<br>Multimedia projects                      | tự chọn                                 | 2             | 0             | 2                                        |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM302",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM302",
+      "course_name": "Thực tập doanh nghiệp",
+      "course_name_en": "Internship",
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:131",
+          "group_id": "free_elective",
+          "course_type": "free_elective",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 131,
+            "line_end": 131,
+            "raw_text": "| 60     | MM302                                         | Thực tập doanh nghiệp<br>Internship                     | tự chọn                                 | 2             | 0             | 2                                        |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:INI01",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "INI01",
+      "course_name": "Thực tập quốc tế",
+      "course_name_en": "International internship",
+      "credits_total": 2,
+      "credits_theory": 0,
+      "credits_practice": 2,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:132",
+          "group_id": "free_elective",
+          "course_type": "free_elective",
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 132,
+            "line_end": 132,
+            "raw_text": "| 61     | INI01                                         | Thực tập quốc tế<br>International internship            | tự chọn                                 | 2             | 0             | 2                                        |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM304",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM304",
+      "course_name": "Khởi nghiệp ngành TTĐPT",
+      "course_name_en": "Startup in multimedia",
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:133",
+          "group_id": "free_elective",
+          "course_type": "free_elective",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 133,
+            "line_end": 133,
+            "raw_text": "| 62     | MM304                                         | Khởi nghiệp ngành TTĐPT<br>Startup in multimedia        | Tự chọn                                 | 2             | 2             | 0                                        |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM504",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM504",
+      "course_name": "Đồ án tốt nghiệp",
+      "course_name_en": "Capstone Project",
+      "credits_total": 6,
+      "credits_theory": 0,
+      "credits_practice": 6,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "graduation",
+      "group_ids": [
+        "graduation",
+        "pathway_project_and_seminar"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:156",
+          "group_id": "graduation",
+          "course_type": "graduation_option",
+          "credits_total": 6,
+          "credits_theory": 0,
+          "credits_practice": 6,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 156,
+            "line_end": 156,
+            "raw_text": "| 64     | MM504                                      | Đồ án tốt nghiệp<br>Capstone Project                            | tự chọn                                 | 6             | 0             | 6                                        |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM506",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM506",
+      "course_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "course_name_en": "Insdustry capstone project",
+      "credits_total": 10,
+      "credits_theory": 0,
+      "credits_practice": 10,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "graduation",
+      "group_ids": [
+        "graduation",
+        "pathway_enterprise_project"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:157",
+          "group_id": "graduation",
+          "course_type": "graduation_option",
+          "credits_total": 10,
+          "credits_theory": 0,
+          "credits_practice": 10,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 157,
+            "line_end": 157,
+            "raw_text": "| 65     | MM506                                      | Đồ án tốt nghiệp tại doanh nghiệp<br>Insdustry capstone project | tự chọn                                 | 10            | 0             | 10                                       |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    },
+    {
+      "membership_id": "truyen-thong-da-phuong-tien:MM505",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "course_code": "MM505",
+      "course_name": "Khóa luận tốt nghiệp",
+      "course_name_en": "Graduation thesis",
+      "credits_total": 10,
+      "credits_theory": 0,
+      "credits_practice": 10,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "classification_basis": "explicit_label",
+      "primary_group_id": "graduation",
+      "group_ids": [
+        "graduation",
+        "pathway_thesis"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "truyen-thong-da-phuong-tien:updated:158",
+          "group_id": "graduation",
+          "course_type": "graduation_option",
+          "credits_total": 10,
+          "credits_theory": 0,
+          "credits_practice": 10,
+          "specialization_id": null,
+          "source_kind": "table_row",
+          "source": {
+            "file": "data/sources/multimedia.updated.md",
+            "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+            "line_start": 158,
+            "line_end": 158,
+            "raw_text": "| 66     | MM505                                      | Khóa luận tốt nghiệp<br>Graduation thesis                       | tự chọn                                 | 10            | 0             | 10                                       |              |"
+          }
+        }
+      ],
+      "flags": [],
+      "specialization_ids": []
+    }
+  ],
+  "alternative_slots": [],
+  "requirements": [
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "scope_course_codes": [
+        "PE231",
+        "PE232",
+        "ME001"
+      ],
+      "credit_as_stated": {
+        "PE231": "Tính riêng",
+        "PE232": "Tính riêng",
+        "ME001": "Tính riêng"
+      },
+      "description": "Giáo dục thể chất/quốc phòng được nguồn xử lý riêng (\"Tính riêng\" hoặc 0 TC). Theo dõi hoàn thành riêng; không bỏ qua; không dùng quy tắc GPA thông thường.",
+      "counts_toward_declared_block": "not_established_in_source",
+      "gpa_exclusion": "unresolved (không có trong nguồn)",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 58,
+        "line_end": 58,
+        "raw_text": "7\tPE231"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:general",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "minimum_credits": 45,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 1,
+        "line_end": 1,
+        "raw_text": "## **5.3 Khối kiến thức giáo dục đại cương**"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:political_law",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "political_law",
+      "minimum_credits": 13,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 11,
+        "line_end": 11,
+        "raw_text": "|        |                                  | **Chính trị pháp luật (13 TC)**                                                                |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foreign_language",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foreign_language",
+      "minimum_credits": 12,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 22,
+        "line_end": 22,
+        "raw_text": "|        |                                  | Ngoại ngữ (12 TC)                                                                              |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:math_it_science",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "math_it_science",
+      "minimum_credits": 10,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 26,
+        "line_end": 26,
+        "raw_text": "|        |                                  | **Toán – Tin học – Khoa học tự nhiên (10 TC)**                                                 |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:social_arts_econ_mgmt",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "social_arts_econ_mgmt",
+      "minimum_credits": 10,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 30,
+        "line_end": 30,
+        "raw_text": "|        |                                  | **Khoa học xã hội – Nghệ thuật - Kinh tế - Quản lý (10 TC)**                                   |                                         |               |               |                                          |              |   |   |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "minimum_credits": 31,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 40,
+        "line_end": 40,
+        "raw_text": "## **5.4 Khối kiến thức cơ sở ngành**"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_required",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_required",
+      "minimum_credits": 27,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "|        | **Bắt buộc cơ sở ngành**                                  |                                                                                                                  |                                         | **27**        |               |                                          |                      |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective",
+      "minimum_credits": 4,
+      "semantics": "elective_minimum",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 61,
+        "line_end": 61,
+        "raw_text": "|        | **Tự chọn cơ sở ngành (SV tích lũy tối thiểu 4 tín chỉ)** |                                                                                                                  |                                         | **4**         |               |                                          |                      |"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:specialization_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization_elective",
+      "minimum_credits": 28,
+      "semantics": "elective_minimum",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 65,
+        "line_end": 65,
+        "raw_text": "## **5.5 Khối kiến thức chuyên ngành**"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": [],
+      "eligibility_policy": {
+        "open": true,
+        "requires_approval_for_unlisted": true,
+        "text": "Sinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 28 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong TTĐPT, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13.",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 65,
+          "line_end": 70,
+          "raw_text": "## **5.5 Khối kiến thức chuyên ngành**\n\nSinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 28 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong TTĐPT, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13.\n\nBảng 13: Bảng phân bổ các môn học trong khối kiến thức chuyên ngành\n"
+        }
+      }
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:free_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "minimum_credits": 6,
+      "semantics": "elective_minimum",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "## **5.6 Khối kiến thức khác và tự chọn tự do**"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": [],
+      "eligibility_policy": {
+        "open": true,
+        "requires_approval_for_unlisted": true,
+        "no_equivalent_double_count": true,
+        "text": "Sinh viên cần tích lũy tối thiểu 6 tín chỉ cho các môn tự chọn tự do. Sinh viên có thể chọn học:\n\nü Các môn học chuyên ngành, nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành.\n\nü Hoặc, các môn học chuyên đề tốt nghiệp, nếu các môn học này chưa được tính trong khối kiến thức tốt nghiệp.\n\nü Hoặc, các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT hoặc của các Trường đại học khác trong ĐHQG –HCM hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy.\n\nü Hoặc, các môn thực tập quốc tế khi sinh viên tham gia chương trình giao lưu, trao đổi sinh viên quốc tế và được Đơn vị phụ trách chuyên môn công nhận.\n",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 110,
+          "line_end": 115,
+          "raw_text": "## **5.6 Khối kiến thức khác và tự chọn tự do**\n\nSinh viên cần tích lũy tối thiểu 6 tín chỉ cho các môn tự chọn tự do. Sinh viên có thể chọn học:\n\nü Các môn học chuyên ngành, nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành.\n"
+        }
+      }
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:graduation",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation",
+      "minimum_credits": 10,
+      "semantics": "declared_block_total",
+      "specialization_id": null,
+      "source": {
+        "file": "data/sources/multimedia.updated.md",
+        "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+        "line_start": 139,
+        "line_end": 139,
+        "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**"
+      },
+      "verification_status": "source_supported",
+      "issue_ids": []
+    }
+  ],
+  "graduation_pathways": {
+    "mode": "choose_one_pathway",
+    "pathways": [
+      {
+        "pathway_id": "project_and_seminar",
+        "label": "Đồ án 6 TC và một chuyên đề 4 TC",
+        "group_id": "pathway_project_and_seminar",
+        "required_course_codes": [
+          "MM504"
+        ],
+        "choose_courses": {
+          "rule": "choose_one_course",
+          "min_courses": 1,
+          "minimum_credits": 4,
+          "eligible_course_codes": [
+            "MM205",
+            "MM207",
+            "MM210",
+            "MM213",
+            "MM219",
+            "MM220"
+          ],
+          "excludes_from_requirement": "specialization_elective"
+        },
+        "credits_required": 10,
+        "conditions": [
+          {
+            "type": "external_regulation_reference",
+            "text": "Điều kiện đăng ký và công nhận cần đối chiếu quy chế, không tự xác nhận đủ điều kiện tốt nghiệp.",
+            "computable": false
+          }
+        ],
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "verification_status": "source_supported"
+      },
+      {
+        "pathway_id": "enterprise_project",
+        "label": "Đồ án tốt nghiệp tại doanh nghiệp",
+        "group_id": "pathway_enterprise_project",
+        "required_course_codes": [
+          "MM506"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [
+          {
+            "type": "external_regulation_reference",
+            "text": "Điều kiện đăng ký và công nhận cần đối chiếu quy chế, không tự xác nhận đủ điều kiện tốt nghiệp.",
+            "computable": false
+          }
+        ],
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "verification_status": "source_supported"
+      },
+      {
+        "pathway_id": "thesis",
+        "label": "Khóa luận tốt nghiệp",
+        "group_id": "pathway_thesis",
+        "required_course_codes": [
+          "MM505"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [
+          {
+            "type": "external_regulation_reference",
+            "text": "Điều kiện đăng ký và công nhận cần đối chiếu quy chế, không tự xác nhận đủ điều kiện tốt nghiệp.",
+            "computable": false
+          }
+        ],
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "verification_status": "source_supported"
+      }
+    ],
+    "mandatory_companions": []
+  },
+  "equivalence_rules": {
+    "code_mappings": []
+  },
+  "placeholders": [],
+  "notes": [],
+  "totals": {
+    "declared_program_total": 120,
+    "derived_sum_of_declared_top_level_blocks": 120
+  },
+  "validation": {
+    "status": "needs_review",
+    "issue_ids": [
+      "ISS-TTDPT-001",
+      "ISS-TTDPT-012"
+    ],
+    "global_issue_ids": [
+      "ISS-GLB-001",
+      "ISS-GLB-002"
+    ],
+    "updated_sources": [
+      "data/sources/multimedia.updated.md"
+    ],
+    "historical_validation": "../../validation/validation-summary.json"
+  },
+  "issues": [
+    {
+      "issue_id": "ISS-TTDPT-001",
+      "severity": "MEDIUM",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "TC khác LT + TH: MM222",
+      "description": "Dòng MM222 có TC=4, LT=3, TH=0 nên TC ≠ LT+TH. Giữ nguyên cả ba giá trị gốc, không tự sửa.",
+      "source_excerpts": [
+        {
+          "line": 230,
+          "text": "38 MM222 An ninh thông tin trong truyền thông đa phương tiện"
+        }
+      ],
+      "affected_course_codes": [
+        "MM222"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [
+        "Lỗi nhập liệu ở LT/TH hoặc TC",
+        "Môn có quy ước tín chỉ đặc biệt (ví dụ giờ tự học)"
+      ],
+      "suggested_action": "Đối chiếu với đề cương chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "credit_lt_th_split_only"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng \"Tổng số tín chỉ\" không khớp khai báo khối",
+      "description": "Tổng khai báo trong bảng khác số khai báo ở tiêu đề.",
+      "source_excerpts": [
+        {
+          "line": 394,
+          "text": "Tổng số tín chỉ 120"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "none"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "6 mã môn xuất hiện nhiều lần trong cùng chương trình",
+      "description": "Mỗi mã môn chỉ có MỘT course_membership; mọi lần xuất hiện được giữ trong occurrences (kèm nhóm và dòng nguồn). Không tính trùng tín chỉ.",
+      "source_excerpts": [
+        {
+          "course_code": "MM205",
+          "lines": [
+            222,
+            416
+          ],
+          "groups": [
+            "direction_ai",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM207",
+          "lines": [
+            226,
+            418
+          ],
+          "groups": [
+            "direction_ai",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM210",
+          "lines": [
+            241,
+            420
+          ],
+          "groups": [
+            "direction_design",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM213",
+          "lines": [
+            247,
+            422
+          ],
+          "groups": [
+            "direction_design",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM219",
+          "lines": [
+            282,
+            424
+          ],
+          "groups": [
+            "direction_marketing",
+            "seminar_list"
+          ]
+        },
+        {
+          "course_code": "MM220",
+          "lines": [
+            284,
+            426
+          ],
+          "groups": [
+            "direction_marketing",
+            "seminar_list"
+          ]
+        }
+      ],
+      "affected_course_codes": [
+        "MM205",
+        "MM207",
+        "MM210",
+        "MM213",
+        "MM219",
+        "MM220"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "direction_ai",
+        "direction_design",
+        "direction_marketing",
+        "seminar_list"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-004",
+      "severity": "HIGH",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Yêu cầu chuyên ngành tự chọn: 32 TC ở mục 5.5 nhưng 28 TC ở mục 5.7",
+      "description": "Mục 5.5 nói tích lũy tối thiểu 32 TC; mục 5.7 nói chuyên đề \"không được tính trong 28 tín chỉ môn chuyên ngành tự chọn\". Cộng các khối với 32 cho đúng 120 TC; với 28 chỉ 116.",
+      "source_excerpts": [
+        {
+          "line": 195,
+          "text": "Sinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 32 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong Truyền thông Đa phương tiện, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13."
+        },
+        {
+          "line": 395,
+          "text": "Các môn chuyên đề là các môn chuyên ngành yêu cầu kiến thức tổng quan và chuyên sâu của 3 hướng ngành được quy định trong chương trình đào tạo. Sinh viên có thể đăng ký học một môn trong Bảng 16 để hoàn thành 4 tín chỉ môn chuyên đề. Môn được đăng ký làm môn chuyên đề sẽ không được tính trong 28 tín chỉ môn chuyên ngành tự chọn."
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [
+        "Con số 28 là phiên bản cũ",
+        "Con số 28 dành cho cách tính khác (chuyên đề tách riêng)"
+      ],
+      "suggested_action": "Xác nhận số TC tối thiểu chuyên ngành tự chọn.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "specialization_elective_calculation",
+        "program_total_credits"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-005",
+      "severity": "MEDIUM",
+      "category": "elective_rule",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Môn chuyên đề (Bảng 16) cũng nằm trong danh sách chuyên ngành tự chọn (Bảng 13)",
+      "description": "6 môn xuất hiện hai lần; nguồn nói môn đăng ký làm chuyên đề không tính vào chuyên ngành tự chọn. Một membership, hai occurrence; quy tắc không tính trùng được ghi thành special_requirement.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "MM205",
+        "MM207",
+        "MM210",
+        "MM213",
+        "MM219",
+        "MM220"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective",
+        "seminar_list"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "resolved",
+      "blocks": [
+        "double_counting"
+      ],
+      "resolution": {
+        "previous_status": "needs_human_verification",
+        "change_id": "curriculum-correction-2026-10-20",
+        "source": {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 139,
+          "line_end": 144,
+          "raw_text": "## **5.7 Khối kiến thức tốt nghiệp**\n\nKhối kiến thức tốt nghiệp có 10 tín chỉ. Sinh viên chọn 1 trong 3 hình thức tốt nghiệp sau:\n\n· Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\n"
+        },
+        "change": "Rebuilt sections 5.3–5.7: 45+31+28+6+10=120; MM302 elective; mutually exclusive seminar allocation.",
+        "affected_objects": [
+          "truyen-thong-da-phuong-tien"
+        ]
+      }
+    },
+    {
+      "issue_id": "ISS-TTDPT-006",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Môn chuyên đề placeholder \"MM***\" (4 TC) không phải mã môn thật",
+      "description": "Lưu trong placeholders.",
+      "source_excerpts": [
+        {
+          "line": 370,
+          "text": "64 MM***"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-007",
+      "severity": "LOW",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "MM225 có ký hiệu TH bất thường \"1(1)*\"",
+      "description": "Đã đọc TH = 1, giữ raw trong credit_raw và credit_notes.",
+      "source_excerpts": [
+        {
+          "line": 263,
+          "text": "50 MM225"
+        }
+      ],
+      "affected_course_codes": [
+        "MM225"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng \"Tổng số tín chỉ 120\" nằm cuối Bảng 15",
+      "description": "Được ghi là tổng khai báo toàn chương trình (120). Tổng các khối cấp cao nhất cũng bằng 120.",
+      "source_excerpts": [
+        {
+          "line": 394,
+          "text": "Tổng số tín chỉ 120"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-009",
+      "severity": "LOW",
+      "category": "naming",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Tên nhóm đại cương khác nhau giữa đoạn mô tả và bảng; lỗi chính tả tiếng Anh",
+      "description": "“Khoa học xã hội – Kinh tế - Quản lý” vs “… – Nghệ thuật - …”; \"Marketting\", \"Insdustry\". Giữ nguyên.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-010",
+      "severity": "LOW",
+      "category": "credit_integrity",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Dòng Ngoại ngữ có cột phòng TN chứa văn bản mã môn",
+      "description": "Đã bỏ qua cột đó, giữ raw_text.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-011",
+      "severity": "MEDIUM",
+      "category": "cross_program",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "title": "Hướng ngành chỉ là phân nhóm tổ chức",
+      "description": "Nguồn không bắt buộc chọn một hướng; tối thiểu 32 TC áp dụng cho toàn danh sách.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialization_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTDPT-012",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "severity": "MEDIUM",
+      "title": "LT/TH của MM213 khác nhau giữa hai bảng",
+      "description": "Bảng 13 ghi 4/2/1, Bảng 16 ghi 4/3/1. Giữ từng lần xuất hiện; không tự sửa thành phần tín chỉ.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "credit_lt_th_split_only"
+      ],
+      "source": [
+        {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 93,
+          "line_end": 93,
+          "raw_text": "| 49      | MM213                                           | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                                | tự chọn                                 | 4             | 2             | 1                                        |   |              |   |"
+        },
+        {
+          "file": "data/sources/multimedia.updated.md",
+          "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+          "line_start": 171,
+          "line_end": 171,
+          "raw_text": "| 4      | MM213     | Quản lý dự án truyền thông đa phương tiện<br>Multimedia project management                               |               | tự chọn                                | 4             | 3             | 1(\\*)                                  |                            |"
+        }
+      ]
+    }
+  ],
+  "specializations": [],
+  "credit_allocation_policy": {
+    "exclusive_groups": [
+      "specialization_elective",
+      "free_elective",
+      "graduation"
+    ],
+    "one_course_one_allocation": true,
+    "source": {
+      "file": "data/sources/multimedia.updated.md",
+      "sha256": "ce99c32f16829323fea20e37f4207733b2e3a9d864d9490df13c3e1088f09142",
+      "line_start": 161,
+      "line_end": 166,
+      "raw_text": "Các môn chuyên đề là các môn chuyên ngành yêu cầu kiến thức tổng quan và chuyên sâu của 3 hướng ngành được quy định trong chương trình đào tạo. Sinh viên có thể đăng ký học một môn trong Bảng 16 để hoàn thành 4 tín chỉ môn chuyên đề. Môn được đăng ký làm môn chuyên đề sẽ không được tính trong 28 tín chỉ môn chuyên ngành tự chọn.\n\nBảng16: Danh sách các môn học Chuyên đề tốt nghiệp\n\n| **TT** | **Mã MH** | **Tên MH**                                                                                               |               | **Loại MH**<br>**(bắt buộc/ tự chọn)** | **Tín chỉ**   |               |                                        | **Phòng TN**<br>**(\\*\\*)** |\n| ------ | --------- | -------------------------------------------------------------------------------------------------------- | ------------- | -------------------------------------- | ------------- | ------------- | -------------------------------------- | -------------------------- |"
+    }
+  }
+}

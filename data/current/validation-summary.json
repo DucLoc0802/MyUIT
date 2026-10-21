@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "check": "all_twelve_parse_and_references_validate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cohorts_and_versions_remain_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_unaffected_curricula_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "requirements_index_regenerated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "groups_index_regenerated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "courses_index_regenerated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_digests_match_archived_bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "open_issues_derived_from_statuses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "httt_75_23_45_7_and_two_specializations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "httt_single_3_credit_seminar_is_insufficient",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "se409_excluded_from_seminars_but_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "multimedia_rebuilt_120_credit_structure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "multimedia_seminar_double_count_rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "missing_credit_not_zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_invented_semester_fields",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "limitations": [
+    "Historical original TXT roundtrip not executable: original TXT files not supplied.",
+    "This validation does not certify cohort applicability or graduation eligibility."
+  ]
+}

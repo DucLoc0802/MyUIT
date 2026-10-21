@@ -1,0 +1,1715 @@
+{
+  "schema_version": "1.0",
+  "note": "Chỉ mục các requirement; đối tượng đầy đủ nằm trong curricula/*.json.",
+  "rule_types_used": [
+    "choose_n_courses",
+    "choose_one_course",
+    "choose_one_pathway",
+    "minimum_course_count",
+    "minimum_credits",
+    "required_course",
+    "special_requirement",
+    "unresolved_requirement"
+  ],
+  "requirements": [
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:credits:general_education",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:credits:specialized",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 24,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:credits:foundation",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 35,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:credits:internship",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:credits:free_elective",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 9,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-TMDT-002"
+      ]
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:special_pe_defense",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:graduation_pathway_choice",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thuong-mai-dien-tu:req:graduation_summary_unresolved",
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-TMDT-001",
+        "ISS-TMDT-005"
+      ]
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:general_education",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:specialized",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 15,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-HTTT-002",
+        "ISS-HTTT-008"
+      ]
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:foundation",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 23,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:internship",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:free_elective",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 7,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-HTTT-003"
+      ]
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:special_pe_defense",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:graduation_pathway_choice",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:graduation_summary_unresolved",
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-HTTT-001",
+        "ISS-HTTT-006"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:general_education",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-KTMT-002"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:foundation",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:internship",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:free_elective",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KTMT-003"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized_elective_group_1",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KTMT-009"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:special_pe_defense",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_pathway_choice",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_summary_unresolved",
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-KTMT-001",
+        "ISS-KTMT-006"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:xy_formula",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "specialization",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-KHDL-003"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:general",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ly-luan-chinh-tri-va-phap-luat",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ly-luan-chinh-tri-va-phap-luat",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KHDL-001"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "semantics": "declared_block_total",
+      "minimum_credits": 18,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KHDL-001"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ngoai-ngu",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ky-nang-nghe-nghiep",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ky-nang-nghe-nghiep",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KHDL-001"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:professional",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "professional",
+      "semantics": "declared_block_total",
+      "minimum_credits": 72,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:foundation",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 42,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:gioi-thieu-nganh",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "gioi-thieu-nganh",
+      "semantics": "declared_block_total",
+      "minimum_credits": 1,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-lap-trinh",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "kien-thuc-ve-lap-trinh",
+      "semantics": "declared_block_total",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-co-so-du-lieu",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "kien-thuc-ve-co-so-du-lieu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-mang-may-tinh",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "kien-thuc-ve-mang-may-tinh",
+      "semantics": "declared_block_total",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-phan-cung-may-tinh",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "kien-thuc-ve-phan-cung-may-tinh",
+      "semantics": "declared_block_total",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-nen-tang-ve-khoa-hoc-du-lieu",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "kien-thuc-nen-tang-ve-khoa-hoc-du-lieu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 19,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:specialization",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization",
+      "semantics": "declared_block_total",
+      "minimum_credits": 30,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KHDL-003"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:specialization_elective",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 24,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:free_elective",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:graduation",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:graduation_internship",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation_internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:choose_one:pet01_iel01",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:choose_one:pet02_iel02",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:special_pe_defense",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:transition_equivalences",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-du-lieu:req:graduation_pathway_choice",
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:general",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 43,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:political_law",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "political_law",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foreign_language",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foreign_language",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:math_it_science",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "math_it_science",
+      "semantics": "declared_block_total",
+      "minimum_credits": 10,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:social_arts_econ_mgmt",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "social_arts_econ_mgmt",
+      "semantics": "declared_block_total",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 27,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_required",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_required",
+      "semantics": "declared_block_total",
+      "minimum_credits": 23,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:specialization_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 32,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-TTDPT-004",
+        "ISS-TTDPT-005"
+      ]
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:free_elective",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:graduation",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-TTDPT-002"
+      ]
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:graduation_internship",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation_internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:choose_one:pet01_iel01",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "foreign_language",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:choose_one:pet02_iel02",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "foreign_language",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:special_pe_defense",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:graduation_pathway_choice",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:pathway_seminar_selection",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:no_double_count_seminar",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-TTDPT-004",
+        "ISS-TTDPT-005"
+      ]
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:directions_are_groupings",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "truyen-thong-da-phuong-tien:req:program_total_declared",
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": null,
+      "semantics": "declared_program_total",
+      "minimum_credits": 120,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:general",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:cac-mon-ly-luan-chinh-tri",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "cac-mon-ly-luan-chinh-tri",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-MMTTTDL-001"
+      ]
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "semantics": "declared_block_total",
+      "minimum_credits": 22,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-MMTTTDL-001"
+      ]
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:ngoai-ngu",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:foundation",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 51,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:specialization",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization",
+      "semantics": "elective_minimum",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-MMTTTDL-007"
+      ]
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:free_elective",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:choose_one:pet01_iel01",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:choose_one:pet02_iel02",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:special_pe_defense",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:graduation_pathway_choice",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:pathway_seminar_selection",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:specialization_choose_4",
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_type": "choose_n_courses",
+      "scope_group_id": "specialization",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-MMTTTDL-007"
+      ]
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:general",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:cac-mon-ly-luan-chinh-tri",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "cac-mon-ly-luan-chinh-tri",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-ATTT-001"
+      ]
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "semantics": "declared_block_total",
+      "minimum_credits": 22,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-ATTT-001"
+      ]
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:ngoai-ngu",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:foundation",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 53,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:spec_network_security",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "spec_network_security",
+      "semantics": "elective_minimum",
+      "minimum_credits": 9,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:spec_quantum_security",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "spec_quantum_security",
+      "semantics": "elective_minimum",
+      "minimum_credits": 9,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:credits:free_elective",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-ATTT-002"
+      ]
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:choose_one:pet01_iel01",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:choose_one:pet02_iel02",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:special_pe_defense",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:graduation_pathway_choice",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:pathway_seminar_selection",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:specialization_choice",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "an-toan-thong-tin:req:quantum_required_course",
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_type": "required_course",
+      "scope_group_id": "spec_quantum_security",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:general",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 43,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:cac-mon-ly-luan-chinh-tri",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "cac-mon-ly-luan-chinh-tri",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KTPM-001"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "semantics": "declared_block_total",
+      "minimum_credits": 18,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KTPM-001"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:ngoai-ngu",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 49,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation_required",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_required",
+      "semantics": "declared_block_total",
+      "minimum_credits": 41,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation_elective",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:specialization_elective",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 16,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:credits:free_elective",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-KTPM-004"
+      ]
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:choose_one:pet01_iel01",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:choose_one:pet02_iel02",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:special_pe_defense",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:graduation_pathway_choice",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:pathway_seminar_selection",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "minimum_course_count",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "ky-thuat-phan-mem:req:electives_do_not_split_by_direction",
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:xy_formula",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "specialization",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-CNTT-002"
+      ]
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:general",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:cac-mon-ly-luan-chinh-tri-va-phap-luat",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "cac-mon-ly-luan-chinh-tri-va-phap-luat",
+      "semantics": "declared_block_total",
+      "minimum_credits": 13,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-CNTT-001"
+      ]
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "semantics": "declared_block_total",
+      "minimum_credits": 18,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-CNTT-001"
+      ]
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:ngoai-ngu",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:cac-mon-hoc-khac",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "cac-mon-hoc-khac",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-CNTT-001"
+      ]
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:professional",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "professional",
+      "semantics": "declared_block_total",
+      "minimum_credits": 73,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 53,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation_part1",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_part1",
+      "semantics": "declared_block_total",
+      "minimum_credits": 25,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation_part2",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_part2",
+      "semantics": "declared_block_total",
+      "minimum_credits": 28,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:specialization",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization",
+      "semantics": "declared_block_total",
+      "minimum_credits": 20,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-CNTT-002"
+      ]
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:specialization_elective",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialization_elective",
+      "semantics": "elective_minimum",
+      "minimum_credits": 14,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:free_elective",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:graduation",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:credits:graduation_internship",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "graduation_internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:choose_one:pet01_iel01",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:choose_one:pet02_iel02",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "choose_one_course",
+      "scope_group_id": "ngoai-ngu",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:special_pe_defense",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:transition_equivalences",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "cong-nghe-thong-tin:req:graduation_pathway_choice",
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:general_education",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 56,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:specialized",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 12,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-TKVM-002"
+      ]
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:foundation",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 46,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:internship",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:free_elective",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 6,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-TKVM-003"
+      ]
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:credits:specialized_elective_group_1",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": [
+        "ISS-TKVM-009"
+      ]
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:special_pe_defense",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:graduation_pathway_choice",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "thiet-ke-vi-mach:req:graduation_summary_unresolved",
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-TKVM-001",
+        "ISS-TKVM-006"
+      ]
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:general_education",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:specialized",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 57,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-TTNT-002"
+      ]
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:free_elective",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 8,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_1",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_2",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_2",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_3",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_3",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:special_pe_defense",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_pathway_choice",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_summary_unresolved",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-TTNT-001",
+        "ISS-TTNT-005"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:general_education",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:specialized",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 16,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "verification_status": "needs_review",
+      "issue_ids": [
+        "ISS-KHMT-002"
+      ]
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:free_elective",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 10,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_1",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_2",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_2",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_3",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "minimum_credits",
+      "scope_group_id": "foundation_elective_group_3",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "verification_status": "source_supported",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:special_pe_defense",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "special_requirement",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:graduation_pathway_choice",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "choose_one_pathway",
+      "scope_group_id": null,
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "khoa-hoc-may-tinh:req:graduation_summary_unresolved",
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_type": "unresolved_requirement",
+      "scope_group_id": "graduation_summary",
+      "semantics": null,
+      "minimum_credits": null,
+      "verification_status": "unresolved",
+      "issue_ids": [
+        "ISS-KHMT-001",
+        "ISS-KHMT-005"
+      ]
+    }
+  ]
+}

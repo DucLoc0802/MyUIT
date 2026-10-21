@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect, type Locator } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -192,7 +193,7 @@ test('personal academic timetable matches the approved semester cards and period
     await page.request.get('/api/v1/events?from=2026-10-05&to=2026-10-11')
   ).json();
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   const personal = page.locator('.personal-period-table');
   await expect(personal.locator('.calendar-weekday time')).toHaveText([
     '5',
@@ -206,13 +207,13 @@ test('personal academic timetable matches the approved semester cards and period
   await expect(personal.locator('.academic-period-label')).toHaveCount(10);
   await expect(
     personal.getByRole('rowheader', {
-      name: 'Tiết 1 07:30–08:15',
+      name: 'Tiết 1',
       exact: true,
     }),
   ).toBeVisible();
   await expect(
     personal.getByRole('rowheader', {
-      name: 'Tiết 10 16:15–17:00',
+      name: 'Tiết 10',
       exact: true,
     }),
   ).toBeVisible();
@@ -300,7 +301,7 @@ test('personal academic timetable matches the approved semester cards and period
     const bounds = await scroll.boundingBox();
     expect(Math.abs(axis!.x - bounds!.x)).toBeLessThan(3);
     const row = personal.getByRole('rowheader', {
-      name: 'Tiết 8 14:30–15:15',
+      name: 'Tiết 8',
       exact: true,
     });
     await row.scrollIntoViewIfNeeded();

@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "total_checks": 62,
+  "passed": 62,
+  "failed": 0,
+  "all_passed": true,
+  "note": "Các kiểm tra này thực sự đã chạy (validate.py) trên JSON đã sinh và file nguồn.",
+  "checks": [
+    {
+      "check": "all_json_parse",
+      "passed": true,
+      "detail": "22 files"
+    },
+    {
+      "check": "twelve_curricula",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "check": "all_source_files_processed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "schema_keys_consistent_across_curricula",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "check": "referential_integrity",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no_semester_fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "numeric_fields_valid_and_missing_is_null",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "codes_roundtrip:an-toan-thong-tin",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:an-toan-thong-tin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:an-toan-thong-tin",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:cong-nghe-thong-tin",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:cong-nghe-thong-tin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:cong-nghe-thong-tin",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:he-thong-thong-tin",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:he-thong-thong-tin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:he-thong-thong-tin",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:khoa-hoc-du-lieu",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:khoa-hoc-du-lieu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:khoa-hoc-du-lieu",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:khoa-hoc-may-tinh",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:khoa-hoc-may-tinh",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:khoa-hoc-may-tinh",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:ky-thuat-may-tinh",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:ky-thuat-may-tinh",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:ky-thuat-may-tinh",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:ky-thuat-phan-mem",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:ky-thuat-phan-mem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:ky-thuat-phan-mem",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:mang-may-tinh-va-truyen-thong-du-lieu",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:mang-may-tinh-va-truyen-thong-du-lieu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:mang-may-tinh-va-truyen-thong-du-lieu",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:thiet-ke-vi-mach",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:thiet-ke-vi-mach",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:thiet-ke-vi-mach",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:thuong-mai-dien-tu",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:thuong-mai-dien-tu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:thuong-mai-dien-tu",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:tri-tue-nhan-tao",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:tri-tue-nhan-tao",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:tri-tue-nhan-tao",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "codes_roundtrip:truyen-thong-da-phuong-tien",
+      "passed": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "code_in_raw_text:truyen-thong-da-phuong-tien",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reconciliation_ok:truyen-thong-da-phuong-tien",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "KTPM_general_43_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_foundation_49_41_8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_no_per_direction_min",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_specialized_16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_PET_IEL_choose_one",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_MM225_missing_null",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_three_pathways",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KTPM_STT_range_conflict_reported",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HTTT_general_45",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HTTT_CN_15_preserved_75_computed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HTTT_IS401_IS503_alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HTTT_summary_no_double_membership",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HTTT_free_elective_7_kept",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TTDPT_32_vs_28_flagged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TTDPT_MM222_mismatch_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_elective_pool_marked_compulsory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "contradictions_have_issues",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every_requirement_has_traceability_entry",
+      "passed": true,
+      "detail": "no source: ['ky-thuat-phan-mem:req:electives_do_not_split_by_direction']"
+    },
+    {
+      "check": "declared_numbers_found_in_evidence_text",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

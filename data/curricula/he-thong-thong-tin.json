@@ -1,0 +1,4041 @@
+{
+  "schema_version": "1.0",
+  "curriculum_id": "he-thong-thong-tin",
+  "program": {
+    "name": "Hệ thống thông tin",
+    "name_status": "provisional_from_filename",
+    "name_corroboration": {
+      "course_code": "IS005",
+      "course_name": "Giới thiệu ngành Hệ thống Thông tin"
+    },
+    "specialization": null,
+    "cohort": null,
+    "version": null,
+    "identity_status": "provisional",
+    "source_file": "Hệ_thống_thông_tin.txt",
+    "source_file_display_name": "Hệ thống thông tin.txt",
+    "source_format": "table_blocks_dc_cn_csn"
+  },
+  "source_file_stats": {
+    "bytes": 4295,
+    "total_lines": 89,
+    "was_nfc": true,
+    "had_crlf": true
+  },
+  "normalization": {
+    "unicode": "NFC",
+    "line_endings": "LF",
+    "whitespace": "collapsed in names; raw_text keeps source row text (NFC)",
+    "line_numbers": "1-based, identical to original file"
+  },
+  "knowledge_groups": [
+    {
+      "group_id": "general_education",
+      "name": "Khối kiến thức giáo dục đại cương",
+      "original_name": "ĐC",
+      "abbreviation_label": "ĐC",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 45,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức giáo dục đại cương"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 3,
+        "raw_text": "ĐC"
+      },
+      "calculated": {
+        "direct_rows": 18,
+        "compulsory_credits_direct": 45,
+        "compulsory_lt_direct": 44,
+        "compulsory_th_direct": 1,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 45
+      },
+      "credit_check": {
+        "group_id": "general_education",
+        "kind": "block",
+        "declared": 45,
+        "declared_basis": "heading_text",
+        "expected_with_children": 45,
+        "expected_without_inferred_children": 45,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "specialized",
+      "name": "Khối kiến thức chuyên ngành",
+      "original_name": "CN",
+      "abbreviation_label": "CN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 15,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức chuyên ngành"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 25,
+        "raw_text": "CN"
+      },
+      "calculated": {
+        "direct_rows": 22,
+        "compulsory_credits_direct": 75,
+        "compulsory_lt_direct": 62,
+        "compulsory_th_direct": 13,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 75
+      },
+      "credit_check": {
+        "group_id": "specialized",
+        "kind": "block",
+        "declared": 15,
+        "declared_basis": "heading_text",
+        "expected_with_children": 75,
+        "expected_without_inferred_children": 75,
+        "alt_values": [],
+        "status": "mismatch"
+      }
+    },
+    {
+      "group_id": "foundation",
+      "name": "Khối kiến thức cơ sở ngành",
+      "original_name": "CSN",
+      "abbreviation_label": "CSN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 23,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 51,
+        "raw_text": "CSN"
+      },
+      "calculated": {
+        "direct_rows": 7,
+        "compulsory_credits_direct": 23,
+        "compulsory_lt_direct": 18,
+        "compulsory_th_direct": 5,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 23
+      },
+      "credit_check": {
+        "group_id": "foundation",
+        "kind": "block",
+        "declared": 23,
+        "declared_basis": "heading_text",
+        "expected_with_children": 23,
+        "expected_without_inferred_children": 23,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "internship",
+      "name": "Thực tập tốt nghiệp",
+      "original_name": "TTTN",
+      "abbreviation_label": "TTTN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 2,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Thực tập tốt nghiệp"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 62,
+        "raw_text": "TTTN"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 2,
+        "compulsory_lt_direct": 2,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 2
+      },
+      "credit_check": {
+        "group_id": "internship",
+        "kind": "block",
+        "declared": 2,
+        "declared_basis": "heading_text",
+        "expected_with_children": 2,
+        "expected_without_inferred_children": 2,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "free_elective",
+      "name": "Tự chọn tự do",
+      "original_name": "Tự chọn tự do",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "pool",
+      "default_course_type": "free_elective",
+      "default_type_basis": "section_heading",
+      "declared_credits": 7,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Tự chọn tự do"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 67,
+        "raw_text": "Tự chọn tự do"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 2
+      },
+      "credit_check": {
+        "group_id": "free_elective",
+        "kind": "pool",
+        "declared": 7,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 2,
+        "pool_distinct_courses": 1,
+        "status": "pool_insufficient"
+      }
+    },
+    {
+      "group_id": "graduation_thesis",
+      "name": "Khóa luận tốt nghiệp",
+      "original_name": "KLTN",
+      "abbreviation_label": "KLTN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khóa luận tốt nghiệp"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 72,
+        "raw_text": "KLTN"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_thesis",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "graduation_enterprise_project",
+      "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "original_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Đồ án tốt nghiệp tại doanh nghiệp"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 77,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_enterprise_project",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "graduation_summary",
+      "name": "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)",
+      "original_name": "3.5. Khối kiến thức tốt nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "summary_listing",
+      "structural_kind": "summary_listing",
+      "default_course_type": "unknown",
+      "default_type_basis": "not_stated",
+      "declared_credits": null,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": null,
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+      ],
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 81,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 0,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 0
+      },
+      "credit_check": {
+        "group_id": "graduation_summary",
+        "kind": "summary_listing",
+        "declared": null,
+        "declared_basis": null
+      }
+    }
+  ],
+  "course_memberships": [
+    {
+      "membership_id": "he-thong-thong-tin:MA006",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "MA006",
+      "course_name": "Giải tích",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0001",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "raw_text": "1\tMA006\tGiải tích\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:MA003",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "MA003",
+      "course_name": "Đại số tuyến tính",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0002",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "raw_text": "2\tMA003\tĐại số tuyến tính\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT001",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT001",
+      "course_name": "Nhập môn lập trình",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0003",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 8,
+            "line_end": 8,
+            "raw_text": "3\tIT001\tNhập môn lập trình\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:ENG01",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "ENG01",
+      "course_name": "Anh văn 1",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0004",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 9,
+            "line_end": 9,
+            "raw_text": "4\tENG01\tAnh văn 1\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:ME001",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "ME001",
+      "course_name": "Giáo dục quốc phòng",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0005",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 10,
+            "line_end": 10,
+            "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:MA004",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "MA004",
+      "course_name": "Cấu trúc rời rạc",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0006",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 11,
+            "line_end": 11,
+            "raw_text": "6\tMA004\tCấu trúc rời rạc\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:MA005",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "MA005",
+      "course_name": "Xác suất thống kê",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0007",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 12,
+            "line_end": 12,
+            "raw_text": "7\tMA005\tXác suất thống kê\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:ENG02",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "ENG02",
+      "course_name": "Anh văn 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0008",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 13,
+            "line_end": 13,
+            "raw_text": "8\tENG02\tAnh văn 2\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS007",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS007",
+      "course_name": "Triết học Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0009",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 14,
+            "line_end": 14,
+            "raw_text": "9\tSS007\tTriết học Mác – Lênin\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS008",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS008",
+      "course_name": "Kinh tế chính trị Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0010",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 15,
+            "line_end": 15,
+            "raw_text": "10\tSS008\tKinh tế chính trị Mác – Lênin\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:ENG03",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "ENG03",
+      "course_name": "Anh văn 3",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0011",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 16,
+            "line_end": 16,
+            "raw_text": "11\tENG03\tAnh văn 3\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS004",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS004",
+      "course_name": "Kỹ năng nghề nghiệp",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0012",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 17,
+            "line_end": 17,
+            "raw_text": "12\tSS004\tKỹ năng nghề nghiệp\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS006",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS006",
+      "course_name": "Pháp luật đại cương",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0013",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 18,
+            "line_end": 18,
+            "raw_text": "13\tSS006\tPháp luật đại cương\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:PE231",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "PE231",
+      "course_name": "Giáo dục thể chất 1",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0014",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 19,
+            "line_end": 19,
+            "raw_text": "14\tPE231\tGiáo dục thể chất 1\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS010",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS010",
+      "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0015",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 20,
+            "line_end": 20,
+            "raw_text": "15\tSS010\tLịch sử Đảng Cộng sản Việt Nam\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:PE232",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "PE232",
+      "course_name": "Giáo dục thể chất 2",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0016",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 21,
+            "line_end": 21,
+            "raw_text": "16\tPE232\tGiáo dục thể chất 2\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS003",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS003",
+      "course_name": "Tư tưởng Hồ Chí Minh",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0017",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 22,
+            "line_end": 22,
+            "raw_text": "17\tSS003\tTư tưởng Hồ Chí Minh\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:SS009",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "SS009",
+      "course_name": "Chủ nghĩa xã hội khoa học",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0018",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 23,
+            "line_end": 23,
+            "raw_text": "18\tSS009\tChủ nghĩa xã hội khoa học\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS201",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS201",
+      "course_name": "Phân tích thiết kế hệ thống",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0019",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 28,
+            "line_end": 28,
+            "raw_text": "1\tIS201\tPhân tích thiết kế hệ thống\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS210",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS210",
+      "course_name": "Hệ quản trị cơ sở dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0020",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 29,
+            "line_end": 29,
+            "raw_text": "2\tIS210\tHệ quản trị cơ sở dữ liệu\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS208",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS208",
+      "course_name": "Quản lý dự án công nghệ thông tin",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0021",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 30,
+            "line_end": 30,
+            "raw_text": "3\tIS208\tQuản lý dự án công nghệ thông tin\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS216",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS216",
+      "course_name": "Lập trình Java",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0022",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 31,
+            "line_end": 31,
+            "raw_text": "4\tIS216\tLập trình Java\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS346",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS346",
+      "course_name": "Quản lý dự án công nghệ thông tin y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0023",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 32,
+            "line_end": 32,
+            "raw_text": "5\tIS346\tQuản lý dự án công nghệ thông tin y tế\t3.0\t2.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS349",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS349",
+      "course_name": "Hệ thống y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0024",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 33,
+            "line_end": 33,
+            "raw_text": "6\tIS349\tHệ thống y tế\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS336",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS336",
+      "course_name": "Hoạch định nguồn lực doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0025",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 34,
+            "line_end": 34,
+            "raw_text": "7\tIS336\tHoạch định nguồn lực doanh nghiệp\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS207",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS207",
+      "course_name": "Phát triển ứng dụng web",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0026",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 35,
+            "line_end": 35,
+            "raw_text": "8\tIS207\tPhát triển ứng dụng web\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS217",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS217",
+      "course_name": "Kho dữ liệu và OLAP",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0027",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 36,
+            "line_end": 36,
+            "raw_text": "9\tIS217\tKho dữ liệu và OLAP\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS403",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS403",
+      "course_name": "Phân tích dữ liệu kinh doanh",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0028",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 37,
+            "line_end": 37,
+            "raw_text": "10\tIS403\tPhân tích dữ liệu kinh doanh\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS344",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS344",
+      "course_name": "Quản trị nguồn lực y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0029",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 38,
+            "line_end": 38,
+            "raw_text": "11\tIS344\tQuản trị nguồn lực y tế\t3.0\t2.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS348",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS348",
+      "course_name": "Dịch tễ học",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0030",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 39,
+            "line_end": 39,
+            "raw_text": "12\tIS348\tDịch tễ học\t3.0\t2.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS347",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS347",
+      "course_name": "Thống kê y học",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0031",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 40,
+            "line_end": 40,
+            "raw_text": "13\tIS347\tThống kê y học\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS211",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS211",
+      "course_name": "Cơ sở dữ liệu phân tán",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0032",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 41,
+            "line_end": 41,
+            "raw_text": "14\tIS211\tCơ sở dữ liệu phân tán\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS252",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS252",
+      "course_name": "Khai thác dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0033",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 42,
+            "line_end": 42,
+            "raw_text": "15\tIS252\tKhai thác dữ liệu\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS405",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS405",
+      "course_name": "Dữ liệu lớn",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0034",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 43,
+            "line_end": 43,
+            "raw_text": "16\tIS405\tDữ liệu lớn\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS360",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS360",
+      "course_name": "Quản lý chăm sóc và điều trị",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0035",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 44,
+            "line_end": 44,
+            "raw_text": "17\tIS360\tQuản lý chăm sóc và điều trị\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS361",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS361",
+      "course_name": "Quản lý chuỗi cung ứng dược và thiết bị y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0036",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 45,
+            "line_end": 45,
+            "raw_text": "18\tIS361\tQuản lý chuỗi cung ứng dược và thiết bị y tế\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS362",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS362",
+      "course_name": "Quản trị tài chính và bảo hiểm y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0037",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 46,
+            "line_end": 46,
+            "raw_text": "19\tIS362\tQuản trị tài chính và bảo hiểm y tế\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS345",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS345",
+      "course_name": "AI trong y tế",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0038",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 47,
+            "line_end": 47,
+            "raw_text": "20\tIS345\tAI trong y tế\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:NT118",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "NT118",
+      "course_name": "Phát triển ứng dụng trên thiết bị di động",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0039",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 48,
+            "line_end": 48,
+            "raw_text": "21\tNT118\tPhát triển ứng dụng trên thiết bị di động\t3.0\t2.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:DS312",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "DS312",
+      "course_name": "Xử lý ảnh y khoa",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0040",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 49,
+            "line_end": 49,
+            "raw_text": "22\tDS312\tXử lý ảnh y khoa\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT010",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT010",
+      "course_name": "Tổ chức và cấu trúc máy tính",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0041",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 54,
+            "line_end": 54,
+            "raw_text": "1\tIT010\tTổ chức và cấu trúc máy tính\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS005",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS005",
+      "course_name": "Giới thiệu ngành Hệ thống Thông tin",
+      "course_name_en": null,
+      "credits_total": 1,
+      "credits_theory": 1,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0042",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 1,
+          "credits_theory": 1,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "1.0",
+            "lt": "1.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 55,
+            "line_end": 55,
+            "raw_text": "2\tIS005\tGiới thiệu ngành Hệ thống Thông tin\t1.0\t1.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT002",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT002",
+      "course_name": "Lập trình hướng đối tượng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0043",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 56,
+            "line_end": 56,
+            "raw_text": "3\tIT002\tLập trình hướng đối tượng\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT003",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT003",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0044",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 57,
+            "line_end": 57,
+            "raw_text": "4\tIT003\tCấu trúc dữ liệu và giải thuật\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT004",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT004",
+      "course_name": "Cơ sở dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0045",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 58,
+            "line_end": 58,
+            "raw_text": "5\tIT004\tCơ sở dữ liệu\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT005",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT005",
+      "course_name": "Nhập môn mạng máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0046",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 59,
+            "line_end": 59,
+            "raw_text": "6\tIT005\tNhập môn mạng máy tính\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IT007",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IT007",
+      "course_name": "Hệ điều hành",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0047",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 60,
+            "line_end": 60,
+            "raw_text": "7\tIT007\tHệ điều hành\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS502",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS502",
+      "course_name": "Thực tập doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "internship",
+      "group_ids": [
+        "internship"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0048",
+          "group_id": "internship",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Thực tập tốt nghiệp"
+            ],
+            "line_start": 65,
+            "line_end": 65,
+            "raw_text": "1\tIS502\tThực tập doanh nghiệp\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:INI01",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "INI01",
+      "course_name": "Thực tập quốc tế",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0049",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 70,
+            "line_end": 70,
+            "raw_text": "1\tINI01\tThực tập quốc tế\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS401",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS401",
+      "course_name": "Khóa luận tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 10,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_thesis",
+      "group_ids": [
+        "graduation_thesis",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0050",
+          "group_id": "graduation_thesis",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 10,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "10.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khóa luận tốt nghiệp"
+            ],
+            "line_start": 75,
+            "line_end": 75,
+            "raw_text": "1\tIS401\tKhóa luận tốt nghiệp\t10.0\t10.0\t0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0056",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "he-thong-thong-tin:occ:0050",
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 87,
+            "line_end": 87,
+            "raw_text": "IS401\tKhóa luận tốt nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS503",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS503",
+      "course_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 10,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_enterprise_project",
+      "group_ids": [
+        "graduation_enterprise_project",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0051",
+          "group_id": "graduation_enterprise_project",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 10,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "10.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Đồ án tốt nghiệp tại doanh nghiệp"
+            ],
+            "line_start": 80,
+            "line_end": 80,
+            "raw_text": "1\tIS503\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0\t10.0\t0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0052",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "he-thong-thong-tin:occ:0051",
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 83,
+            "line_end": 83,
+            "raw_text": "IS503\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS407",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS407",
+      "course_name": "Đồ án tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 6,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0053",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 6,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "6.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 84,
+            "line_end": 84,
+            "raw_text": "IS407\tĐồ án tốt nghiệp\t6.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS402",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS402",
+      "course_name": "Điện toán đám mây",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0054",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 3,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 85,
+            "line_end": 85,
+            "raw_text": "IS402\tĐiện toán đám mây\t3.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS353",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS353",
+      "course_name": "Mạng xã hội",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0055",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 3,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 86,
+            "line_end": 86,
+            "raw_text": "IS353\tMạng xã hội\t3.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS355",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS355",
+      "course_name": "Công nghệ Blockchain",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0057",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 88,
+            "line_end": 88,
+            "raw_text": "IS355\tCông nghệ Blockchain\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "he-thong-thong-tin:IS406",
+      "curriculum_id": "he-thong-thong-tin",
+      "course_code": "IS406",
+      "course_name": "Điện toán đám mây và dữ liệu lớn",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "he-thong-thong-tin:occ:0058",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 3,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Hệ_thống_thông_tin.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 89,
+            "line_end": 89,
+            "raw_text": "IS406\tĐiện toán đám mây và dữ liệu lớn\t3.0"
+          }
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "alternative_slots": [],
+  "requirements": [
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 45,
+      "eligible_group_ids": [
+        "general_education"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 15,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 75,
+      "eligible_group_ids": [
+        "specialized"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 15 TC"
+      },
+      "verification_status": "needs_review",
+      "notes": [
+        "declared 15 != listed/expected 75"
+      ],
+      "issue_ids": [
+        "ISS-HTTT-002",
+        "ISS-HTTT-008"
+      ]
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 23,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 23,
+      "eligible_group_ids": [
+        "foundation"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 51,
+        "line_end": 51,
+        "raw_text": "CSN — yêu cầu 23 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "internship",
+      "semantics": "declared_block_total",
+      "minimum_credits": 2,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 2,
+      "eligible_group_ids": [
+        "internship"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 62,
+        "line_end": 62,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 7,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "free_elective"
+      ],
+      "eligible_course_codes": [
+        "INI01"
+      ],
+      "eligible_set_status": "incomplete_listing",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 67,
+        "line_end": 67,
+        "raw_text": "Tự chọn tự do — yêu cầu 7 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": [
+        "ISS-HTTT-003"
+      ]
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_course_codes": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "credit_as_stated": {
+        "ME001": 0,
+        "PE231": 0,
+        "PE232": 0
+      },
+      "description": "Giáo dục thể chất/quốc phòng được nguồn xử lý riêng (\"Tính riêng\" hoặc 0 TC). Theo dõi hoàn thành riêng; không bỏ qua; không dùng quy tắc GPA thông thường.",
+      "counts_toward_declared_block": "not_established_in_source",
+      "gpa_exclusion": "unresolved (không có trong nguồn)",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "curriculum_id": "he-thong-thong-tin",
+      "pathway_ids": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "mandatory_companions": [
+        {
+          "group_id": "internship",
+          "course_codes": [
+            "IS502"
+          ],
+          "credits": 2,
+          "role": "mandatory_companion"
+        }
+      ],
+      "scope": "graduation",
+      "description": "Các đường tốt nghiệp là phương án thay thế; không cộng tín chỉ của tất cả đường.",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 72,
+        "line_end": 72,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "he-thong-thong-tin:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "curriculum_id": "he-thong-thong-tin",
+      "scope_group_id": "graduation_summary",
+      "description": "Bảng 3.5 không nêu loại môn/quy tắc chọn.",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 81,
+        "line_end": 81,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "issue_ids": [
+        "ISS-HTTT-001",
+        "ISS-HTTT-006"
+      ]
+    }
+  ],
+  "graduation_pathways": {
+    "requirement_id": "he-thong-thong-tin:req:graduation_pathway_choice",
+    "mode": "choose_one_pathway",
+    "pathways": [
+      {
+        "pathway_id": "thesis",
+        "label": "Khóa luận tốt nghiệp",
+        "group_id": "graduation_thesis",
+        "required_course_codes": [
+          "IS401"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Hệ_thống_thông_tin.txt",
+          "line_start": 72,
+          "line_end": 72,
+          "raw_text": "KLTN — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "enterprise_project",
+        "label": "Đồ án tốt nghiệp tại doanh nghiệp",
+        "group_id": "graduation_enterprise_project",
+        "required_course_codes": [
+          "IS503"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Hệ_thống_thông_tin.txt",
+          "line_start": 77,
+          "line_end": 77,
+          "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "project_with_seminars_candidate",
+        "label": "Đồ án tốt nghiệp + chuyên đề (ứng viên, chưa có quy tắc trong nguồn)",
+        "group_id": "graduation_summary",
+        "required_course_codes": [],
+        "project_course_name_match": [
+          "IS407"
+        ],
+        "candidate_course_codes": [
+          "IS402",
+          "IS353",
+          "IS355",
+          "IS406"
+        ],
+        "choose_courses": null,
+        "credits_required": null,
+        "conditions": [],
+        "source": {
+          "file": "Hệ_thống_thông_tin.txt",
+          "line_start": 81,
+          "line_end": 81,
+          "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+        },
+        "verification_status": "unresolved",
+        "notes": [
+          "Chỉ dựa trên tên môn \"Đồ án tốt nghiệp\" trong bảng 3.5; nguồn không nêu quy tắc."
+        ]
+      }
+    ],
+    "mandatory_companions": [
+      {
+        "group_id": "internship",
+        "course_codes": [
+          "IS502"
+        ],
+        "credits": 2,
+        "role": "mandatory_companion"
+      }
+    ]
+  },
+  "equivalence_rules": {
+    "code_mappings": [],
+    "language_rules": []
+  },
+  "placeholders": {
+    "code_less_rows": [],
+    "free_elective_placeholder_row": null
+  },
+  "notes": [],
+  "totals": {
+    "declared_program_total": null,
+    "derived_sum_of_declared_top_level_blocks": 102,
+    "derived_note": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+    "status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có."
+  },
+  "validation": {
+    "status": "needs_review",
+    "issue_ids": [
+      "ISS-HTTT-001",
+      "ISS-HTTT-002",
+      "ISS-HTTT-003",
+      "ISS-HTTT-004",
+      "ISS-HTTT-005",
+      "ISS-HTTT-006",
+      "ISS-HTTT-007",
+      "ISS-HTTT-008"
+    ],
+    "global_issue_ids": [
+      "ISS-GLB-001",
+      "ISS-GLB-002"
+    ],
+    "reconciliation": {
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "source_file_display_name": "Hệ thống thông tin.txt",
+      "file_stats": {
+        "bytes": 4295,
+        "total_lines": 89,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 82,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 7,
+        "group_heading": 8,
+        "blank": 7,
+        "table_header": 8,
+        "course_row": 58
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 58,
+      "row_start_lines_classified_as_rows": 58,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 51,
+        "summary_listing": 7,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    }
+  },
+  "issues": [
+    {
+      "issue_id": "ISS-HTTT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "IS353",
+        "IS355",
+        "IS402",
+        "IS406",
+        "IS407"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-002",
+      "severity": "HIGH",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Nhóm “Khối kiến thức chuyên ngành”: khai báo 15 TC nhưng tổng liệt kê 75 TC",
+      "description": "Nguồn khai báo \"Khối kiến thức chuyên ngành\" yêu cầu 15 TC; các môn Bắt buộc trong khối cộng lại được 75 TC. Giữ nguyên giá trị khai báo (15), ghi riêng giá trị tính toán (75); khối này KHÔNG được dùng làm quy tắc hoàn thành đã xác minh.",
+      "source_excerpts": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 15 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "DS312",
+        "IS201",
+        "IS207",
+        "IS208",
+        "IS210",
+        "IS211",
+        "IS216",
+        "IS217",
+        "IS252",
+        "IS336",
+        "IS344",
+        "IS345",
+        "IS346",
+        "IS347",
+        "IS348",
+        "IS349",
+        "IS360",
+        "IS361",
+        "IS362",
+        "IS403",
+        "IS405",
+        "NT118"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [
+        "Số khai báo trong tiêu đề là số lỗi thời hoặc gõ sai",
+        "Danh sách trộn nhiều hướng/nhóm nhưng toàn bộ bị gắn nhãn \"Bắt buộc\"",
+        "Lỗi khi trích xuất cột \"Loại\"",
+        "Một phần tín chỉ nằm ở khối khác không có trong file"
+      ],
+      "suggested_action": "Đối chiếu với văn bản chương trình đào tạo chính thức trước khi dùng khối này để tính tiến độ.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation",
+        "program_total_credits"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-003",
+      "severity": "MEDIUM",
+      "category": "completeness",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Nhóm “Tự chọn tự do” yêu cầu 7 TC nhưng danh sách chỉ có 2 TC",
+      "description": "Danh sách liệt kê chỉ là ví dụ/gợi ý; yêu cầu tối thiểu được giữ riêng, không coi danh sách là toàn bộ tập môn hợp lệ.",
+      "source_excerpts": [
+        {
+          "line": 67,
+          "text": "Tự chọn tự do — yêu cầu 7 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "free_elective"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận tập môn tự chọn tự do hợp lệ (có thể gồm môn của chương trình khác).",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "eligible_course_list"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-004",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "IS503",
+          "line": 83
+        },
+        {
+          "course_code": "IS401",
+          "line": 87
+        }
+      ],
+      "affected_course_codes": [
+        "IS401",
+        "IS503"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-005",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 7 môn (5 môn không xuất hiện ở khối khác: IS407, IS402, IS353, IS355, IS406) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 81,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "IS353",
+        "IS355",
+        "IS402",
+        "IS406",
+        "IS407"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-007",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-HTTT-008",
+      "severity": "MEDIUM",
+      "category": "structure",
+      "curriculum_id": "he-thong-thong-tin",
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "title": "Khối CN trộn nhiều nhóm nội dung (CNTT y tế, dữ liệu, ERP, web) cùng nhãn Bắt buộc",
+      "description": "Danh sách 22 môn gồm nhóm y tế (IS344–IS349, IS360–IS362, IS345, DS312), dữ liệu (IS217, IS211, IS252, IS403, IS405) và các môn khác. Quan sát cấu trúc, không kết luận nguyên nhân.",
+      "source_excerpts": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 15 TC"
+        }
+      ],
+      "affected_course_codes": [
+        "DS312",
+        "IS201",
+        "IS207",
+        "IS208",
+        "IS210",
+        "IS211",
+        "IS216",
+        "IS217",
+        "IS252",
+        "IS336",
+        "IS344",
+        "IS345",
+        "IS346",
+        "IS347",
+        "IS348",
+        "IS349",
+        "IS360",
+        "IS361",
+        "IS362",
+        "IS403",
+        "IS405",
+        "NT118"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "specialized"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    }
+  ]
+}

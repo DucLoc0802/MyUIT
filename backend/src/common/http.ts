@@ -52,6 +52,7 @@ export class SessionGuard implements CanActivate {
 @Catch()
 export class ApiErrorFilter implements ExceptionFilter {
   catch(error: unknown, host: ArgumentsHost) {
+    const requestId = randomUUID();
     const response = host.switchToHttp().getResponse<Response>();
     let status = 500;
     let message: unknown = 'Đã xảy ra lỗi máy chủ.';
@@ -92,14 +93,16 @@ export class ApiErrorFilter implements ExceptionFilter {
     if (status === 413)
       message = 'Tệp vượt quá dung lượng cho phép (tối đa 2 MB).';
     if (status === 500)
-      console.error(error instanceof Error ? error.stack : 'Unexpected error');
+      console.error(
+        JSON.stringify({ event: 'request_failed', requestId, status }),
+      );
     response.status(status).json({
       error: {
         code,
         message: Array.isArray(message) ? 'Dữ liệu không hợp lệ.' : message,
         ...(Array.isArray(message) ? { details: message } : {}),
       },
-      requestId: randomUUID(),
+      requestId,
     });
   }
 }

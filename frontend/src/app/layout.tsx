@@ -7,6 +7,7 @@ import { sidebarBootstrap } from '@/lib/sidebar-preference';
 import { appearanceBootstrap } from '@/lib/appearance';
 import { AppearanceProvider } from '@/components/appearance-provider';
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: {
     default: 'MyUIT',
     template: '%s | MyUIT',

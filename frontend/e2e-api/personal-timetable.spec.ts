@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -66,7 +67,7 @@ test('personal period timetable reuses source cards, shows dates and preserves o
     'Đã tự xác nhận 2 lớp',
   );
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   await expect(
     page.getByRole('button', { name: 'Lịch đầy đủ', exact: true }),
   ).toHaveCount(0);
@@ -93,7 +94,7 @@ test('personal period timetable reuses source cards, shows dates and preserves o
       element.scrollLeft = 132;
     });
     const axis = await table
-      .getByRole('rowheader', { name: 'Tiết 1 07:30–08:15', exact: true })
+      .getByRole('rowheader', { name: 'Tiết 1', exact: true })
       .boundingBox();
     const boundary = await scroller.boundingBox();
     expect(axis && boundary).toBeTruthy();
@@ -164,7 +165,7 @@ test('personal period timetable reuses source cards, shows dates and preserves o
     evening.locator('[data-section="PAIR001.R11.1"]'),
   ).toHaveAttribute('title', /Phòng đã đổi/);
   await page.reload();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   await expect(
     evening.locator('[data-section="PAIR001.R11.1"]'),
   ).toHaveAttribute('title', /Phòng đã đổi/);

@@ -15,6 +15,7 @@
 
 **MyUIT** là dự án phần mềm độc lập được phát triển nhằm giúp sinh viên UIT tổ chức thông tin học tập, quản lý lịch học và chủ động xây dựng kế hoạch học tập trong suốt quá trình đại học.
 
+
 Thay vì sử dụng nhiều công cụ riêng lẻ để lưu thời khóa biểu, theo dõi điểm số, tra cứu môn học và lập kế hoạch đăng ký học phần, MyUIT hướng đến việc kết nối những nhu cầu này trong một không gian thống nhất.
 
 ![Tổng Quan](images/TongQuan.png)

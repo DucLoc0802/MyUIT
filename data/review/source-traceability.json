@@ -1,0 +1,4730 @@
+{
+  "schema_version": "1.0",
+  "reconciliation": {
+    "thuong-mai-dien-tu": {
+      "source_file": "Thương_mại_điện_tử.txt",
+      "source_file_display_name": "Thương mại điện tử.txt",
+      "file_stats": {
+        "bytes": 3700,
+        "total_lines": 78,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 71,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 7,
+        "group_heading": 8,
+        "blank": 7,
+        "table_header": 8,
+        "course_row": 47
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 47,
+      "row_start_lines_classified_as_rows": 47,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 39,
+        "summary_listing": 8,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "he-thong-thong-tin": {
+      "source_file": "Hệ_thống_thông_tin.txt",
+      "source_file_display_name": "Hệ thống thông tin.txt",
+      "file_stats": {
+        "bytes": 4295,
+        "total_lines": 89,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 82,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 7,
+        "group_heading": 8,
+        "blank": 7,
+        "table_header": 8,
+        "course_row": 58
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 58,
+      "row_start_lines_classified_as_rows": 58,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 51,
+        "summary_listing": 7,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "ky-thuat-may-tinh": {
+      "source_file": "Kỹ_thuật_máy_tính.txt",
+      "source_file_display_name": "Kỹ thuật máy tính.txt",
+      "file_stats": {
+        "bytes": 4800,
+        "total_lines": 95,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 87,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 8,
+        "group_heading": 9,
+        "blank": 8,
+        "table_header": 9,
+        "course_row": 60
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 60,
+      "row_start_lines_classified_as_rows": 60,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 55,
+        "summary_listing": 5,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "khoa-hoc-du-lieu": {
+      "source_file": "Khoa_học_dữ_liệu.txt",
+      "source_file_display_name": "Khoa học dữ liệu.txt",
+      "file_stats": {
+        "bytes": 12758,
+        "total_lines": 246,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 219,
+      "line_class_counts": {
+        "group_heading": 28,
+        "narrative": 35,
+        "blank": 27,
+        "table_header": 10,
+        "course_row": 102,
+        "table_total": 2,
+        "legend": 32,
+        "equivalence_row": 9,
+        "table_row_marker": 1
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 104,
+      "row_start_lines_classified_as_rows": 104,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 98,
+        "summary_listing": 0,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 7,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 35,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "truyen-thong-da-phuong-tien": {
+      "source_file": "Truyền_thông_đa_phương_tiện.txt",
+      "source_file_display_name": "Truyền thông đa phương tiện.txt",
+      "file_stats": {
+        "bytes": 14823,
+        "total_lines": 428,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 310,
+      "line_class_counts": {
+        "group_heading": 21,
+        "narrative": 28,
+        "blank": 118,
+        "table_title": 5,
+        "table_header": 40,
+        "course_row": 214,
+        "table_total": 2
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 73,
+      "row_start_lines_classified_as_rows": 73,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 74,
+        "summary_listing": 0,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 1,
+      "narrative_lines_preserved_in_notes": 28,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "mang-may-tinh-va-truyen-thong-du-lieu": {
+      "source_file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+      "source_file_display_name": "Mạng máy  tính và truyền thông dữ liệu.txt",
+      "file_stats": {
+        "bytes": 7180,
+        "total_lines": 134,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 117,
+      "line_class_counts": {
+        "group_heading": 17,
+        "narrative": 9,
+        "blank": 17,
+        "table_header": 9,
+        "course_row": 81,
+        "placeholder_row": 1
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 72,
+      "row_start_lines_classified_as_rows": 72,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 73,
+        "summary_listing": 0,
+        "narrative_mention": 1
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 1,
+      "narrative_lines_preserved_in_notes": 9,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "an-toan-thong-tin": {
+      "source_file": "An_toàn_thông_tin.txt",
+      "source_file_display_name": "An toàn thông tin.txt",
+      "file_stats": {
+        "bytes": 7791,
+        "total_lines": 137,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 117,
+      "line_class_counts": {
+        "group_heading": 18,
+        "narrative": 17,
+        "blank": 20,
+        "table_header": 9,
+        "course_row": 72,
+        "placeholder_row": 1
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 63,
+      "row_start_lines_classified_as_rows": 63,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 64,
+        "summary_listing": 0,
+        "narrative_mention": 1
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 1,
+      "narrative_lines_preserved_in_notes": 17,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "ky-thuat-phan-mem": {
+      "source_file": "Kỹ_thuật_phần_mềm.txt",
+      "source_file_display_name": "Kỹ thuật phần mềm.txt",
+      "file_stats": {
+        "bytes": 8587,
+        "total_lines": 125,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 118,
+      "line_class_counts": {
+        "group_heading": 18,
+        "narrative": 9,
+        "blank": 7,
+        "table_header": 9,
+        "course_row": 81,
+        "placeholder_row": 1
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 82,
+      "row_start_lines_classified_as_rows": 82,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 83,
+        "summary_listing": 0,
+        "narrative_mention": 1
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 1,
+      "narrative_lines_preserved_in_notes": 9,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "cong-nghe-thong-tin": {
+      "source_file": "Công_nghệ_thông_tin.txt",
+      "source_file_display_name": "Công nghệ thông tin.txt",
+      "file_stats": {
+        "bytes": 10904,
+        "total_lines": 183,
+        "was_nfc": false,
+        "had_crlf": true
+      },
+      "nonblank_lines": 162,
+      "line_class_counts": {
+        "group_heading": 23,
+        "narrative": 39,
+        "blank": 21,
+        "table_header": 11,
+        "course_row": 76,
+        "table_total": 3,
+        "legend": 1,
+        "equivalence_row": 9
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 84,
+      "row_start_lines_classified_as_rows": 84,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 78,
+        "summary_listing": 0,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 2,
+      "equivalence_rows": 7,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 39,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "thiet-ke-vi-mach": {
+      "source_file": "Thiết_kế_vi_mạch.txt",
+      "source_file_display_name": "Thiết kế vi mạch.txt",
+      "file_stats": {
+        "bytes": 4368,
+        "total_lines": 90,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 82,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 8,
+        "group_heading": 9,
+        "blank": 8,
+        "table_header": 9,
+        "course_row": 55
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 55,
+      "row_start_lines_classified_as_rows": 55,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 51,
+        "summary_listing": 4,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "tri-tue-nhan-tao": {
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "source_file_display_name": "Trí tuệ nhân tạo.txt",
+      "file_stats": {
+        "bytes": 6792,
+        "total_lines": 129,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 120,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 9,
+        "group_heading": 10,
+        "blank": 9,
+        "table_header": 10,
+        "course_row": 90
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 90,
+      "row_start_lines_classified_as_rows": 90,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 82,
+        "summary_listing": 8,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    },
+    "khoa-hoc-may-tinh": {
+      "source_file": "Khoa_học_máy_tính.txt",
+      "source_file_display_name": "Khoa học máy tính.txt",
+      "file_stats": {
+        "bytes": 6261,
+        "total_lines": 122,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 113,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 9,
+        "group_heading": 10,
+        "blank": 9,
+        "table_header": 10,
+        "course_row": 83
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 83,
+      "row_start_lines_classified_as_rows": 83,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 72,
+        "summary_listing": 11,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    }
+  },
+  "rule_evidence": [
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 24 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 37,
+        "line_end": 37,
+        "raw_text": "CSN — yêu cầu 35 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 51,
+        "line_end": 51,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 56,
+        "line_end": 56,
+        "raw_text": "Tự chọn tự do — yêu cầu 9 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "requirement_id": "thuong-mai-dien-tu:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 15 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 51,
+        "line_end": 51,
+        "raw_text": "CSN — yêu cầu 23 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 62,
+        "line_end": 62,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 67,
+        "line_end": 67,
+        "raw_text": "Tự chọn tự do — yêu cầu 7 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 72,
+        "line_end": 72,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "requirement_id": "he-thong-thong-tin:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 81,
+        "line_end": 81,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 49 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 26,
+        "line_end": 26,
+        "raw_text": "CN — yêu cầu 12 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 32,
+        "line_end": 32,
+        "raw_text": "CSN — yêu cầu 49 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 55,
+        "line_end": 55,
+        "raw_text": "Tự chọn tự do — yêu cầu 6 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:credits:specialized_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 70,
+        "line_end": 70,
+        "raw_text": "Chuyên ngành (nhóm 1) — yêu cầu 8 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "requirement_id": "ky-thuat-may-tinh:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 89,
+        "line_end": 89,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:xy_formula",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 78,
+        "line_end": 78,
+        "raw_text": "Sinh viên phải chọn học các môn học chuyên ngành tự chọn (trong danh mục 6.4.2.2) để tích luỹ số tín chỉ là X. Sinh viên có thể chọn học các môn tự chọn tự do (trong danh mục 6.4.2.3) để tích luỹ số tín chỉ là Y. Hai giá trị X và Y phải thoả mãn công thức sau:"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 1,
+        "line_end": 37,
+        "raw_text": "6.3 Khối kiến thức giáo dục đại cương\nTổng cộng 45 tín chỉ (không kể Giáo dục thể chất 1, 2 và Giáo dục quốc phòng).\nTổng số tín chỉ\t45\t44\t1"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ly-luan-chinh-tri-va-phap-luat",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "raw_text": "Lý luận chính trị và pháp luật\t13\t13\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên\t18\t17\t1"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ngoai-ngu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 18,
+        "line_end": 18,
+        "raw_text": "Ngoại ngữ\t12\t12\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:ky-nang-nghe-nghiep",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 35,
+        "line_end": 35,
+        "raw_text": "Kỹ năng nghề nghiệp\t2\t2\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:professional",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 43,
+        "line_end": 44,
+        "raw_text": "6.4 Khối kiến thức giáo dục chuyên nghiệp\nTổng cộng 72 tín chỉ."
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 46,
+        "line_end": 68,
+        "raw_text": "6.4.1 Nhóm các môn học cơ sở ngành\nBắt buộc đối với tất cả sinh viên ngành Khoa học Dữ liệu (tổng cộng 42 tín chỉ).\nCung cấp kiến thức nền tảng về Khoa học Dữ liệu.\nTổng số tín chỉ\t42\t32\t10"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:gioi-thieu-nganh",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "Giới thiệu ngành\t1\t1\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-lap-trinh",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 52,
+        "line_end": 52,
+        "raw_text": "Kiến thức về lập trình\t8\t6\t2"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-co-so-du-lieu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 55,
+        "line_end": 55,
+        "raw_text": "Kiến thức về cơ sở dữ liệu\t4\t3\t1"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-mang-may-tinh",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 57,
+        "line_end": 57,
+        "raw_text": "Kiến thức về mạng máy tính\t4\t3\t1"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-ve-phan-cung-may-tinh",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 59,
+        "line_end": 59,
+        "raw_text": "Kiến thức về phần cứng máy tính\t6\t5\t1"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:kien-thuc-nen-tang-ve-khoa-hoc-du-lieu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 62,
+        "line_end": 62,
+        "raw_text": "Kiến thức nền tảng về Khoa học Dữ liệu\t19\t14\t5"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:specialization",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 74,
+        "line_end": 75,
+        "raw_text": "6.4.2 Nhóm các môn học chuyên ngành\nTổng cộng 30 tín chỉ."
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:specialization_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 80,
+        "line_end": 81,
+        "raw_text": "6.4.2.2 Nhóm các môn học chuyên ngành tự chọn\nSinh viên chọn các môn học trong bảng dưới đây để tích lũy tối thiểu 24 tín chỉ. Ngoài ra, sinh viên cũng có thể chọn các môn học khác theo đề nghị của Khoa để tích lũy vào khối kiến thức chuyên ngành."
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 152,
+        "line_end": 155,
+        "raw_text": "6.4.2.3 Nhóm các môn học tự chọn tự do\nSinh viên có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT, hoặc của các Trường đại học khác trong ĐHQG – HCM, hoặc của các Trường khác ngoài ĐHQG – HCM mà có ký kết hợp tác với Trường ĐHCNTT để tích lũy 6 tín chỉ tự chọn tự do. Ngoài ra, sinh viên cũng có thể chọn các môn học trong danh sách 6.4.2.2 (nếu các môn học này chưa được tính vào số tín chỉ của khối kiến thức chuyên ngành) hoặc các môn học khác theo đề nghị của Khoa, để tích lũy vào nhóm các môn học tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy.\nDanh sách các môn tự chọn tự do được gợi ý:"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:graduation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 168,
+        "line_end": 175,
+        "raw_text": "6.5 Khối kiến thức tốt nghiệp\nTổng cộng 12 tín chỉ.\nTrong đó:\n02 tín chỉ môn Thực tập doanh nghiệp là bắt buộc;\n10 tín chỉ còn lại sinh viên chọn một trong ba hình thức tốt nghiệp sau:\nHình thức 1: Khóa luận tốt nghiệp (10 tín chỉ);\nHình thức 2: Chuyên đề tốt nghiệp (04 tín chỉ) và Đồ án tốt nghiệp (06 tín chỉ);\nHình thức 3: Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:credits:graduation_internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 176,
+        "line_end": 177,
+        "raw_text": "6.5.1 Thực tập tốt nghiệp\nSinh viên thực hiện Thực tập doanh nghiệp (02 tín chỉ)"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 19,
+        "line_end": 24,
+        "raw_text": "12\nPET01\nhoặc IEL01\nB1 Preliminary 1 hoặc IELTS 1\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 25,
+        "line_end": 30,
+        "raw_text": "13\nPET02\nhoặc IEL02\nB1 Preliminary 2 hoặc IELTS 2\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 32,
+        "line_end": 32,
+        "raw_text": "14\tPE231\tGiáo dục thể chất 1\tTính riêng"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:transition_equivalences",
+      "requirement_type": "special_requirement",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 217,
+        "line_end": 217,
+        "raw_text": "6.6 Quy định đối với sinh viên từ khóa 2023 về trước"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "requirement_id": "khoa-hoc-du-lieu:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 186,
+        "line_end": 186,
+        "raw_text": "6.5.2 Hình thức 1: Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 1,
+        "line_end": 2,
+        "raw_text": "5.3 Khối kiến thức giáo dục đại cương\nTổng cộng 43 tín chỉ (không báo gồm giáo dục thể chất và giáo dục quốc phòng). Các môn đại cương được chia thành 5 nhóm gồm: Chính trị pháp luật (13 tín chỉ), Giáo dục thể chất và quốc phòng (không tính tín chỉ), Anh văn (12 tín chỉ), Toán – Tin học – Khoa học tự nhiên (10 tín chỉ), và Khoa học xã hội – Kinh tế - Quản lý (8 tín chỉ). Danh sách các môn trong khối kiến thức giáo dục đại cương được liệt kê trong Bảng 11."
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:political_law",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 20,
+        "line_end": 20,
+        "raw_text": "Chính trị pháp luật (13 TC)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foreign_language",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 76,
+        "line_end": 76,
+        "raw_text": "Ngoại ngữ (12 TC)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:math_it_science",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 79,
+        "line_end": 79,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên (10 TC)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:social_arts_econ_mgmt",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 98,
+        "line_end": 98,
+        "raw_text": "Khoa học xã hội – Nghệ thuật - Kinh tế - Quản lý (8 TC)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 111,
+        "line_end": 112,
+        "raw_text": "5.4 Khối kiến thức cơ sở ngành\nKhối kiến thức cơ sở ngành có tổng cộng 27 tín chỉ và được liệt kê trong Bảng 12."
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_required",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 130,
+        "line_end": 130,
+        "raw_text": "Bắt buộc cơ sở ngành\t23"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:foundation_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 181,
+        "line_end": 181,
+        "raw_text": "Tự chọn cơ sở ngành (SV tích lũy tối thiểu 4 tín chỉ)\t4"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:specialization_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 194,
+        "line_end": 195,
+        "raw_text": "5.5 Khối kiến thức chuyên ngành\nSinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 32 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong Truyền thông Đa phương tiện, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13."
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 296,
+        "line_end": 303,
+        "raw_text": "5.6 Khối kiến thức khác và tự chọn tự do\nSinh viên cần tích lũy tối thiểu 6 tín chỉ cho các môn tự chọn tự do. Sinh viên có thể chọn học:\nCác môn học chuyên ngành, nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành.\nHoặc, các môn học chuyên đề tốt nghiệp, nếu các môn học này chưa được tính trong khối kiến thức tốt nghiệp.\nHoặc, các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường Đại học Công nghệ Thông tin hoặc của các Trường đại học khác trong Đại học Quốc gia –Hồ Chí Minh hoặc của các Trường đại học khác ngoài Đại học Quốc gia –Hồ Chí Minh mà có ký kết hợp tác với Trường Đại học Công nghệ Thông tin. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy.\nHoặc, các môn thực tập quốc tế khi sinh viên tham gia chương trình giao lưu, trao đổi sinh viên quốc tế và được Đơn vị phụ trách chuyên môn công nhận.\nHoặc, các môn học trong danh sách các môn học tự chọn tự do được liệt kê trong Bảng 14:"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:graduation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 342,
+        "line_end": 394,
+        "raw_text": "5.7 Khối kiến thức tốt nghiệp\nKhối kiến thức tốt nghiệp có 12 tín chỉ gồm Thực tập (2 tín chỉ) và một hình thức khóa luận tốt nghiệp (10 tín chỉ). Sinh viên chọn 1 trong 3 hình thức khóa luận tốt nghiệp sau:\nHọc 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)\nĐăng ký thực hiện Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)\nĐăng ký thực hiện Khóa luận tốt nghiệp (10 tín chỉ)\nTổng số tín chỉ\t\t120"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:credits:graduation_internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 342,
+        "line_end": 342,
+        "raw_text": ""
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 77,
+        "line_end": 77,
+        "raw_text": "10\tPET01 hoặc IEL01\tB1 Preliminary 1 hoặc IELTS 1\t6\t6\tPET01 hoặc IEL01\t0"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 78,
+        "line_end": 78,
+        "raw_text": "11\tPET02 hoặc IEL02\tB1 Preliminary 2 hoặc IELTS 2\t6\t6\tPET02 hoặc IEL02\t0"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 58,
+        "line_end": 58,
+        "raw_text": "7\tPE231"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 345,
+        "line_end": 345,
+        "raw_text": "Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:pathway_seminar_selection",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 345,
+        "line_end": 345,
+        "raw_text": "Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:no_double_count_seminar",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 395,
+        "line_end": 395,
+        "raw_text": "Các môn chuyên đề là các môn chuyên ngành yêu cầu kiến thức tổng quan và chuyên sâu của 3 hướng ngành được quy định trong chương trình đào tạo. Sinh viên có thể đăng ký học một môn trong Bảng 16 để hoàn thành 4 tín chỉ môn chuyên đề. Môn được đăng ký làm môn chuyên đề sẽ không được tính trong 28 tín chỉ môn chuyên ngành tự chọn."
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:directions_are_groupings",
+      "requirement_type": "special_requirement",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 195,
+        "line_end": 195,
+        "raw_text": "Sinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 32 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong Truyền thông Đa phương tiện, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13."
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "requirement_id": "truyen-thong-da-phuong-tien:req:program_total_declared",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 394,
+        "line_end": 394,
+        "raw_text": "Tổng số tín chỉ\t\t120"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 1,
+        "line_end": 2,
+        "raw_text": "Khối kiến thức giáo dục đại cương\nTổng cộng 49 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:cac-mon-ly-luan-chinh-tri",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "raw_text": "Các môn lý luận chính trị\t13"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên\t22"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:ngoai-ngu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 19,
+        "line_end": 19,
+        "raw_text": "Ngoại ngữ\t12"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 47,
+        "line_end": 48,
+        "raw_text": "Nhóm các môn học cơ sở ngành\n51 tín chỉ bắt buộc đối với tất cả sinh viên"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:specialization",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 66,
+        "line_end": 67,
+        "raw_text": "Nhóm các môn học chuyên ngành\nSinh viên chọn 4 môn (12TC) trong các môn học sau"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 85,
+        "line_end": 89,
+        "raw_text": "Nhóm môn học tự chọn\nĐể để tích lũy tối thiểu 6 tín chỉ tự chọn:\nSV có thể chọn các môn chuyên ngành nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành hoặc các môn trong Danh sách môn tự chọn thuộc ngành MMT&TTDL được khuyến nghị.\nSV có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT; hoặc của các Trường đại học khác trong ĐHQG –HCM; hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT; hoặc tham gia chương trình trao đổi sinh viên quốc tế (INI01 - Thực tập quốc tế - 2 tín chỉ) để tích lũy 6 tín chỉ tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 20,
+        "line_end": 29,
+        "raw_text": "13\nPET01\nHoặc IEL01\nB1 Preliminary 1\nHoặc IELTS 1\n6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 30,
+        "line_end": 39,
+        "raw_text": "14\nPET02\nHoặc IEL02\nB1 Preliminary 2\nHoặc IELTS 2\n6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "raw_text": "15\tME001\tGiáo dục Quốc phòng\tTính riêng"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:pathway_seminar_selection",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 120,
+        "line_end": 121,
+        "raw_text": "Nhóm các môn học chuyên đề tốt nghiệp\n10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "requirement_id": "mang-may-tinh-va-truyen-thong-du-lieu:req:specialization_choose_4",
+      "requirement_type": "choose_n_courses",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 67,
+        "line_end": 67,
+        "raw_text": "Sinh viên chọn 4 môn (12TC) trong các môn học sau"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 1,
+        "line_end": 2,
+        "raw_text": "Khối kiến thức giáo dục đại cương\nTổng cộng 49 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:cac-mon-ly-luan-chinh-tri",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "raw_text": "Các môn lý luận chính trị\t13"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên\t22"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:ngoai-ngu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 19,
+        "line_end": 19,
+        "raw_text": "Ngoại ngữ\t12"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 47,
+        "line_end": 48,
+        "raw_text": "Nhóm các môn học cơ sở ngành\n53 tín chỉ bắt buộc đối với tất cả sinh viên"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:spec_network_security",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 74,
+        "line_end": 75,
+        "raw_text": "Chuyên ngành An ninh mạng\nSinh viên tích lũy tối thiểu 9 tín chỉ thuộc chuyên ngành An ninh mạng theo các bảng dưới đây."
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:spec_quantum_security",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 93,
+        "line_end": 94,
+        "raw_text": "Chuyên ngành An ninh lượng tử\nSinh viên tích lũy tối thiểu 9 tín chỉ thuộc chuyên ngành An ninh lượng tử theo các bảng dưới đây. Trong đó, NT409 - Điện toán lượng tử và ứng dụng là học phần bắt buộc của chuyên ngành An ninh lượng tử."
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 102,
+        "line_end": 106,
+        "raw_text": "Nhóm môn học tự chọn\nĐể để tích lũy tối thiểu 6 tín chỉ tự chọn:\nSV có thể chọn các môn học trong Nhóm các môn học chuyên ngành (mục 6.4.2) nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành.\nSV có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT; hoặc của các Trường đại học khác trong ĐHQG –HCM; hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT; hoặc tham gia chương trình trao đổi sinh viên quốc tế (INI01 - Thực tập quốc tế - 2 tín chỉ) để tích lũy 6 tín chỉ tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 20,
+        "line_end": 29,
+        "raw_text": "13\nPET01\nHoặc IEL01\nB1 Preliminary 1\nHoặc IELTS 1\n6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 30,
+        "line_end": 39,
+        "raw_text": "14\nPET02\nHoặc IEL02\nB1 Preliminary 2\nHoặc IELTS 2\n6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "raw_text": "15\tME001\tGiáo dục Quốc phòng\tTính riêng"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 112,
+        "line_end": 112,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:pathway_seminar_selection",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 122,
+        "line_end": 123,
+        "raw_text": "Nhóm các môn học chuyên đề tốt nghiệp\n10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:specialization_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 70,
+        "line_end": 70,
+        "raw_text": "Sinh viên chọn một trong hai chuyên ngành:"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "requirement_id": "an-toan-thong-tin:req:quantum_required_course",
+      "requirement_type": "required_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 94,
+        "line_end": 94,
+        "raw_text": "Sinh viên tích lũy tối thiểu 9 tín chỉ thuộc chuyên ngành An ninh lượng tử theo các bảng dưới đây. Trong đó, NT409 - Điện toán lượng tử và ứng dụng là học phần bắt buộc của chuyên ngành An ninh lượng tử."
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 1,
+        "line_end": 2,
+        "raw_text": "Khối kiến thức giáo dục đại cương\nTổng cộng 43 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:cac-mon-ly-luan-chinh-tri",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "raw_text": "Các môn lý luận chính trị\t13"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên\t18"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:ngoai-ngu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 18,
+        "line_end": 18,
+        "raw_text": "Ngoại ngữ\t12"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 25,
+        "line_end": 26,
+        "raw_text": "Nhóm các môn học cơ sở ngành\nNhóm kiến thức cơ sở ngành có 49 tín chỉ, gồm 41 tín chỉ các môn cơ sở ngành bắt buộc và 8 tín chỉ các môn cơ sở ngành tự chọn. Các môn cơ sở ngành tự chọn được tổ chức thành hai nhóm: Kỹ thuật phần mềm và Phát triển Game, trong đó nhóm Phát triển Game cung cấp các kiến thức nền tảng phục vụ định hướng chuyên sâu về phát triển game."
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation_required",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 29,
+        "line_end": 29,
+        "raw_text": "Bắt buộc: 41 TC\t41"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:foundation_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "raw_text": "Tự chọn: sinh viên tích lũy tối thiểu 8TC trong danh sách các học phần sau\t8"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:specialization_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 56,
+        "line_end": 57,
+        "raw_text": "Nhóm các môn học tự chọn chuyên ngành: 16TC\nSinh viên có thể lựa chọn các môn học trong danh sách dưới đây hoặc các môn học khác do Khoa đề nghị để tích lũy tối thiểu 16 tín chỉ thuộc khối kiến thức chuyên ngành. Các môn học tự chọn chuyên ngành được tổ chức thành hai nhóm: Kỹ thuật phần mềm và Phát triển Game; trong đó nhóm Phát triển Game cung cấp các học phần chuyên sâu phục vụ định hướng phát triển game."
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 96,
+        "line_end": 97,
+        "raw_text": "2\t*\tTự chọn tự do\t6\t*\t*\nLưu ý: Sinh viên có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT hoặc của các Trường đại học khác trong ĐHQG –HCM hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT hoặc môn Thực tập Quốc tế (mã môn INI01, 2TC) để tích lũy 06 tín chỉ tự chọn tự do (*). Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 19,
+        "line_end": 19,
+        "raw_text": "12\tPET01 hoặc IEL01\tB1 Preliminary 1 hoặc IELTS 1\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 20,
+        "line_end": 20,
+        "raw_text": "13\tPET02 hoặc IEL02\tB1 Preliminary 2 hoặc IELTS 2\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 22,
+        "line_end": 22,
+        "raw_text": "14\tME001\tGiáo dục Quốc phòng\tTính riêng"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 106,
+        "line_end": 106,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:pathway_seminar_selection",
+      "requirement_type": "minimum_course_count",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 116,
+        "line_end": 125,
+        "raw_text": "Nhóm gồm Đồ án tốt nghiệp và các môn học chuyên đề tốt nghiệp\nSinh viên học môn Đồ án tốt nghiệp (6TC, bắt buộc) và tối thiểu 01 trong các môn học chuyên đề tốt nghiệp trong danh sách ở bảng bên dưới có STT từ 2 đến 5.\nSTT\tMã môn học\tTên môn học\tTC\tLT\tTH\n1\tSE507\tĐồ án tốt nghiệp\t6\t6\t0\n2\tSE400\tSeminar các vấn đề hiện đại của Công nghệ Phần mềm\t4\t4\t0\n3\tSE406\tMẫu thiết kế hướng đối tượng\t4\t4\t0\n4\tSE407\tChuyên đề Pervasive and Mobile Computing\t4\t4\t0\n5\tSE408\tPhát triển game với Blockchain\t4\t3\t1\n6\tSE409\tPhát triển dự án Game\t4\t3\t1"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "requirement_id": "ky-thuat-phan-mem:req:electives_do_not_split_by_direction",
+      "requirement_type": "special_requirement",
+      "verification_status": "source_supported",
+      "source": null
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:xy_formula",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "Sinh viên phải chọn học các môn học chuyên ngành tự chọn (trong danh mục 6.4.2.2) để tích luỹ số tín chỉ là X. Sinh viên có thể chọn học các môn tự chọn tự do (trong danh mục 6.4.2.3) để tích luỹ số tín chỉ là Y. Hai giá trị X và Y phải thoả mãn công thức sau:"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:general",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 1,
+        "line_end": 27,
+        "raw_text": "6.3. Khối kiến thức giáo dục đại cương\nTổng cộng 45 tín chỉ (đã tính số tín chỉ của Anh văn và không tính các học phần Giáo dục Quốc phòng và Giáo dục thể chất vào điểm trung bình chung tích lũy).\nTổng số tín chỉ\t45\t44\t1"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:cac-mon-ly-luan-chinh-tri-va-phap-luat",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "raw_text": "Các môn lý luận chính trị và pháp luật\t13"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:toan-tin-hoc-khoa-hoc-tu-nhien",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "raw_text": "Toán – Tin học – Khoa học tự nhiên\t18"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:ngoai-ngu",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 18,
+        "line_end": 18,
+        "raw_text": "Ngoại ngữ\t12"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:cac-mon-hoc-khac",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "Các môn học khác\t2"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:professional",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 30,
+        "line_end": 31,
+        "raw_text": "6.4. Khối kiến thức giáo dục chuyên nghiệp\nTổng cộng 73 tín chỉ."
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 33,
+        "line_end": 34,
+        "raw_text": "6.4.1. Nhóm các môn học cơ sở ngành\nTổng cộng 53 tín chỉ, gồm 2 phần sau:"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation_part1",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 36,
+        "line_end": 45,
+        "raw_text": "Phần 1: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về lập trình, cơ sở dữ liệu, mạng máy tính, phần cứng máy tính. Tổng cộng 25 tín chỉ, bao gồm các môn học trong bảng sau:\nTổng số tín chỉ\t25\t19\t6"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:foundation_part2",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 46,
+        "line_end": 55,
+        "raw_text": "Phần 2: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về Công nghệ Thông tin. Tổng cộng 28 tín chỉ, bao gồm các môn học trong bảng sau:\nTổng số tín chỉ\t28\t21\t7"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:specialization",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 56,
+        "line_end": 57,
+        "raw_text": "6.4.2. Nhóm các môn học chuyên ngành\nTổng cộng 20 tín chỉ."
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:specialization_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 62,
+        "line_end": 63,
+        "raw_text": "6.4.2.2. Nhóm các môn học chuyên ngành tự chọn\nSinh viên chọn các môn học trong bảng dưới đây để tích lũy tối thiểu 14 tín chỉ. Ngoài ra, sinh viên cũng có thể chọn các môn học khác theo đề nghị của Khoa để tích lũy vào khối kiến thức chuyên ngành."
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 107,
+        "line_end": 114,
+        "raw_text": "6.4.2.3. Tự chọn tự do\nTổng số tín chỉ cho các môn học tự chọn tự do là 6 tín chỉ.\nSinh viên có thể chọn học:\nCác môn học chuyên ngành (các môn học thuộc mục 6.4.2.2), nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành.\nHoặc, các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT hoặc của các Trường đại học khác trong ĐHQG-HCM hoặc của các Trường khác ngoài ĐHQG-HCM mà có ký kết hợp tác với Trường ĐH CNTT. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy.\nHoặc, các môn học tự chọn tự do trong danh sách sau:"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:graduation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 120,
+        "line_end": 129,
+        "raw_text": "6.5. Khối kiến thức tốt nghiệp\nTổng cộng 12 tín chỉ.\nTrong đó:\n02 tín chỉ môn Thực tập doanh nghiệp là bắt buộc;\n10 tín chỉ còn lại sinh viên chọn một trong ba hình thức tốt nghiệp sau:\nHình thức 1: Khóa luận tốt nghiệp (10 tín chỉ);\nHình thức 2: Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ);\nHình thức 3: Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:credits:graduation_internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 130,
+        "line_end": 133,
+        "raw_text": "6.5.1. Thực tập tốt nghiệp\nSinh viên bắt buộc học môn Thực tập doanh nghiệp (02 tín chỉ).\nLưu ý: Môn học này được đánh giá qua báo cáo kết quả thực tập doanh nghiệp hoặc kết quả công bố khoa học."
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:choose_one:pet01_iel01",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 19,
+        "line_end": 19,
+        "raw_text": "1\tPET01 hoặc IEL01\tB1 Preliminary 1 hoặc IELTS 1\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:choose_one:pet02_iel02",
+      "requirement_type": "choose_one_course",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 20,
+        "line_end": 20,
+        "raw_text": "2\tPET02 hoặc IEL02\tB1 Preliminary 2 hoặc IELTS 2\t6\t6\t0"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 22,
+        "line_end": 22,
+        "raw_text": "1\tPE231\tGiáo dục thể chất 1\tTính riêng"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:transition_equivalences",
+      "requirement_type": "special_requirement",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 155,
+        "line_end": 155,
+        "raw_text": "6.6. Quy định đối với sinh viên từ khóa 2025 trở về trước"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "requirement_id": "cong-nghe-thong-tin:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 137,
+        "line_end": 137,
+        "raw_text": "6.5.2. Hình thức 1: Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 56 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "raw_text": "CN — yêu cầu 12 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 34,
+        "line_end": 34,
+        "raw_text": "CSN — yêu cầu 46 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:internship",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 51,
+        "line_end": 51,
+        "raw_text": "TTTN — yêu cầu 2 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 56,
+        "line_end": 56,
+        "raw_text": "Tự chọn tự do — yêu cầu 6 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:credits:specialized_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 71,
+        "line_end": 71,
+        "raw_text": "Chuyên ngành (nhóm 1) — yêu cầu 8 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 61,
+        "line_end": 61,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "requirement_id": "thiet-ke-vi-mach:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 85,
+        "line_end": 85,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 8 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 52,
+        "line_end": 52,
+        "raw_text": "CSN — yêu cầu 57 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 68,
+        "line_end": 68,
+        "raw_text": "Tự chọn tự do — yêu cầu 8 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 101,
+        "line_end": 101,
+        "raw_text": "Cơ sở ngành (nhóm 1) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_2",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 107,
+        "line_end": 107,
+        "raw_text": "Cơ sở ngành (nhóm 2) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_3",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 113,
+        "line_end": 113,
+        "raw_text": "Cơ sở ngành (nhóm 3) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 91,
+        "line_end": 91,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 120,
+        "line_end": 120,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 16 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 58,
+        "line_end": 58,
+        "raw_text": "CSN — yêu cầu 45 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 71,
+        "line_end": 71,
+        "raw_text": "Tự chọn tự do — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 92,
+        "line_end": 92,
+        "raw_text": "Cơ sở ngành (nhóm 1) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_2",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 98,
+        "line_end": 98,
+        "raw_text": "Cơ sở ngành (nhóm 2) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:credits:foundation_elective_group_3",
+      "requirement_type": "minimum_credits",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 105,
+        "line_end": 105,
+        "raw_text": "Cơ sở ngành (nhóm 3) — yêu cầu 4 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 82,
+        "line_end": 82,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "requirement_id": "khoa-hoc-may-tinh:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 65,
+        "line_end": 65,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Thương_mại_điện_tử.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 72,
+        "line_end": 72,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 77,
+        "line_end": 77,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Hệ_thống_thông_tin.txt",
+        "line_start": 81,
+        "line_end": 81,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 60,
+        "line_end": 60,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 65,
+        "line_end": 65,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Kỹ_thuật_máy_tính.txt",
+        "line_start": 89,
+        "line_end": 89,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 186,
+        "line_end": 186,
+        "raw_text": "6.5.2 Hình thức 1: Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 196,
+        "line_end": 199,
+        "raw_text": "6.5.3 Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp\nSinh viên thực hiện Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ).\nSTT\tMã môn học\tTên môn\tTC\tLT\tTH"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Khoa_học_dữ_liệu.txt",
+        "line_start": 207,
+        "line_end": 207,
+        "raw_text": "6.5.4 Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 345,
+        "line_end": 345,
+        "raw_text": "Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 342,
+        "line_end": 342,
+        "raw_text": "5.7 Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Truyền_thông_đa_phương_tiện.txt",
+        "line_start": 342,
+        "line_end": 342,
+        "raw_text": "5.7 Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 115,
+        "line_end": 115,
+        "raw_text": "Đồ án thực tập tại doanh nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Mạng_máy__tính_và_truyền_thông_dữ_liệu.txt",
+        "line_start": 120,
+        "line_end": 121,
+        "raw_text": "Nhóm các môn học chuyên đề tốt nghiệp\n10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 112,
+        "line_end": 112,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 117,
+        "line_end": 117,
+        "raw_text": "Đồ án thực tập tại doanh nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "An_toàn_thông_tin.txt",
+        "line_start": 122,
+        "line_end": 123,
+        "raw_text": "Nhóm các môn học chuyên đề tốt nghiệp\n10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 106,
+        "line_end": 106,
+        "raw_text": "Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 111,
+        "line_end": 111,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "needs_review",
+      "source": {
+        "file": "Kỹ_thuật_phần_mềm.txt",
+        "line_start": 116,
+        "line_end": 125,
+        "raw_text": "Nhóm gồm Đồ án tốt nghiệp và các môn học chuyên đề tốt nghiệp\nSinh viên học môn Đồ án tốt nghiệp (6TC, bắt buộc) và tối thiểu 01 trong các môn học chuyên đề tốt nghiệp trong danh sách ở bảng bên dưới có STT từ 2 đến 5.\nSTT\tMã môn học\tTên môn học\tTC\tLT\tTH\n1\tSE507\tĐồ án tốt nghiệp\t6\t6\t0\n2\tSE400\tSeminar các vấn đề hiện đại của Công nghệ Phần mềm\t4\t4\t0\n3\tSE406\tMẫu thiết kế hướng đối tượng\t4\t4\t0\n4\tSE407\tChuyên đề Pervasive and Mobile Computing\t4\t4\t0\n5\tSE408\tPhát triển game với Blockchain\t4\t3\t1\n6\tSE409\tPhát triển dự án Game\t4\t3\t1"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "pathway_id": "thesis",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 137,
+        "line_end": 137,
+        "raw_text": "6.5.2. Hình thức 1: Khóa luận tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "pathway_id": "project_and_seminar",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 144,
+        "line_end": 147,
+        "raw_text": "6.5.3. Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp\nSinh viên thực hiện Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ).\nSTT\tMã môn học\tTên môn học\tTC\tLT\tTH"
+      }
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "pathway_id": "enterprise_project",
+      "verification_status": "source_supported",
+      "source": {
+        "file": "Công_nghệ_thông_tin.txt",
+        "line_start": 150,
+        "line_end": 150,
+        "raw_text": "6.5.4. Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 61,
+        "line_end": 61,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 66,
+        "line_end": 66,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Thiết_kế_vi_mạch.txt",
+        "line_start": 85,
+        "line_end": 85,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 91,
+        "line_end": 91,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 96,
+        "line_end": 96,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 120,
+        "line_end": 120,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "pathway_id": "thesis",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 82,
+        "line_end": 82,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "pathway_id": "enterprise_project",
+      "verification_status": "inferred_needs_review",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 87,
+        "line_end": 87,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+      }
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "pathway_id": "project_with_seminars_candidate",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Khoa_học_máy_tính.txt",
+        "line_start": 110,
+        "line_end": 110,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      }
+    }
+  ],
+  "group_declared_credit_evidence": [
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "general_education",
+      "declared_credits": 45,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 45 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "specialized",
+      "declared_credits": 24,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 24 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "foundation",
+      "declared_credits": 35,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 37,
+          "text": "CSN — yêu cầu 35 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "internship",
+      "declared_credits": 2,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 51,
+          "text": "TTTN — yêu cầu 2 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "free_elective",
+      "declared_credits": 9,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 56,
+          "text": "Tự chọn tự do — yêu cầu 9 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 60,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thuong-mai-dien-tu",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 65,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "general_education",
+      "declared_credits": 45,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 45 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "specialized",
+      "declared_credits": 15,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 15 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "foundation",
+      "declared_credits": 23,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 51,
+          "text": "CSN — yêu cầu 23 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "internship",
+      "declared_credits": 2,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 62,
+          "text": "TTTN — yêu cầu 2 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "free_elective",
+      "declared_credits": 7,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 67,
+          "text": "Tự chọn tự do — yêu cầu 7 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 72,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "he-thong-thong-tin",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 77,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "general_education",
+      "declared_credits": 49,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 49 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "specialized",
+      "declared_credits": 12,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 26,
+          "text": "CN — yêu cầu 12 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "foundation",
+      "declared_credits": 49,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 32,
+          "text": "CSN — yêu cầu 49 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "internship",
+      "declared_credits": 2,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 50,
+          "text": "TTTN — yêu cầu 2 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 55,
+          "text": "Tự chọn tự do — yêu cầu 6 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 60,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 65,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-may-tinh",
+      "group_id": "specialized_elective_group_1",
+      "declared_credits": 8,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 70,
+          "text": "Chuyên ngành (nhóm 1) — yêu cầu 8 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "general",
+      "declared_credits": 45,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "6.3 Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 45 tín chỉ (không kể Giáo dục thể chất 1, 2 và Giáo dục quốc phòng)."
+        },
+        {
+          "line": 37,
+          "text": "Tổng số tín chỉ 45 44 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "ly-luan-chinh-tri-va-phap-luat",
+      "declared_credits": 13,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 5,
+          "text": "Lý luận chính trị và pháp luật 13 13 0"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "declared_credits": 18,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 12,
+          "text": "Toán – Tin học – Khoa học tự nhiên 18 17 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "ngoai-ngu",
+      "declared_credits": 12,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 18,
+          "text": "Ngoại ngữ 12 12 0"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "ky-nang-nghe-nghiep",
+      "declared_credits": 2,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 35,
+          "text": "Kỹ năng nghề nghiệp 2 2 0"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "professional",
+      "declared_credits": 72,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 43,
+          "text": "6.4 Khối kiến thức giáo dục chuyên nghiệp"
+        },
+        {
+          "line": 44,
+          "text": "Tổng cộng 72 tín chỉ."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "foundation",
+      "declared_credits": 42,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 46,
+          "text": "6.4.1 Nhóm các môn học cơ sở ngành"
+        },
+        {
+          "line": 47,
+          "text": "Bắt buộc đối với tất cả sinh viên ngành Khoa học Dữ liệu (tổng cộng 42 tín chỉ)."
+        },
+        {
+          "line": 48,
+          "text": "Cung cấp kiến thức nền tảng về Khoa học Dữ liệu."
+        },
+        {
+          "line": 68,
+          "text": "Tổng số tín chỉ 42 32 10"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "gioi-thieu-nganh",
+      "declared_credits": 1,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 50,
+          "text": "Giới thiệu ngành 1 1 0"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "kien-thuc-ve-lap-trinh",
+      "declared_credits": 8,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 52,
+          "text": "Kiến thức về lập trình 8 6 2"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "kien-thuc-ve-co-so-du-lieu",
+      "declared_credits": 4,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 55,
+          "text": "Kiến thức về cơ sở dữ liệu 4 3 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "kien-thuc-ve-mang-may-tinh",
+      "declared_credits": 4,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 57,
+          "text": "Kiến thức về mạng máy tính 4 3 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "kien-thuc-ve-phan-cung-may-tinh",
+      "declared_credits": 6,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 59,
+          "text": "Kiến thức về phần cứng máy tính 6 5 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "kien-thuc-nen-tang-ve-khoa-hoc-du-lieu",
+      "declared_credits": 19,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 62,
+          "text": "Kiến thức nền tảng về Khoa học Dữ liệu 19 14 5"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "specialization",
+      "declared_credits": 30,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 74,
+          "text": "6.4.2 Nhóm các môn học chuyên ngành"
+        },
+        {
+          "line": 75,
+          "text": "Tổng cộng 30 tín chỉ."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "specialization_elective",
+      "declared_credits": 24,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 80,
+          "text": "6.4.2.2 Nhóm các môn học chuyên ngành tự chọn"
+        },
+        {
+          "line": 81,
+          "text": "Sinh viên chọn các môn học trong bảng dưới đây để tích lũy tối thiểu 24 tín chỉ. Ngoài ra, sinh viên cũng có thể chọn các môn học khác theo đề nghị của Khoa để tích lũy vào khối kiến thức chuyên ngành."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 152,
+          "text": "6.4.2.3 Nhóm các môn học tự chọn tự do"
+        },
+        {
+          "line": 153,
+          "text": "Sinh viên có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT, hoặc của các Trường đại học khác trong ĐHQG – HCM, hoặc của các Trường khác ngoài ĐHQG – HCM mà có ký kết hợp tác với Trường ĐHCNTT để tích lũy 6 tín chỉ tự chọn tự do. Ngoài ra, sinh viên cũng có thể chọn các môn học trong danh sách 6.4.2.2 (nếu các môn học này chưa được tính vào số tín chỉ của khối kiến thức chuyên ngành) hoặc các môn học khác theo đề nghị của Khoa, để tích lũy vào nhóm các môn học tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        },
+        {
+          "line": 155,
+          "text": "Danh sách các môn tự chọn tự do được gợi ý:"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "graduation",
+      "declared_credits": 12,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 168,
+          "text": "6.5 Khối kiến thức tốt nghiệp"
+        },
+        {
+          "line": 169,
+          "text": "Tổng cộng 12 tín chỉ."
+        },
+        {
+          "line": 170,
+          "text": "Trong đó:"
+        },
+        {
+          "line": 171,
+          "text": "02 tín chỉ môn Thực tập doanh nghiệp là bắt buộc;"
+        },
+        {
+          "line": 172,
+          "text": "10 tín chỉ còn lại sinh viên chọn một trong ba hình thức tốt nghiệp sau:"
+        },
+        {
+          "line": 173,
+          "text": "Hình thức 1: Khóa luận tốt nghiệp (10 tín chỉ);"
+        },
+        {
+          "line": 174,
+          "text": "Hình thức 2: Chuyên đề tốt nghiệp (04 tín chỉ) và Đồ án tốt nghiệp (06 tín chỉ);"
+        },
+        {
+          "line": 175,
+          "text": "Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "graduation_internship",
+      "declared_credits": 2,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 176,
+          "text": "6.5.1 Thực tập tốt nghiệp"
+        },
+        {
+          "line": 177,
+          "text": "Sinh viên thực hiện Thực tập doanh nghiệp (02 tín chỉ)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 186,
+          "text": "6.5.2 Hình thức 1: Khóa luận tốt nghiệp"
+        },
+        {
+          "line": 187,
+          "text": "Sinh viên thực hiện Khóa luận tốt nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "pathway_project_seminar",
+      "declared_credits": 10,
+      "basis": "derived_sum_4_plus_6",
+      "evidence": [
+        {
+          "line": 196,
+          "text": "6.5.3 Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp"
+        },
+        {
+          "line": 197,
+          "text": "Sinh viên thực hiện Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-du-lieu",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 207,
+          "text": "6.5.4 Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp"
+        },
+        {
+          "line": 208,
+          "text": "Sinh viên thực hiện Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "general",
+      "declared_credits": 43,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "5.3 Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 43 tín chỉ (không báo gồm giáo dục thể chất và giáo dục quốc phòng). Các môn đại cương được chia thành 5 nhóm gồm: Chính trị pháp luật (13 tín chỉ), Giáo dục thể chất và quốc phòng (không tính tín chỉ), Anh văn (12 tín chỉ), Toán – Tin học – Khoa học tự nhiên (10 tín chỉ), và Khoa học xã hội – Kinh tế - Quản lý (8 tín chỉ). Danh sách các môn trong khối kiến thức giáo dục đại cương được liệt kê trong Bảng 11."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "political_law",
+      "declared_credits": 13,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 20,
+          "text": "Chính trị pháp luật (13 TC)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "foreign_language",
+      "declared_credits": 12,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 76,
+          "text": "Ngoại ngữ (12 TC)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "math_it_science",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 79,
+          "text": "Toán – Tin học – Khoa học tự nhiên (10 TC)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "social_arts_econ_mgmt",
+      "declared_credits": 8,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 98,
+          "text": "Khoa học xã hội – Nghệ thuật - Kinh tế - Quản lý (8 TC)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "foundation",
+      "declared_credits": 27,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 111,
+          "text": "5.4 Khối kiến thức cơ sở ngành"
+        },
+        {
+          "line": 112,
+          "text": "Khối kiến thức cơ sở ngành có tổng cộng 27 tín chỉ và được liệt kê trong Bảng 12."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "foundation_required",
+      "declared_credits": 23,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 130,
+          "text": "Bắt buộc cơ sở ngành 23"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "foundation_elective",
+      "declared_credits": 4,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 181,
+          "text": "Tự chọn cơ sở ngành (SV tích lũy tối thiểu 4 tín chỉ) 4"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "specialization_elective",
+      "declared_credits": 32,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 194,
+          "text": "5.5 Khối kiến thức chuyên ngành"
+        },
+        {
+          "line": 195,
+          "text": "Sinh viên có thể đăng ký học các môn (tự chọn) chuyên ngành từ danh sách các môn học chuyên ngành trong Bảng 13, hoặc các môn học khác theo đề nghị của Khoa để tích lũy tối thiểu 32 tín chỉ. Các môn học chuyên ngành được phân theo 3 nhóm tương ứng với 3 hướng ngành gồm: AI ứng dụng trong Truyền thông Đa phương tiện, Thiết kế đa phương tiện, và Công nghệ Marketing, và được liệt kê chi tiết trong Bảng 13."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 296,
+          "text": "5.6 Khối kiến thức khác và tự chọn tự do"
+        },
+        {
+          "line": 297,
+          "text": "Sinh viên cần tích lũy tối thiểu 6 tín chỉ cho các môn tự chọn tự do. Sinh viên có thể chọn học:"
+        },
+        {
+          "line": 299,
+          "text": "Các môn học chuyên ngành, nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành."
+        },
+        {
+          "line": 300,
+          "text": "Hoặc, các môn học chuyên đề tốt nghiệp, nếu các môn học này chưa được tính trong khối kiến thức tốt nghiệp."
+        },
+        {
+          "line": 301,
+          "text": "Hoặc, các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường Đại học Công nghệ Thông tin hoặc của các Trường đại học khác trong Đại học Quốc gia –Hồ Chí Minh hoặc của các Trường đại học khác ngoài Đại học Quốc gia –Hồ Chí Minh mà có ký kết hợp tác với Trường Đại học Công nghệ Thông tin. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        },
+        {
+          "line": 302,
+          "text": "Hoặc, các môn thực tập quốc tế khi sinh viên tham gia chương trình giao lưu, trao đổi sinh viên quốc tế và được Đơn vị phụ trách chuyên môn công nhận."
+        },
+        {
+          "line": 303,
+          "text": "Hoặc, các môn học trong danh sách các môn học tự chọn tự do được liệt kê trong Bảng 14:"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "graduation",
+      "declared_credits": 12,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 342,
+          "text": "5.7 Khối kiến thức tốt nghiệp"
+        },
+        {
+          "line": 343,
+          "text": "Khối kiến thức tốt nghiệp có 12 tín chỉ gồm Thực tập (2 tín chỉ) và một hình thức khóa luận tốt nghiệp (10 tín chỉ). Sinh viên chọn 1 trong 3 hình thức khóa luận tốt nghiệp sau:"
+        },
+        {
+          "line": 345,
+          "text": "Học 1 môn chuyên đề (4 tín chỉ) và đăng ký thực hiện Đồ án tốt nghiệp (6 tín chỉ)"
+        },
+        {
+          "line": 346,
+          "text": "Đăng ký thực hiện Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)"
+        },
+        {
+          "line": 347,
+          "text": "Đăng ký thực hiện Khóa luận tốt nghiệp (10 tín chỉ)"
+        },
+        {
+          "line": 394,
+          "text": "Tổng số tín chỉ 120"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "seminar_list",
+      "declared_credits": 4,
+      "basis": "table_total_row",
+      "evidence": [
+        {
+          "line": 397,
+          "text": "Bảng 16: Danh sách các môn học Chuyên đề tốt nghiệp"
+        },
+        {
+          "line": 399,
+          "text": "TT Mã MH"
+        },
+        {
+          "line": 400,
+          "text": "Tên môn học (MH)"
+        },
+        {
+          "line": 402,
+          "text": "Tiếng Việt"
+        },
+        {
+          "line": 404,
+          "text": "Tiếng Anh"
+        },
+        {
+          "line": 406,
+          "text": "Loại MH"
+        },
+        {
+          "line": 408,
+          "text": "(bắt buộc/ tự chọn)"
+        },
+        {
+          "line": 410,
+          "text": "Tín chỉ"
+        },
+        {
+          "line": 411,
+          "text": "Phòng TN"
+        },
+        {
+          "line": 413,
+          "text": "(**)"
+        },
+        {
+          "line": 415,
+          "text": "Tổng cộng Lý thuyết Thực hành/ Thí nghiệm/ Bài tập lớn"
+        },
+        {
+          "line": 428,
+          "text": "Tổng số tín chỉ 4"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "graduation_internship",
+      "declared_credits": 2,
+      "basis": "table_row_credits",
+      "evidence": []
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "pathway_project_seminar",
+      "declared_credits": 10,
+      "basis": "derived_sum_4_plus_6",
+      "evidence": []
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "section_text",
+      "evidence": []
+    },
+    {
+      "curriculum_id": "truyen-thong-da-phuong-tien",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "section_text",
+      "evidence": []
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "general",
+      "declared_credits": 49,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 49 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "cac-mon-ly-luan-chinh-tri",
+      "declared_credits": 13,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 5,
+          "text": "Các môn lý luận chính trị 13"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "declared_credits": 22,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 12,
+          "text": "Toán – Tin học – Khoa học tự nhiên 22"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "ngoai-ngu",
+      "declared_credits": 12,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 19,
+          "text": "Ngoại ngữ 12"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "foundation",
+      "declared_credits": 51,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 47,
+          "text": "Nhóm các môn học cơ sở ngành"
+        },
+        {
+          "line": 48,
+          "text": "51 tín chỉ bắt buộc đối với tất cả sinh viên"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "specialization",
+      "declared_credits": 12,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 66,
+          "text": "Nhóm các môn học chuyên ngành"
+        },
+        {
+          "line": 67,
+          "text": "Sinh viên chọn 4 môn (12TC) trong các môn học sau"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 85,
+          "text": "Nhóm môn học tự chọn"
+        },
+        {
+          "line": 86,
+          "text": "Để để tích lũy tối thiểu 6 tín chỉ tự chọn:"
+        },
+        {
+          "line": 88,
+          "text": "SV có thể chọn các môn chuyên ngành nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành hoặc các môn trong Danh sách môn tự chọn thuộc ngành MMT&TTDL được khuyến nghị."
+        },
+        {
+          "line": 89,
+          "text": "SV có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT; hoặc của các Trường đại học khác trong ĐHQG –HCM; hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT; hoặc tham gia chương trình trao đổi sinh viên quốc tế (INI01 - Thực tập quốc tế - 2 tín chỉ) để tích lũy 6 tín chỉ tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 110,
+          "text": "Khóa luận tốt nghiệp"
+        },
+        {
+          "line": 111,
+          "text": "Sinh viên đủ điều kiện làm khóa luận tốt nghiệp theo qui chế của trường có thể đăng ký thực hiện Khóa luận tốt nghiệp với số tín chỉ là 10. Sinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không muốn làm khóa luận thì có thể thực hiện Đồ án thực tập tại doanh nghiệp với số tín chỉ là 10 hoặc thực hiện Đồ án tốt nghiệp (6 tín chỉ) và đăng ký học các môn chuyên đề tốt nghiệp thay thế."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "table_row_credits",
+      "evidence": [
+        {
+          "line": 115,
+          "text": "Đồ án thực tập tại doanh nghiệp"
+        },
+        {
+          "line": 116,
+          "text": "Đồ án thực tập tại doanh nghiệp có thể được dùng để thay thế cho học phần Khóa luận tốt nghiệp thuộc khối kiến thức tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "mang-may-tinh-va-truyen-thong-du-lieu",
+      "group_id": "pathway_project_seminar",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 120,
+          "text": "Nhóm các môn học chuyên đề tốt nghiệp"
+        },
+        {
+          "line": 121,
+          "text": "10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "general",
+      "declared_credits": 49,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 49 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "cac-mon-ly-luan-chinh-tri",
+      "declared_credits": 13,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 5,
+          "text": "Các môn lý luận chính trị 13"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "declared_credits": 22,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 12,
+          "text": "Toán – Tin học – Khoa học tự nhiên 22"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "ngoai-ngu",
+      "declared_credits": 12,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 19,
+          "text": "Ngoại ngữ 12"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "foundation",
+      "declared_credits": 53,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 47,
+          "text": "Nhóm các môn học cơ sở ngành"
+        },
+        {
+          "line": 48,
+          "text": "53 tín chỉ bắt buộc đối với tất cả sinh viên"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "spec_network_security",
+      "declared_credits": 9,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 74,
+          "text": "Chuyên ngành An ninh mạng"
+        },
+        {
+          "line": 75,
+          "text": "Sinh viên tích lũy tối thiểu 9 tín chỉ thuộc chuyên ngành An ninh mạng theo các bảng dưới đây."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "spec_quantum_security",
+      "declared_credits": 9,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 93,
+          "text": "Chuyên ngành An ninh lượng tử"
+        },
+        {
+          "line": 94,
+          "text": "Sinh viên tích lũy tối thiểu 9 tín chỉ thuộc chuyên ngành An ninh lượng tử theo các bảng dưới đây. Trong đó, NT409 - Điện toán lượng tử và ứng dụng là học phần bắt buộc của chuyên ngành An ninh lượng tử."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 102,
+          "text": "Nhóm môn học tự chọn"
+        },
+        {
+          "line": 103,
+          "text": "Để để tích lũy tối thiểu 6 tín chỉ tự chọn:"
+        },
+        {
+          "line": 105,
+          "text": "SV có thể chọn các môn học trong Nhóm các môn học chuyên ngành (mục 6.4.2) nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành."
+        },
+        {
+          "line": 106,
+          "text": "SV có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT; hoặc của các Trường đại học khác trong ĐHQG –HCM; hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT; hoặc tham gia chương trình trao đổi sinh viên quốc tế (INI01 - Thực tập quốc tế - 2 tín chỉ) để tích lũy 6 tín chỉ tự chọn tự do. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 112,
+          "text": "Khóa luận tốt nghiệp"
+        },
+        {
+          "line": 113,
+          "text": "Sinh viên đủ điều kiện làm khóa luận tốt nghiệp theo qui chế của trường có thể đăng ký thực hiện Khóa luận tốt nghiệp với số tín chỉ là 10. Sinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không muốn làm khóa luận thì có thể thực hiện Đồ án thực tập tại doanh nghiệp với số tín chỉ là 10 hoặc thực hiện Đồ án tốt nghiệp (6 tín chỉ) và đăng ký học các môn chuyên đề tốt nghiệp thay thế."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "table_row_credits",
+      "evidence": [
+        {
+          "line": 117,
+          "text": "Đồ án thực tập tại doanh nghiệp"
+        },
+        {
+          "line": 118,
+          "text": "Đồ án thực tập tại doanh nghiệp có thể được dùng để thay thế cho học phần Khóa luận tốt nghiệp thuộc khối kiến thức tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "an-toan-thong-tin",
+      "group_id": "pathway_project_seminar",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 122,
+          "text": "Nhóm các môn học chuyên đề tốt nghiệp"
+        },
+        {
+          "line": 123,
+          "text": "10 tín chỉ bắt buộc đối với sinh viên không đủ điều kiện làm khóa luận tốt nghiệp và tự chọn đối với sinh viên đủ điều kiện làm khóa luận tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "general",
+      "declared_credits": 43,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 43 tín chỉ (không kể kiến thức về giáo dục thể chất và giáo dục quốc phòng)"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "cac-mon-ly-luan-chinh-tri",
+      "declared_credits": 13,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 5,
+          "text": "Các môn lý luận chính trị 13"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "declared_credits": 18,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 12,
+          "text": "Toán – Tin học – Khoa học tự nhiên 18"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "ngoai-ngu",
+      "declared_credits": 12,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 18,
+          "text": "Ngoại ngữ 12"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "foundation",
+      "declared_credits": 49,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "Nhóm các môn học cơ sở ngành"
+        },
+        {
+          "line": 26,
+          "text": "Nhóm kiến thức cơ sở ngành có 49 tín chỉ, gồm 41 tín chỉ các môn cơ sở ngành bắt buộc và 8 tín chỉ các môn cơ sở ngành tự chọn. Các môn cơ sở ngành tự chọn được tổ chức thành hai nhóm: Kỹ thuật phần mềm và Phát triển Game, trong đó nhóm Phát triển Game cung cấp các kiến thức nền tảng phục vụ định hướng chuyên sâu về phát triển game."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "foundation_required",
+      "declared_credits": 41,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 29,
+          "text": "Bắt buộc: 41 TC 41"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "foundation_elective",
+      "declared_credits": 8,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 41,
+          "text": "Tự chọn: sinh viên tích lũy tối thiểu 8TC trong danh sách các học phần sau 8"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "specialization_elective",
+      "declared_credits": 16,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 56,
+          "text": "Nhóm các môn học tự chọn chuyên ngành: 16TC"
+        },
+        {
+          "line": 57,
+          "text": "Sinh viên có thể lựa chọn các môn học trong danh sách dưới đây hoặc các môn học khác do Khoa đề nghị để tích lũy tối thiểu 16 tín chỉ thuộc khối kiến thức chuyên ngành. Các môn học tự chọn chuyên ngành được tổ chức thành hai nhóm: Kỹ thuật phần mềm và Phát triển Game; trong đó nhóm Phát triển Game cung cấp các học phần chuyên sâu phục vụ định hướng phát triển game."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "placeholder_row_credits",
+      "evidence": [
+        {
+          "line": 96,
+          "text": "2 * Tự chọn tự do 6 * *"
+        },
+        {
+          "line": 97,
+          "text": "Lưu ý: Sinh viên có thể chọn các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT hoặc của các Trường đại học khác trong ĐHQG –HCM hoặc của các Trường đại học khác ngoài ĐHQG –HCM mà có ký kết hợp tác với Trường ĐHCNTT hoặc môn Thực tập Quốc tế (mã môn INI01, 2TC) để tích lũy 06 tín chỉ tự chọn tự do (*). Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 106,
+          "text": "Khóa luận tốt nghiệp"
+        },
+        {
+          "line": 107,
+          "text": "Sinh viên đủ điều kiện thực hiện Khóa luận tốt nghiệp theo quy chế của Trường có thể đăng ký làm khóa luận tốt nghiệp với số tín chỉ là 10 (tối đa 02 sinh viên/ đề tài). Sinh viên không đủ điều kiện hoặc đủ điều kiện nhưng không đăng ký thực hiện Khóa luận tốt nghiệp thì có thể đăng ký thực hiện môn Đồ án tốt nghiệp tại doanh nghiệp (10TC) hoặc hình thức kết hợp giữa Đồ án tốt nghiệp (6 TC) và tối thiểu 01 môn trong các môn chuyên đề tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "ky-thuat-phan-mem",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 111,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp"
+        },
+        {
+          "line": 112,
+          "text": "Sinh viên khi đủ điều kiện thực hiện Đồ án tốt nghiệp tại doanh nghiệp theo quy chế của Trường có thể đăng ký làm Đồ án tốt nghiệp tại doanh nghiệp với số tín chỉ là 10 (1 sinh viên/ đề tài). Nếu sinh viên không thực hiện môn học này thì có thể thực hiện hình thức kết hợp giữa Đồ án tốt nghiệp (6 TC) và tối thiểu 01 môn trong các môn chuyên đề tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "general",
+      "declared_credits": 45,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "6.3. Khối kiến thức giáo dục đại cương"
+        },
+        {
+          "line": 2,
+          "text": "Tổng cộng 45 tín chỉ (đã tính số tín chỉ của Anh văn và không tính các học phần Giáo dục Quốc phòng và Giáo dục thể chất vào điểm trung bình chung tích lũy)."
+        },
+        {
+          "line": 27,
+          "text": "Tổng số tín chỉ 45 44 1"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "cac-mon-ly-luan-chinh-tri-va-phap-luat",
+      "declared_credits": 13,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 5,
+          "text": "Các môn lý luận chính trị và pháp luật 13"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "toan-tin-hoc-khoa-hoc-tu-nhien",
+      "declared_credits": 18,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 12,
+          "text": "Toán – Tin học – Khoa học tự nhiên 18"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "ngoai-ngu",
+      "declared_credits": 12,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 18,
+          "text": "Ngoại ngữ 12"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "cac-mon-hoc-khac",
+      "declared_credits": 2,
+      "basis": "heading_row_credits",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "Các môn học khác 2"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "professional",
+      "declared_credits": 73,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 30,
+          "text": "6.4. Khối kiến thức giáo dục chuyên nghiệp"
+        },
+        {
+          "line": 31,
+          "text": "Tổng cộng 73 tín chỉ."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "foundation",
+      "declared_credits": 53,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 33,
+          "text": "6.4.1. Nhóm các môn học cơ sở ngành"
+        },
+        {
+          "line": 34,
+          "text": "Tổng cộng 53 tín chỉ, gồm 2 phần sau:"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "foundation_part1",
+      "declared_credits": 25,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 36,
+          "text": "Phần 1: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về lập trình, cơ sở dữ liệu, mạng máy tính, phần cứng máy tính. Tổng cộng 25 tín chỉ, bao gồm các môn học trong bảng sau:"
+        },
+        {
+          "line": 45,
+          "text": "Tổng số tín chỉ 25 19 6"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "foundation_part2",
+      "declared_credits": 28,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 46,
+          "text": "Phần 2: Bắt buộc đối với tất cả sinh viên của ngành, nhằm cung cấp kiến thức nền tảng về Công nghệ Thông tin. Tổng cộng 28 tín chỉ, bao gồm các môn học trong bảng sau:"
+        },
+        {
+          "line": 55,
+          "text": "Tổng số tín chỉ 28 21 7"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "specialization",
+      "declared_credits": 20,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 56,
+          "text": "6.4.2. Nhóm các môn học chuyên ngành"
+        },
+        {
+          "line": 57,
+          "text": "Tổng cộng 20 tín chỉ."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "specialization_elective",
+      "declared_credits": 14,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 62,
+          "text": "6.4.2.2. Nhóm các môn học chuyên ngành tự chọn"
+        },
+        {
+          "line": 63,
+          "text": "Sinh viên chọn các môn học trong bảng dưới đây để tích lũy tối thiểu 14 tín chỉ. Ngoài ra, sinh viên cũng có thể chọn các môn học khác theo đề nghị của Khoa để tích lũy vào khối kiến thức chuyên ngành."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 107,
+          "text": "6.4.2.3. Tự chọn tự do"
+        },
+        {
+          "line": 108,
+          "text": "Tổng số tín chỉ cho các môn học tự chọn tự do là 6 tín chỉ."
+        },
+        {
+          "line": 110,
+          "text": "Sinh viên có thể chọn học:"
+        },
+        {
+          "line": 112,
+          "text": "Các môn học chuyên ngành (các môn học thuộc mục 6.4.2.2), nếu các môn học này chưa được tính trong khối kiến thức chuyên ngành."
+        },
+        {
+          "line": 113,
+          "text": "Hoặc, các môn học thuộc khối kiến thức giáo dục chuyên nghiệp trong các chương trình đào tạo đại học hoặc sau đại học của Trường ĐHCNTT hoặc của các Trường đại học khác trong ĐHQG-HCM hoặc của các Trường khác ngoài ĐHQG-HCM mà có ký kết hợp tác với Trường ĐH CNTT. Các môn học tương đương nhau chỉ được tính một lần vào tổng số tín chỉ tích lũy."
+        },
+        {
+          "line": 114,
+          "text": "Hoặc, các môn học tự chọn tự do trong danh sách sau:"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "graduation",
+      "declared_credits": 12,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 120,
+          "text": "6.5. Khối kiến thức tốt nghiệp"
+        },
+        {
+          "line": 121,
+          "text": "Tổng cộng 12 tín chỉ."
+        },
+        {
+          "line": 123,
+          "text": "Trong đó:"
+        },
+        {
+          "line": 125,
+          "text": "02 tín chỉ môn Thực tập doanh nghiệp là bắt buộc;"
+        },
+        {
+          "line": 126,
+          "text": "10 tín chỉ còn lại sinh viên chọn một trong ba hình thức tốt nghiệp sau:"
+        },
+        {
+          "line": 127,
+          "text": "Hình thức 1: Khóa luận tốt nghiệp (10 tín chỉ);"
+        },
+        {
+          "line": 128,
+          "text": "Hình thức 2: Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ);"
+        },
+        {
+          "line": 129,
+          "text": "Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "graduation_internship",
+      "declared_credits": 2,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 130,
+          "text": "6.5.1. Thực tập tốt nghiệp"
+        },
+        {
+          "line": 131,
+          "text": "Sinh viên bắt buộc học môn Thực tập doanh nghiệp (02 tín chỉ)."
+        },
+        {
+          "line": 133,
+          "text": "Lưu ý: Môn học này được đánh giá qua báo cáo kết quả thực tập doanh nghiệp hoặc kết quả công bố khoa học."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "pathway_thesis",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 137,
+          "text": "6.5.2. Hình thức 1: Khóa luận tốt nghiệp"
+        },
+        {
+          "line": 138,
+          "text": "Sinh viên thực hiện Khóa luận tốt nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "pathway_project_seminar",
+      "declared_credits": 10,
+      "basis": "derived_sum_4_plus_6",
+      "evidence": [
+        {
+          "line": 144,
+          "text": "6.5.3. Hình thức 2: Chuyên đề tốt nghiệp và Đồ án tốt nghiệp"
+        },
+        {
+          "line": 145,
+          "text": "Sinh viên thực hiện Chuyên đề tốt nghiệp (4 tín chỉ) và Đồ án tốt nghiệp (6 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "cong-nghe-thong-tin",
+      "group_id": "pathway_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_or_following_text",
+      "evidence": [
+        {
+          "line": 150,
+          "text": "6.5.4. Hình thức 3: Đồ án tốt nghiệp tại doanh nghiệp"
+        },
+        {
+          "line": 151,
+          "text": "Sinh viên thực hiện Đồ án tốt nghiệp tại doanh nghiệp (10 tín chỉ)."
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "general_education",
+      "declared_credits": 56,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 56 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "specialized",
+      "declared_credits": 12,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 28,
+          "text": "CN — yêu cầu 12 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "foundation",
+      "declared_credits": 46,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 34,
+          "text": "CSN — yêu cầu 46 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "internship",
+      "declared_credits": 2,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 51,
+          "text": "TTTN — yêu cầu 2 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "free_elective",
+      "declared_credits": 6,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 56,
+          "text": "Tự chọn tự do — yêu cầu 6 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 61,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 66,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "thiet-ke-vi-mach",
+      "group_id": "specialized_elective_group_1",
+      "declared_credits": 8,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 71,
+          "text": "Chuyên ngành (nhóm 1) — yêu cầu 8 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "general_education",
+      "declared_credits": 45,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 45 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "specialized",
+      "declared_credits": 8,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 8 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "foundation",
+      "declared_credits": 57,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 52,
+          "text": "CSN — yêu cầu 57 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "free_elective",
+      "declared_credits": 8,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 68,
+          "text": "Tự chọn tự do — yêu cầu 8 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 91,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 96,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "foundation_elective_group_1",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 101,
+          "text": "Cơ sở ngành (nhóm 1) — yêu cầu 4 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "foundation_elective_group_2",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 107,
+          "text": "Cơ sở ngành (nhóm 2) — yêu cầu 4 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "tri-tue-nhan-tao",
+      "group_id": "foundation_elective_group_3",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 113,
+          "text": "Cơ sở ngành (nhóm 3) — yêu cầu 4 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "general_education",
+      "declared_credits": 45,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 3,
+          "text": "ĐC — yêu cầu 45 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "specialized",
+      "declared_credits": 16,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 25,
+          "text": "CN — yêu cầu 16 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "foundation",
+      "declared_credits": 45,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 58,
+          "text": "CSN — yêu cầu 45 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "free_elective",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 71,
+          "text": "Tự chọn tự do — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "graduation_thesis",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 82,
+          "text": "KLTN — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "graduation_enterprise_project",
+      "declared_credits": 10,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 87,
+          "text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "foundation_elective_group_1",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 92,
+          "text": "Cơ sở ngành (nhóm 1) — yêu cầu 4 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "foundation_elective_group_2",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 98,
+          "text": "Cơ sở ngành (nhóm 2) — yêu cầu 4 TC"
+        }
+      ]
+    },
+    {
+      "curriculum_id": "khoa-hoc-may-tinh",
+      "group_id": "foundation_elective_group_3",
+      "declared_credits": 4,
+      "basis": "heading_text",
+      "evidence": [
+        {
+          "line": 105,
+          "text": "Cơ sở ngành (nhóm 3) — yêu cầu 4 TC"
+        }
+      ]
+    }
+  ]
+}

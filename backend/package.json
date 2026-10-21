@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test scripts",
     "test": "node --test dist/test/*.test.js",
-    "test:integration": "node --env-file-if-exists=.env --test dist/test/*.integration.js",
+    "test:integration": "node --env-file-if-exists=.env --test --test-concurrency=1 dist/test/*.integration.js",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate deploy",
     "db:validate": "prisma validate",

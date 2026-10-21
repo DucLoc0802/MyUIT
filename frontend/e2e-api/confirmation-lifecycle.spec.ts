@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -134,7 +135,7 @@ test('confirmation lifecycle keeps drafts, protects personal events and separate
   await choose('keep', 'Xác nhận hủy');
   await expect(manager).toContainText('1 nhóm đang tự xác nhận');
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   const practice = page.locator(
     '.personal-period-table .semester-block[data-section="PAIR001.R11.1"]',
   );
@@ -150,7 +151,7 @@ test('confirmation lifecycle keeps drafts, protects personal events and separate
   await attest();
   await expect(manager).toContainText('2 nhóm đang tự xác nhận');
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   await practice.click();
   await dialog
     .getByRole('button', { name: 'Hủy buổi học này', exact: true })
@@ -210,7 +211,7 @@ test('confirmation lifecycle keeps drafts, protects personal events and separate
   await expect(manager).toContainText('2 nhóm đang tự xác nhận');
   await deleteSaved('remove');
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   await expect(
     page.locator('.personal-period-table .semester-block'),
   ).toHaveCount(0);

@@ -1,0 +1,1168 @@
+{
+  "schema_version": "1.0",
+  "name_conflicts": [
+    {
+      "course_code": "INI01",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Thực tập quốc tế",
+          "count": 10,
+          "curricula": [
+            "HTTT",
+            "KTMT",
+            "TTDPT",
+            "MMTTTDL",
+            "ATTT",
+            "KTPM",
+            "CNTT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Thực tập Quốc tế",
+          "count": 1,
+          "curricula": [
+            "KHDL"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "IT001",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Nhập môn lập trình",
+          "count": 8,
+          "curricula": [
+            "TMDT",
+            "HTTT",
+            "KTMT",
+            "MMTTTDL",
+            "CNTT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Nhập môn Lập trình",
+          "count": 3,
+          "curricula": [
+            "KHDL",
+            "ATTT",
+            "KTPM"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "IT012",
+      "status": "different_text",
+      "observed_names": [
+        {
+          "name": "Tổ chức và cấu trúc máy tính 2",
+          "count": 3,
+          "curricula": [
+            "KTPM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Tổ chức và cấu trúc máy tính II",
+          "count": 1,
+          "curricula": [
+            "CNTT"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "ME001",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Giáo dục quốc phòng",
+          "count": 8,
+          "curricula": [
+            "TMDT",
+            "HTTT",
+            "KTMT",
+            "KHDL",
+            "TTDPT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Giáo dục Quốc phòng",
+          "count": 4,
+          "curricula": [
+            "MMTTTDL",
+            "ATTT",
+            "KTPM",
+            "CNTT"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "MM225",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Thiết kế đồ họa game",
+          "count": 1,
+          "curricula": [
+            "TTDPT"
+          ]
+        },
+        {
+          "name": "Thiết kế Đồ họa Game",
+          "count": 1,
+          "curricula": [
+            "KTPM"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "NT120",
+      "status": "different_text",
+      "observed_names": [
+        {
+          "name": "Nhập môn TTNT cho MMT&ATTT",
+          "count": 1,
+          "curricula": [
+            "MMTTTDL"
+          ]
+        },
+        {
+          "name": "Nhập môn trí tuệ nhân tạo cho mạng máy tính và an toàn thông tin",
+          "count": 1,
+          "curricula": [
+            "ATTT"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "NT535",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Bảo mật Internet of Things",
+          "count": 1,
+          "curricula": [
+            "MMTTTDL"
+          ]
+        },
+        {
+          "name": "Bảo mật Internet of things",
+          "count": 1,
+          "curricula": [
+            "ATTT"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SE104",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Nhập môn công nghệ phần mềm",
+          "count": 1,
+          "curricula": [
+            "KTPM"
+          ]
+        },
+        {
+          "name": "Nhập môn Công nghệ phần mềm",
+          "count": 2,
+          "curricula": [
+            "TTNT",
+            "KHMT"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SS007",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Triết học Mác – Lênin",
+          "count": 11,
+          "curricula": [
+            "TMDT",
+            "HTTT",
+            "KTMT",
+            "TTDPT",
+            "MMTTTDL",
+            "ATTT",
+            "KTPM",
+            "CNTT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Triết học Mác ‒ Lênin",
+          "count": 1,
+          "curricula": [
+            "KHDL"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SS008",
+      "status": "case_whitespace_or_dash_only",
+      "observed_names": [
+        {
+          "name": "Kinh tế chính trị Mác – Lênin",
+          "count": 11,
+          "curricula": [
+            "TMDT",
+            "HTTT",
+            "KTMT",
+            "TTDPT",
+            "MMTTTDL",
+            "ATTT",
+            "KTPM",
+            "CNTT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "name": "Kinh tế chính trị Mác ‒ Lênin",
+          "count": 1,
+          "curricula": [
+            "KHDL"
+          ]
+        }
+      ]
+    }
+  ],
+  "credit_conflicts": [
+    {
+      "course_code": "INI01",
+      "status": "theory_practice_split_conflict",
+      "observed_credit_profiles": [
+        {
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_scope": "course",
+          "credit_status": "ok",
+          "curricula": [
+            "HTTT",
+            "KTMT",
+            "KHDL",
+            "CNTT",
+            "TKVM",
+            "TTNT",
+            "KHMT"
+          ]
+        },
+        {
+          "credits_total": 2,
+          "credits_theory": 0,
+          "credits_practice": 2,
+          "credit_scope": "course",
+          "credit_status": "ok",
+          "curricula": [
+            "TTDPT"
+          ]
+        },
+        {
+          "credits_total": 2,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_scope": "course",
+          "credit_status": "partial_total_only/narrative_mention",
+          "curricula": [
+            "MMTTTDL",
+            "ATTT",
+            "KTPM"
+          ]
+        }
+      ]
+    }
+  ],
+  "course_type_differences_informational": [
+    {
+      "course_code": "CE340",
+      "type_by_program": {
+        "KTMT": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS106",
+      "type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS114",
+      "type_by_program": {
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS333",
+      "type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "CS523",
+      "type_by_program": {
+        "TTNT": [
+          "free_elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS108",
+      "type_by_program": {
+        "KHDL": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS200",
+      "type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "DS312",
+      "type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IE103",
+      "type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE104",
+      "type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE106",
+      "type_by_program": {
+        "TTDPT": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IE108",
+      "type_by_program": {
+        "KHDL": [
+          "elective"
+        ],
+        "CNTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "IS211",
+      "type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IS403",
+      "type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "IT002",
+      "type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "compulsory"
+        ],
+        "TTDPT": [
+          "elective"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "compulsory"
+        ],
+        "KTPM": [
+          "compulsory"
+        ],
+        "CNTT": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "ME001",
+      "type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT118",
+      "type_by_program": {
+        "HTTT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "compulsory"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT204",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT205",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT207",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT208",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT209",
+      "type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "ATTT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "NT330",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT334",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT534",
+      "type_by_program": {
+        "MMTTTDL": [
+          "free_elective"
+        ],
+        "ATTT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT538",
+      "type_by_program": {
+        "MMTTTDL": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "NT539",
+      "type_by_program": {
+        "MMTTTDL": [
+          "graduation_option"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "PE231",
+      "type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "PE232",
+      "type_by_program": {
+        "TMDT": [
+          "compulsory"
+        ],
+        "HTTT": [
+          "compulsory"
+        ],
+        "KTMT": [
+          "compulsory"
+        ],
+        "KHDL": [
+          "special_separate"
+        ],
+        "TTDPT": [
+          "compulsory"
+        ],
+        "MMTTTDL": [
+          "special_separate"
+        ],
+        "ATTT": [
+          "special_separate"
+        ],
+        "KTPM": [
+          "special_separate"
+        ],
+        "CNTT": [
+          "special_separate"
+        ],
+        "TKVM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "compulsory"
+        ],
+        "KHMT": [
+          "compulsory"
+        ]
+      }
+    },
+    {
+      "course_code": "SE104",
+      "type_by_program": {
+        "KTPM": [
+          "compulsory"
+        ],
+        "TTNT": [
+          "elective"
+        ],
+        "KHMT": [
+          "elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE113",
+      "type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE357",
+      "type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SE358",
+      "type_by_program": {
+        "KTPM": [
+          "elective"
+        ],
+        "TTNT": [
+          "free_elective"
+        ]
+      }
+    },
+    {
+      "course_code": "SS011",
+      "type_by_program": {
+        "KHDL": [
+          "free_elective"
+        ],
+        "CNTT": [
+          "elective"
+        ]
+      }
+    }
+  ],
+  "same_name_different_codes": [
+    {
+      "name_casefold": "chuyên đề tốt nghiệp",
+      "codes": {
+        "DS400": [
+          "KHDL"
+        ],
+        "IE400": [
+          "CNTT"
+        ]
+      }
+    },
+    {
+      "name_casefold": "học sâu",
+      "codes": {
+        "DS209": [
+          "CNTT"
+        ],
+        "DS337": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "khoá luận tốt nghiệp",
+      "codes": {
+        "AI505": [
+          "TTNT"
+        ],
+        "CS505": [
+          "KHMT"
+        ],
+        "DS505": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "khóa luận tốt nghiệp",
+      "codes": {
+        "CE505": [
+          "KTMT",
+          "TKVM"
+        ],
+        "EC401": [
+          "TMDT"
+        ],
+        "IE505": [
+          "CNTT"
+        ],
+        "IS401": [
+          "HTTT"
+        ],
+        "MM505": [
+          "TTDPT"
+        ],
+        "NT505": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE505": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "lập trình theo cảm hứng",
+      "codes": {
+        "IE235": [
+          "CNTT"
+        ],
+        "IE312": [
+          "KHDL"
+        ]
+      }
+    },
+    {
+      "name_casefold": "thực tập",
+      "codes": {
+        "CS551": [
+          "TTNT",
+          "KHMT"
+        ],
+        "MM302": [
+          "TTDPT"
+        ],
+        "SE502": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "thực tập doanh nghiệp",
+      "codes": {
+        "CE502": [
+          "KTMT",
+          "TKVM"
+        ],
+        "DS309": [
+          "KHDL"
+        ],
+        "EC222": [
+          "TMDT"
+        ],
+        "IE309": [
+          "CNTT"
+        ],
+        "IS502": [
+          "HTTT"
+        ],
+        "NT215": [
+          "MMTTTDL",
+          "ATTT"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án",
+      "codes": {
+        "DS207": [
+          "KHDL"
+        ],
+        "IE207": [
+          "CNTT"
+        ],
+        "SE503": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án tốt nghiệp",
+      "codes": {
+        "AI503": [
+          "TTNT"
+        ],
+        "CE508": [
+          "KTMT",
+          "TKVM"
+        ],
+        "CS553": [
+          "KHMT"
+        ],
+        "DS501": [
+          "KHDL"
+        ],
+        "EC404": [
+          "TMDT"
+        ],
+        "IE501": [
+          "CNTT"
+        ],
+        "IS407": [
+          "HTTT"
+        ],
+        "MM504": [
+          "TTDPT"
+        ],
+        "NT508": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE507": [
+          "KTPM"
+        ]
+      }
+    },
+    {
+      "name_casefold": "đồ án tốt nghiệp tại doanh nghiệp",
+      "codes": {
+        "AI504": [
+          "TTNT"
+        ],
+        "CE507": [
+          "KTMT",
+          "TKVM"
+        ],
+        "CS554": [
+          "KHMT"
+        ],
+        "DS502": [
+          "KHDL"
+        ],
+        "EC405": [
+          "TMDT"
+        ],
+        "IE502": [
+          "CNTT"
+        ],
+        "IS503": [
+          "HTTT"
+        ],
+        "MM506": [
+          "TTDPT"
+        ],
+        "NT506": [
+          "MMTTTDL",
+          "ATTT"
+        ],
+        "SE506": [
+          "KTPM"
+        ]
+      }
+    }
+  ],
+  "superseded_code_references": [
+    {
+      "old_code": "IS211",
+      "old_name": "Cơ sở dữ liệu phân tán",
+      "new": [
+        {
+          "course_code": "IE103",
+          "course_name": "Quản lý thông tin"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "HTTT",
+          "occurrence_lines": [
+            41
+          ]
+        },
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            81
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS103",
+      "old_name": "Thu thập và tiền xử lý dữ liệu",
+      "new": [
+        {
+          "course_code": "DS108",
+          "course_name": "Tiền xử lý và xây dựng bộ dữ liệu"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            76
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "IE207",
+      "old_name": "Đồ án",
+      "new": [
+        {
+          "course_code": "DS207",
+          "course_name": "Đồ án"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "CNTT",
+          "occurrence_lines": [
+            105
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS201",
+      "old_name": "Học sâu trong Khoa học dữ liệu",
+      "new": [
+        {
+          "course_code": "DS337",
+          "course_name": "Học sâu"
+        }
+      ],
+      "declared_in": [
+        "KHDL"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "TTNT",
+          "occurrence_lines": [
+            78
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "IS353",
+      "old_name": "Mạng xã hội",
+      "new": [
+        {
+          "course_code": "IE233",
+          "course_name": "Phân tích và mô hình mạng xã hội"
+        }
+      ],
+      "declared_in": [
+        "CNTT"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "HTTT",
+          "occurrence_lines": [
+            86
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    },
+    {
+      "old_code": "DS322",
+      "old_name": "Thiết kế hệ thống học máy",
+      "new": [
+        {
+          "course_code": "IE110",
+          "course_name": "Phân tích và thiết kế hệ thống học máy"
+        }
+      ],
+      "declared_in": [
+        "CNTT"
+      ],
+      "still_listed_in": [
+        {
+          "curriculum": "KHDL",
+          "occurrence_lines": [
+            92,
+            110
+          ]
+        }
+      ],
+      "status": "unverified_applicability_across_curricula"
+    }
+  ],
+  "missing_credit_values_seen_elsewhere": [
+    {
+      "course_code": "MM225",
+      "missing_in": [
+        "KTPM"
+      ],
+      "values_seen_in_other_programs": [
+        {
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_scope": "course",
+          "credit_status": "ok",
+          "curricula": [
+            "TTDPT"
+          ]
+        }
+      ],
+      "note": "Giá trị ở chương trình khác chỉ để người duyệt tham khảo; KHÔNG được dùng để điền thay thế."
+    }
+  ]
+}
