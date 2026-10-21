@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { developerAttribution, attributionUrl } from '../src/config/developer';
@@ -86,7 +87,7 @@ test('weekly evening has two aligned rows, complete overflow, real times/recurre
     expect(result.status()).toBe(201);
   }
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   const evening = page.getByRole('region', { name: 'Buổi tối', exact: true });
   await expect(evening.locator('.evening-table tbody tr')).toHaveCount(2);
   const row1 = evening.locator('.evening-table tbody tr').nth(0),
@@ -166,7 +167,7 @@ test('weekly evening has two aligned rows, complete overflow, real times/recurre
     .click();
   await expect(dialog).toBeHidden();
   await page.reload();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   await expect(
     evening.getByRole('button', {
       name: 'Xem thêm 2 hoạt động buổi tối ngày 2026-10-08',
@@ -212,7 +213,7 @@ test('weekly evening has two aligned rows, complete overflow, real times/recurre
     'Cuộc hẹn buổi tối',
   );
   await page.getByRole('button', { name: 'Tuần', exact: true }).click();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-13');
+  await selectCalendarDate(page, '2026-10-13');
   await expect(evening).toContainText('Tự học buổi tối');
   const stored = (await (
     await page.request.get('/api/v1/events?from=2026-10-05&to=2026-10-11')

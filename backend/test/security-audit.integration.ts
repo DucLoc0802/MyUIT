@@ -5,6 +5,7 @@ import type { INestApplication } from '@nestjs/common';
 import { createApp } from '../src/bootstrap';
 import { PrismaService } from '../src/prisma/prisma.service';
 import { sectionGroupFixture } from './timetable.fixture';
+import { parseTimetable } from '../src/timetable/timetable.rules';
 
 let app: INestApplication, db: PrismaService, base: string;
 let document: Awaited<ReturnType<typeof createApp>>['document'];
@@ -107,7 +108,9 @@ test('cross-owner IDs cannot read, mutate or delete goals, journals, events, rec
       digest: randomBytes(32).toString('hex'),
       fileName: 'synthetic.xlsx',
       periodMinutes: 45,
-      sections: JSON.parse(JSON.stringify(sectionGroupFixture())),
+      sections: JSON.parse(
+        JSON.stringify(await parseTimetable(await sectionGroupFixture(), 45)),
+      ),
     },
   });
   const plan = await db.registrationPlan.create({

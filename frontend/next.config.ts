@@ -1,7 +1,10 @@
 import type { NextConfig } from 'next';
 const apiOrigin = process.env.API_ORIGIN ?? 'http://127.0.0.1:3001';
+// `next typegen` loads production config but does not build or serve the proxy.
+const typeGeneration = process.argv.includes('typegen');
 if (
   process.env.NODE_ENV === 'production' &&
+  !typeGeneration &&
   process.env.NEXT_PUBLIC_DATA_MODE !== 'demo' &&
   !process.env.API_ORIGIN
 )

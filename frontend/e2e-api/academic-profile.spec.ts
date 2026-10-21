@@ -33,6 +33,7 @@ test('structured academic profile loads the exact curriculum without creating re
     .click();
   await page.getByRole('searchbox', { name: 'Tìm ngành học' }).fill('he thong');
   await page
+    .getByRole('listbox', { name: 'Các ngành học' })
     .getByRole('option', { name: 'Hệ thống thông tin', exact: true })
     .click();
   await profile

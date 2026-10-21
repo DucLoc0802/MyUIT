@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -211,11 +212,11 @@ test('compact month preserves details, complete days and legacy plans while the 
     await page.request.get('/api/v1/events?from=2026-09-28&to=2026-11-01')
   ).json();
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-07');
+  await selectCalendarDate(page, '2026-10-07');
   const personalTable = page.locator('.personal-period-table');
   await expect(
     personalTable.getByRole('rowheader', {
-      name: 'Tiết 10 16:15–17:00',
+      name: 'Tiết 10',
       exact: true,
     }),
   ).toBeVisible();
@@ -382,7 +383,7 @@ test('compact month preserves details, complete days and legacy plans while the 
     });
   }
   await month.screenshot({ path: testInfo.outputPath('month-busy.png') });
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2027-02-10');
+  await selectCalendarDate(page, '2027-02-10');
   await expect(month.locator('.schedule-day')).toHaveCount(28);
   await expect(month.locator('.month-event-chip')).toHaveCount(0);
   await month.locator('.month-date').first().click();

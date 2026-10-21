@@ -1,3 +1,4 @@
+import { selectCalendarDate } from './calendar-picker';
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 
@@ -72,7 +73,7 @@ test('unified timetable preserves arbitrary times, integrated breaks, Sundays, o
     };
   const before = await apiEvents();
   await page.goto('/calendar');
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-23');
+  await selectCalendarDate(page, '2026-10-23');
   const table = page.locator('.personal-period-table');
   await expect(table.locator('.calendar-weekday strong')).toHaveText([
     'T2',
@@ -154,7 +155,7 @@ test('unified timetable preserves arbitrary times, integrated breaks, Sundays, o
   await page.getByRole('button', { name: 'Ngày', exact: true }).click();
   await expect(table.locator('.calendar-weekday time')).toHaveText(['23']);
   await expect(talk).toHaveCount(1);
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-25');
+  await selectCalendarDate(page, '2026-10-25');
   await expect(table).toContainText('Hẹn Chủ nhật');
   await page.getByRole('button', { name: 'Tuần', exact: true }).click();
   await page
@@ -166,7 +167,7 @@ test('unified timetable preserves arbitrary times, integrated breaks, Sundays, o
     .click();
   expect(await apiEvents()).toEqual(before);
   await page.reload();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-23');
+  await selectCalendarDate(page, '2026-10-23');
   await expect(talk).toHaveCount(1);
   await table
     .getByRole('button', {
@@ -208,7 +209,7 @@ test('unified timetable preserves arbitrary times, integrated breaks, Sundays, o
     .click();
   await expect(dialog).toBeHidden();
   await page.reload();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-23');
+  await selectCalendarDate(page, '2026-10-23');
   const moved = table.getByRole('button', {
     name: /^Sự kiện chuyển Chủ nhật ·/,
   });
@@ -259,7 +260,7 @@ test('unified timetable preserves arbitrary times, integrated breaks, Sundays, o
     style: '.skip-link, .toast { visibility: hidden !important; }',
   });
   await page.getByRole('button', { name: 'Ngày', exact: true }).click();
-  await page.getByLabel('Ngày đang xem', { exact: true }).fill('2026-10-25');
+  await selectCalendarDate(page, '2026-10-25');
   await page.locator('.personal-timetable').screenshot({
     path: info.outputPath('unified-day.png'),
     style: '.skip-link, .toast { visibility: hidden !important; }',

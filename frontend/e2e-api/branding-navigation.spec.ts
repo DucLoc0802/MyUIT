@@ -7,6 +7,7 @@ const navigation = [
   ['/calendar', 'Lịch của tôi'],
   ['/registration-plans', 'Đăng ký học phần'],
   ['/courses', 'Tra cứu môn học'],
+  ['/study-resources', 'Tài liệu học tập'],
   ['/academic', 'Kế hoạch học tập'],
   ['/goals', 'Mục tiêu học tập'],
   ['/settings', 'Cài đặt'],
@@ -23,7 +24,7 @@ async function openNavigation(page: Page) {
   return page.getByRole('navigation', { name: 'Điều hướng chính' });
 }
 
-test('UIT branding, seven routes, persisted sidebar and existing academic records', async ({
+test('UIT branding, eight routes, persisted sidebar and existing academic records', async ({
   page,
 }, testInfo) => {
   const errors: string[] = [];

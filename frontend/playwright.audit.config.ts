@@ -10,7 +10,7 @@ export default defineConfig({
   timeout: 90000,
   expect: { timeout: 15000 },
   reporter: 'list',
-  use: { baseURL: 'http://127.0.0.1:3200', trace: 'off' },
+  use: { baseURL: 'http://127.0.0.1:3200', trace: 'off', actionTimeout: 15000 },
   projects: [
     {
       name: 'audit-desktop',

@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 
 test('audit delayed reload cannot restore private workspace after logout', async ({
   page,
@@ -89,4 +91,99 @@ test('audit catalog searches reuse unchanged options within a mounted page', asy
     await expect(page.locator('.catalog-card').first()).toContainText(query);
   }
   expect(options).toBe(1);
+});
+
+test('audit authenticated routes: headers, themes, overflow, console and local navigation metrics', async ({
+  page,
+}, info) => {
+  const registered = await page.request.post('/api/v1/auth/register', {
+    data: {
+      email: `audit-routes-${randomBytes(10).toString('hex')}@example.com`,
+      password: randomBytes(24).toString('hex'),
+      displayName: 'Synthetic route audit',
+    },
+  });
+  expect(registered.status()).toBe(201);
+  const errors: string[] = [],
+    failed: string[] = [];
+  let calls: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  page.on('requestfailed', (request) => {
+    if (!request.failure()?.errorText.includes('ERR_ABORTED'))
+      failed.push(new URL(request.url()).pathname);
+  });
+  page.on('request', (request) => {
+    const path = new URL(request.url()).pathname;
+    if (path.startsWith('/api/v1/')) calls.push(path);
+  });
+  const directory = resolve('../docs/audits/evidence');
+  mkdirSync(directory, { recursive: true });
+  const measurements = [];
+  for (const path of [
+    '/',
+    '/calendar',
+    '/registration-plans',
+    '/courses',
+    '/academic',
+    '/goals',
+    '/study-resources',
+    '/settings',
+  ]) {
+    calls = [];
+    const response = await page.goto(path);
+    await expect(
+      page.getByRole('main').getByRole('heading', { level: 1 }),
+    ).toBeVisible();
+    await page.waitForLoadState('networkidle');
+    expect(response?.headers()['cache-control']).toContain('no-store');
+    expect(response?.headers()['x-frame-options']).toBe('DENY');
+    expect(response?.headers()['x-content-type-options']).toBe('nosniff');
+    expect(response?.headers()['x-robots-tag']).toBe('noindex, nofollow');
+    expect(
+      await page.locator('meta[name="robots"]').getAttribute('content'),
+    ).toContain('noindex');
+    await expect(page.locator('html')).toHaveAttribute(
+      'data-theme',
+      info.project.use.colorScheme ?? 'light',
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    const timing = await page.evaluate(() => {
+      const navigation = performance.getEntriesByType(
+        'navigation',
+      )[0] as PerformanceNavigationTiming;
+      const assets = performance.getEntriesByType(
+        'resource',
+      ) as PerformanceResourceTiming[];
+      return {
+        ttfbMs: navigation.responseStart,
+        domContentLoadedMs: navigation.domContentLoadedEventEnd,
+        assets: assets.length,
+        transferredBytes: assets.reduce(
+          (sum, asset) => sum + asset.transferSize,
+          0,
+        ),
+      };
+    });
+    measurements.push({ path, ...timing, apiCalls: [...calls] });
+    await page.screenshot({
+      path: resolve(
+        directory,
+        `${info.project.name}-${path === '/' ? 'dashboard' : path.slice(1)}.png`,
+      ),
+      fullPage: true,
+    });
+  }
+  writeFileSync(
+    resolve(directory, `${info.project.name}-navigation.json`),
+    JSON.stringify(measurements, null, 2),
+  );
+  expect(errors).toEqual([]);
+  expect(failed).toEqual([]);
 });
