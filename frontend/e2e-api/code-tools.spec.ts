@@ -28,9 +28,6 @@ async function registerAndImport(page: Page) {
       ),
     );
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
 }
 test('code tools preview exact matches before replacing drafts, copy current plan/script and never execute pasted text', async ({

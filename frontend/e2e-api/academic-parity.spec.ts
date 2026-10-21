@@ -85,9 +85,6 @@ test('personal academic timetable matches the approved semester cards and period
       buffer: Buffer.from(await workbook.xlsx.writeBuffer()),
     });
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   const search = page.getByLabel('Tìm môn hoặc lớp');
   await search.fill('PAIR001.R11');

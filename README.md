@@ -63,6 +63,8 @@ Sinh viên có thể chủ động phân bổ môn học vào các học kỳ d�
 
 Kế hoạch cá nhân được phân biệt với dữ liệu chương trình đào tạo của nhà trường.
 
+Tệp thời khóa biểu UIT `.xlsx` (tối đa 2 MB) được tự động đọc ngay trên thiết bị bằng Web Worker. Sau khi xác nhận quy ước giờ học, bạn có thể tìm lớp, ghép LT/TH và xem xung đột giữa các lớp đã chọn mà không cần tải tệp lên máy chủ. Dữ liệu chỉ được gửi để kiểm tra và lưu khi bấm **Lưu phương án**; bước này chưa tạo lịch học đã xác nhận. Bản xem trước chưa lưu sẽ mất khi tải lại trang. MyUIT không xác minh đăng ký học phần chính thức tại UIT.
+
 ### 3. Tra cứu môn học và chương trình đào tạo
 
 Hệ thống có 12 chương trình đào tạo tham khảo, với nhóm kiến thức, môn bắt buộc, tự chọn và yêu cầu tín chỉ từ dữ liệu được cung cấp. Trong Kế hoạch học tập, bạn có thể chọn chương trình, chuyên ngành khi cần, xem phương án tốt nghiệp và thêm môn vào học kỳ tự chọn. Lựa chọn chương trình không làm mất kế hoạch hoặc điểm đã nhập.

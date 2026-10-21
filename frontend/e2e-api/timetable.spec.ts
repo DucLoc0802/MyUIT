@@ -39,9 +39,6 @@ test('live planner immediately previews a draft, replaces alternatives, retains 
     .getByLabel('Tệp thời khóa biểu UIT (.xlsx, tối đa 2 MB)')
     .setInputFiles(file);
   await modal.getByLabel('Tôi đã xem quy ước').check();
-  await modal
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(modal).toBeHidden();
   await page.getByLabel('Tên kế hoạch').fill('Phương án kiểm thử');
   await page.getByLabel('Tìm môn hoặc lớp').fill('SYN001');
@@ -115,16 +112,23 @@ test('live planner immediately previews a draft, replaces alternatives, retains 
     .getByRole('checkbox', { name: 'Chọn lớp SYN004.R11', exact: true })
     .uncheck();
   await page.getByLabel('Tìm môn hoặc lớp').fill('SYN002');
-  rejectChecks = true;
   await page
     .getByRole('checkbox', { name: 'Chọn lớp SYN002.R11.1', exact: true })
     .check();
   await page.getByLabel('Lọc lớp').selectOption('HT2');
   await expect(page.locator('.planner-summary')).toContainText('Đã chọn 3 lớp');
+  await page
+    .getByRole('button', { name: 'Lưu phương án', exact: true })
+    .click();
+  await expect(
+    page.getByText('Đã lưu phương án', { exact: true }),
+  ).toBeVisible();
+  await page.getByLabel('Tên kế hoạch').fill('Phương án kiểm thử bản nháp');
+  rejectChecks = true;
   await page.reload();
   await expect(page.locator('.planner-summary')).toContainText('Đã chọn 3 lớp');
   await expect(page.getByLabel('Tên kế hoạch')).toHaveValue(
-    'Phương án kiểm thử',
+    'Phương án kiểm thử bản nháp',
   );
   const before = await page.evaluate(
     async () =>
@@ -147,6 +151,7 @@ test('live planner immediately previews a draft, replaces alternatives, retains 
   await expect(page.locator('.planner-feedback')).toContainText(
     'chưa kiểm tra trùng đầy đủ',
   );
+  await page.getByLabel('Tên kế hoạch').fill('Phương án kiểm thử');
   await page
     .getByRole('button', { name: 'Lưu phương án', exact: true })
     .click();
@@ -230,9 +235,6 @@ test('semester periods preserve disjoint weeks, multiple meetings, Sunday and HT
       ),
     );
   await modal.getByLabel('Tôi đã xem quy ước').check();
-  await modal
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(modal).toBeHidden();
   async function choose(code: string, checked = true) {
     await showSelection(page);

@@ -36,9 +36,6 @@ test('dark LT/TH cards and exact parent groups preserve drafts but block invalid
       ),
     );
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   await page.getByLabel('Tên kế hoạch').fill('Phương án nhóm lớp');
   await page.getByLabel('Tìm môn hoặc lớp').fill('PAIR001');

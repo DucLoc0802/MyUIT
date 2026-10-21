@@ -57,6 +57,11 @@ export class ApiErrorFilter implements ExceptionFilter {
     let status = 500;
     let message: unknown = 'Đã xảy ra lỗi máy chủ.';
     let code = 'INTERNAL_ERROR';
+    // Express JSON parser errors occur before controller DTO validation.
+    if (error instanceof Error && 'type' in error) {
+      if (error.type === 'entity.too.large') status = 413;
+      if (error.type === 'entity.parse.failed') status = 400;
+    }
     if (error instanceof HttpException) {
       status = error.getStatus();
       const body = error.getResponse();
@@ -91,7 +96,11 @@ export class ApiErrorFilter implements ExceptionFilter {
     code = codes[status] ?? code;
     if (status === 400) message = 'Yêu cầu hoặc mã dữ liệu không hợp lệ.';
     if (status === 413)
-      message = 'Tệp vượt quá dung lượng cho phép (tối đa 2 MB).';
+      message =
+        host.switchToHttp().getRequest<Request>().path ===
+        '/api/v1/timetable-imports/normalized'
+          ? 'Dữ liệu thời khóa biểu vượt giới hạn 10 MB.'
+          : 'Tệp vượt quá dung lượng cho phép (tối đa 2 MB).';
     if (status === 500)
       console.error(
         JSON.stringify({ event: 'request_failed', requestId, status }),

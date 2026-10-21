@@ -33,9 +33,6 @@ test('personal period timetable reuses source cards, shows dates and preserves o
       ),
     );
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   await page
     .getByRole('button', { name: 'Mã lớp & Script ĐKHP', exact: true })

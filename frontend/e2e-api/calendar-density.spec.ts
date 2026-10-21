@@ -97,9 +97,6 @@ test('compact month preserves details, complete days and legacy plans while the 
     });
   await dialog.getByLabel('Tôi đã xem quy ước').check();
   page.once('dialog', (confirm) => confirm.accept());
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   await expect(page.locator('.planner-summary')).toContainText('Đã chọn 0 lớp');
   await expect(page.locator('.planner-source-info')).toContainText(

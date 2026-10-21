@@ -32,6 +32,8 @@ export interface PlannerSection extends Partial<GroupMetadata> {
   row?: number;
 }
 export interface PlannerImport {
+  // Ephemeral source cells; never treated as a server-owned import identifier.
+  localSource?: import('../../../backend/src/timetable/timetable-core').TimetableSourceSheet[];
   id: string;
   fileName: string;
   sections: PlannerSection[];

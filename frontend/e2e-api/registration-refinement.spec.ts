@@ -87,9 +87,6 @@ test('registration summary distinguishes source credits, incomplete pairs, saved
       buffer: Buffer.from(await book.xlsx.writeBuffer()),
     });
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   await expect(page.locator('.planner-source-info')).toContainText(
     'HK 1 · Năm học 2026',

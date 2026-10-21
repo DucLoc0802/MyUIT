@@ -40,6 +40,35 @@ import { AuthRequest, SessionGuard } from '../common/http';
 import { PrismaService } from '../prisma/prisma.service';
 import { PERIOD_STARTS, TimetableSection } from './timetable.rules';
 import { annotateSections } from './section-groups';
+import { validateNormalizedSource } from './normalized-import';
+
+export class NormalizedTimetableDto {
+  @ApiProperty({
+    maxLength: 200,
+    description:
+      'Original filename; source cells are user-supplied, not officially verified',
+  })
+  @IsString()
+  @Length(1, 200)
+  fileName!: string;
+
+  @ApiProperty({ enum: [true] })
+  @Equals(true)
+  confirmedConventions!: boolean;
+
+  @ApiProperty({
+    type: 'array',
+    minItems: 2,
+    maxItems: 2,
+    items: { type: 'object' },
+    description:
+      'Ordered TKB LT/TKB TH sheets with bounded {row, raw} source-cell records; derived schedules are recomputed',
+  })
+  @IsArray()
+  @ArrayMinSize(2)
+  @ArrayMaxSize(2)
+  sheets!: unknown[];
+}
 
 class UploadTimetableDto {
   @ApiProperty({
@@ -77,7 +106,7 @@ async function readWorkbook(bytes: Buffer): Promise<TimetableSection[]> {
         void worker.terminate();
         reject(
           new UnprocessableEntityException(
-            'Tệp quá phức tạp; vui lòng dùng tệp UIT gốc nhỏ hơn.',
+            'Quá trình đọc tệp vượt thời hạn 15 giây. Vui lòng thử lại hoặc chọn tệp khác.',
           ),
         );
       }, 15000);
@@ -142,6 +171,63 @@ export class ImportController {
       orderBy: { createdAt: 'desc' },
     });
     return value ? this.timetables.catalog(value) : null;
+  }
+  @Post('normalized')
+  @ApiBody({ type: NormalizedTimetableDto })
+  async saveNormalized(
+    @Req() req: AuthRequest,
+    @Body() dto: NormalizedTimetableDto,
+  ) {
+    if (!/\.xlsx$/i.test(dto.fileName))
+      throw new UnprocessableEntityException('Chỉ hỗ trợ tệp Excel .xlsx.');
+    let source: ReturnType<typeof validateNormalizedSource>;
+    try {
+      source = validateNormalizedSource(dto.sheets);
+    } catch (error) {
+      throw new UnprocessableEntityException(
+        error instanceof Error
+          ? error.message
+          : 'Dữ liệu thời khóa biểu không hợp lệ.',
+      );
+    }
+    // Separate digest namespace: these are user-supplied cells, not verified workbook bytes.
+    const digest = createHash('sha256')
+      .update('uit-normalized-v1-owner-times-45')
+      .update(JSON.stringify(source.sheets))
+      .digest('hex');
+    const sections = annotateSections(
+      source.sections,
+    ) as unknown as Prisma.InputJsonValue;
+    // Reuse an identical owned legacy upload too, so moving to browser parsing
+    // does not give an existing catalog a new calendar provenance identity.
+    const equivalent = await this.prisma.timetableImport.findFirst({
+      where: { ownerId: req.user.id, sections: { equals: sections } },
+      orderBy: { createdAt: 'asc' },
+    });
+    if (equivalent) return this.timetables.catalog(equivalent);
+    const where = { ownerId_digest: { ownerId: req.user.id, digest } };
+    const imported = await this.prisma.timetableImport
+      .upsert({
+        where,
+        update: {},
+        create: {
+          ownerId: req.user.id,
+          digest,
+          fileName: dto.fileName,
+          periodMinutes: 45,
+          sections,
+        },
+      })
+      .catch((error: unknown) => {
+        // Prisma's empty-update upsert can race; the unique owner/digest winner is reusable.
+        if (
+          error instanceof Prisma.PrismaClientKnownRequestError &&
+          error.code === 'P2002'
+        )
+          return this.prisma.timetableImport.findUniqueOrThrow({ where });
+        throw error;
+      });
+    return this.timetables.catalog(imported);
   }
   @Post()
   @ApiConsumes('multipart/form-data')

@@ -8,6 +8,7 @@ import {
 } from '@/lib/course-code-tools';
 import { selectionValidation } from '@/lib/section-groups';
 import { api } from '@/lib/api';
+import { localImportPreview } from '@/lib/uit-import';
 import { Modal } from './ui';
 import { useApp } from './app-provider';
 import './course-code-tools.css';
@@ -65,11 +66,13 @@ export function CourseCodeTools({
           'Mỗi phương án tối đa 30 lớp. Vui lòng rút gọn danh sách.',
         );
       const preview = usable.length
-        ? await api<PlannerPreview>(
-            `/timetable-imports/${imported.id}/preview`,
-            'POST',
-            { codes: usable },
-          )
+        ? imported.localSource
+          ? localImportPreview(imported, usable)
+          : await api<PlannerPreview>(
+              `/timetable-imports/${imported.id}/preview`,
+              'POST',
+              { codes: usable },
+            )
         : null;
       if (version.current === token) setReview({ ...matched, usable, preview });
     } catch (issue) {

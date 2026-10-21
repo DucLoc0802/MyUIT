@@ -9,7 +9,7 @@ import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 import cookieParser from 'cookie-parser';
 import helmet from 'helmet';
 import { rateLimit } from 'express-rate-limit';
-import { Request, Response, NextFunction } from 'express';
+import { Request, Response, NextFunction, json } from 'express';
 import { AppModule } from './app.module';
 import { ApiErrorFilter } from './common/http';
 import { enrichOpenApi } from './openapi';
@@ -34,6 +34,11 @@ export async function createApp() {
   });
   app.enableShutdownHooks();
   app.setGlobalPrefix('api/v1');
+  // Only this bounded source-cell endpoint needs more than Nest's default JSON limit.
+  app.use('/api/v1/timetable-imports/normalized', json({ limit: '10mb' }));
+  // Nest detects jsonParser by name, including scoped middleware. Register its
+  // usual 100 KB parser explicitly so other endpoints keep receiving JSON.
+  app.use(json({ limit: '100kb' }));
   app.use(helmet());
   app.use(
     '/api/v1/users/me/personal-data',

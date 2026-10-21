@@ -30,11 +30,13 @@ import {
   type SavedPlan,
 } from '@/lib/registration-planner';
 import { useApp } from './app-provider';
-import { EmptyState, Modal, ValidatedForm } from './ui';
+import { EmptyState, Modal } from './ui';
 import { SemesterTimetable } from './semester-timetable';
 import { semesterConflictIds } from '@/lib/semester-timetable';
 import { selectionValidation } from '@/lib/section-groups';
 import { CourseCodeTools } from './course-code-tools';
+import { UitImportDialog } from './uit-import-dialog';
+import { localImportPreview } from '@/lib/uit-import';
 import { ConfirmationManagementDialog } from './confirmation-management-dialog';
 import { RegistrationConfirmationDialog } from './registration-confirmation-dialog';
 import type { LifecycleTarget } from '@/lib/registration-lifecycle';
@@ -128,6 +130,7 @@ export function PlansView() {
   const [lifecycleTarget, setLifecycleTarget] =
     useState<LifecycleTarget | null>(null);
   const cache = useRef(new Map<string, PlannerOccurrence[]>());
+  const catalogVersion = useRef(0);
   const storageKey = user ? `myuit:registration-draft:v1:${user.id}` : '';
   const activePlan = plans.find((p) => p.id === planId);
   const sections = useMemo(
@@ -141,15 +144,35 @@ export function PlansView() {
     () => new Map(sections.map((s) => [s.code, s])),
     [sections],
   );
+  const importSummary = useMemo(
+    () =>
+      imported
+        ? {
+            courses: new Set(imported.sections.map((s) => s.courseCode)).size,
+            warnings: imported.sections.filter(
+              (s) => s.issues.length || s.pairingIssues?.length,
+            ).length,
+          }
+        : null,
+    [imported],
+  );
+  const localPreview = useMemo(() => {
+    if (!imported?.localSource || source !== 'imported') return null;
+    try {
+      return localImportPreview(imported, codes);
+    } catch {
+      return null;
+    }
+  }, [imported, source, codes]);
   const catalogIndex = useMemo(() => {
     const index = new Map<string, PlannerOccurrence[]>();
-    for (const o of catalog) {
+    for (const o of localPreview?.occurrences ?? catalog) {
       const values = index.get(o.code) ?? [];
       values.push(o);
       index.set(o.code, values);
     }
     return index;
-  }, [catalog]);
+  }, [catalog, localPreview]);
   const groups = useMemo(
     () =>
       groupCourses(
@@ -231,12 +254,13 @@ export function PlansView() {
   useEffect(() => {
     if (mode !== 'api' || !user) return;
     let active = true;
+    const version = catalogVersion.current;
     void fetchInitial()
       .then((result) => {
-        if (active) adoptInitial(result);
+        if (active && version === catalogVersion.current) adoptInitial(result);
       })
       .catch((issue: unknown) => {
-        if (active)
+        if (active && version === catalogVersion.current)
           setError(
             issue instanceof Error
               ? issue.message
@@ -251,7 +275,12 @@ export function PlansView() {
   }, [mode, user?.id]);
   useEffect(() => {
     if (!ready || !storageKey) return;
+    // Do not persist large workbook cells or an unusable local import ID in sessionStorage.
     try {
+      if (source === 'imported' && imported?.localSource) {
+        sessionStorage.removeItem(storageKey);
+        return;
+      }
       if (!dirty) {
         sessionStorage.removeItem(storageKey);
         return;
@@ -269,9 +298,19 @@ export function PlansView() {
     } catch {
       /* The draft still works when browser storage is unavailable. */
     }
-  }, [ready, storageKey, dirty, source, imported?.id, codes, title, planId]);
+  }, [
+    ready,
+    storageKey,
+    dirty,
+    source,
+    imported?.id,
+    imported?.localSource,
+    codes,
+    title,
+    planId,
+  ]);
   useEffect(() => {
-    if (!imported?.id) return;
+    if (!imported?.id || imported.localSource) return;
     const id = imported.id;
     let active = true;
     const cached = cache.current.get(id);
@@ -308,9 +347,10 @@ export function PlansView() {
     return () => {
       active = false;
     };
-  }, [imported?.id, scheduleRetry]);
+  }, [imported?.id, imported?.localSource, scheduleRetry]);
   useEffect(() => {
     let active = true;
+    if (imported?.localSource && source === 'imported') return;
     if (!codes.length) return;
     const timer = setTimeout(() => {
       setPreviewLoading(true);
@@ -374,9 +414,11 @@ export function PlansView() {
   }, [selectionKey, previewRetry]);
   const events: DemoEvent[] =
     source === 'imported'
-      ? (scheduleId === sourceId
-          ? codes.flatMap((code) => catalogIndex.get(code) ?? [])
-          : []
+      ? (localPreview
+          ? localPreview.occurrences
+          : scheduleId === sourceId
+            ? codes.flatMap((code) => catalogIndex.get(code) ?? [])
+            : []
         ).map((o) => ({
           ...o,
           title: `${o.code} · ${byCode.get(o.code)?.name ?? ''}`,
@@ -392,7 +434,8 @@ export function PlansView() {
           ).values(),
         ];
   const currentPreview =
-    codes.length && resolvedKey === selectionKey ? preview : null;
+    localPreview ??
+    (codes.length && resolvedKey === selectionKey ? preview : null);
   const conflictIds = [
     ...new Set([
       ...semesterConflictIds(events),
@@ -443,6 +486,14 @@ export function PlansView() {
       notify(`Mỗi phương án tối đa ${limit} lớp.`);
       return;
     }
+    if (imported?.localSource && source === 'imported') {
+      try {
+        localImportPreview(imported, next);
+      } catch (issue) {
+        notify(issue instanceof Error ? issue.message : 'Không xem được lịch.');
+        return;
+      }
+    }
     if (activePlan?.registeredCodes?.length || activePlan?.confirmed) {
       setPlanId(null);
       setTitle(`${title} (bản sao)`.slice(0, 120));
@@ -454,6 +505,20 @@ export function PlansView() {
   async function savePlan() {
     if (!codes.length || !title.trim()) return;
     await perform(async () => {
+      let importId = sourceId;
+      let persisted: PlannerImport | undefined;
+      if (source === 'imported' && imported?.localSource) {
+        persisted = await api<PlannerImport>(
+          '/timetable-imports/normalized',
+          'POST',
+          {
+            fileName: imported.fileName,
+            confirmedConventions: true,
+            sheets: imported.localSource,
+          },
+        );
+        importId = persisted.id;
+      }
       const saved =
         source === 'imported'
           ? await api<SavedPlan>(
@@ -461,7 +526,7 @@ export function PlansView() {
                 ? `/registration-plans/imported/${planId}`
                 : '/registration-plans/imported',
               planId ? 'PATCH' : 'POST',
-              { title: title.trim(), importId: sourceId, codes },
+              { title: title.trim(), importId, codes },
             )
           : await api<SavedPlan>('/registration-plans', 'POST', {
               title: title.trim(),
@@ -472,13 +537,14 @@ export function PlansView() {
         ...(source === 'imported'
           ? {
               source: 'imported',
-              importId: sourceId,
+              importId,
               registeredCodes: saved.sections
                 .filter((s) => s.registered)
                 .map((s) => s.code!),
             }
           : {}),
       };
+      if (persisted) setImported(persisted);
       setPlans((current) => [
         enriched,
         ...current.filter((p) => p.id !== saved.id),
@@ -551,6 +617,9 @@ export function PlansView() {
         ) : (
           <p role="status">Đang tải phương án và danh mục lớp…</p>
         )}
+        <button className="button secondary" onClick={() => setReady(true)}>
+          Mở bản nháp cục bộ để nhập tệp
+        </button>
       </div>
     );
   return (
@@ -589,6 +658,7 @@ export function PlansView() {
             Tên kế hoạch
             <input
               value={title}
+              disabled={busy}
               maxLength={120}
               onChange={(e) => {
                 if (
@@ -618,9 +688,18 @@ export function PlansView() {
                   ? `${imported.fileName} · ${imported.sections.length.toLocaleString('vi')} lớp`
                   : 'Nhập tệp UIT để bắt đầu chọn lớp.'}
             </span>
+            {source === 'imported' &&
+              imported?.localSource &&
+              importSummary && (
+                <span>
+                  {importSummary.courses} môn · {importSummary.warnings} lớp có
+                  cảnh báo · Chưa lưu trên máy chủ
+                </span>
+              )}
           </div>
           <button
             className="button secondary"
+            disabled={busy}
             onClick={() => setImportOpen(true)}
           >
             <Upload size={15} />
@@ -629,6 +708,7 @@ export function PlansView() {
           {source === 'calendar' && imported && (
             <button
               className="button secondary"
+              disabled={busy}
               onClick={() => {
                 if (
                   dirty &&
@@ -728,7 +808,7 @@ export function PlansView() {
       <div className="planner-utilities">
         <button
           className="button secondary-blue planner-code-tools"
-          disabled={source !== 'imported' || !imported}
+          disabled={busy || source !== 'imported' || !imported}
           onClick={() => setToolsOpen(true)}
         >
           <Code2 size={17} aria-hidden="true" />
@@ -1147,7 +1227,14 @@ export function PlansView() {
             {chosen.some((s) => s.scheduleStatus !== 'fixed') && (
               <p>Có lớp chưa có giờ · chưa kiểm tra trùng đầy đủ.</p>
             )}
-            {codes.length > 0 && previewLoading ? (
+            {imported?.localSource && (
+              <p>
+                Danh mục đang ở trên thiết bị; tải lại trang sẽ mất bản xem
+                trước chưa lưu. Xung đột mới được kiểm tra giữa các lớp đã chọn,
+                chưa đối chiếu lịch cá nhân. Máy chủ sẽ kiểm tra khi lưu.
+              </p>
+            )}
+            {codes.length > 0 && previewLoading && !imported?.localSource ? (
               <p>Đang kiểm tra xung đột toàn học kỳ…</p>
             ) : previewError && previewErrorKey === selectionKey ? (
               <p className="form-error">
@@ -1305,98 +1392,37 @@ export function PlansView() {
           }}
         />
       )}
-      <Modal
-        pending={busy}
-        open={importOpen}
-        onOpenChange={setImportOpen}
-        title={imported ? 'Đổi tệp thời khóa biểu' : 'Nhập thời khóa biểu UIT'}
-        description="Tệp chỉ bổ sung danh mục lập phương án, chưa thêm lớp vào lịch cá nhân."
-      >
-        <ValidatedForm
-          className="form-stack"
-          onSubmit={(event) => {
-            event.preventDefault();
-            const body = new FormData(event.currentTarget);
-            const file = body.get('file');
-            if (
-              !(file instanceof File) ||
-              !file.size ||
-              file.size > 2 * 1024 * 1024
-            ) {
-              setError('Chọn tệp .xlsx tối đa 2 MB.');
-              return;
-            }
+      {importOpen && (
+        <UitImportDialog
+          onClose={() => setImportOpen(false)}
+          onParsed={(result) => {
             if (
               dirty &&
-              !window.confirm('Đổi tệp sẽ thay bản nháp chưa lưu. Tiếp tục?')
+              !window.confirm(
+                'Thay danh m\u1ee5c s\u1ebd thay b\u1ea3n nh\u00e1p ch\u01b0a l\u01b0u. Ti\u1ebfp t\u1ee5c?',
+              )
             )
               return;
-            void perform(async () => {
-              const result = await api<PlannerImport>(
-                '/timetable-imports',
-                'POST',
-                body,
-              );
-              setImported(result);
-              setSource('imported');
-              if (source !== 'imported' || result.id !== imported?.id) {
-                setCodes([]);
-                setPlanId(null);
-                setDirty(false);
-              }
-              setSearch('');
-              setFilter('all');
-              setSelectedOnly(false);
-              setImportOpen(false);
-              notify(
-                `Đã đọc ${result.sections.length.toLocaleString('vi')} lớp. Chọn môn để bắt đầu.`,
-              );
-            });
+            catalogVersion.current++;
+            setImported(result);
+            setSource('imported');
+            setCodes([]);
+            setPlanId(null);
+            setDirty(true);
+            setReady(true);
+            setScheduleLoading(false);
+            setScheduleError('');
+            setPreviewLoading(false);
+            setPreviewError('');
+            setError('');
+            setSearch('');
+            setFilter('all');
+            setSelectedOnly(false);
+            setExpanded({});
+            setImportOpen(false);
           }}
-        >
-          <label>
-            Tệp thời khóa biểu UIT (.xlsx, tối đa 2 MB)
-            <input
-              type="file"
-              name="file"
-              accept=".xlsx"
-              required
-              disabled={busy}
-            />
-          </label>
-          <details>
-            <summary>Giờ học và quy ước nhập</summary>
-            <p>
-              Mỗi tiết 45 phút. Tiết 1–11: 07:30 · 08:15 · 09:00 · 09:55 · 10:40
-              · 13:00 · 13:45 · 14:30 · 15:25 · 16:10 · 16:55. CACHTUAN=2 là
-              cách tuần từ tuần chứa NBD. Ký hiệu 0 là tiết 10. HT1 có lịch cố
-              định; HT2 do giảng viên sắp xếp. Tiết 12–14 cần kiểm tra.
-            </p>
-            {imported && (
-              <p>
-                {imported.fileName} · {imported.sections.length} lớp nguồn.
-              </p>
-            )}
-          </details>
-          <label className="checkbox-label">
-            <input
-              type="checkbox"
-              required
-              name="confirmedConventions"
-              value="true"
-            />
-            Tôi đã xem quy ước giờ học và hình thức thực hành.
-          </label>
-          <button className="button primary" disabled={busy}>
-            {busy ? 'Đang đọc…' : 'Đọc tệp Excel'}
-          </button>
-          {error && (
-            <p role="alert" className="form-error">
-              {error}
-            </p>
-          )}
-        </ValidatedForm>
-      </Modal>
+        />
+      )}
       <Modal
         pending={busy}
         open={savedOpen}

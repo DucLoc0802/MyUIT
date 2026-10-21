@@ -86,9 +86,6 @@ test('confirmation lifecycle keeps drafts, protects personal events and separate
       ),
     );
   await dialog.getByLabel('Tôi đã xem quy ước').check();
-  await dialog
-    .getByRole('button', { name: 'Đọc tệp Excel', exact: true })
-    .click();
   await expect(dialog).toBeHidden();
   await page
     .getByRole('button', { name: 'Mã lớp & Script ĐKHP', exact: true })
@@ -167,15 +164,30 @@ test('confirmation lifecycle keeps drafts, protects personal events and separate
     })
     .click();
   await expect(practice).toHaveCount(1);
-  await page.getByRole('button', { name: 'Thêm sự kiện', exact: true }).click();
-  await dialog.getByLabel('Tên sự kiện').fill('Workshop được bảo vệ');
-  await dialog.getByLabel('Ngày', { exact: true }).fill('2026-10-07');
-  await dialog.getByLabel('Giờ bắt đầu').fill('19:00');
-  await dialog.getByLabel('Giờ kết thúc').fill('20:00');
-  await dialog
-    .getByRole('button', { name: 'Lưu sự kiện', exact: true })
-    .click();
-  await expect(dialog).toBeHidden();
+  // Seed the unrelated personal event through the real API. Calendar creation
+  // now uses a week/period editor; this test covers confirmation ownership.
+  const created = await page.evaluate(async () => {
+    const session = await (await fetch('/api/v1/auth/session')).json();
+    return (
+      await fetch('/api/v1/events', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRF-Token': session.csrfToken,
+        },
+        body: JSON.stringify({
+          title: 'Workshop được bảo vệ',
+          date: '2026-10-07',
+          start: '19:00',
+          end: '20:00',
+          category: 'personal',
+        }),
+      })
+    ).status;
+  });
+  expect(created).toBe(201);
+  await page.reload();
+  await selectCalendarDate(page, '2026-10-07');
   await practice.click();
   await dialog
     .getByRole('button', {
