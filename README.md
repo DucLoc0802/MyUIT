@@ -17,7 +17,7 @@
 
 Thay vì sử dụng nhiều công cụ riêng lẻ để lưu thời khóa biểu, theo dõi điểm số, tra cứu môn học và lập kế hoạch đăng ký học phần, MyUIT hướng đến việc kết nối những nhu cầu này trong một không gian thống nhất.
 
-![Tổng Quan](images\TongQuan.png)
+![Tổng Quan](images/TongQuan.png)
 
 Dự án tập trung vào ba mục tiêu:
 
@@ -38,15 +38,15 @@ Dự án tập trung vào ba mục tiêu:
 | 7   | **Mục tiêu học tập** | Thiết lập mục tiêu cá nhân, ghi nhận quá trình học và theo dõi chuỗi ngày học tập.         |
 | 8   | **Cài đặt**          | Quản lý thông tin cá nhân, giao diện sáng/tối và các tùy chọn ứng dụng.                    |
 
-![Thời khóa biểu](images\TKB.png)
+![Thời khóa biểu](images/TKB.png)
 
-![Đăng ký học phần](images\DKHP.png)
+![Đăng ký học phần](images/DKHP.png)
 
-![Tra cứu Môn học](images\MonHoc.png)
+![Tra cứu Môn học](images/MonHoc.png)
 
-![Dự đoán GPA](images\DuDoan.png)
+![Dự đoán GPA](images/DuDoan.png)
 
-![Mục tiêu học tập](images\MucTieu.png)
+![Mục tiêu học tập](images/MucTieu.png)
 
 ---
 
@@ -85,8 +85,6 @@ MyUIT sử dụng phong cách thiết kế lấy cảm hứng từ màu xanh UIT
 | ORM              | Prisma                     |
 | API              | REST API, OpenAPI          |
 | Development      | Git, GitHub                |
-
-_Java Spring Boot là một định hướng phát triển backend trong tương lai, không phải công nghệ backend hiện tại của hệ thống._
 
 ---
 
