@@ -1,0 +1,74 @@
+[
+  {
+    "id": "an-toan-thong-tin",
+    "versionId": "an-toan-thong-tin",
+    "name": "An toàn thông tin",
+    "courseCount": 65
+  },
+  {
+    "id": "cong-nghe-thong-tin",
+    "versionId": "cong-nghe-thong-tin",
+    "name": "Công nghệ thông tin",
+    "courseCount": 78
+  },
+  {
+    "id": "he-thong-thong-tin",
+    "versionId": "he-thong-thong-tin",
+    "name": "Hệ thống thông tin",
+    "courseCount": 75
+  },
+  {
+    "id": "khoa-hoc-du-lieu",
+    "versionId": "khoa-hoc-du-lieu",
+    "name": "Khoa học dữ liệu",
+    "courseCount": 90
+  },
+  {
+    "id": "khoa-hoc-may-tinh",
+    "versionId": "khoa-hoc-may-tinh",
+    "name": "Khoa học máy tính",
+    "courseCount": 81
+  },
+  {
+    "id": "ky-thuat-may-tinh",
+    "versionId": "ky-thuat-may-tinh",
+    "name": "Kỹ thuật máy tính",
+    "courseCount": 58
+  },
+  {
+    "id": "ky-thuat-phan-mem",
+    "versionId": "ky-thuat-phan-mem",
+    "name": "Kỹ thuật phần mềm",
+    "courseCount": 84
+  },
+  {
+    "id": "mang-may-tinh-va-truyen-thong-du-lieu",
+    "versionId": "mang-may-tinh-va-truyen-thong-du-lieu",
+    "name": "Mạng máy tính và truyền thông dữ liệu",
+    "courseCount": 74
+  },
+  {
+    "id": "thiet-ke-vi-mach",
+    "versionId": "thiet-ke-vi-mach",
+    "name": "Thiết kế vi mạch",
+    "courseCount": 53
+  },
+  {
+    "id": "thuong-mai-dien-tu",
+    "versionId": "thuong-mai-dien-tu",
+    "name": "Thương mại điện tử",
+    "courseCount": 45
+  },
+  {
+    "id": "tri-tue-nhan-tao",
+    "versionId": "tri-tue-nhan-tao",
+    "name": "Trí tuệ nhân tạo",
+    "courseCount": 88
+  },
+  {
+    "id": "truyen-thong-da-phuong-tien",
+    "versionId": "truyen-thong-da-phuong-tien",
+    "name": "Truyền thông đa phương tiện",
+    "courseCount": 65
+  }
+]

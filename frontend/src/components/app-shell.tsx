@@ -16,8 +16,6 @@ import {
   BookOpen,
   LibraryBig,
   ChevronRight,
-  LogOut,
-  LogIn,
   PanelLeftClose,
   PanelLeftOpen,
 } from 'lucide-react';
@@ -53,7 +51,7 @@ export function AppShell({ children }: { children: ReactNode }) {
     sidebarSnapshot,
     sidebarServerSnapshot,
   );
-  const { displayName, mode, logout, busy, today } = useApp();
+  const { mode, today } = useApp();
   if (pathname === '/login' || pathname === '/register') return <>{children}</>;
   const current = links.find((link) =>
     link.href === '/' ? pathname === '/' : pathname.startsWith(link.href),
@@ -101,7 +99,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </SidebarHint>
         )}
       </div>
-      <div className="workspace-label">KHÔNG GIAN CÁ NHÂN</div>
+      <div className="workspace-label">KHÔNG GIAN HỌC TẬP</div>
       <nav
         id={desktop ? 'desktop-navigation' : undefined}
         aria-label="Điều hướng chính"
@@ -123,56 +121,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         ))}
       </nav>
       <div className="sidebar-bottom">
-        <SidebarHint compact={compact} label="Cài đặt hồ sơ">
-          <Link
-            href="/settings"
-            className="profile"
-            onClick={() => setMobile(false)}
-            aria-label="Cài đặt hồ sơ"
-          >
-            <span className="avatar">
-              {displayName
-                .trim()
-                .split(/\s+/)
-                .map((s) => s[0])
-                .slice(-2)
-                .join('')
-                .toUpperCase() || 'M'}
-            </span>
-            <div className="sidebar-label">
-              <strong>{displayName || 'Tài khoản MyUIT'}</strong>
-              <span>
-                {mode === 'demo' ? 'Tài khoản trải nghiệm' : 'Hồ sơ & cài đặt'}
-              </span>
-            </div>
-            <Settings size={17} />
-          </Link>
-        </SidebarHint>
-        {mode === 'api' ? (
-          <SidebarHint compact={compact} label="Đăng xuất">
-            <button
-              className="button secondary account-logout"
-              aria-label="Đăng xuất"
-              disabled={busy}
-              onClick={() => logout()}
-            >
-              <LogOut size={16} />
-              <span className="sidebar-label">Đăng xuất</span>
-            </button>
-          </SidebarHint>
-        ) : (
-          <SidebarHint compact={compact} label="Xem giao diện đăng nhập">
-            <Link
-              href="/login"
-              className="text-link"
-              aria-label="Xem giao diện đăng nhập"
-            >
-              <LogIn size={18} />
-              <span className="sidebar-label">Xem giao diện đăng nhập</span>
-            </Link>
-          </SidebarHint>
-        )}
-        <span className="version">MyUIT · Phiên bản phát triển 1.0</span>
+        <span className="version">MyUIT · Không gian học tập cá nhân</span>
       </div>
     </>
   );
@@ -190,7 +139,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Dialog.Content className="sidebar mobile-drawer">
             <Dialog.Title className="sr-only">Điều hướng MyUIT</Dialog.Title>
             <Dialog.Description className="sr-only">
-              Chọn trang trong không gian cá nhân.
+              Chọn trang trong không gian học tập.
             </Dialog.Description>
             <Dialog.Close
               className="icon-button mobile-close"
@@ -212,13 +161,11 @@ export function AppShell({ children }: { children: ReactNode }) {
                   <Menu size={21} />
                 </button>
               </Dialog.Trigger>
-              <span className="breadcrumb-root">Không gian cá nhân</span>
+              <span className="breadcrumb-root">Không gian học tập</span>
               <ChevronRight size={14} />
               <strong>{current?.label ?? 'Trang không tồn tại'}</strong>
             </div>
             <span className="demo-tag">
-              <span className="status-dot" />
-              {mode === 'demo' ? 'Bản trải nghiệm' : 'Tài khoản cá nhân'}
             </span>
           </header>
           {mode === 'demo' && (

@@ -1,4 +1,4 @@
-import { ACADEMIC_PERIODS } from '../../../backend/src/calendar/academic-periods.ts';
+import { ACADEMIC_PERIODS } from '../domain/calendar/academic-periods.ts';
 export { ACADEMIC_PERIODS };
 
 export function inferPeriods(start: string, end: string) {

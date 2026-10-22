@@ -8,7 +8,7 @@ import {
   type PlanAttempt,
   type SemesterPlan,
   type Preferences,
-} from '../../../backend/src/academic/semester-plan.rules';
+} from '../domain/academic/semester-plan.rules.ts';
 import { Modal, ValidatedForm } from './ui';
 import { useApp } from './app-provider';
 import {

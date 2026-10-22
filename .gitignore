@@ -5,7 +5,6 @@ coverage/
 playwright-report/
 test-results/
 .env*
-!.env.example
 *.tsbuildinfo
 next-env.d.ts
 .tools/
@@ -14,3 +13,12 @@ dist/
 /docs/
 README_example.md
 data/
+
+# Legacy backend — retained on developer machine
+/backend/
+docker-compose.yml
+contracts/openapi.json
+scripts/benchmark-timetable-import.mjs
+scripts/contract-smoke.mjs
+scripts/setup-local.mjs
+scripts/wait-for-api.mjs

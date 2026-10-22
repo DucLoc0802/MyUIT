@@ -10,8 +10,8 @@ import {
   semesterOptions,
   type AcademicOptions,
   type ProfileSelection,
-} from '../../../backend/src/academic/academic.rules';
-import { normalizeCourseText } from '../../../backend/src/course-catalog/catalog.rules';
+} from '../domain/academic/academic.rules.ts';
+import { normalizeCourseText } from '../domain/course-catalog/catalog.rules.ts';
 import { profileSemester } from '@/lib/academic-grade-presentation';
 import './academic-profile.css';
 interface ProfileResponse {

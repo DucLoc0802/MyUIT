@@ -1,12 +1,12 @@
 /// <reference lib="webworker" />
-import { readTimetableWorkbook } from '../../../backend/src/timetable/timetable-workbook';
+import { readTimetableWorkbook } from '../domain/timetable/timetable-workbook.ts';
 import { annotateSections } from '../lib/section-groups';
 import type {
   ImportWorkerRequest,
   ImportWorkerResponse,
 } from '../lib/uit-import';
-import { validateTimetableSource } from '../../../backend/src/timetable/normalized-import';
-import { MAX_SOURCE_BYTES } from '../../../backend/src/timetable/workbook-limits';
+import { validateTimetableSource } from '../domain/timetable/normalized-import.ts';
+import { MAX_SOURCE_BYTES } from '../domain/timetable/workbook-limits.ts';
 const scope = self as unknown as DedicatedWorkerGlobalScope;
 const send = (message: ImportWorkerResponse) => scope.postMessage(message);
 scope.onmessage = (event: MessageEvent<ImportWorkerRequest>) => {

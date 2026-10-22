@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { parseLocalTimetable } from '@/lib/uit-import-task';
 import type { ImportTimings, LocalTimetableImport } from '@/lib/uit-import';
+import { ImportsRepository } from '@/lib/local-db/repositories/imports.repository';
 import { Modal } from './ui';
 
 export function UitImportDialog({
@@ -14,7 +15,6 @@ export function UitImportDialog({
   const current = useRef<AbortController | null>(null);
   const [pending, setPending] = useState(false),
     [error, setError] = useState('');
-  const [acknowledged, setAcknowledged] = useState(false);
   const [parsed, setParsed] = useState<{
     value: LocalTimetableImport;
     timings: ImportTimings;
@@ -37,16 +37,32 @@ export function UitImportDialog({
         controller.signal,
       );
       if (current.current !== controller) return;
-      setParsed({
+      const importId = crypto.randomUUID();
+      const parsedData = {
         value: {
-          id: `local:${crypto.randomUUID()}`,
+          id: importId,
           fileName: file.name,
           sections: result.sections,
           selectedCodes: [],
           localSource: result.sheets,
         },
         timings,
+      };
+
+      // Persist to local IndexedDB store immediately so the import survives page reloads!
+      const saved = await ImportsRepository.saveImport({
+        id: importId,
+        fileName: file.name,
+        importedAt: new Date().toISOString(),
+        sections: result.sections,
+        localSource: result.sheets,
+        availableCodes: Array.from(new Set(result.sections.map((s) => s.code))),
       });
+      if (current.current !== controller) return;
+      parsedData.value.id = saved.id;
+
+      setParsed(parsedData);
+      onParsed(parsedData.value, parsedData.timings);
     } catch (issue) {
       if (current.current === controller)
         setError(
@@ -56,9 +72,6 @@ export function UitImportDialog({
       if (current.current === controller) setPending(false);
     }
   }
-  useEffect(() => {
-    if (parsed && acknowledged) onParsed(parsed.value, parsed.timings);
-  }, [parsed, acknowledged, onParsed]);
   return (
     <Modal
       open
@@ -66,10 +79,10 @@ export function UitImportDialog({
         if (!open) onClose();
       }}
       title="Nhập thời khóa biểu UIT"
-      description="Đọc tệp trên thiết bị. Danh mục chỉ được gửi lên máy chủ khi bạn lưu phương án; chưa thêm lớp vào lịch cá nhân."
+      description="Đọc tệp trực tiếp trên thiết bị của bạn; chưa thêm lớp vào lịch cá nhân."
     >
       <div className="form-stack">
-        <label>
+        <label style={{ cursor: 'pointer' }}>
           Tệp thời khóa biểu UIT (.xlsx, tối đa 2 MB)
           <input
             type="file"
@@ -80,23 +93,6 @@ export function UitImportDialog({
               void select(file);
             }}
           />
-        </label>
-        <details>
-          <summary>Giờ học và quy ước nhập</summary>
-          <p>
-            Mỗi tiết 45 phút. Tiết 1–11: 07:30 · 08:15 · 09:00 · 09:55 · 10:40 ·
-            13:00 · 13:45 · 14:30 · 15:25 · 16:10 · 16:55. CACHTUAN=2 là cách
-            tuần từ tuần chứa NBD. Ký hiệu 0 là tiết 10. HT1 có lịch cố định;
-            HT2 do giảng viên sắp xếp. Tiết 12–14 cần kiểm tra.
-          </p>
-        </details>
-        <label className="checkbox-label">
-          <input
-            type="checkbox"
-            checked={acknowledged}
-            onChange={(event) => setAcknowledged(event.target.checked)}
-          />
-          Tôi đã xem quy ước giờ học và hình thức thực hành.
         </label>
         {pending && (
           <>
@@ -116,17 +112,27 @@ export function UitImportDialog({
           </>
         )}
         {parsed && (
-          <p role="status">
-            Đã đọc{' '}
-            {new Set(parsed.value.sections.map((s) => s.courseCode)).size} môn ·{' '}
-            {parsed.value.sections.length} lớp ·{' '}
-            {
-              parsed.value.sections.filter(
-                (s) => s.issues.length || s.pairingIssues?.length,
-              ).length
-            }{' '}
-            lớp có cảnh báo. Xác nhận quy ước để tiếp tục.
-          </p>
+          <div>
+            <p role="status">
+              Đã đọc{' '}
+              {new Set(parsed.value.sections.map((s) => s.courseCode)).size} môn
+              · {parsed.value.sections.length} lớp ·{' '}
+              {
+                parsed.value.sections.filter(
+                  (s) => s.issues.length || s.pairingIssues?.length,
+                ).length
+              }{' '}
+              lớp có cảnh báo.
+            </p>
+            <button
+              type="button"
+              className="button primary"
+              style={{ marginTop: '8px' }}
+              onClick={() => onParsed(parsed.value, parsed.timings)}
+            >
+              Áp dụng thời khóa biểu
+            </button>
+          </div>
         )}
         {error && (
           <p role="alert" className="form-error">

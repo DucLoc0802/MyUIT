@@ -8,7 +8,6 @@ import {
   useRef,
   type ReactNode,
 } from 'react';
-import { usePathname, useRouter } from 'next/navigation';
 import {
   createDemoEvents,
   createDemoGoals,
@@ -23,12 +22,15 @@ import {
   type Goal,
   type DailyEntry,
 } from '@/lib/goals';
-import { api, ApiError, setCsrfToken, SESSION_EXPIRED_EVENT } from '@/lib/api';
+import { api } from '@/lib/api';
+import { ProfileRepository } from '@/lib/local-db/repositories/profile.repository';
+import { subscribeLocalData } from '@/lib/local-db/database';
+import { StorageRecovery } from './storage-recovery';
 import {
   defaultPreferences,
   type Preferences,
-} from '../../../backend/src/academic/semester-plan.rules';
-export interface SessionUser {
+} from '../domain/academic/semester-plan.rules.ts';
+export interface LocalWorkspaceProfile {
   id: string;
   email: string;
   displayName: string;
@@ -51,7 +53,7 @@ interface AppState {
   error: string;
   busy: boolean;
   mode: 'demo' | 'api';
-  user: SessionUser | null;
+  user: LocalWorkspaceProfile | null;
   notify: (message: string) => void;
   saveGoal: (goal: Goal, statusChanged?: boolean) => Promise<boolean>;
   changeGoalStatus: (
@@ -68,20 +70,15 @@ interface AppState {
   deleteEvent: (id: string) => Promise<boolean>;
   saveSettings: (name: string, academic: boolean) => Promise<boolean>;
   resetDemo: () => void;
-  authenticate: (
-    kind: 'login' | 'register',
-    data: { email: string; password: string; displayName?: string },
-  ) => Promise<boolean>;
-  logout: () => Promise<void>;
   reload: () => Promise<void>;
   loadEvents: (from: string, to: string) => Promise<void>;
 }
 const Context = createContext<AppState | null>(null);
-const mode = process.env.NEXT_PUBLIC_DATA_MODE === 'demo' ? 'demo' : 'api';
+// Keep the established component mode contract; all active data is local.
+const localMode = (): AppState['mode'] => 'api';
+const mode = localMode();
 async function fetchWorkspace(from: string, to: string) {
-  const session = await api<{ user: SessionUser; csrfToken: string }>(
-    '/auth/session',
-  );
+  const profile = await ProfileRepository.getProfile();
   const [goals, events, workspace] = await Promise.all([
     api<Goal[]>('/goals'),
     api<{ items: DemoEvent[]; cancelledOccurrences?: DemoEvent[] }>(
@@ -90,7 +87,7 @@ async function fetchWorkspace(from: string, to: string) {
     api<{ preferences: Preferences }>('/users/me/workspace'),
   ]);
   return {
-    session,
+    profile,
     preferences: workspace.preferences,
     goals,
     events: events.items,
@@ -104,9 +101,7 @@ export function AppProvider({
   today: string;
   children: ReactNode;
 }) {
-  const router = useRouter();
-  const pathname = usePathname();
-  const [user, setUser] = useState<SessionUser | null>(null);
+  const [user, setUser] = useState<LocalWorkspaceProfile | null>(null);
   const [ready, setReady] = useState(mode === 'demo');
   const [today, setToday] = useState(initialToday);
   const [goals, setGoals] = useState<Goal[]>(() =>
@@ -134,33 +129,15 @@ export function AppProvider({
   >([]);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
-  const sessionGeneration = useRef(0);
+  const workspaceGeneration = useRef(0);
   const eventRequest = useRef(0);
   const eventRange = useRef({
     from: shiftDate(initialToday, -31),
     to: shiftDate(initialToday, 62),
   });
-  useEffect(() => {
-    function expired() {
-      sessionGeneration.current++;
-      eventRequest.current++;
-      setCsrfToken('');
-      setUser(null);
-      setPreferences(defaultPreferences());
-      setGoals([]);
-      setEvents([]);
-      setCancelledEvents([]);
-      setEventConflicts([]);
-      setEventsLoading(false);
-      setNotice('Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.');
-      router.replace('/login');
-    }
-    window.addEventListener(SESSION_EXPIRED_EVENT, expired);
-    return () => window.removeEventListener(SESSION_EXPIRED_EVENT, expired);
-  }, [router]);
   const loadEvents = useCallback(async (from: string, to: string) => {
     if (mode === 'api') {
-      const generation = sessionGeneration.current;
+      const generation = workspaceGeneration.current;
       const request = ++eventRequest.current;
       eventRange.current = { from, to };
       setEventsLoading(true);
@@ -172,7 +149,7 @@ export function AppProvider({
           conflicts: { first: string; second: string }[];
         }>(`/events?from=${from}&to=${to}`);
         if (
-          generation === sessionGeneration.current &&
+          generation === workspaceGeneration.current &&
           request === eventRequest.current
         ) {
           setEvents(result.items);
@@ -181,7 +158,7 @@ export function AppProvider({
         }
       } catch (issue) {
         if (
-          generation === sessionGeneration.current &&
+          generation === workspaceGeneration.current &&
           request === eventRequest.current
         )
           setEventsError(
@@ -195,12 +172,17 @@ export function AppProvider({
   }, []);
   const applyWorkspace = useCallback(
     (data: Awaited<ReturnType<typeof fetchWorkspace>>) => {
-      setCsrfToken(data.session.csrfToken);
-      setUser(data.session.user);
-      setDisplayName(data.session.user.displayName);
-      setAcademicProfile(data.session.user.academicProfile);
+      setUser({
+        id: data.profile.id,
+        email: '',
+        displayName: data.profile.displayName,
+        timezone: data.profile.timezone,
+        academicProfile: !!data.profile.curriculumId,
+      });
+      setDisplayName(data.profile.displayName);
+      setAcademicProfile(!!data.profile.curriculumId);
       setPreferences(data.preferences);
-      setToday(localDate(new Date(), data.session.user.timezone));
+      setToday(localDate(new Date(), data.profile.timezone));
       setGoals(data.goals);
       setEvents(data.events);
       setCancelledEvents(data.cancelledEvents);
@@ -211,29 +193,29 @@ export function AppProvider({
   );
   const reload = useCallback(async () => {
     if (mode === 'demo') return;
-    applyWorkspace(
-      await fetchWorkspace(eventRange.current.from, eventRange.current.to),
+    const generation = ++workspaceGeneration.current;
+    const data = await fetchWorkspace(
+      eventRange.current.from,
+      eventRange.current.to,
     );
+    if (generation === workspaceGeneration.current) applyWorkspace(data);
   }, [applyWorkspace]);
   useEffect(() => {
     if (mode === 'demo') return;
     let active = true;
-    const generation = sessionGeneration.current;
+    const generation = workspaceGeneration.current;
     fetchWorkspace(eventRange.current.from, eventRange.current.to)
       .then((data) => {
-        if (active && generation === sessionGeneration.current)
+        if (active && generation === workspaceGeneration.current)
           applyWorkspace(data);
       })
       .catch((issue: unknown) => {
-        if (!active || generation !== sessionGeneration.current) return;
-        if (issue instanceof ApiError && issue.status === 401) {
-          setUser(null);
-          if (!['/login', '/register'].includes(window.location.pathname))
-            router.replace('/login');
-        } else
-          setError(
-            issue instanceof Error ? issue.message : 'Không thể tải dữ liệu.',
-          );
+        if (!active || generation !== workspaceGeneration.current) return;
+        setError(
+          issue instanceof Error
+            ? issue.message
+            : 'Không mở được dữ liệu cục bộ.',
+        );
       })
       .finally(() => {
         if (active) setReady(true);
@@ -241,7 +223,7 @@ export function AppProvider({
     return () => {
       active = false;
     };
-  }, [applyWorkspace, router]);
+  }, [applyWorkspace]);
   useEffect(() => {
     const timer = setInterval(
       () => setToday(localDate(new Date(), user?.timezone)),
@@ -261,10 +243,10 @@ export function AppProvider({
     )
       return;
     let active = true;
-    const generation = sessionGeneration.current;
+    const generation = workspaceGeneration.current;
     api<Goal[]>('/goals')
       .then((result) => {
-        if (active && generation === sessionGeneration.current)
+        if (active && generation === workspaceGeneration.current)
           setGoals(result);
       })
       .catch((issue: unknown) => {
@@ -279,6 +261,21 @@ export function AppProvider({
       active = false;
     };
   }, [today, user, goals]);
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout>;
+    const stop = subscribeLocalData(() => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        void reload().catch((issue) =>
+          setError(issue instanceof Error ? issue.message : String(issue)),
+        );
+      }, 40);
+    });
+    return () => {
+      stop();
+      clearTimeout(timer);
+    };
+  }, [reload]);
   async function mutate(task: () => Promise<void>, message: string) {
     if (busy) return false;
     setBusy(true);
@@ -292,8 +289,6 @@ export function AppProvider({
       setError(
         issue instanceof Error ? issue.message : 'Không thể lưu thay đổi.',
       );
-      if (issue instanceof ApiError && issue.status === 401)
-        router.replace('/login');
       return false;
     } finally {
       setBusy(false);
@@ -374,7 +369,6 @@ export function AppProvider({
           : 'Đã lưu ghi chú.',
     );
   }
-  const authPage = pathname === '/login' || pathname === '/register';
   return (
     <Context.Provider
       value={{
@@ -490,39 +484,6 @@ export function AppProvider({
           setPreferences(defaultPreferences());
           setNotice('Đã khôi phục dữ liệu mẫu.');
         },
-        authenticate: (kind, data) =>
-          mutate(
-            async () => {
-              if (mode === 'demo') return;
-              sessionGeneration.current++;
-              const result = await api<{
-                user: SessionUser;
-                csrfToken: string;
-              }>(`/auth/${kind}`, 'POST', data);
-              setCsrfToken(result.csrfToken);
-              setUser(result.user);
-              await reload();
-              router.push('/');
-            },
-            mode === 'demo'
-              ? 'Biểu mẫu mẫu đã được kiểm tra.'
-              : 'Đăng nhập thành công.',
-          ),
-        logout: async () => {
-          const ok = await mutate(async () => {
-            sessionGeneration.current++;
-            await api('/auth/logout', 'POST');
-            setCsrfToken('');
-            setUser(null);
-            setPreferences(defaultPreferences());
-            setGoals([]);
-            setEvents([]);
-            setCancelledEvents([]);
-            setEventConflicts([]);
-            setEventsError('');
-          }, 'Đã đăng xuất.');
-          if (ok) router.replace('/login');
-        },
       }}
     >
       {error && (
@@ -538,38 +499,18 @@ export function AppProvider({
           </button>
         </div>
       )}
-      {!ready && !authPage ? (
+      {!ready ? (
         <div className="empty-state" role="status">
-          Đang tải dữ liệu tài khoản…
+          Đang mở dữ liệu trên thiết bị…
         </div>
-      ) : !authPage && mode === 'api' && !user ? (
-        <div className="empty-state">
-          <p>Vui lòng đăng nhập để mở không gian cá nhân.</p>
-          {error && (
-            <button
-              className="button secondary"
-              onClick={() =>
-                reload()
-                  .then(() => setError(''))
-                  .catch((issue: unknown) =>
-                    setError(
-                      issue instanceof Error
-                        ? issue.message
-                        : 'Không thể tải tài khoản.',
-                    ),
-                  )
-              }
-            >
-              Thử tải lại tài khoản
-            </button>
-          )}
-          <button
-            className="button primary"
-            onClick={() => router.push('/login')}
-          >
-            Đăng nhập
-          </button>
-        </div>
+      ) : !user ? (
+        <StorageRecovery
+          onReload={async () => {
+            await reload();
+            setError('');
+          }}
+          onError={setError}
+        />
       ) : (
         children
       )}

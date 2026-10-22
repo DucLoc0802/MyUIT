@@ -74,16 +74,25 @@
   padding: 24px 28px;
   background: var(--surface);
   border: 1px solid var(--line);
+  border-top: 3px solid var(--accent-catalog, #7c3aed);
   border-radius: 14px;
   min-width: 0;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.catalog-card:hover {
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.08);
 }
 .catalog-code {
-  display: block;
-  font-size: 12px;
+  display: inline-block;
+  font-size: 11px;
   font-weight: 700;
-  color: var(--brand-deep);
+  color: var(--accent-catalog, #7c3aed);
+  background: var(--accent-catalog-bg, #f5f3ff);
+  border: 1px solid var(--accent-catalog-border, #ddd6fe);
+  border-radius: 9999px;
+  padding: 2px 9px;
   letter-spacing: 0.04em;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 .catalog-card h2 {
   font-size: 19px;

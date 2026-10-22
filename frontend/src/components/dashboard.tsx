@@ -10,6 +10,7 @@ import {
   BookOpen,
   Target,
   Bell,
+  Plus,
 } from 'lucide-react';
 import { useApp } from './app-provider';
 import { PageHeading, MoreLink, EmptyState } from './ui';
@@ -76,7 +77,7 @@ export function Dashboard() {
           title="Kế hoạch hôm nay là gì?"
           description="Dành chỗ cho những điều quan trọng với bạn."
           action={
-            <Link href="/calendar" className="button secondary">
+            <Link href="/calendar" className="button primary">
               <CalendarDays size={17} />
               Xem thời gian biểu
             </Link>
@@ -86,19 +87,20 @@ export function Dashboard() {
           {dailyEditorial(
             new Date(minute ? minute * 60000 : `${today}T00:00:00+07:00`),
           )}
-          <footer>Lời nhắn biên tập của MyUIT · thay đổi mỗi ngày</footer>
+          <footer>-Lời nhắn của DuckLock-</footer>
         </blockquote>
       </div>
       <div className="dashboard-grid">
         <section className="panel">
-          <div className="panel-heading">
+          <div className="panel-heading panel-heading-navy">
             <h2>
+              <CalendarDays size={18} className="header-icon" />
               Lịch hôm nay{' '}
-              <span className="count-badge" data-empty={schedule.length === 0}>
+              <span className="count-badge count-badge-light" data-empty={schedule.length === 0}>
                 {schedule.length}
               </span>
             </h2>
-            <MoreLink href="/calendar">Xem lịch</MoreLink>
+            <MoreLink href="/calendar" light>Xem lịch</MoreLink>
           </div>
           {eventsError ? (
             <div className="live-panel" role="alert">
@@ -151,7 +153,7 @@ export function Dashboard() {
               title="Hôm nay chưa có hoạt động"
               description="Bạn có thể thêm hoạt động hoặc mở lịch để xem lại cả ngày."
               action={
-                <Link href="/calendar" className="button secondary">
+                <Link href="/calendar" className="button primary">
                   Mở lịch của tôi
                 </Link>
               }
@@ -171,9 +173,15 @@ export function Dashboard() {
             )}
         </section>
         <section className="panel">
-          <div className="panel-heading">
-            <h2>Mục tiêu học tập</h2>
-            <MoreLink href="/goals">Tất cả</MoreLink>
+          <div className="panel-heading panel-heading-goals">
+            <h2>
+              <Target size={18} className="header-icon" />
+              Mục tiêu học tập{' '}
+              <span className="count-badge count-badge-light" data-empty={active.length === 0}>
+                {active.length}
+              </span>
+            </h2>
+            <MoreLink href="/goals" light>Tất cả</MoreLink>
           </div>
           {active.length ? (
             <div className="dashboard-goals">
@@ -220,9 +228,16 @@ export function Dashboard() {
             </div>
           ) : (
             <EmptyState
+              className="empty-state-goals"
               icon={<Target size={25} />}
               title="Chọn một điều bạn muốn học"
               description="Tạo mục tiêu đầu tiên để bắt đầu hành trình."
+              action={
+                <Link href="/goals" className="button button-goals">
+                  <Plus size={16} />
+                  Tạo mục tiêu
+                </Link>
+              }
             />
           )}
           {reminders.length > 0 && (

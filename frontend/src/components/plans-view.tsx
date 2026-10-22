@@ -43,6 +43,7 @@ import type { LifecycleTarget } from '@/lib/registration-lifecycle';
 import './registration-planner.css';
 
 interface Draft {
+  saved?: boolean;
   source: 'imported' | 'calendar';
   importId?: string;
   codes: string[];
@@ -131,7 +132,9 @@ export function PlansView() {
     useState<LifecycleTarget | null>(null);
   const cache = useRef(new Map<string, PlannerOccurrence[]>());
   const catalogVersion = useRef(0);
-  const storageKey = user ? `myuit:registration-draft:v1:${user.id}` : '';
+  // Retain the previous local-first key so existing unsaved drafts are not stranded.
+  const storageKey = user ? 'myuit:registration-draft:v1:local-user' : '';
+  const activePlanKey = 'myuit:registration-active-plan:v1';
   const activePlan = plans.find((p) => p.id === planId);
   const sections = useMemo(
     () =>
@@ -222,6 +225,24 @@ export function PlansView() {
       } catch {
         /* Malformed browser storage never replaces API data. */
       }
+    if (!restored)
+      try {
+        const activeId = localStorage.getItem(activePlanKey);
+        const plan = saved.find((p) => p.id === activeId);
+        if (plan)
+          restored = {
+            source: plan.source === 'imported' ? 'imported' : 'calendar',
+            importId: plan.importId,
+            codes: plan.sections.flatMap((s) =>
+              s.code ? [s.code] : s.id ? [s.id] : [],
+            ),
+            title: plan.title,
+            planId: plan.id,
+            saved: true,
+          };
+      } catch {
+        /* Saved plans remain available through the plan picker. */
+      }
     const data =
       restored?.source === 'imported' &&
       restored.importId &&
@@ -247,7 +268,7 @@ export function PlansView() {
       );
       setTitle(restored.title);
       setPlanId(restored.planId ?? null);
-      setDirty(true);
+      setDirty(!restored.saved);
     } else setSource('imported');
     setReady(true);
   }
@@ -275,12 +296,7 @@ export function PlansView() {
   }, [mode, user?.id]);
   useEffect(() => {
     if (!ready || !storageKey) return;
-    // Do not persist large workbook cells or an unusable local import ID in sessionStorage.
     try {
-      if (source === 'imported' && imported?.localSource) {
-        sessionStorage.removeItem(storageKey);
-        return;
-      }
       if (!dirty) {
         sessionStorage.removeItem(storageKey);
         return;
@@ -512,9 +528,12 @@ export function PlansView() {
           '/timetable-imports/normalized',
           'POST',
           {
+            id: imported.id,
             fileName: imported.fileName,
             confirmedConventions: true,
+            sections: imported.sections,
             sheets: imported.localSource,
+            localSource: imported.localSource,
           },
         );
         importId = persisted.id;
@@ -526,7 +545,12 @@ export function PlansView() {
                 ? `/registration-plans/imported/${planId}`
                 : '/registration-plans/imported',
               planId ? 'PATCH' : 'POST',
-              { title: title.trim(), importId, codes },
+              {
+                title: title.trim(),
+                importId,
+                codes,
+                expectedRevision: activePlan?.updatedAt,
+              },
             )
           : await api<SavedPlan>('/registration-plans', 'POST', {
               title: title.trim(),
@@ -550,6 +574,11 @@ export function PlansView() {
         ...current.filter((p) => p.id !== saved.id),
       ]);
       setPlanId(saved.id);
+      try {
+        localStorage.setItem(activePlanKey, saved.id);
+      } catch {
+        /* Plan data is already committed in IndexedDB. */
+      }
       setDirty(false);
       notify('Đã lưu phương án. Chưa xác nhận đăng ký.');
     });
@@ -575,6 +604,11 @@ export function PlansView() {
       }
       setTitle(plan.title);
       setPlanId(plan.id);
+      try {
+        localStorage.setItem(activePlanKey, plan.id);
+      } catch {
+        /* Optional active-plan preference only. */
+      }
       setDirty(false);
       setSavedOpen(false);
       setSearch('');
@@ -693,7 +727,7 @@ export function PlansView() {
               importSummary && (
                 <span>
                   {importSummary.courses} môn · {importSummary.warnings} lớp có
-                  cảnh báo · Chưa lưu trên máy chủ
+                  cảnh báo · Danh mục đã lưu trên thiết bị
                 </span>
               )}
           </div>
@@ -1229,9 +1263,9 @@ export function PlansView() {
             )}
             {imported?.localSource && (
               <p>
-                Danh mục đang ở trên thiết bị; tải lại trang sẽ mất bản xem
-                trước chưa lưu. Xung đột mới được kiểm tra giữa các lớp đã chọn,
-                chưa đối chiếu lịch cá nhân. Máy chủ sẽ kiểm tra khi lưu.
+                Danh mục đã lưu trên thiết bị. Bấm Lưu phương án để giữ lựa chọn
+                lớp. Xung đột ở đây được kiểm tra giữa các lớp đã chọn; xem Lịch
+                của tôi để đối chiếu thêm với các hoạt động cá nhân.
               </p>
             )}
             {codes.length > 0 && previewLoading && !imported?.localSource ? (

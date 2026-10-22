@@ -63,6 +63,59 @@
   --disabled-text: #9dafc6;
   --inactive-surface: #162236;
   scrollbar-color: #536d8e #101b2e;
+
+  /* Module Semantic Accents (Dark Mode) */
+  --accent-registration: #22d3ee;
+  --accent-registration-bg: #0e2a38;
+  --accent-registration-border: #155e75;
+  --accent-registration-solid: #0891b2;
+
+  --accent-catalog: #a78bfa;
+  --accent-catalog-bg: #231b3e;
+  --accent-catalog-border: #5b21b6;
+  --accent-catalog-solid: #7c3aed;
+
+  --accent-goals: #4ade80;
+  --accent-goals-bg: #12352d;
+  --accent-goals-border: #166534;
+  --accent-goals-solid: #15803d;
+
+  --accent-academic: #fbbf24;
+  --accent-academic-bg: #3a2b17;
+  --accent-academic-border: #854d0e;
+  --accent-academic-solid: #b45309;
+
+  --accent-navy: #7ba8ff;
+  --accent-navy-bg: #15263f;
+  --accent-navy-border: #2d4561;
+}
+
+:root[data-theme='dark'] .panel-heading-navy {
+  background: #14253e !important;
+  color: #eaf2ff !important;
+  border-bottom-color: #274268 !important;
+}
+:root[data-theme='dark'] .panel-heading-goals {
+  background: #123829 !important;
+  color: #eaf2ff !important;
+  border-bottom-color: #1f5840 !important;
+}
+:root[data-theme='dark'] .button.button-goals {
+  background: var(--accent-goals-solid, #15803d);
+  color: #ffffff;
+}
+:root[data-theme='dark'] .button.button-goals:hover:not(:disabled) {
+  background: #1c7c4f;
+}
+:root[data-theme='dark'] .empty-icon {
+  background: var(--hover-surface, #223754);
+  border-color: var(--line, #2d4561);
+  color: var(--brand, #7ba8ff);
+}
+:root[data-theme='dark'] .empty-state-goals .empty-icon {
+  background: #12352d;
+  border-color: #166534;
+  color: #4ade80;
 }
 
 /* Shell, surfaces and common content. Light styles are untouched. */
@@ -202,6 +255,43 @@
   background: var(--input-surface);
   color: var(--text);
   border-color: var(--brand-line);
+}
+:root[data-theme='dark'] input[type='file'] {
+  background: var(--input-surface, #101d31);
+  border-color: var(--brand-line, #2d4561);
+  color: var(--text, #eaf2ff);
+  cursor: pointer;
+}
+:root[data-theme='dark'] input[type='file']:hover {
+  border-color: var(--brand, #7ba8ff);
+  background: #14253e;
+  box-shadow: 0 0 0 1px var(--brand, #7ba8ff);
+}
+:root[data-theme='dark'] input[type='file']::file-selector-button {
+  background: #1c3252;
+  color: #93c5fd;
+  border: 1px solid #33537e;
+  cursor: pointer;
+}
+:root[data-theme='dark'] input[type='file']::-webkit-file-upload-button {
+  background: #1c3252;
+  color: #93c5fd;
+  border: 1px solid #33537e;
+  cursor: pointer;
+}
+:root[data-theme='dark'] input[type='file']:hover::file-selector-button,
+:root[data-theme='dark'] input[type='file']::file-selector-button:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+:root[data-theme='dark'] input[type='file']:hover::-webkit-file-upload-button,
+:root[data-theme='dark'] input[type='file']::-webkit-file-upload-button:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 :root[data-theme='dark'] :is(input, textarea)::placeholder {
   color: var(--disabled-text);

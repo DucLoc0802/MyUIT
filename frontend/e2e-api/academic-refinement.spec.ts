@@ -3,7 +3,7 @@ import { randomBytes, randomUUID } from 'node:crypto';
 import type {
   PlanAttempt,
   SemesterPlan,
-} from '../../backend/src/academic/semester-plan.rules';
+} from '../src/domain/academic/semester-plan.rules.ts';
 
 test('single grade column preserves both grade fields, legacy history, curriculum and GPA through edits', async ({
   page,

@@ -1,4 +1,4 @@
-import type { PlanAttempt } from '../../../backend/src/academic/semester-plan.rules.ts';
+import type { PlanAttempt } from '../domain/academic/semester-plan.rules.ts';
 
 export type GradeField = 'actual' | 'expected';
 

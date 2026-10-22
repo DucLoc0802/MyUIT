@@ -1,6 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
-import { PrismaClient } from '@prisma/client';
 
 test('real curricula: selection, specializations, semester edits, reload, safeguards and preserved grades', async ({
   page,
@@ -11,13 +10,14 @@ test('real curricula: selection, specializations, semester edits, reload, safegu
     if (m.type() === 'error') errors.push(m.text());
   });
   page.on('dialog', (d) => d.accept());
+  const password = randomBytes(24).toString('hex');
   const response = await page.request.post('/api/v1/auth/register', {
     data: {
       email:
         'curriculum-browser-' +
         randomBytes(10).toString('hex') +
         '@example.com',
-      password: randomBytes(24).toString('hex'),
+      password,
       displayName: 'Kiểm thử chương trình',
     },
   });
@@ -308,12 +308,9 @@ test('real curricula: selection, specializations, semester edits, reload, safegu
     await capture(page, `catalog-context-${info.project.name}`);
     expect(errors).toEqual([]);
   } finally {
-    const db = new PrismaClient();
-    try {
-      await db.user.delete({ where: { id: session.user.id } });
-    } finally {
-      await db.$disconnect();
-    }
+    // Historical HTTP suite cleanup also uses its documented HTTP boundary;
+    // the frontend test project no longer imports a database client.
+    await page.request.delete('/api/v1/users/me/personal-data', { headers, data: { password, confirmation: 'XÓA DỮ LIỆU' } });
   }
 });
 async function capture(page: Page, name: string) {

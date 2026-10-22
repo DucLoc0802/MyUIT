@@ -4,7 +4,7 @@ import {
   calculatePlan,
   defaultPreferences,
   type SemesterPlan,
-} from '../../backend/src/academic/semester-plan.rules';
+} from '../src/domain/academic/semester-plan.rules.ts';
 import { type CatalogCourse } from '../src/lib/course-catalog';
 import { type PlannerSection } from '../src/lib/registration-planner';
 

@@ -1,0 +1,5854 @@
+{
+  "schema_version": "1.0",
+  "curriculum_id": "tri-tue-nhan-tao",
+  "program": {
+    "name": "Trí tuệ nhân tạo",
+    "name_status": "provisional_from_filename",
+    "name_corroboration": {
+      "course_code": "AI001",
+      "course_name": "Giới thiệu ngành Trí tuệ nhân tạo"
+    },
+    "specialization": null,
+    "cohort": null,
+    "version": null,
+    "identity_status": "provisional",
+    "source_file": "Trí_tuệ_nhân_tạo.txt",
+    "source_file_display_name": "Trí tuệ nhân tạo.txt",
+    "source_format": "table_blocks_dc_cn_csn"
+  },
+  "source_file_stats": {
+    "bytes": 6792,
+    "total_lines": 129,
+    "was_nfc": true,
+    "had_crlf": true
+  },
+  "normalization": {
+    "unicode": "NFC",
+    "line_endings": "LF",
+    "whitespace": "collapsed in names; raw_text keeps source row text (NFC)",
+    "line_numbers": "1-based, identical to original file"
+  },
+  "knowledge_groups": [
+    {
+      "group_id": "general_education",
+      "name": "Khối kiến thức giáo dục đại cương",
+      "original_name": "ĐC",
+      "abbreviation_label": "ĐC",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 45,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức giáo dục đại cương"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 3,
+        "raw_text": "ĐC"
+      },
+      "calculated": {
+        "direct_rows": 18,
+        "compulsory_credits_direct": 45,
+        "compulsory_lt_direct": 44,
+        "compulsory_th_direct": 1,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 45
+      },
+      "credit_check": {
+        "group_id": "general_education",
+        "kind": "block",
+        "declared": 45,
+        "declared_basis": "heading_text",
+        "expected_with_children": 45,
+        "expected_without_inferred_children": 45,
+        "alt_values": [],
+        "status": "match"
+      }
+    },
+    {
+      "group_id": "specialized",
+      "name": "Khối kiến thức chuyên ngành",
+      "original_name": "CN",
+      "abbreviation_label": "CN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "pool",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 8,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức chuyên ngành"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 25,
+        "raw_text": "CN"
+      },
+      "calculated": {
+        "direct_rows": 23,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 87
+      },
+      "credit_check": {
+        "group_id": "specialized",
+        "kind": "pool",
+        "declared": 8,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 87,
+        "pool_distinct_courses": 23,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "foundation",
+      "name": "Khối kiến thức cơ sở ngành",
+      "original_name": "CSN",
+      "abbreviation_label": "CSN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "block",
+      "default_course_type": null,
+      "default_type_basis": null,
+      "declared_credits": 57,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 52,
+        "raw_text": "CSN"
+      },
+      "calculated": {
+        "direct_rows": 12,
+        "compulsory_credits_direct": 45,
+        "compulsory_lt_direct": 35,
+        "compulsory_th_direct": 10,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 45
+      },
+      "credit_check": {
+        "group_id": "foundation",
+        "kind": "block",
+        "declared": 57,
+        "declared_basis": "heading_text",
+        "expected_with_children": 57,
+        "expected_without_inferred_children": 45,
+        "alt_values": [],
+        "status": "match_only_if_inferred_children_included"
+      }
+    },
+    {
+      "group_id": "free_elective",
+      "name": "Tự chọn tự do",
+      "original_name": "Tự chọn tự do",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "group",
+      "structural_kind": "pool",
+      "default_course_type": "free_elective",
+      "default_type_basis": "section_heading",
+      "declared_credits": 8,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Tự chọn tự do"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 68,
+        "raw_text": "Tự chọn tự do"
+      },
+      "calculated": {
+        "direct_rows": 19,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 67
+      },
+      "credit_check": {
+        "group_id": "free_elective",
+        "kind": "pool",
+        "declared": 8,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 67,
+        "pool_distinct_courses": 19,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "graduation_thesis",
+      "name": "Khóa luận tốt nghiệp",
+      "original_name": "KLTN",
+      "abbreviation_label": "KLTN",
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khóa luận tốt nghiệp"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 91,
+        "raw_text": "KLTN"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_thesis",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "graduation_enterprise_project",
+      "name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "original_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "pathway",
+      "structural_kind": "pathway",
+      "default_course_type": "graduation_option",
+      "default_type_basis": "section_heading",
+      "declared_credits": 10,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Đồ án tốt nghiệp tại doanh nghiệp"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 96,
+        "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 1,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 10
+      },
+      "credit_check": {
+        "group_id": "graduation_enterprise_project",
+        "kind": "pathway",
+        "declared": 10,
+        "declared_basis": "heading_text",
+        "listed_credits_all_direct": 10,
+        "status": "pathway_listed_sum_equals_declared"
+      }
+    },
+    {
+      "group_id": "foundation_elective_group_1",
+      "name": "Cơ sở ngành (nhóm 1)",
+      "original_name": "Cơ sở ngành (nhóm 1)",
+      "abbreviation_label": null,
+      "parent_group_id": "foundation",
+      "parent_inferred": true,
+      "role": "elective_group",
+      "structural_kind": "pool",
+      "default_course_type": "elective",
+      "default_type_basis": "explicit_label",
+      "declared_credits": 4,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành",
+        "Cơ sở ngành (nhóm 1)"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 101,
+        "raw_text": "Cơ sở ngành (nhóm 1)"
+      },
+      "calculated": {
+        "direct_rows": 2,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 8
+      },
+      "credit_check": {
+        "group_id": "foundation_elective_group_1",
+        "kind": "pool",
+        "declared": 4,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 8,
+        "pool_distinct_courses": 2,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "foundation_elective_group_2",
+      "name": "Cơ sở ngành (nhóm 2)",
+      "original_name": "Cơ sở ngành (nhóm 2)",
+      "abbreviation_label": null,
+      "parent_group_id": "foundation",
+      "parent_inferred": true,
+      "role": "elective_group",
+      "structural_kind": "pool",
+      "default_course_type": "elective",
+      "default_type_basis": "explicit_label",
+      "declared_credits": 4,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành",
+        "Cơ sở ngành (nhóm 2)"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 107,
+        "raw_text": "Cơ sở ngành (nhóm 2)"
+      },
+      "calculated": {
+        "direct_rows": 2,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 8
+      },
+      "credit_check": {
+        "group_id": "foundation_elective_group_2",
+        "kind": "pool",
+        "declared": 4,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 8,
+        "pool_distinct_courses": 2,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "foundation_elective_group_3",
+      "name": "Cơ sở ngành (nhóm 3)",
+      "original_name": "Cơ sở ngành (nhóm 3)",
+      "abbreviation_label": null,
+      "parent_group_id": "foundation",
+      "parent_inferred": true,
+      "role": "elective_group",
+      "structural_kind": "pool",
+      "default_course_type": "elective",
+      "default_type_basis": "explicit_label",
+      "declared_credits": 4,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": "heading_text",
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức cơ sở ngành",
+        "Cơ sở ngành (nhóm 3)"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 113,
+        "raw_text": "Cơ sở ngành (nhóm 3)"
+      },
+      "calculated": {
+        "direct_rows": 4,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 16
+      },
+      "credit_check": {
+        "group_id": "foundation_elective_group_3",
+        "kind": "pool",
+        "declared": 4,
+        "declared_basis": "heading_text",
+        "pool_distinct_credits": 16,
+        "pool_distinct_courses": 4,
+        "status": "pool_sufficient"
+      }
+    },
+    {
+      "group_id": "graduation_summary",
+      "name": "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)",
+      "original_name": "3.5. Khối kiến thức tốt nghiệp",
+      "abbreviation_label": null,
+      "parent_group_id": null,
+      "parent_inferred": false,
+      "role": "summary_listing",
+      "structural_kind": "summary_listing",
+      "default_course_type": "unknown",
+      "default_type_basis": "not_stated",
+      "declared_credits": null,
+      "declared_credits_theory": null,
+      "declared_credits_practice": null,
+      "declared_credits_basis": null,
+      "declared_total_row": null,
+      "eligible_set_open_per_faculty": false,
+      "intro_text": [],
+      "path": [
+        "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+      ],
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 120,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "calculated": {
+        "direct_rows": 0,
+        "compulsory_credits_direct": 0,
+        "compulsory_lt_direct": 0,
+        "compulsory_th_direct": 0,
+        "rows_missing_credits": 0,
+        "listed_credits_all_direct": 0
+      },
+      "credit_check": {
+        "group_id": "graduation_summary",
+        "kind": "summary_listing",
+        "declared": null,
+        "declared_basis": null
+      }
+    }
+  ],
+  "course_memberships": [
+    {
+      "membership_id": "tri-tue-nhan-tao:ENG01",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "ENG01",
+      "course_name": "Anh văn 1",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0001",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "raw_text": "1\tENG01\tAnh văn 1\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT001",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT001",
+      "course_name": "Nhập môn lập trình",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0002",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "raw_text": "2\tIT001\tNhập môn lập trình\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:MA003",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "MA003",
+      "course_name": "Đại số tuyến tính",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0003",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 8,
+            "line_end": 8,
+            "raw_text": "3\tMA003\tĐại số tuyến tính\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:MA006",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "MA006",
+      "course_name": "Giải tích",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0004",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 9,
+            "line_end": 9,
+            "raw_text": "4\tMA006\tGiải tích\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:ME001",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "ME001",
+      "course_name": "Giáo dục quốc phòng",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0005",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 10,
+            "line_end": 10,
+            "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS006",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS006",
+      "course_name": "Pháp luật đại cương",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0006",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 11,
+            "line_end": 11,
+            "raw_text": "6\tSS006\tPháp luật đại cương\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS004",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS004",
+      "course_name": "Kỹ năng nghề nghiệp",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0007",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 12,
+            "line_end": 12,
+            "raw_text": "7\tSS004\tKỹ năng nghề nghiệp\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:ENG02",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "ENG02",
+      "course_name": "Anh văn 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0008",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 13,
+            "line_end": 13,
+            "raw_text": "8\tENG02\tAnh văn 2\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:MA004",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "MA004",
+      "course_name": "Cấu trúc rời rạc",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0009",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 14,
+            "line_end": 14,
+            "raw_text": "9\tMA004\tCấu trúc rời rạc\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:MA005",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "MA005",
+      "course_name": "Xác suất thống kê",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0010",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 15,
+            "line_end": 15,
+            "raw_text": "10\tMA005\tXác suất thống kê\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:ENG03",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "ENG03",
+      "course_name": "Anh văn 3",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0011",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 16,
+            "line_end": 16,
+            "raw_text": "11\tENG03\tAnh văn 3\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS007",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS007",
+      "course_name": "Triết học Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0012",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 17,
+            "line_end": 17,
+            "raw_text": "12\tSS007\tTriết học Mác – Lênin\t3.0\t3.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:PE231",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "PE231",
+      "course_name": "Giáo dục thể chất 1",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0013",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 18,
+            "line_end": 18,
+            "raw_text": "13\tPE231\tGiáo dục thể chất 1\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS008",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS008",
+      "course_name": "Kinh tế chính trị Mác – Lênin",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0014",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 19,
+            "line_end": 19,
+            "raw_text": "14\tSS008\tKinh tế chính trị Mác – Lênin\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS009",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS009",
+      "course_name": "Chủ nghĩa xã hội khoa học",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0015",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 20,
+            "line_end": 20,
+            "raw_text": "15\tSS009\tChủ nghĩa xã hội khoa học\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:PE232",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "PE232",
+      "course_name": "Giáo dục thể chất 2",
+      "course_name_en": null,
+      "credits_total": 0,
+      "credits_theory": 0,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0016",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 0,
+          "credits_theory": 0,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "0",
+            "lt": "0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 21,
+            "line_end": 21,
+            "raw_text": "16\tPE232\tGiáo dục thể chất 2\t0\t0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS010",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS010",
+      "course_name": "Lịch sử Đảng Cộng sản Việt Nam",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0017",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 22,
+            "line_end": 22,
+            "raw_text": "17\tSS010\tLịch sử Đảng Cộng sản Việt Nam\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SS003",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SS003",
+      "course_name": "Tư tưởng Hồ Chí Minh",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "general_education",
+      "group_ids": [
+        "general_education"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0018",
+          "group_id": "general_education",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức giáo dục đại cương"
+            ],
+            "line_start": 23,
+            "line_end": 23,
+            "raw_text": "18\tSS003\tTư tưởng Hồ Chí Minh\t2.0\t2.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS211",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS211",
+      "course_name": "Trí tuệ nhân tạo nâng cao",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0019",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 28,
+            "line_end": 28,
+            "raw_text": "1\tCS211\tTrí tuệ nhân tạo nâng cao\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS217",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS217",
+      "course_name": "Các hệ cơ sở tri thức",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0020",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 29,
+            "line_end": 29,
+            "raw_text": "2\tCS217\tCác hệ cơ sở tri thức\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS226",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS226",
+      "course_name": "Ngôn ngữ học máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0021",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 30,
+            "line_end": 30,
+            "raw_text": "3\tCS226\tNgôn ngữ học máy tính\t4.0\t4.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS229",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS229",
+      "course_name": "Ngữ nghĩa học tính toán",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0022",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 31,
+            "line_end": 31,
+            "raw_text": "4\tCS229\tNgữ nghĩa học tính toán\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS312",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS312",
+      "course_name": "Hệ thống đa tác tử",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0023",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 32,
+            "line_end": 32,
+            "raw_text": "5\tCS312\tHệ thống đa tác tử\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS313",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS313",
+      "course_name": "Khai thác dữ liệu và ứng dụng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0024",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 33,
+            "line_end": 33,
+            "raw_text": "6\tCS313\tKhai thác dữ liệu và ứng dụng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS315",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS315",
+      "course_name": "Máy học nâng cao",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0025",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 34,
+            "line_end": 34,
+            "raw_text": "7\tCS315\tMáy học nâng cao\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS316",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS316",
+      "course_name": "Các hệ giải bài toán thông minh",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0026",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 35,
+            "line_end": 35,
+            "raw_text": "8\tCS316\tCác hệ giải bài toán thông minh\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS321",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS321",
+      "course_name": "Ngôn ngữ học ngữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0027",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 36,
+            "line_end": 36,
+            "raw_text": "9\tCS321\tNgôn ngữ học ngữ liệu\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS323",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS323",
+      "course_name": "Các hệ thống hỏi-đáp",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0028",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 37,
+            "line_end": 37,
+            "raw_text": "10\tCS323\tCác hệ thống hỏi-đáp\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS325",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS325",
+      "course_name": "Dịch máy",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0029",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 38,
+            "line_end": 38,
+            "raw_text": "11\tCS325\tDịch máy\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS331",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS331",
+      "course_name": "Thị giác máy tính nâng cao",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0030",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 39,
+            "line_end": 39,
+            "raw_text": "12\tCS331\tThị giác máy tính nâng cao\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS336",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS336",
+      "course_name": "Truy vấn thông tin đa phương tiện",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0031",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 40,
+            "line_end": 40,
+            "raw_text": "13\tCS336\tTruy vấn thông tin đa phương tiện\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS337",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS337",
+      "course_name": "Xử lý âm thanh và tiếng nói",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0032",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 41,
+            "line_end": 41,
+            "raw_text": "14\tCS337\tXử lý âm thanh và tiếng nói\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS338",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS338",
+      "course_name": "Nhận dạng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0033",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 42,
+            "line_end": 42,
+            "raw_text": "15\tCS338\tNhận dạng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS532",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS532",
+      "course_name": "Thị giác máy tính trong tương tác người-máy",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0034",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 43,
+            "line_end": 43,
+            "raw_text": "16\tCS532\tThị giác máy tính trong tương tác người-máy\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS535",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS535",
+      "course_name": "Tổng hợp tiếng nói",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0035",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 44,
+            "line_end": 44,
+            "raw_text": "17\tCS535\tTổng hợp tiếng nói\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS222",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS222",
+      "course_name": "Xử lý ngôn ngữ tự nhiên nâng cao",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0036",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 45,
+            "line_end": 45,
+            "raw_text": "18\tCS222\tXử lý ngôn ngữ tự nhiên nâng cao\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS410",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS410",
+      "course_name": "Mạng neural và thuật giải di truyền",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0037",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 46,
+            "line_end": 46,
+            "raw_text": "19\tCS410\tMạng neural và thuật giải di truyền\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS431",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS431",
+      "course_name": "Các kĩ thuật học sâu và ứng dụng",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0038",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 47,
+            "line_end": 47,
+            "raw_text": "20\tCS431\tCác kĩ thuật học sâu và ứng dụng\t3.0\t2.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI301",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI301",
+      "course_name": "Khởi nghiệp và sáng tạo",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0039",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 48,
+            "line_end": 48,
+            "raw_text": "21\tAI301\tKhởi nghiệp và sáng tạo\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI302",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI302",
+      "course_name": "Kỹ thuật viết báo cáo và trình bày",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0040",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 49,
+            "line_end": 49,
+            "raw_text": "22\tAI302\tKỹ thuật viết báo cáo và trình bày\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS317",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS317",
+      "course_name": "Phát triển và vận hành hệ thống máy học",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "specialized",
+      "group_ids": [
+        "specialized"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0041",
+          "group_id": "specialized",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức chuyên ngành"
+            ],
+            "line_start": 50,
+            "line_end": 50,
+            "raw_text": "23\tCS317\tPhát triển và vận hành hệ thống máy học\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI001",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI001",
+      "course_name": "Giới thiệu ngành Trí tuệ nhân tạo",
+      "course_name_en": null,
+      "credits_total": 1,
+      "credits_theory": 1,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0042",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 1,
+          "credits_theory": 1,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "1.0",
+            "lt": "1.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 55,
+            "line_end": 55,
+            "raw_text": "1\tAI001\tGiới thiệu ngành Trí tuệ nhân tạo\t1.0\t1.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT002",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT002",
+      "course_name": "Lập trình hướng đối tượng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0043",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 56,
+            "line_end": 56,
+            "raw_text": "2\tIT002\tLập trình hướng đối tượng\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT003",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT003",
+      "course_name": "Cấu trúc dữ liệu và giải thuật",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0044",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 57,
+            "line_end": 57,
+            "raw_text": "3\tIT003\tCấu trúc dữ liệu và giải thuật\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT012",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT012",
+      "course_name": "Tổ chức và cấu trúc máy tính 2",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0045",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 58,
+            "line_end": 58,
+            "raw_text": "4\tIT012\tTổ chức và cấu trúc máy tính 2\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT004",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT004",
+      "course_name": "Cơ sở dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0046",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 59,
+            "line_end": 59,
+            "raw_text": "5\tIT004\tCơ sở dữ liệu\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT007",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT007",
+      "course_name": "Hệ điều hành",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0047",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 60,
+            "line_end": 60,
+            "raw_text": "6\tIT007\tHệ điều hành\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS115",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS115",
+      "course_name": "Toán cho khoa học máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0048",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 61,
+            "line_end": 61,
+            "raw_text": "7\tCS115\tToán cho khoa học máy tính\t4.0\t4.0\t0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI002",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI002",
+      "course_name": "Tư duy Trí tuệ nhân tạo",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0049",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 62,
+            "line_end": 62,
+            "raw_text": "8\tAI002\tTư duy Trí tuệ nhân tạo\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IT005",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IT005",
+      "course_name": "Nhập môn mạng máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0050",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 63,
+            "line_end": 63,
+            "raw_text": "9\tIT005\tNhập môn mạng máy tính\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS112",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS112",
+      "course_name": "Phân tích và thiết kế thuật toán",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0051",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 64,
+            "line_end": 64,
+            "raw_text": "10\tCS112\tPhân tích và thiết kế thuật toán\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS106",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS106",
+      "course_name": "Trí tuệ nhân tạo",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0052",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 65,
+            "line_end": 65,
+            "raw_text": "11\tCS106\tTrí tuệ nhân tạo\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS114",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS114",
+      "course_name": "Máy học",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "compulsory",
+      "all_occurrence_course_types": [
+        "compulsory"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation",
+      "group_ids": [
+        "foundation"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0053",
+          "group_id": "foundation",
+          "source_kind": "table_row",
+          "course_type": "compulsory",
+          "course_type_raw": "Bắt buộc",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành"
+            ],
+            "line_start": 66,
+            "line_end": 66,
+            "raw_text": "12\tCS114\tMáy học\t4.0\t3.0\t1.0\tBắt buộc"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS519",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS519",
+      "course_name": "Phương pháp luận nghiên cứu khoa học",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0054",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 71,
+            "line_end": 71,
+            "raw_text": "1\tCS519\tPhương pháp luận nghiên cứu khoa học\t3.0\t3.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS527",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS527",
+      "course_name": "Thực tại ảo",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0055",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 72,
+            "line_end": 72,
+            "raw_text": "2\tCS527\tThực tại ảo\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS529",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS529",
+      "course_name": "Các vấn đề nghiên cứu và ứng dụng trong khoa học máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 4,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0056",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 4,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "4.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 73,
+            "line_end": 73,
+            "raw_text": "3\tCS529\tCác vấn đề nghiên cứu và ứng dụng trong khoa học máy tính\t4.0\t4.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS551",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS551",
+      "course_name": "Thực tập",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0057",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 74,
+            "line_end": 74,
+            "raw_text": "4\tCS551\tThực tập\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:INI01",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "INI01",
+      "course_name": "Thực tập quốc tế",
+      "course_name_en": null,
+      "credits_total": 2,
+      "credits_theory": 2,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0058",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 2,
+          "credits_theory": 2,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "2.0",
+            "lt": "2.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 75,
+            "line_end": 75,
+            "raw_text": "5\tINI01\tThực tập quốc tế\t2.0\t2.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:DS103",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "DS103",
+      "course_name": "Thu thập và tiền xử lý dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0059",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 76,
+            "line_end": 76,
+            "raw_text": "6\tDS103\tThu thập và tiền xử lý dữ liệu\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:DS200",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "DS200",
+      "course_name": "Phân tích dữ liệu lớn",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0060",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 77,
+            "line_end": 77,
+            "raw_text": "7\tDS200\tPhân tích dữ liệu lớn\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:DS201",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "DS201",
+      "course_name": "Deep Learning trong khoa học dữ liệu",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0061",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 78,
+            "line_end": 78,
+            "raw_text": "8\tDS201\tDeep Learning trong khoa học dữ liệu\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CE340",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CE340",
+      "course_name": "Trí tuệ nhân tạo cho hệ thống nhúng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0062",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 79,
+            "line_end": 79,
+            "raw_text": "9\tCE340\tTrí tuệ nhân tạo cho hệ thống nhúng\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CE344",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CE344",
+      "course_name": "Trí tuệ nhân tạo cho IoT",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0063",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 80,
+            "line_end": 80,
+            "raw_text": "10\tCE344\tTrí tuệ nhân tạo cho IoT\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IS211",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IS211",
+      "course_name": "Cơ sở dữ liệu phân tán",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0064",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 81,
+            "line_end": 81,
+            "raw_text": "11\tIS211\tCơ sở dữ liệu phân tán\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:IS403",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "IS403",
+      "course_name": "Phân tích dữ liệu kinh doanh",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 3,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0065",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 3,
+          "credits_theory": 3,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "3.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 82,
+            "line_end": 82,
+            "raw_text": "12\tIS403\tPhân tích dữ liệu kinh doanh\t3.0\t3.0\t0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SE113",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SE113",
+      "course_name": "Kiểm chứng phần mềm",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0066",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 83,
+            "line_end": 83,
+            "raw_text": "13\tSE113\tKiểm chứng phần mềm\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SE357",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SE357",
+      "course_name": "Kỹ thuật phân tích yêu cầu",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0067",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 84,
+            "line_end": 84,
+            "raw_text": "14\tSE357\tKỹ thuật phân tích yêu cầu\t3.0\t2.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SE358",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SE358",
+      "course_name": "Quản lý dự án phát triển phần mềm",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0068",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 85,
+            "line_end": 85,
+            "raw_text": "15\tSE358\tQuản lý dự án phát triển phần mềm\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:NT538",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "NT538",
+      "course_name": "Giải thuật xử lý song song và phân bố",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0069",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 86,
+            "line_end": 86,
+            "raw_text": "16\tNT538\tGiải thuật xử lý song song và phân bố\t3.0\t2.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:NT539",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "NT539",
+      "course_name": "AI ứng dụng trong mạng và truyền thông",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0070",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 87,
+            "line_end": 87,
+            "raw_text": "17\tNT539\tAI ứng dụng trong mạng và truyền thông\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS333",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS333",
+      "course_name": "Đồ họa game",
+      "course_name_en": null,
+      "credits_total": 3,
+      "credits_theory": 2,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0071",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 3,
+          "credits_theory": 2,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "3.0",
+            "lt": "2.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 88,
+            "line_end": 88,
+            "raw_text": "18\tCS333\tĐồ họa game\t3.0\t2.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS523",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS523",
+      "course_name": "Cấu trúc dữ liệu và giải thuật nâng cao",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "free_elective",
+      "all_occurrence_course_types": [
+        "free_elective"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "free_elective",
+      "group_ids": [
+        "free_elective"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0072",
+          "group_id": "free_elective",
+          "source_kind": "table_row",
+          "course_type": "free_elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Tự chọn tự do"
+            ],
+            "line_start": 89,
+            "line_end": 89,
+            "raw_text": "19\tCS523\tCấu trúc dữ liệu và giải thuật nâng cao\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI505",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI505",
+      "course_name": "Khoá luận tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 10,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_thesis",
+      "group_ids": [
+        "graduation_thesis",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0073",
+          "group_id": "graduation_thesis",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 10,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "10.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khóa luận tốt nghiệp"
+            ],
+            "line_start": 94,
+            "line_end": 94,
+            "raw_text": "1\tAI505\tKhoá luận tốt nghiệp\t10.0\t10.0\t0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0090",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "tri-tue-nhan-tao:occ:0073",
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 129,
+            "line_end": 129,
+            "raw_text": "AI505\tKhoá luận tốt nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI504",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI504",
+      "course_name": "Đồ án tốt nghiệp tại doanh nghiệp",
+      "course_name_en": null,
+      "credits_total": 10,
+      "credits_theory": 10,
+      "credits_practice": 0,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "graduation_option",
+      "all_occurrence_course_types": [
+        "graduation_option",
+        "unknown"
+      ],
+      "classification_basis": "explicit_label+group_role",
+      "primary_group_id": "graduation_enterprise_project",
+      "group_ids": [
+        "graduation_enterprise_project",
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0074",
+          "group_id": "graduation_enterprise_project",
+          "source_kind": "table_row",
+          "course_type": "graduation_option",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label+group_role",
+          "credits_total": 10,
+          "credits_theory": 10,
+          "credits_practice": 0,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": "10.0",
+            "th": "0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Đồ án tốt nghiệp tại doanh nghiệp"
+            ],
+            "line_start": 99,
+            "line_end": 99,
+            "raw_text": "1\tAI504\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0\t10.0\t0\tTự chọn"
+          }
+        },
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0088",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 10,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "10.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": "tri-tue-nhan-tao:occ:0074",
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 127,
+            "line_end": 127,
+            "raw_text": "AI504\tĐồ án tốt nghiệp tại doanh nghiệp\t10.0"
+          }
+        }
+      ],
+      "flags": [
+        "multiple_occurrences"
+      ]
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS111",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS111",
+      "course_name": "Nguyên lý và phương pháp lập trình",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_1",
+      "group_ids": [
+        "foundation_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0075",
+          "group_id": "foundation_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 1)"
+            ],
+            "line_start": 104,
+            "line_end": 104,
+            "raw_text": "1\tCS111\tNguyên lý và phương pháp lập trình\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:SE104",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "SE104",
+      "course_name": "Nhập môn Công nghệ phần mềm",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_1",
+      "group_ids": [
+        "foundation_elective_group_1"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0076",
+          "group_id": "foundation_elective_group_1",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 1)"
+            ],
+            "line_start": 105,
+            "line_end": 105,
+            "raw_text": "2\tSE104\tNhập môn Công nghệ phần mềm\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS311",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS311",
+      "course_name": "Kỹ thuật lập trình trí tuệ nhân tạo",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_2",
+      "group_ids": [
+        "foundation_elective_group_2"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0077",
+          "group_id": "foundation_elective_group_2",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 2)"
+            ],
+            "line_start": 110,
+            "line_end": 110,
+            "raw_text": "1\tCS311\tKỹ thuật lập trình trí tuệ nhân tạo\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS116",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS116",
+      "course_name": "Lập trình Python cho máy học",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_2",
+      "group_ids": [
+        "foundation_elective_group_2"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0078",
+          "group_id": "foundation_elective_group_2",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 2)"
+            ],
+            "line_start": 111,
+            "line_end": 111,
+            "raw_text": "2\tCS116\tLập trình Python cho máy học\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS232",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS232",
+      "course_name": "Tính toán đa phương tiện",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_3",
+      "group_ids": [
+        "foundation_elective_group_3"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0079",
+          "group_id": "foundation_elective_group_3",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 3)"
+            ],
+            "line_start": 116,
+            "line_end": 116,
+            "raw_text": "1\tCS232\tTính toán đa phương tiện\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS214",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS214",
+      "course_name": "Biểu diễn tri thức và suy luận",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_3",
+      "group_ids": [
+        "foundation_elective_group_3"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0080",
+          "group_id": "foundation_elective_group_3",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 3)"
+            ],
+            "line_start": 117,
+            "line_end": 117,
+            "raw_text": "2\tCS214\tBiểu diễn tri thức và suy luận\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS221",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS221",
+      "course_name": "Xử lý ngôn ngữ tự nhiên",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_3",
+      "group_ids": [
+        "foundation_elective_group_3"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0081",
+          "group_id": "foundation_elective_group_3",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 3)"
+            ],
+            "line_start": 118,
+            "line_end": 118,
+            "raw_text": "3\tCS221\tXử lý ngôn ngữ tự nhiên\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS231",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS231",
+      "course_name": "Nhập môn thị giác máy tính",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": 3,
+      "credits_practice": 1,
+      "credit_status": "ok",
+      "credit_scope": "course",
+      "course_type": "elective",
+      "all_occurrence_course_types": [
+        "elective"
+      ],
+      "classification_basis": "explicit_label",
+      "primary_group_id": "foundation_elective_group_3",
+      "group_ids": [
+        "foundation_elective_group_3"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0082",
+          "group_id": "foundation_elective_group_3",
+          "source_kind": "table_row",
+          "course_type": "elective",
+          "course_type_raw": "Tự chọn",
+          "classification_basis": "explicit_label",
+          "credits_total": 4,
+          "credits_theory": 3,
+          "credits_practice": 1,
+          "credit_status": "ok",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": "3.0",
+            "th": "1.0"
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức cơ sở ngành",
+              "Cơ sở ngành (nhóm 3)"
+            ],
+            "line_start": 119,
+            "line_end": 119,
+            "raw_text": "4\tCS231\tNhập môn thị giác máy tính\t4.0\t3.0\t1.0\tTự chọn"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS405",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS405",
+      "course_name": "Logic mờ và ứng dụng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0083",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 122,
+            "line_end": 122,
+            "raw_text": "CS405\tLogic mờ và ứng dụng\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS406",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS406",
+      "course_name": "Xử lý ảnh và ứng dụng",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0084",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 123,
+            "line_end": 123,
+            "raw_text": "CS406\tXử lý ảnh và ứng dụng\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS409",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS409",
+      "course_name": "Hệ suy diễn mờ",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0085",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 124,
+            "line_end": 124,
+            "raw_text": "CS409\tHệ suy diễn mờ\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS412",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS412",
+      "course_name": "Web ngữ nghĩa",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0086",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 125,
+            "line_end": 125,
+            "raw_text": "CS412\tWeb ngữ nghĩa\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:CS419",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "CS419",
+      "course_name": "Truy xuất thông tin",
+      "course_name_en": null,
+      "credits_total": 4,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0087",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 4,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "4.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 126,
+            "line_end": 126,
+            "raw_text": "CS419\tTruy xuất thông tin\t4.0"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "membership_id": "tri-tue-nhan-tao:AI503",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "course_code": "AI503",
+      "course_name": "Đồ án tốt nghiệp",
+      "course_name_en": null,
+      "credits_total": 6,
+      "credits_theory": null,
+      "credits_practice": null,
+      "credit_status": "partial_total_only",
+      "credit_scope": "course",
+      "course_type": "unknown",
+      "all_occurrence_course_types": [
+        "unknown"
+      ],
+      "classification_basis": "not_stated",
+      "primary_group_id": "graduation_summary",
+      "group_ids": [
+        "graduation_summary"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "tri-tue-nhan-tao:occ:0089",
+          "group_id": "graduation_summary",
+          "source_kind": "summary_listing",
+          "course_type": "unknown",
+          "course_type_raw": null,
+          "classification_basis": "not_stated",
+          "credits_total": 6,
+          "credits_theory": null,
+          "credits_practice": null,
+          "credit_status": "partial_total_only",
+          "credit_raw": {
+            "tc": "6.0",
+            "lt": null,
+            "th": null
+          },
+          "credit_notes": [],
+          "slot_id": null,
+          "duplicate_of_occurrence": null,
+          "source": {
+            "file": "Trí_tuệ_nhân_tạo.txt",
+            "section": [
+              "Khối kiến thức tốt nghiệp (bảng tổng hợp mục 3.5)"
+            ],
+            "line_start": 128,
+            "line_end": 128,
+            "raw_text": "AI503\tĐồ án tốt nghiệp\t6.0"
+          }
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "alternative_slots": [],
+  "requirements": [
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:general_education",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "general_education",
+      "semantics": "declared_block_total",
+      "minimum_credits": 45,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 45,
+      "eligible_group_ids": [
+        "general_education"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "raw_text": "ĐC — yêu cầu 45 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:specialized",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "specialized",
+      "semantics": "declared_block_total",
+      "minimum_credits": 8,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "specialized"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 25,
+        "line_end": 25,
+        "raw_text": "CN — yêu cầu 8 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "foundation",
+      "semantics": "declared_block_total",
+      "minimum_credits": 57,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": 57,
+      "eligible_group_ids": [
+        "foundation"
+      ],
+      "eligible_course_codes": null,
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 52,
+        "line_end": 52,
+        "raw_text": "CSN — yêu cầu 57 TC"
+      },
+      "verification_status": "needs_review",
+      "notes": [
+        "khớp chỉ khi gộp nhóm con suy ra"
+      ],
+      "issue_ids": [
+        "ISS-TTNT-002"
+      ]
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:free_elective",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "free_elective",
+      "semantics": "free_elective_minimum",
+      "minimum_credits": 8,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "free_elective"
+      ],
+      "eligible_course_codes": [
+        "CS519",
+        "CS527",
+        "CS529",
+        "CS551",
+        "INI01",
+        "DS103",
+        "DS200",
+        "DS201",
+        "CE340",
+        "CE344",
+        "IS211",
+        "IS403",
+        "SE113",
+        "SE357",
+        "SE358",
+        "NT538",
+        "NT539",
+        "CS333",
+        "CS523"
+      ],
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 68,
+        "line_end": 68,
+        "raw_text": "Tự chọn tự do — yêu cầu 8 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_1",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "foundation_elective_group_1",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "foundation_elective_group_1"
+      ],
+      "eligible_course_codes": [
+        "CS111",
+        "SE104"
+      ],
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 101,
+        "line_end": 101,
+        "raw_text": "Cơ sở ngành (nhóm 1) — yêu cầu 4 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_2",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "foundation_elective_group_2",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "foundation_elective_group_2"
+      ],
+      "eligible_course_codes": [
+        "CS311",
+        "CS116"
+      ],
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 107,
+        "line_end": 107,
+        "raw_text": "Cơ sở ngành (nhóm 2) — yêu cầu 4 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:credits:foundation_elective_group_3",
+      "requirement_type": "minimum_credits",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "foundation_elective_group_3",
+      "semantics": "elective_minimum",
+      "minimum_credits": 4,
+      "declared_credits_basis": "heading_text",
+      "calculated_listed_credits": null,
+      "eligible_group_ids": [
+        "foundation_elective_group_3"
+      ],
+      "eligible_course_codes": [
+        "CS232",
+        "CS214",
+        "CS221",
+        "CS231"
+      ],
+      "eligible_set_status": "closed_in_source",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 113,
+        "line_end": 113,
+        "raw_text": "Cơ sở ngành (nhóm 3) — yêu cầu 4 TC"
+      },
+      "verification_status": "source_supported",
+      "notes": [],
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:special_pe_defense",
+      "requirement_type": "special_requirement",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_course_codes": [
+        "ME001",
+        "PE231",
+        "PE232"
+      ],
+      "credit_as_stated": {
+        "ME001": 0,
+        "PE231": 0,
+        "PE232": 0
+      },
+      "description": "Giáo dục thể chất/quốc phòng được nguồn xử lý riêng (\"Tính riêng\" hoặc 0 TC). Theo dõi hoàn thành riêng; không bỏ qua; không dùng quy tắc GPA thông thường.",
+      "counts_toward_declared_block": "not_established_in_source",
+      "gpa_exclusion": "unresolved (không có trong nguồn)",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 10,
+        "line_end": 10,
+        "raw_text": "5\tME001\tGiáo dục quốc phòng\t0\t0\t0\tBắt buộc"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_pathway_choice",
+      "requirement_type": "choose_one_pathway",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "pathway_ids": [
+        "thesis",
+        "enterprise_project",
+        "project_with_seminars_candidate"
+      ],
+      "mandatory_companions": [],
+      "scope": "graduation",
+      "description": "Các đường tốt nghiệp là phương án thay thế; không cộng tín chỉ của tất cả đường.",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 91,
+        "line_end": 91,
+        "raw_text": "KLTN — yêu cầu 10 TC"
+      },
+      "verification_status": "needs_review",
+      "issue_ids": []
+    },
+    {
+      "requirement_id": "tri-tue-nhan-tao:req:graduation_summary_unresolved",
+      "requirement_type": "unresolved_requirement",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "scope_group_id": "graduation_summary",
+      "description": "Bảng 3.5 không nêu loại môn/quy tắc chọn.",
+      "verification_status": "unresolved",
+      "source": {
+        "file": "Trí_tuệ_nhân_tạo.txt",
+        "line_start": 120,
+        "line_end": 120,
+        "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+      },
+      "issue_ids": [
+        "ISS-TTNT-001",
+        "ISS-TTNT-005"
+      ]
+    }
+  ],
+  "graduation_pathways": {
+    "requirement_id": "tri-tue-nhan-tao:req:graduation_pathway_choice",
+    "mode": "choose_one_pathway",
+    "pathways": [
+      {
+        "pathway_id": "thesis",
+        "label": "Khóa luận tốt nghiệp",
+        "group_id": "graduation_thesis",
+        "required_course_codes": [
+          "AI505"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Trí_tuệ_nhân_tạo.txt",
+          "line_start": 91,
+          "line_end": 91,
+          "raw_text": "KLTN — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "enterprise_project",
+        "label": "Đồ án tốt nghiệp tại doanh nghiệp",
+        "group_id": "graduation_enterprise_project",
+        "required_course_codes": [
+          "AI504"
+        ],
+        "choose_courses": null,
+        "credits_required": 10,
+        "conditions": [],
+        "source": {
+          "file": "Trí_tuệ_nhân_tạo.txt",
+          "line_start": 96,
+          "line_end": 96,
+          "raw_text": "Đồ án tốt nghiệp tại doanh nghiệp — yêu cầu 10 TC"
+        },
+        "verification_status": "inferred_needs_review"
+      },
+      {
+        "pathway_id": "project_with_seminars_candidate",
+        "label": "Đồ án tốt nghiệp + chuyên đề (ứng viên, chưa có quy tắc trong nguồn)",
+        "group_id": "graduation_summary",
+        "required_course_codes": [],
+        "project_course_name_match": [
+          "AI503"
+        ],
+        "candidate_course_codes": [
+          "CS405",
+          "CS406",
+          "CS409",
+          "CS412",
+          "CS419"
+        ],
+        "choose_courses": null,
+        "credits_required": null,
+        "conditions": [],
+        "source": {
+          "file": "Trí_tuệ_nhân_tạo.txt",
+          "line_start": 120,
+          "line_end": 120,
+          "raw_text": "3.5. Khối kiến thức tốt nghiệp"
+        },
+        "verification_status": "unresolved",
+        "notes": [
+          "Chỉ dựa trên tên môn \"Đồ án tốt nghiệp\" trong bảng 3.5; nguồn không nêu quy tắc."
+        ]
+      }
+    ],
+    "mandatory_companions": []
+  },
+  "equivalence_rules": {
+    "code_mappings": [],
+    "language_rules": []
+  },
+  "placeholders": {
+    "code_less_rows": [],
+    "free_elective_placeholder_row": null
+  },
+  "notes": [],
+  "totals": {
+    "declared_program_total": null,
+    "derived_sum_of_declared_top_level_blocks": 128,
+    "derived_note": "Tổng các khối cấp cao nhất đã khai báo (đường tốt nghiệp thay thế chỉ tính một lần). Chỉ là số suy diễn, KHÔNG phải tổng tín chỉ chính thức.",
+    "status": "Chưa thể xác định tổng tín chỉ đáng tin cậy từ dữ liệu hiện có."
+  },
+  "validation": {
+    "status": "provisional_ok",
+    "issue_ids": [
+      "ISS-TTNT-001",
+      "ISS-TTNT-002",
+      "ISS-TTNT-003",
+      "ISS-TTNT-004",
+      "ISS-TTNT-005",
+      "ISS-TTNT-006",
+      "ISS-TTNT-007",
+      "ISS-TTNT-008",
+      "ISS-TTNT-009"
+    ],
+    "global_issue_ids": [
+      "ISS-GLB-001",
+      "ISS-GLB-002"
+    ],
+    "reconciliation": {
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "source_file_display_name": "Trí tuệ nhân tạo.txt",
+      "file_stats": {
+        "bytes": 6792,
+        "total_lines": 129,
+        "was_nfc": true,
+        "had_crlf": true
+      },
+      "nonblank_lines": 120,
+      "line_class_counts": {
+        "title": 1,
+        "section_label": 9,
+        "group_heading": 10,
+        "blank": 9,
+        "table_header": 10,
+        "course_row": 90
+      },
+      "unclassified_nonblank_lines": [],
+      "row_start_lines_detected_independently": 90,
+      "row_start_lines_classified_as_rows": 90,
+      "detected_but_not_extracted": [],
+      "extracted_but_not_detected": [],
+      "occurrences_extracted": {
+        "table_row": 82,
+        "summary_listing": 8,
+        "narrative_mention": 0
+      },
+      "alternative_slots": 0,
+      "equivalence_rows": 0,
+      "code_less_or_placeholder_rows": 0,
+      "narrative_lines_preserved_in_notes": 0,
+      "rows_skipped": [],
+      "status": "ok"
+    }
+  },
+  "issues": [
+    {
+      "issue_id": "ISS-TTNT-001",
+      "severity": "LOW",
+      "category": "classification",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Môn không có phân loại trong nguồn (unknown)",
+      "description": "Các môn sau không có nhãn loại môn và nằm trong nhóm không cho phép suy luận an toàn.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "AI503",
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS412",
+        "CS419"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận với nguồn chính thức.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-002",
+      "severity": "MEDIUM",
+      "category": "credit_declared_vs_listed",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Nhóm “Khối kiến thức cơ sở ngành”: tổng khai báo chỉ khớp nếu các nhóm tự chọn con được tính vào",
+      "description": "Khai báo Khối kiến thức cơ sở ngành TC; các môn Bắt buộc liệt kê chỉ có 45 TC; chênh lệch bằng đúng tổng yêu cầu tối thiểu của các nhóm \"(nhóm n)\" ngay sau đó (12 TC). Đây là giả thuyết khớp số học, nguồn không nói rõ các nhóm này nằm trong khối.",
+      "source_excerpts": [
+        {
+          "line": 52,
+          "text": "CSN — yêu cầu 57 TC"
+        }
+      ],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation"
+      ],
+      "possible_causes_unverified": [
+        "Các nhóm (nhóm n) là thành phần của khối (parent_inferred = true)"
+      ],
+      "suggested_action": "Xác nhận cấu trúc cha-con.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "block_completion_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-003",
+      "severity": "LOW",
+      "category": "duplicates",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Bảng tổng hợp mục 3.5 lặp lại 2 môn đã có ở khối khác",
+      "description": "Các dòng 3.5 được lưu như occurrence role summary_listing, không tạo membership mới và không cộng tín chỉ lần hai.",
+      "source_excerpts": [
+        {
+          "course_code": "AI504",
+          "line": 127
+        },
+        {
+          "course_code": "AI505",
+          "line": 129
+        }
+      ],
+      "affected_course_codes": [
+        "AI504",
+        "AI505"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-004",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Ký hiệu khối (ĐC/CN/CSN/TTTN/KLTN) được diễn giải theo ngữ cảnh",
+      "description": "Nguồn không giải nghĩa viết tắt. Giữ original_name; tên đầy đủ là suy diễn từ ngữ cảnh (đại cương, chuyên ngành, cơ sở ngành, thực tập tốt nghiệp, khóa luận tốt nghiệp).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-005",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Bảng 3.5 \"Khối kiến thức tốt nghiệp\" không có loại môn / quy tắc chọn",
+      "description": "Mục 3.5 liệt kê 8 môn (6 môn không xuất hiện ở khối khác: CS405, CS406, CS409, CS412, CS419, AI503) chỉ gồm mã, tên, TC. Nguồn không nói đây là chuyên đề, đồ án hay lựa chọn nào; đường tốt nghiệp \"Đồ án + chuyên đề\" không được nêu thành quy tắc.",
+      "source_excerpts": [
+        {
+          "line": 120,
+          "text": "3.5. Khối kiến thức tốt nghiệp"
+        }
+      ],
+      "affected_course_codes": [
+        "AI503",
+        "CS405",
+        "CS406",
+        "CS409",
+        "CS412",
+        "CS419"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_summary"
+      ],
+      "possible_causes_unverified": [
+        "Bảng tổng hợp gồm đường Khóa luận, Đồ án doanh nghiệp và đường Đồ án + chuyên đề",
+        "Danh sách chuyên đề gợi ý"
+      ],
+      "suggested_action": "Xác nhận quy tắc tốt nghiệp từ tài liệu chương trình.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_c_calculation"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-006",
+      "severity": "MEDIUM",
+      "category": "graduation",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Quan hệ lựa chọn giữa KLTN và Đồ án tốt nghiệp tại doanh nghiệp chỉ được suy ra",
+      "description": "Hai khối cùng yêu cầu 10 TC, đều gán \"Tự chọn\"; nguồn không nêu rõ \"chọn một\". Được mô hình hóa là choose_one_pathway với verification_status = inferred_needs_review, KHÔNG cộng cả hai.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "graduation_thesis",
+        "graduation_enterprise_project"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Xác nhận quy chế tốt nghiệp.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "graduation_pathway_selection"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-007",
+      "severity": "LOW",
+      "category": "completeness",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Nguồn không có khối thực tập tốt nghiệp bắt buộc (TTTN)",
+      "description": "File không có khối TTTN; môn thực tập (nếu có) chỉ xuất hiện trong danh mục tự chọn tự do.",
+      "source_excerpts": [],
+      "affected_course_codes": [
+        "CS551",
+        "INI01"
+      ],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Đối chiếu với tài liệu chương trình đào tạo chính thức của Trường rồi cập nhật.",
+      "resolution_status": "needs_human_verification",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-008",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Quan hệ cha-con của nhóm \"(nhóm n)\" được suy ra",
+      "description": "Nguồn chỉ liệt kê các nhóm tách riêng; parent_group_id được gán theo khớp số học và ngữ cảnh (parent_inferred = true).",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [
+        "foundation_elective_group_1",
+        "foundation_elective_group_2",
+        "foundation_elective_group_3"
+      ],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "normalized_safe",
+      "blocks": [
+        "none"
+      ]
+    },
+    {
+      "issue_id": "ISS-TTNT-009",
+      "severity": "LOW",
+      "category": "structure",
+      "curriculum_id": "tri-tue-nhan-tao",
+      "source_file": "Trí_tuệ_nhân_tạo.txt",
+      "title": "Môn Trí tuệ nhân tạo/Máy học có loại khác nhau giữa các chương trình",
+      "description": "Ví dụ CS106, CS114 là Bắt buộc ở TTNT nhưng Tự chọn ở KHMT: sai khác hợp lệ giữa chương trình, được giữ theo từng chương trình.",
+      "source_excerpts": [],
+      "affected_course_codes": [],
+      "referenced_course_codes_not_in_curriculum_membership": [],
+      "affected_group_ids": [],
+      "possible_causes_unverified": [],
+      "suggested_action": "Không cần hành động.",
+      "resolution_status": "informational",
+      "blocks": [
+        "none"
+      ]
+    }
+  ]
+}

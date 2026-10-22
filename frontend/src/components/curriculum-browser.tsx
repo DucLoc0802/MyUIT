@@ -1,10 +1,10 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { api } from '@/lib/api';
-import { normalizeCourseText } from '../../../backend/src/course-catalog/catalog.rules';
-import type { CurriculumDetail } from '../../../backend/src/curricula/curriculum.presentation';
-import type { CurriculumSelectionInput } from '../../../backend/src/curricula/curriculum.rules';
-import type { SemesterPlan } from '../../../backend/src/academic/semester-plan.rules';
+import { normalizeCourseText } from '../domain/course-catalog/catalog.rules.ts';
+import type { CurriculumDetail } from '../domain/curricula/curriculum.presentation.ts';
+import type { CurriculumSelectionInput } from '../domain/curricula/curriculum.rules.ts';
+import type { SemesterPlan } from '../domain/academic/semester-plan.rules.ts';
 import './curriculum-browser.css';
 
 interface Option {

@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import {
   technologyColors,
   type PublishedTechnology,
-} from '../../../backend/src/course-catalog/technology-taxonomy';
+} from '@/lib/technology-taxonomy';
 import './technology-badge.css';
 
 export function TechnologyTags({

@@ -29,7 +29,7 @@ export function AppFooter({ year }: { year: number }) {
         )}
       </span>
       <span>
-        MyUIT là dự án cá nhân, không phải hệ thống chính thức của Trường Đại
+        MyUIT không phải hệ thống chính thức của Trường Đại
         học Công nghệ Thông tin.
       </span>
     </footer>

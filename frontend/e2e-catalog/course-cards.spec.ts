@@ -2,12 +2,12 @@ import { test, expect, type Page } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { type CatalogDataset } from '../../backend/src/course-catalog/catalog.rules';
-import { mergeCurriculaCatalog } from '../../backend/src/curricula/curriculum.rules';
+import { type CatalogDataset } from '../src/domain/course-catalog/catalog.rules.ts';
+import { mergeCurriculaCatalog } from '../src/domain/curricula/curriculum.rules.ts';
 import { readdirSync } from 'node:fs';
 
 const originalData = JSON.parse(
-  readFileSync(resolve('../backend/data/course-catalog.json'), 'utf8'),
+  readFileSync(resolve('test-support/reference-data/course-catalog.json'), 'utf8'),
 ) as CatalogDataset;
 const data = mergeCurriculaCatalog(
   originalData,

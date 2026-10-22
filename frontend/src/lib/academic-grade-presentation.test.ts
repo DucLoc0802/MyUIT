@@ -10,7 +10,7 @@ import {
   emptyPlan,
   validatePlan,
   type PlanAttempt,
-} from '../../../backend/src/academic/semester-plan.rules.ts';
+} from '../domain/academic/semester-plan.rules.ts';
 const row = (values: Partial<PlanAttempt> = {}): PlanAttempt => ({
   id: 'attempt',
   courseCode: 'SYN',

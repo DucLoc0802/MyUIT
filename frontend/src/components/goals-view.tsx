@@ -344,6 +344,7 @@ export function GoalsView() {
       </div>
       {visible.length === 0 && (
         <EmptyState
+          className="empty-state-goals"
           icon={<Target size={26} />}
           title={
             search ? 'Chưa tìm thấy mục tiêu' : 'Chưa có mục tiêu trong mục này'
@@ -352,6 +353,17 @@ export function GoalsView() {
             search
               ? 'Thử một từ khóa khác hoặc xóa nội dung tìm kiếm.'
               : 'Mục tiêu của bạn sẽ xuất hiện ở đây khi có trạng thái tương ứng.'
+          }
+          action={
+            !search && filter === 'active' ? (
+              <button
+                className="button button-goals"
+                onClick={() => setForm(null)}
+              >
+                <Plus size={18} />
+                Tạo mục tiêu
+              </button>
+            ) : undefined
           }
         />
       )}

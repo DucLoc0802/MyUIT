@@ -2,12 +2,12 @@ import { test, expect } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import type { CatalogResult } from '../../backend/src/course-catalog/catalog.rules';
+import type { CatalogResult } from '../src/domain/course-catalog/catalog.rules.ts';
 
 const plan = JSON.parse(
   readFileSync(
     resolve(
-      '../backend/data/technology-review/review-v2/publication-plan.json',
+      'test-support/reference-data/technology-review/review-v2/publication-plan.json',
     ),
     'utf8',
   ),

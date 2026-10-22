@@ -1,7 +1,7 @@
 import {
   sectionOccurrences,
   type TimetableSourceSheet,
-} from '../../../backend/src/timetable/timetable-core.ts';
+} from '../domain/timetable/timetable-core.ts';
 import type { PlannerImport, PlannerPreview } from './registration-planner.ts';
 import { selectionValidation } from './section-groups.ts';
 

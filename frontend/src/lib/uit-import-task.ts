@@ -3,7 +3,7 @@ import type {
   ImportWorkerRequest,
   ImportWorkerResponse,
 } from './uit-import';
-import { MAX_WORKBOOK_BYTES } from '../../../backend/src/timetable/workbook-limits.ts';
+import { MAX_WORKBOOK_BYTES } from '../domain/timetable/workbook-limits.ts';
 
 // Includes a cold worker download on slower networks; never leave a worker running indefinitely.
 export const IMPORT_TIMEOUT_MS = 45_000;

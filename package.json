@@ -4,48 +4,23 @@
   "private": true,
   "packageManager": "npm@11.19.0",
   "workspaces": [
-    "frontend",
-    "backend"
+    "frontend"
   ],
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
     "dev": "npm --workspace frontend run dev",
-    "build": "npm --workspace backend run build && npm --workspace frontend run build",
-    "start": "npm --workspace backend start --",
-    "web:start": "npm --workspace frontend start",
-    "lint": "npm run lint --workspaces --if-present",
-    "typecheck": "npm run typecheck --workspaces --if-present",
-    "test": "npm --workspace backend run build && npm --workspace backend test && npm --workspace frontend test",
-    "test:integration": "npm --workspace backend run build && npm --workspace backend run test:integration",
-    "api:start": "npm --workspace backend start",
-    "api:dev": "npm --workspace backend run start:dev",
-    "api:export": "npm --workspace backend run build && npm --workspace backend run api:export",
-    "curriculum:build": "node scripts/build-curricula.mjs",
-    "curriculum:validate": "npm --workspace backend run build && node backend/dist/src/curricula/curriculum.validate.js",
-    "curriculum:import": "npm --workspace backend run curriculum:import --",
-    "db:generate": "npm --workspace backend run db:generate",
-    "db:migrate": "npm --workspace backend run db:migrate",
-    "setup:local": "node scripts/setup-local.mjs",
+    "build": "npm --workspace frontend run build",
+    "start": "npm --workspace frontend start --",
+    "web:start": "npm --workspace frontend start --",
+    "lint": "npm --workspace frontend run lint",
+    "typecheck": "npm --workspace frontend run typecheck",
+    "test": "npm --workspace frontend test",
     "test:e2e": "npm --workspace frontend run test:e2e",
-    "test:e2e:api": "npm --workspace frontend run test:e2e:api",
-    "test:e2e:theme": "npm --workspace frontend run test:e2e:theme --",
-    "test:e2e:appearance": "npm --workspace frontend run test:e2e:appearance --",
-    "test:e2e:theme:api": "npm --workspace frontend run test:e2e:theme:api --",
-    "test:e2e:catalog": "npm --workspace frontend run test:e2e:catalog --",
-    "test:e2e:curriculum": "npm --workspace frontend run test:e2e:curriculum --",
-    "test:e2e:technology": "npm --workspace frontend run test:e2e:technology --",
-    "test:e2e:study-resources": "npm --workspace frontend run test:e2e:study-resources --",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
-  },
-  "allowScripts": {
-    "@prisma/client@6.19.3": true,
-    "prisma@6.19.3": true,
-    "@prisma/engines@6.19.3": true,
-    "unrs-resolver@1.12.2": true,
-    "@scarf/scarf": false
+    "verify:frontend-source": "node scripts/verify-frontend-source.mjs",
+    "format": "prettier --write frontend README.md package.json .github/workflows/ci.yml",
+    "format:check": "prettier --check frontend README.md package.json .github/workflows/ci.yml"
   },
   "devDependencies": {
     "prettier": "3.9.10"

@@ -5,4 +5,4 @@ export {
   selectionValidation,
   type GroupMetadata,
   type SectionIssue,
-} from '../../../backend/src/timetable/section-groups.ts';
+} from '../domain/timetable/section-groups.ts';

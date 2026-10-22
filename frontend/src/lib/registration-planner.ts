@@ -33,7 +33,7 @@ export interface PlannerSection extends Partial<GroupMetadata> {
 }
 export interface PlannerImport {
   // Ephemeral source cells; never treated as a server-owned import identifier.
-  localSource?: import('../../../backend/src/timetable/timetable-core').TimetableSourceSheet[];
+  localSource?: import('../domain/timetable/timetable-core.ts').TimetableSourceSheet[];
   id: string;
   fileName: string;
   sections: PlannerSection[];
@@ -66,6 +66,7 @@ export interface PlannerPreview {
   conflictCheckComplete: boolean;
 }
 export interface SavedPlan {
+  updatedAt?: string;
   confirmationSummary?: ConfirmationSummary;
   id: string;
   title: string;

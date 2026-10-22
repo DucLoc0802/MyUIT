@@ -2,8 +2,8 @@ export type {
   CatalogCourse,
   CatalogProgram,
   CatalogResult,
-} from '../../../backend/src/course-catalog/catalog.rules';
-import type { CatalogProgram } from '../../../backend/src/course-catalog/catalog.rules';
+} from '../domain/course-catalog/catalog.rules.ts';
+import type { CatalogProgram } from '../domain/course-catalog/catalog.rules.ts';
 export interface CatalogOptions {
   programs: CatalogProgram[];
   recommendedProgramId: string | null;

@@ -166,14 +166,16 @@ export function EmptyState({
   title,
   description,
   action,
+  className,
 }: {
   icon: ReactNode;
   title: string;
   description: string;
   action?: ReactNode;
+  className?: string;
 }) {
   return (
-    <div className="empty-state">
+    <div className={`empty-state${className ? ` ${className}` : ''}`}>
       <div className="empty-icon">{icon}</div>
       <h2>{title}</h2>
       <p className="muted">{description}</p>
@@ -198,12 +200,23 @@ export function AddButton({
 export function MoreLink({
   href,
   children,
+  light = false,
+  className,
 }: {
   href: string;
   children: ReactNode;
+  light?: boolean;
+  className?: string;
 }) {
+  const classes = [
+    'text-link',
+    light ? 'text-link-light' : '',
+    className ?? '',
+  ]
+    .filter(Boolean)
+    .join(' ');
   return (
-    <Link className="text-link" href={href}>
+    <Link className={classes} href={href}>
       {children}
       <ArrowUpRight size={15} />
     </Link>

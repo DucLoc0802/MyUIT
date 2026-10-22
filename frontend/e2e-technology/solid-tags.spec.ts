@@ -6,32 +6,32 @@ import {
   parseCatalog,
   publicCourse,
   searchCatalog,
-} from '../../backend/src/course-catalog/catalog.rules';
+} from '../src/domain/course-catalog/catalog.rules.ts';
 import {
   prepareReview,
   mergeApproved,
   publicTechnologies,
   type Decision,
-} from '../../backend/src/course-catalog/technology-review';
-import { technologyColors } from '../../backend/src/course-catalog/technology-taxonomy';
+} from '../test-support/legacy/technology-review.ts';
+import { technologyColors } from '../test-support/legacy/technology-taxonomy.ts';
 
 // Isolated visual approvals ONLY. No owner decision or production publication is simulated.
 const catalog = parseCatalog(
   JSON.parse(
-    readFileSync(resolve('../backend/data/course-catalog.json'), 'utf8'),
+    readFileSync(resolve('test-support/reference-data/course-catalog.json'), 'utf8'),
   ),
 );
 const review = prepareReview(
   JSON.parse(
     readFileSync(
       resolve(
-        '../backend/data/technology-review/sources/proposed-mapping.json',
+        'test-support/reference-data/technology-review/sources/proposed-mapping.json',
       ),
       'utf8',
     ),
   ),
   readFileSync(
-    resolve('../backend/data/sources/course-summaries-2026-10-20.txt'),
+    resolve('test-support/reference-data/sources/course-summaries-2026-10-20.txt'),
     'utf8',
   ),
 );

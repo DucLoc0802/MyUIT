@@ -499,6 +499,7 @@ export function CourseDetail({ code }: { code: string }) {
           credits === null ? 'Chưa có thông tin tín chỉ' : `${credits} tín chỉ`
         }
       />
+      <TechnologyTags items={course.technologies ?? []} />
       <section>
         <h2>Giới thiệu môn học</h2>
         <p className="catalog-description">

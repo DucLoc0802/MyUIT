@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
+import { parseTimetable } from '../test-support/legacy/timetable.reader';
 const fixture = fileURLToPath(
   new URL(
     '../../contracts/fixtures/section-groups.sample.xlsx',
@@ -153,10 +153,7 @@ test('real supplied workbook has full parser parity and measurable responsive pr
 }) => {
   const real = process.env.UIT_REAL_FILE;
   test.skip(!real, 'Set UIT_REAL_FILE to the owner-supplied local workbook.');
-  const require = createRequire(import.meta.url);
-  const {
-    parseTimetable,
-  } = require('../../backend/dist/test/timetable-legacy.fixture.js');
+
   const expected = await parseTimetable(readFileSync(real!), 45);
   await page.addInitScript(() => {
     const native = window.Worker;
