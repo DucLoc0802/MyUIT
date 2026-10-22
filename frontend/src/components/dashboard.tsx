@@ -75,7 +75,7 @@ export function Dashboard() {
             month: 'long',
           })}
           title="Kế hoạch hôm nay là gì?"
-          description="Dành chỗ cho những điều quan trọng với bạn."
+          description="Quản lý thời khóa biểu, lập phương án đăng ký học phần, tra cứu môn học và theo dõi kế hoạch học tập."
           action={
             <Link href="/calendar" className="button primary">
               <CalendarDays size={17} />

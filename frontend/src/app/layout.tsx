@@ -6,16 +6,11 @@ import './globals.css';
 import { sidebarBootstrap } from '@/lib/sidebar-preference';
 import { appearanceBootstrap } from '@/lib/appearance';
 import { AppearanceProvider } from '@/components/appearance-provider';
-export const metadata: Metadata = {
-  robots: { index: false, follow: false },
-  title: {
-    default: 'MyUIT',
-    template: '%s | MyUIT',
-  },
-  description:
-    'Thời gian biểu cá nhân, mục tiêu học tập và góc nhìn học tập từ dữ liệu bạn cung cấp.',
-};
-export const dynamic = 'force-dynamic';
+import { StructuredData } from '@/components/structured-data';
+import { ROOT_METADATA } from '@/lib/seo-config';
+
+export const metadata: Metadata = ROOT_METADATA;
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
@@ -24,6 +19,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: appearanceBootstrap }} />
         <script dangerouslySetInnerHTML={{ __html: sidebarBootstrap }} />
+        <StructuredData />
       </head>
       <body>
         <AppearanceProvider>

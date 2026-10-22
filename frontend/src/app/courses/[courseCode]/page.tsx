@@ -1,7 +1,13 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import { CourseDetail } from '@/components/course-catalog';
-export const metadata: Metadata = { title: 'Thông tin môn học' };
+
+export const metadata: Metadata = {
+  title: 'Thông tin môn học',
+  description:
+    'Xem chi tiết môn học, số tín chỉ, mô tả và kiến thức tiên quyết trong chương trình đào tạo UIT.',
+};
+
 export default async function Page({
   params,
 }: {

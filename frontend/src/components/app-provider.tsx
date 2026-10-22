@@ -499,11 +499,12 @@ export function AppProvider({
           </button>
         </div>
       )}
-      {!ready ? (
-        <div className="empty-state" role="status">
-          Đang mở dữ liệu trên thiết bị…
+      {!ready && (
+        <div className="data-loading-overlay" role="status" aria-label="Đang mở dữ liệu trên thiết bị">
+          <div className="empty-state">Đang mở dữ liệu trên thiết bị…</div>
         </div>
-      ) : !user ? (
+      )}
+      {ready && !user ? (
         <StorageRecovery
           onReload={async () => {
             await reload();

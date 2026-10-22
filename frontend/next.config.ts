@@ -21,7 +21,6 @@ const config: NextConfig = {
             value:
               "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'",
           },
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
         ],
       },
     ];
