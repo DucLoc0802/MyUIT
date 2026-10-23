@@ -1,19 +1,16 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { api } from '@/lib/api';
-import { useApp } from './app-provider';
+import { BookOpen } from 'lucide-react';
 import { PageHeading } from './ui';
-import { AcademicProfilePanel } from './academic-profile-panel';
 import { SemesterPlanner } from './semester-planner';
 import type { LegacyAcademicRecord } from './legacy-result-review';
 
 export function AcademicWorkspace() {
-  const { reload } = useApp();
   const [records, setRecords] = useState<LegacyAcademicRecord[]>([]);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
   const [retry, setRetry] = useState(0);
-  const [profileVersion, setProfileVersion] = useState(0);
   useEffect(() => {
     let active = true;
     api<LegacyAcademicRecord[]>('/academic/records')
@@ -45,6 +42,28 @@ export function AcademicWorkspace() {
         title="Kế hoạch học tập"
         description="Sắp xếp môn học, cập nhật kết quả và dự kiến điểm trung bình tích lũy."
       />
+      <section
+        className="panel academic-guide"
+        aria-labelledby="academic-guide-title"
+      >
+        <h2 id="academic-guide-title">
+          <BookOpen size={19} aria-hidden="true" />
+          Hướng dẫn sử dụng
+        </h2>
+        <p>
+          Thêm môn vào từng học kỳ bằng nút <strong>Thêm môn học</strong>. Tìm
+          trong danh mục UIT hoặc nhập thủ công.
+        </p>
+        <p>
+          Điểm thực tế dùng để theo dõi kết quả; điểm dự kiến chỉ mô phỏng GPA
+          theo quy tắc cá nhân, chưa xác minh quy chế UIT.
+        </p>
+        <p>
+          Dữ liệu được lưu trên thiết bị này. Bấm <strong>Lưu kế hoạch</strong>{' '}
+          sau khi chỉnh sửa và sao lưu định kỳ trước khi xóa dữ liệu trình
+          duyệt.
+        </p>
+      </section>
       {error && (
         <div className="warning-callout" role="alert">
           <p>
@@ -59,25 +78,12 @@ export function AcademicWorkspace() {
           </button>
         </div>
       )}
-      {loading ? (
-        <p role="status">Đang tải hồ sơ…</p>
-      ) : (
-        <AcademicProfilePanel
-          recordCodes={records.map((r) => r.courseCode)}
-          onProfileChange={() => {
-            setProfileVersion((v) => v + 1);
-            void reload();
-          }}
-        >
-          {(currentSemester) => (
-            <SemesterPlanner
-              profileVersion={profileVersion}
-              currentSemester={currentSemester}
-              legacyRecords={records}
-            />
-          )}
-        </AcademicProfilePanel>
+      {loading && (
+        <p className="field-help" role="status">
+          Đang kiểm tra lịch sử kết quả…
+        </p>
       )}
+      <SemesterPlanner legacyRecords={records} />
     </div>
   );
 }

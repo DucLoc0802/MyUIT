@@ -65,7 +65,9 @@ export function SemesterTimetable({
         availablePeriods={availablePeriods}
         note={note}
         label={
-          (section.format === 'manual' ? section.name : section.code) +
+          (section.format === 'manual'
+            ? section.name
+            : section.code + ' · ' + section.name) +
           ' · ' +
           dayLabel(pattern.weekday) +
           ' · ' +

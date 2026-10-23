@@ -38,6 +38,90 @@
   display: flex;
   gap: 8px;
 }
+.planner-preview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.planner-save-reminders {
+  flex: 1 1 330px;
+  min-width: 0;
+}
+.planner-save-reminders > p {
+  line-height: 1.6;
+}
+.planner-save-reminder,
+.planner-confirm-reminder {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  font-size: 14px;
+}
+.planner-save-reminder {
+  color: #845000;
+}
+.planner-confirm-reminder {
+  color: #164e80;
+  margin-top: 8px;
+}
+.planner-save-reminders svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.planner-persistence-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.planner-preview-toolbar .button {
+  min-height: 44px;
+  white-space: normal;
+}
+.planner-preview-toolbar .planner-toolbar-actions {
+  flex-wrap: wrap;
+}
+:root[data-theme='dark'] .planner-save-reminder {
+  color: #f5cb77;
+}
+:root[data-theme='dark'] .planner-confirm-reminder {
+  color: #a6d7ff;
+}
+.registration-planner .planner-course-heading strong {
+  font-size: 16px;
+}
+.registration-planner .planner-course-heading small,
+.registration-planner .planner-group-state {
+  font-size: 12px;
+}
+.registration-planner .planner-section-choice > span {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.planner-section-choice input {
+  margin-top: 5px;
+}
+.registration-planner .planner-format {
+  font-size: 12px;
+}
+.registration-planner .planner-section-info {
+  font-size: 14px;
+  gap: 4px;
+}
+.registration-planner .planner-section-lecturer {
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  .planner-preview-toolbar .planner-toolbar-actions {
+    width: 100%;
+  }
+  .planner-preview-toolbar .button {
+    flex: 1 1 150px;
+  }
+}
 .planner-toolbar .button {
   white-space: nowrap;
 }
@@ -590,8 +674,16 @@
     display: block;
     flex: none;
   }
-  .planner-workspace[data-tab='selection'] .planner-calendar,
   .planner-workspace[data-tab='calendar'] .planner-selection {
+    display: none;
+  }
+  /* Saving remains available in either mobile tab; only the preview is tabbed. */
+  .planner-workspace[data-tab='selection'] .planner-calendar {
+    min-height: 0;
+  }
+  .planner-workspace[data-tab='selection']
+    .planner-calendar
+    > :not(.planner-preview-toolbar) {
     display: none;
   }
   .planner-selection,

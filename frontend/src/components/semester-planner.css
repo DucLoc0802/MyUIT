@@ -12,6 +12,63 @@
   margin-block: 20px;
   min-width: 0;
 }
+.academic-guide {
+  padding: 16px 18px;
+  border-color: var(--brand-line);
+  background: var(--brand-soft);
+  line-height: 1.6;
+}
+.academic-guide h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.academic-guide p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+.semester-card .academic-course-code,
+.semester-card .academic-course-name {
+  display: block;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.semester-card .academic-course-code {
+  font-weight: 700;
+}
+.semester-card .academic-course-name {
+  font-weight: 500;
+}
+.semester-card td small {
+  font-size: 12px;
+}
+.semester-card .text-link {
+  min-height: 44px;
+}
+.academic-picker-course {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.academic-picker-course .checkbox-label {
+  align-items: start;
+}
+.academic-picker-course strong {
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.academic-picker-course .field-help {
+  display: grid;
+  gap: 5px;
+  margin: 8px 0 0 26px;
+}
+.dialog-content:has(.course-picker-list) {
+  width: min(720px, calc(100vw - 24px));
+}
 .teaching-plan-selector {
   padding: 16px;
   margin-bottom: 16px;

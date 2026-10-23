@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import {
   CalendarDays,
+  TriangleAlert,
+  Info,
   ChevronRight,
   Search,
   Upload,
@@ -666,26 +668,6 @@ export function PlansView() {
             </Link>
             <h1>Đăng ký học phần</h1>
           </div>
-          <div className="planner-toolbar-actions">
-            <button
-              className="button secondary"
-              disabled={busy}
-              onClick={() => setSavedOpen(true)}
-            >
-              <FolderOpen size={16} />
-              Phương án đã lưu ({plans.length})
-            </button>
-            <button
-              className="button primary"
-              disabled={
-                busy || !codes.length || !title.trim() || (!dirty && !!planId)
-              }
-              onClick={() => void savePlan()}
-            >
-              <Save size={16} />
-              {busy ? 'Đang lưu…' : 'Lưu phương án'}
-            </button>
-          </div>
         </header>
         <div className="planner-source-bar">
           <label>
@@ -1223,6 +1205,53 @@ export function PlansView() {
           id="planner-calendar"
           aria-label="Lịch xem trước của phương án"
         >
+          <div
+            className="planner-preview-toolbar"
+            role="region"
+            aria-label="Lưu và xác nhận phương án"
+          >
+            <div className="planner-save-reminders">
+              <p className="planner-save-reminder">
+                <TriangleAlert size={19} aria-hidden="true" />
+                <strong>
+                  Nhớ lưu lại phương án để reload trang không bị mất
+                </strong>
+              </p>
+              <p className="planner-confirm-reminder">
+                <Info size={19} aria-hidden="true" />
+                <strong>
+                  Xác nhận các môn học đã đăng ký được có thể xuất hiện trong
+                  thời khóa biểu
+                </strong>
+              </p>
+              <p className="planner-persistence-note">
+                Lựa chọn tạm được giữ trong bản nháp của phiên. Lưu phương án
+                tạo bản lưu trên thiết bị. Bảng dưới chỉ xem trước; sau khi đăng
+                ký ở UIT, hãy xác nhận lớp trong phương án đã lưu để thêm vào
+                Lịch của tôi. MyUIT không đăng ký học phần thay bạn.
+              </p>
+            </div>
+            <div className="planner-toolbar-actions">
+              <button
+                className="button secondary"
+                disabled={busy}
+                onClick={() => setSavedOpen(true)}
+              >
+                <FolderOpen size={16} />
+                Phương án đã lưu ({plans.length})
+              </button>
+              <button
+                className="button primary"
+                disabled={
+                  busy || !codes.length || !title.trim() || (!dirty && !!planId)
+                }
+                onClick={() => void savePlan()}
+              >
+                <Save size={16} />
+                {busy ? 'Đang lưu…' : 'Lưu phương án'}
+              </button>
+            </div>
+          </div>
           <div className="planner-calendar-heading">
             <div>
               <h2>Thời khóa biểu học kỳ</h2>

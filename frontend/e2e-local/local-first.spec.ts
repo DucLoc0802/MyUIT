@@ -321,7 +321,9 @@ test('manual academic grades, term count and target survive save and reload', as
     .getByRole('button', { name: 'Nhập môn thủ công', exact: true })
     .click();
   const dialog = page.getByRole('dialog');
-  await dialog.getByLabel('Mã môn', { exact: true }).fill('SYNTHETIC-PERSONAL');
+  await dialog
+    .getByLabel('Mã môn (nếu có)', { exact: true })
+    .fill('SYNTHETIC-PERSONAL');
   await dialog
     .getByLabel('Tên môn', { exact: true })
     .fill('Synthetic personal grade fixture');
@@ -400,38 +402,26 @@ test('weekly personal events persist across year boundaries and update the dashb
   expect(await records(page, 'events')).toEqual(events);
 });
 
-test('curriculum selection persists; cross-tab goals synchronize; resource links stay external', async ({
+test('manual catalog needs no program; cross-tab goals synchronize; resource links stay external', async ({
   page,
   context,
 }) => {
   await page.goto('/academic');
-  const programSelector = page.getByRole('region', {
-    name: 'Kế hoạch giảng dạy tham khảo',
-    exact: true,
-  });
-  await programSelector
-    .getByRole('combobox', { name: 'Ngành học', exact: true })
-    .selectOption('he-thong-thong-tin');
-  const specialization = programSelector.getByRole('combobox', {
-    name: 'Chuyên ngành',
-    exact: true,
-  });
-  await expect(specialization).toBeVisible();
-  const chosen = await specialization
-    .locator('option')
-    .nth(1)
-    .getAttribute('value');
-  await specialization.selectOption(chosen!);
-  await expect
-    .poll(async () => (await records(page, 'academic_plans'))[0]?.teaching)
-    .toEqual(expect.objectContaining({ specializationId: chosen }));
-  await page.reload();
   await expect(
-    programSelector.getByRole('combobox', {
-      name: 'Chuyên ngành',
-      exact: true,
-    }),
-  ).toHaveValue(chosen!);
+    page.getByRole('heading', { name: 'Hướng dẫn sử dụng', exact: true }),
+  ).toBeVisible();
+  await page
+    .getByRole('button', { name: 'Thêm môn học', exact: true })
+    .first()
+    .click();
+  await page.getByRole('dialog').getByRole('searchbox').fill('IS216');
+  await expect(
+    page.getByRole('dialog').getByRole('checkbox', { name: /IS216/ }),
+  ).toBeVisible();
+  await page
+    .getByRole('dialog')
+    .getByRole('button', { name: 'Đóng', exact: true })
+    .click();
   const second = await context.newPage();
   const requests: string[] = [];
   await second.route('**/api/**', (route) => {

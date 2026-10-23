@@ -5,6 +5,7 @@ import type {
   TeachingSelection,
 } from './teaching-plan.types.ts';
 export interface PlanAttempt {
+  creditsUnknown?: boolean;
   teachingOrigin?: TeachingOrigin;
   id: string;
   courseCode: string;
@@ -107,15 +108,34 @@ export function validatePlan(value: unknown): SemesterPlan {
       !object(a) ||
       !text(a.id, 80) ||
       ids.has(a.id) ||
-      !text(a.courseCode, 40) ||
+      !(
+        typeof a.courseCode === 'string' &&
+        a.courseCode.length <= 40 &&
+        (a.courseCode.trim().length > 0 || a.catalogCode === null)
+      ) ||
       !text(a.courseName, 200) ||
       !Number.isInteger(a.semester) ||
       a.semester < 1 ||
       a.semester > plan.semesterCount ||
-      !decimal(a.credits, a.kind === 'conditional' ? 0 : 0.01, 100, 2) ||
+      !decimal(
+        a.credits,
+        a.kind === 'conditional' || a.creditsUnknown === true ? 0 : 0.01,
+        100,
+        2,
+      ) ||
       !['numeric', 'conditional'].includes(a.kind) ||
       !['unknown', 'passed', 'failed'].includes(a.result) ||
       !['initial', 'retake', 'improvement'].includes(a.attemptType)
+    )
+      fail();
+    if (
+      a.creditsUnknown !== undefined &&
+      (typeof a.creditsUnknown !== 'boolean' ||
+        (a.creditsUnknown &&
+          (a.credits !== 0 ||
+            a.lectureCredits !== null ||
+            a.practiceCredits !== null ||
+            a.kind !== 'numeric')))
     )
       fail();
     if (a.teachingOrigin !== undefined) {
@@ -167,6 +187,9 @@ export function validatePlan(value: unknown): SemesterPlan {
     semesterCount: plan.semesterCount,
     target: plan.target,
     attempts: plan.attempts.map((a) => ({
+      ...(a.creditsUnknown !== undefined
+        ? { creditsUnknown: a.creditsUnknown }
+        : {}),
       ...(a.teachingOrigin
         ? { teachingOrigin: structuredClone(a.teachingOrigin) }
         : {}),
@@ -204,7 +227,7 @@ export function validatePreferences(value: unknown): Preferences {
   };
 }
 const identity = (a: PlanAttempt) =>
-  (a.catalogCode ?? a.courseCode).trim().toUpperCase();
+  (a.catalogCode ?? a.courseCode).trim().toUpperCase() || `personal:${a.id}`;
 const credits = (a: PlanAttempt) => BigInt(Math.round(a.credits * 100));
 const grade = (a: PlanAttempt, projected: boolean) =>
   a.actual ?? (projected ? a.expected : null);
@@ -225,12 +248,18 @@ function average(rows: { attempt: PlanAttempt; grade: number }[]) {
 }
 function summary(attempts: PlanAttempt[], projected: boolean) {
   const rows = attempts
-    .filter((a) => a.kind === 'numeric' && grade(a, projected) !== null)
+    .filter(
+      (a) =>
+        a.kind === 'numeric' &&
+        !a.creditsUnknown &&
+        grade(a, projected) !== null,
+    )
     .map((attempt) => ({ attempt, grade: grade(attempt, projected)! }));
   const best = new Map<string, (typeof rows)[number]>();
   const signatures = new Map<string, string>();
   let conflict = false;
   for (const a of attempts) {
+    if (a.creditsUnknown) continue;
     const key = identity(a),
       signature = `${a.kind}:${a.credits}`;
     if (signatures.has(key) && signatures.get(key) !== signature)
@@ -270,12 +299,14 @@ export function calculatePlan(plan: SemesterPlan) {
     (a) => a.kind === 'numeric' && a.actual === null,
   );
   const numeric = plan.attempts.filter((a) => a.kind === 'numeric');
+  const unknownCredits = numeric.some((a) => a.creditsUnknown);
   const unique = new Set(numeric.map(identity)).size === numeric.length;
   const fixed = numeric.filter((a) => a.actual !== null && a.actual >= 5);
   // Required-average bound assumes every remaining unique course is passed. Retakes/credit conflicts need a richer solver.
   let requiredAverage: number | null = null;
   if (
     plan.target !== null &&
+    !unknownCredits &&
     unique &&
     !projected.conflict &&
     unresolved.length
@@ -294,7 +325,8 @@ export function calculatePlan(plan: SemesterPlan) {
       Number(need > 0n ? (need + remaining - 1n) / remaining : 0n) / 100,
     );
   }
-  const incomplete = unresolved.some((a) => a.expected === null);
+  const incomplete =
+    unknownCredits || unresolved.some((a) => a.expected === null);
   return {
     actual,
     projected,

@@ -5,6 +5,39 @@
   font-size: 12px;
   line-height: 1.6;
 }
+.semester-primary-inline {
+  display: none;
+}
+.registration-planner .semester-block strong {
+  font-size: 15px;
+}
+.registration-planner .semester-block .semester-course-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+.registration-planner .semester-block > .semester-card-detail,
+.registration-planner .semester-block small {
+  font-size: 13px;
+}
+.registration-planner .semester-compact .semester-class-code,
+.registration-planner .semester-compact .semester-course-name {
+  font-size: 14px;
+}
+.registration-planner .semester-single-line .semester-primary-inline {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: white;
+  font-weight: 600;
+}
+.registration-planner .semester-single-line .semester-class-code,
+.registration-planner .semester-single-line .semester-course-name {
+  display: none;
+}
 .semester-mobile-hint {
   display: none;
 }

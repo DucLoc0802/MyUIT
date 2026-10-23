@@ -54,6 +54,9 @@ export function UniversityClassCard({
       style={style}
       title={`${section.code} · ${section.name}\n${periodLabel(periods)} · ${location || 'Chưa có phòng'}\n${section.lecturer}`}
     >
+      <span className="semester-primary-inline" aria-hidden="true">
+        {section.code} · {section.name}
+      </span>
       <strong className="semester-class-code">
         {section.format === 'manual'
           ? 'Lớp cá nhân'
