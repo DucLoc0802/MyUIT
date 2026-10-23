@@ -55,8 +55,12 @@ export function AcademicWorkspace() {
           trong danh mục UIT hoặc nhập thủ công.
         </p>
         <p>
-          Điểm thực tế dùng để theo dõi kết quả; điểm dự kiến chỉ mô phỏng GPA
-          theo quy tắc cá nhân, chưa xác minh quy chế UIT.
+          Điểm thực tế là điểm của bạn, điểm dự kiến là điểm mà bạn đoán sẽ đạt
+          được của môn đó trong học kỳ.
+        </p>
+        <p>
+          Mục đích là phỏng đoán điểm trung bình tích lũy dựa vào điểm của các môn học
+          trong các học kỳ tới để từ đó lên kế hoạch học tập kĩ càng nhằm đạt điểm cao
         </p>
         <p>
           Dữ liệu được lưu trên thiết bị này. Bấm <strong>Lưu kế hoạch</strong>{' '}
