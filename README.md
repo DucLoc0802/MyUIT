@@ -32,7 +32,7 @@ Hệ thống cung cấp đầy đủ các công cụ phục vụ đời sống h
    - **Tạo script đăng ký:** Tạo đoạn mã hỗ trợ đăng ký nhanh trên cổng đào tạo của trường.
 4. **Tra cứu môn học (Course Catalog):** Danh mục môn học chuẩn hóa với mã môn, số tín chỉ, môn tiên quyết/song hành, mô tả chi tiết và các thẻ công nghệ liên quan.
 5. **Tài liệu học tập (Study Resources):** Cổng liên kết chọn lọc đến các nguồn học liệu, bài giảng và tài nguyên công nghệ hữu ích.
-6. **Kế hoạch học tập (Academic Planner):** Quản lý tiến độ đào tạo theo 12 chương trình đào tạo UIT, tính toán điểm trung bình học kỳ, GPA tích lũy và số tín chỉ đạt được.
+6. **Kế hoạch học tập (Academic Planner):** Chọn một trong 12 ngành để tự tạo gợi ý môn theo học kỳ; Hệ thống thông tin yêu cầu chọn chuyên ngành. Có thể sửa môn, chuyển kỳ và nhập điểm. Khi đã có dữ liệu, việc đổi ngành cần xem trước và xác nhận gộp; điểm và môn cũ được giữ nguyên. Tự chọn và phương án tốt nghiệp chờ bạn chọn, môn tính riêng không góp GPA. Nguồn giảng dạy còn 26 vấn đề cần đối chiếu, chưa xác định khóa áp dụng và chưa được UIT xác minh.
 7. **Mục tiêu học tập (Learning Goals):** Thiết lập mục tiêu học tập cá nhân, theo dõi chuỗi ngày chuyên cần (streak), ghi chú nhật ký học và đánh giá mức độ tiếp thu.
 8. **Sao lưu & Khôi phục (Backup & Restore):** Xuất và nhập toàn bộ dữ liệu học tập dưới định dạng JSON hoặc chuỗi mã hóa TXT an toàn để chuyển đổi giữa các thiết bị.
 

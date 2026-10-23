@@ -12,6 +12,33 @@
   margin-block: 20px;
   min-width: 0;
 }
+.teaching-plan-selector {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.teaching-plan-selector > fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.teaching-plan-selector label,
+.teaching-semester label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.teaching-semester {
+  padding: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.teaching-semester select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
 .semester-planner > .panel-heading {
   margin-bottom: 6px;
 }

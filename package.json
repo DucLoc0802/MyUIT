@@ -18,6 +18,7 @@
     "typecheck": "npm --workspace frontend run typecheck",
     "test": "npm --workspace frontend test",
     "test:e2e": "npm --workspace frontend run test:e2e",
+    "generate:teaching-plans": "node scripts/generate-teaching-plans.mjs",
     "verify:frontend-source": "node scripts/verify-frontend-source.mjs",
     "format": "prettier --write frontend README.md package.json .github/workflows/ci.yml",
     "format:check": "prettier --check frontend README.md package.json .github/workflows/ci.yml"

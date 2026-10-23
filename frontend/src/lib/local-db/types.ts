@@ -37,6 +37,7 @@ export interface LocalPreferences {
 }
 
 export interface LocalAcademicPlan {
+  teaching?: import('../../domain/academic/teaching-plan.types').TeachingSelection;
   id: 'default';
   legacyRecords?: {
     id: string;

@@ -405,11 +405,15 @@ test('curriculum selection persists; cross-tab goals synchronize; resource links
   context,
 }) => {
   await page.goto('/academic');
-  await page
-    .getByRole('combobox', { name: 'Chương trình tham khảo', exact: true })
-    .selectOption({ label: 'Hệ thống thông tin' });
-  const specialization = page.getByRole('combobox', {
-    name: 'Chuyên ngành tham khảo',
+  const programSelector = page.getByRole('region', {
+    name: 'Kế hoạch giảng dạy tham khảo',
+    exact: true,
+  });
+  await programSelector
+    .getByRole('combobox', { name: 'Ngành học', exact: true })
+    .selectOption('he-thong-thong-tin');
+  const specialization = programSelector.getByRole('combobox', {
+    name: 'Chuyên ngành',
     exact: true,
   });
   await expect(specialization).toBeVisible();
@@ -418,15 +422,15 @@ test('curriculum selection persists; cross-tab goals synchronize; resource links
     .nth(1)
     .getAttribute('value');
   await specialization.selectOption(chosen!);
-  await page
-    .getByRole('button', { name: 'Lưu lựa chọn chương trình', exact: true })
-    .click();
   await expect
-    .poll(async () => (await records(page, 'profile'))[0]?.referenceSelection)
+    .poll(async () => (await records(page, 'academic_plans'))[0]?.teaching)
     .toEqual(expect.objectContaining({ specializationId: chosen }));
   await page.reload();
   await expect(
-    page.getByRole('combobox', { name: 'Chuyên ngành tham khảo', exact: true }),
+    programSelector.getByRole('combobox', {
+      name: 'Chuyên ngành',
+      exact: true,
+    }),
   ).toHaveValue(chosen!);
   const second = await context.newPage();
   const requests: string[] = [];
@@ -575,13 +579,11 @@ test('inconsistent stored references remain exportable and can be recovered with
   expect(raw.data.registrationPlans[0].id).toBe('synthetic-corrupt-plan');
   expect(await records(page, 'registration_plans')).toHaveLength(1);
   page.once('dialog', (dialog) => dialog.accept());
-  await page
-    .getByLabel('Chọn bản sao lưu để khôi phục')
-    .setInputFiles({
-      name: 'synthetic-valid-backup.json',
-      mimeType: 'application/json',
-      buffer: Buffer.from(validBackup),
-    });
+  await page.getByLabel('Chọn bản sao lưu để khôi phục').setInputFiles({
+    name: 'synthetic-valid-backup.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(validBackup),
+  });
   await expect(
     page.getByRole('region', { name: 'Khôi phục bộ nhớ' }),
   ).toBeHidden();

@@ -3,6 +3,13 @@
   gap: 12px;
   flex-wrap: wrap;
 }
+.academic-profile-section > summary {
+  padding: 12px 18px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
 .academic-profile-section .panel-heading p {
   margin-top: 8px;
 }

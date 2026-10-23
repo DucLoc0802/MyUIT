@@ -190,7 +190,8 @@ test('validation rejects malformed input, excess precision, duplicate IDs and le
   assert.throws(() =>
     validatePlan({ ...good, attempts: [good.attempts[0], good.attempts[0]] }),
   );
-  assert.throws(() => validatePlan({ ...good, semesterCount: 9 }));
+  assert.equal(validatePlan({ ...good, semesterCount: 7 }).semesterCount, 7);
+  assert.throws(() => validatePlan({ ...good, semesterCount: 41 }));
   assert.throws(() =>
     validatePlan({ ...good, attempts: [{ ...good.attempts[0], semester: 9 }] }),
   );

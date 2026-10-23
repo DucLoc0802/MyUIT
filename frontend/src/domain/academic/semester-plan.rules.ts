@@ -1,6 +1,11 @@
 // Frontend-owned copy of verified legacy pure rules; backend originals are unchanged.
 // Portable deterministic owner-specified simulation rules, not certification of current UIT policy.
+import type {
+  TeachingOrigin,
+  TeachingSelection,
+} from './teaching-plan.types.ts';
 export interface PlanAttempt {
+  teachingOrigin?: TeachingOrigin;
   id: string;
   courseCode: string;
   courseName: string;
@@ -18,6 +23,7 @@ export interface PlanAttempt {
   programId: string | null;
 }
 export interface SemesterPlan {
+  teaching?: TeachingSelection;
   version: 1;
   semesterCount: number;
   target: number | null;
@@ -68,13 +74,33 @@ export function validatePlan(value: unknown): SemesterPlan {
     !Number.isInteger(value.semesterCount) ||
     Number(value.semesterCount) < 2 ||
     Number(value.semesterCount) > 40 ||
-    Number(value.semesterCount) % 2 ||
     !(value.target === null || decimal(value.target, 0, 10, 2)) ||
     !Array.isArray(value.attempts) ||
     value.attempts.length > 1000
   )
     fail();
   const plan = value as unknown as SemesterPlan;
+  if (plan.teaching !== undefined) {
+    const t = plan.teaching;
+    if (
+      !object(t) ||
+      !text(t.programId, 80) ||
+      typeof t.specializationId !== 'string' ||
+      t.specializationId.length > 80 ||
+      !text(t.version, 80) ||
+      !object(t.choices) ||
+      Object.keys(t.choices).length > 300 ||
+      Object.entries(t.choices).some(
+        ([key, ids]) =>
+          !text(key, 160) ||
+          ['__proto__', 'constructor', 'prototype'].includes(key) ||
+          !Array.isArray(ids) ||
+          ids.length > 30 ||
+          ids.some((id) => !text(id, 80)),
+      )
+    )
+      fail();
+  }
   const ids = new Set<string>();
   for (const a of plan.attempts) {
     if (
@@ -92,6 +118,24 @@ export function validatePlan(value: unknown): SemesterPlan {
       !['initial', 'retake', 'improvement'].includes(a.attemptType)
     )
       fail();
+    if (a.teachingOrigin !== undefined) {
+      const o = a.teachingOrigin;
+      if (
+        !object(o) ||
+        !text(o.entryId, 160) ||
+        !text(o.version, 80) ||
+        !text(o.sourceId, 300) ||
+        !Number.isInteger(o.semester) ||
+        o.semester < 1 ||
+        o.semester > 40 ||
+        !text(o.code, 40) ||
+        !text(o.label, 300) ||
+        !(o.credits === null || decimal(o.credits, 0, 100, 2)) ||
+        typeof o.special !== 'boolean' ||
+        (o.special && a.kind !== 'conditional')
+      )
+        fail();
+    }
     if (
       !(a.catalogCode === null || text(a.catalogCode, 40)) ||
       !(a.programId === null || text(a.programId, 80))
@@ -118,10 +162,14 @@ export function validatePlan(value: unknown): SemesterPlan {
   }
   // Explicit projection rejects extra client metadata and keeps JSON portable.
   return {
+    ...(plan.teaching ? { teaching: structuredClone(plan.teaching) } : {}),
     version: 1,
     semesterCount: plan.semesterCount,
     target: plan.target,
     attempts: plan.attempts.map((a) => ({
+      ...(a.teachingOrigin
+        ? { teachingOrigin: structuredClone(a.teachingOrigin) }
+        : {}),
       id: a.id,
       courseCode: a.courseCode.trim().toUpperCase(),
       courseName: a.courseName.trim(),

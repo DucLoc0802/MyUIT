@@ -284,7 +284,8 @@ export function AcademicProfilePanel({
   }
   return (
     <>
-      <section className="panel live-panel academic-profile-section">
+      <details className="panel live-panel academic-profile-section">
+        <summary>Hồ sơ và học kỳ hiện tại (tùy chọn)</summary>
         <div className="panel-heading academic-profile-banner">
           <div>
             <h2>Hồ sơ học tập</h2>
@@ -538,7 +539,7 @@ export function AcademicProfilePanel({
             )}
           </ValidatedForm>
         )}
-      </section>
+      </details>
       {children?.(profileSemester(saved.currentSemesterId))}
     </>
   );

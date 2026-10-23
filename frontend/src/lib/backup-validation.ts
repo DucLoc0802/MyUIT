@@ -107,6 +107,7 @@ export function validateBackupPayload(value: unknown): BackupPayload {
     semesterCount: data.academicPlan.semesterCount ?? defaults.semesterCount,
     target: data.academicPlan.target ?? defaults.target,
     attempts: data.academicPlan.attempts,
+    teaching: data.academicPlan.teaching,
   });
   if (
     data.academicPlan.legacyRecords !== undefined &&

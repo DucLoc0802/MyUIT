@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { api } from '@/lib/api';
 import { type CatalogCourse, requirementLabel } from '@/lib/course-catalog';
 import {
@@ -22,8 +22,18 @@ import {
   type LegacyAcademicRecord,
 } from './legacy-result-review';
 import './semester-planner.css';
-import { CurriculumBrowser } from './curriculum-browser';
+import { TeachingPlanSelector } from './teaching-plan-selector';
+import { teachingPlans } from '@/lib/teaching-plans';
+import {
+  resolveTeaching,
+  teachingAttempt,
+} from '../domain/academic/teaching-plan.rules.ts';
+import { TeachingSemester } from './teaching-semester';
 export interface WorkspaceResponse {
+  previousTeachingSelection?: {
+    programId: string;
+    specializationId: string;
+  } | null;
   revision: number;
   plan: SemesterPlan;
   preferences: Preferences;
@@ -99,11 +109,16 @@ export function SemesterPlanner({
     [pending, setPending] = useState(false),
     [dirty, setDirty] = useState(false);
   const [retry, setRetry] = useState(0);
+  const [previousSelection, setPreviousSelection] =
+    useState<WorkspaceResponse['previousTeachingSelection']>(null);
   const [picker, setPicker] = useState<number | null>(null),
     [query, setQuery] = useState(''),
     [selected, setSelected] = useState<string[]>([]);
   const [curriculum, setCurriculum] = useState<{
-      courses: CatalogCourse[];
+      courses: Pick<
+        CatalogCourse,
+        'code' | 'name' | 'credits' | 'classifications'
+      >[];
       program: { id: string } | null;
     } | null>(null),
     [curriculumError, setCurriculumError] = useState('');
@@ -121,6 +136,7 @@ export function SemesterPlanner({
       .then((value) => {
         if (active) {
           setData(value);
+          setPreviousSelection(value.previousTeachingSelection);
           setPlan(value.plan);
           setError('');
           setDirty(false);
@@ -160,6 +176,7 @@ export function SemesterPlanner({
     return () => window.removeEventListener('beforeunload', handler);
   }, [dirty]);
   function change(next: SemesterPlan) {
+    if (pending) return;
     setPlan(next);
     setDirty(true);
   }
@@ -198,8 +215,53 @@ export function SemesterPlanner({
       setPending(false);
     }
   }
+  const selectedProgramId = plan?.teaching?.programId;
+  const selectedSpecializationId = plan?.teaching?.specializationId;
+  const resolved = useMemo(() => {
+    if (!selectedProgramId) return null;
+    try {
+      return resolveTeaching(
+        teachingPlans,
+        selectedProgramId,
+        selectedSpecializationId,
+      );
+    } catch {
+      return null;
+    }
+  }, [selectedProgramId, selectedSpecializationId]);
+  const pickerCourses = useMemo(
+    () =>
+      resolved
+        ? [
+            ...new Map(
+              resolved.semesters.flatMap((s) =>
+                s.entries
+                  .filter(
+                    (e) => e.code && ['course', 'special'].includes(e.type),
+                  )
+                  .map(
+                    (e) =>
+                      [
+                        e.code!,
+                        {
+                          code: e.code!,
+                          name: e.label,
+                          credits: e.credits,
+                          classifications:
+                            [] as CatalogCourse['classifications'],
+                        },
+                      ] as const,
+                  ),
+              ),
+            ).values(),
+          ]
+        : selectedProgramId
+          ? []
+          : (curriculum?.courses ?? []),
+    [resolved, curriculum, selectedProgramId],
+  );
   const matching =
-    curriculum?.courses.filter((c) =>
+    pickerCourses.filter((c) =>
       `${c.code} ${c.name}`
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
@@ -213,9 +275,26 @@ export function SemesterPlanner({
     ) ?? [];
   function addSelected() {
     if (!plan || picker === null) return;
-    const additions = (curriculum?.courses ?? [])
+    const additions = pickerCourses
       .filter((c) => selected.includes(c.code))
       .map((c) => {
+        const sourceSemester = resolved?.semesters.find((s) =>
+          s.entries.some((e) => e.code === c.code),
+        );
+        const sourceEntry = sourceSemester?.entries.find(
+          (e) => e.code === c.code,
+        );
+        if (resolved && sourceSemester && sourceEntry) {
+          return {
+            ...teachingAttempt(
+              teachingPlans,
+              resolved.program,
+              sourceSemester,
+              sourceEntry,
+            ),
+            semester: picker!,
+          };
+        }
         const conditional = ['ME001', 'PE231', 'PE232'].includes(c.code);
         const context = c.classifications.find(
           (x) => x.programId === curriculum?.program?.id,
@@ -319,53 +398,53 @@ export function SemesterPlanner({
         <p role="status">Đang tải kế hoạch…</p>
       ) : (
         <>
-          <CurriculumBrowser
+          <TeachingPlanSelector
+            previousSelection={previousSelection}
             plan={plan}
-            onAdd={(course, semester, curriculumId) => {
-              if (
-                plan.attempts.some(
-                  (a) => (a.catalogCode ?? a.courseCode) === course.code,
-                ) &&
-                !window.confirm(
-                  'Môn đã có trong kế hoạch. Thêm một lần học khác?',
-                )
-              )
-                return;
-              const conditional = ['ME001', 'PE231', 'PE232'].includes(
-                course.code,
-              );
-              if (course.credits === null) {
-                setError(
-                  'Chưa có tín chỉ. Cần đối chiếu nguồn trước khi nhập thủ công.',
-                );
-                return;
-              }
-              const validSplit =
-                course.theory !== null &&
-                course.practice !== null &&
-                course.theory + course.practice === course.credits;
-              change({
-                ...plan,
-                attempts: [
-                  ...plan.attempts,
+            disabled={dirty || pending}
+            hasLegacy={legacyRecords.length > 0}
+            onApply={async (programId, specializationId, confirmMerge) => {
+              if (!data || pending || dirty) return false;
+              setPending(true);
+              setError('');
+              try {
+                const next = await api<WorkspaceResponse>(
+                  '/academic/teaching-plan',
+                  'PUT',
                   {
-                    ...newAttempt(semester),
-                    courseCode: course.code,
-                    courseName: course.name,
-                    credits: course.credits,
-                    lectureCredits: validSplit ? course.theory : null,
-                    practiceCredits: validSplit ? course.practice : null,
-                    kind: conditional ? 'conditional' : 'numeric',
-                    catalogCode: course.code,
-                    programId: 'reference-' + curriculumId,
+                    programId,
+                    specializationId,
+                    revision: data.revision,
+                    confirmMerge,
                   },
-                ],
-              });
-              notify(
-                `Đã thêm ${course.code}. Bấm Lưu kế hoạch để lưu vào tài khoản.`,
-              );
+                );
+                setData(next);
+                setPlan(next.plan);
+                setDirty(false);
+                setPicker(null);
+                setSelected([]);
+                setQuery('');
+                notify('Đã lưu ngành học và kế hoạch gợi ý trên thiết bị.');
+                return true;
+              } catch (issue) {
+                setError(
+                  issue instanceof Error
+                    ? issue.message
+                    : 'Không thể lưu kế hoạch.',
+                );
+                return false;
+              } finally {
+                setPending(false);
+              }
             }}
           />
+          {plan.teaching && !resolved && (
+            <p className="warning-callout">
+              Nguồn của kế hoạch đã lưu chưa được hỗ trợ trong phiên bản này.
+              Các môn và điểm cá nhân vẫn được giữ; bạn có thể xuất sao lưu hoặc
+              tiếp tục chỉnh sửa thủ công.
+            </p>
+          )}
           <div className="semester-layout">
             <div>
               <div className="semester-grid">
@@ -415,10 +494,46 @@ export function SemesterPlanner({
                                 <td>
                                   <strong>{a.courseCode}</strong>
                                   <small>{a.courseName}</small>
+                                  {resolved &&
+                                    a.teachingOrigin &&
+                                    !resolved.semesters.some((s) =>
+                                      s.entries.some(
+                                        (e) =>
+                                          e.id === a.teachingOrigin?.entryId,
+                                      ),
+                                    ) && (
+                                      <small className="field-help">
+                                        Giữ từ lựa chọn cũ · chưa đối chiếu công
+                                        nhận
+                                      </small>
+                                    )}
+                                  {resolved?.semesters.some((s) =>
+                                    s.entries.some(
+                                      (e) =>
+                                        e.id === a.teachingOrigin?.entryId &&
+                                        e.labelNeedsReview,
+                                    ),
+                                  ) && (
+                                    <small className="field-help">
+                                      Tên môn nguồn cần đối chiếu; giữ nguyên mã
+                                      môn
+                                    </small>
+                                  )}
                                   <small>
-                                    {a.catalogCode
-                                      ? 'Có mã danh mục gốc'
-                                      : 'Tự nhập · chưa xác minh điều kiện'}{' '}
+                                    {a.teachingOrigin
+                                      ? a.semester !==
+                                          a.teachingOrigin.semester ||
+                                        a.courseCode !==
+                                          a.teachingOrigin.code ||
+                                        a.courseName !==
+                                          a.teachingOrigin.label ||
+                                        a.credits !==
+                                          (a.teachingOrigin.credits ?? 0)
+                                        ? 'Đã chỉnh sửa gợi ý'
+                                        : 'Gợi ý giảng dạy'
+                                      : a.catalogCode
+                                        ? 'Có mã danh mục gốc'
+                                        : 'Tự nhập · chưa xác minh điều kiện'}{' '}
                                     ·{' '}
                                     {a.attemptType === 'retake'
                                       ? 'Học lại'
@@ -427,7 +542,11 @@ export function SemesterPlanner({
                                         : 'Lần đầu'}
                                   </small>
                                 </td>
-                                <td>{a.credits || 'Chưa rõ'}</td>
+                                <td>
+                                  {a.teachingOrigin?.special
+                                    ? 'Tính riêng'
+                                    : a.credits || 'Chưa rõ'}
+                                </td>
                                 {a.kind === 'conditional' ? (
                                   <td>
                                     <select
@@ -514,6 +633,18 @@ export function SemesterPlanner({
                         Chưa có môn học trong kỳ này.
                       </p>
                     )}
+                    <TeachingSemester
+                      plan={plan}
+                      term={term}
+                      pending={pending}
+                      onChange={change}
+                      onError={setError}
+                      onPicker={(query) => {
+                        setPicker(term);
+                        setQuery(query);
+                        setSelected([]);
+                      }}
+                    />
                     <SemesterAverage
                       term={term}
                       plan={plan}
@@ -734,7 +865,7 @@ export function SemesterPlanner({
               {error}
             </p>
           )}
-          {!curriculum?.courses.length && (
+          {!pickerCourses.length && (
             <p>
               Chưa có chương trình phù hợp đã nhập. Bạn vẫn có thể nhập môn thủ
               công.
@@ -775,7 +906,7 @@ export function SemesterPlanner({
               </label>
             ))}
           </div>
-          {curriculum?.courses.length && !matching.length ? (
+          {pickerCourses.length && !matching.length ? (
             <p>Không tìm thấy môn phù hợp.</p>
           ) : null}
           <div className="form-actions">

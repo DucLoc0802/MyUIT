@@ -40,6 +40,12 @@ import {
 } from '../domain/curricula/curriculum.rules.ts';
 import { periodTimes, weekDates, weekMonday } from './weekly-events.ts';
 import academicRegistryRaw from '../static-data/academic-registry.json';
+import { teachingPlans } from './teaching-plans.ts';
+import {
+  applyTeaching,
+  resolveTeaching,
+  previousTeachingSelection,
+} from '../domain/academic/teaching-plan.rules.ts';
 const registry = academicRegistryRaw as AcademicRegistry;
 const clock = /^([01]\d|2[0-3]):[0-5]\d$/;
 function profileView(profile: LocalProfile, today: string) {
@@ -75,6 +81,7 @@ function planView(
     version: 1,
     semesterCount: academic.semesterCount ?? emptyPlan().semesterCount,
     target: academic.target ?? null,
+    teaching: academic.teaching,
     attempts: academic.attempts,
   });
 }
@@ -133,6 +140,10 @@ export async function handleLocalApi(
     ]);
     const plan = planView(academic);
     return {
+      previousTeachingSelection: previousTeachingSelection(
+        teachingPlans,
+        await ProfileRepository.getProfile(),
+      ),
       revision: academic.revision ?? 0,
       plan,
       preferences,
@@ -145,6 +156,41 @@ export async function handleLocalApi(
     const saved = await AcademicRepository.saveAcademicPlan(
       plan,
       data.revision,
+    );
+    return {
+      revision: saved.revision,
+      plan,
+      preferences: await PreferencesRepository.getPreferences(),
+      calculation: calculatePlan(plan),
+    };
+  }
+  if (pathname === '/academic/teaching-plan' && method === 'PUT') {
+    const input = body as {
+      programId: string;
+      specializationId: string;
+      revision: number;
+      confirmMerge?: boolean;
+    };
+    const stored = await AcademicRepository.getAcademicPlan();
+    const current = planView(stored);
+    if (
+      (current.attempts.length ||
+        stored.legacyRecords?.length ||
+        current.target !== null) &&
+      !input.confirmMerge
+    )
+      throw new Error(
+        'Hãy xem trước và xác nhận giữ dữ liệu cũ, thêm gợi ý còn thiếu.',
+      );
+    const plan = applyTeaching(
+      teachingPlans,
+      current,
+      input.programId,
+      input.specializationId,
+    );
+    const saved = await AcademicRepository.saveAcademicPlan(
+      plan,
+      input.revision,
     );
     return {
       revision: saved.revision,
@@ -240,8 +286,58 @@ export async function handleLocalApi(
     return plan.legacyRecords ?? [];
   }
   if (pathname === '/academic/curriculum') {
+    const academic = await AcademicRepository.getAcademicPlan();
+    if (academic.teaching) {
+      const { program, semesters } = resolveTeaching(
+        teachingPlans,
+        academic.teaching.programId,
+        academic.teaching.specializationId,
+      );
+      const courses = [
+        ...new Map(
+          semesters.flatMap((s) =>
+            s.entries
+              .filter((e) => e.code && ['course', 'special'].includes(e.type))
+              .map(
+                (e) =>
+                  [
+                    e.code!,
+                    {
+                      code: e.code,
+                      name: e.label,
+                      credits: e.credits,
+                      classifications: [],
+                    },
+                  ] as const,
+              ),
+          ),
+        ).values(),
+      ];
+      return {
+        program: { id: program.id, name: program.name, cohort: null },
+        courses,
+        state: 'reference-with-warnings',
+      };
+    }
     const profile = await ProfileRepository.getProfile(),
       selection = profile.academicSelection;
+    if (profile.referenceSelection) {
+      const raw = await StaticCatalogService.getCurriculum(
+        profile.referenceSelection.curriculumId,
+        profile.referenceSelection.specializationId,
+      );
+      if (raw)
+        return {
+          program: { id: raw.id },
+          courses: raw.courses.map((c) => ({
+            code: c.code,
+            name: c.name,
+            credits: c.credits,
+            classifications: [],
+          })),
+          state: 'reference-only',
+        };
+    }
     if (!selection)
       return { program: null, courses: [], state: 'missing-profile' };
     const program = matchingPrograms(registry, selection).find(
