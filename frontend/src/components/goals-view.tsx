@@ -34,6 +34,7 @@ import { AddButton, PageHeading, EmptyState, Modal } from './ui';
 import { GoalForm } from './goal-form';
 import { GoalCalendar } from './goal-calendar';
 import { Journal } from './journal';
+import { GuideTrigger } from './guides/guide-trigger';
 const statusLabels = {
   active: 'Đang học',
   completed: 'Đã hoàn thành',
@@ -288,7 +289,10 @@ export function GoalsView() {
         title="Mục tiêu học tập"
         description="Điểm danh, ghi lại điều đã học và xem lại ghi chú của bạn."
         action={
-          <AddButton onClick={() => setForm(null)}>Tạo mục tiêu</AddButton>
+          <div className="guide-actions">
+            <GuideTrigger guide="goals" />
+            <AddButton onClick={() => setForm(null)}>Tạo mục tiêu</AddButton>
+          </div>
         }
       />
       <section className="goals-summary" aria-label="Tóm tắt mục tiêu">

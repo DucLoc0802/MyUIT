@@ -4,6 +4,7 @@ import {
   gradeField,
   profileSemester,
   withGrade,
+  toggleGrade,
 } from './academic-grade-presentation.ts';
 import {
   calculatePlan,
@@ -27,6 +28,111 @@ const row = (values: Partial<PlanAttempt> = {}): PlanAttempt => ({
   catalogCode: null,
   programId: null,
   ...values,
+});
+
+test('single-score toggles reclassify without changing the score or GPA formulas', () => {
+  let attempt = row({ expected: 8 });
+  for (let i = 0; i < 10; i++) {
+    attempt = toggleGrade(attempt, null);
+    const actual = i % 2 === 0;
+    assert.equal(gradeField(attempt, null), actual ? 'actual' : 'expected');
+    assert.equal(attempt[gradeField(attempt, null)], 8);
+    assert.equal(attempt[actual ? 'expected' : 'actual'], null);
+    const result = calculatePlan(
+      validatePlan({ ...emptyPlan(), attempts: [attempt] }),
+    );
+    assert.equal(result.actual.cumulativeAverage, actual ? 8 : null);
+    assert.equal(result.projected.cumulativeAverage, 8);
+  }
+  const zero = toggleGrade(row({ actual: 0 }), null);
+  assert.equal(zero.expected, 0);
+  assert.equal(zero.actual, null);
+});
+
+test('empty mode survives validation and later entry; invalid modes and scores are rejected', () => {
+  const attempt = toggleGrade(row(), null);
+  const saved = validatePlan({ ...emptyPlan(), attempts: [attempt] })
+    .attempts[0]!;
+  assert.equal(gradeField(saved, null), 'actual');
+  assert.equal(saved.actual, null);
+  assert.equal(saved.expected, null);
+  assert.equal(withGrade(saved, gradeField(saved, null), '8').actual, 8);
+  assert.equal(
+    calculatePlan({ ...emptyPlan(), attempts: [saved] }).actual.generalAverage,
+    null,
+  );
+  assert.throws(() =>
+    validatePlan({
+      ...emptyPlan(),
+      attempts: [{ ...saved, gradeMode: 'other' }],
+    }),
+  );
+  assert.throws(() =>
+    validatePlan({
+      ...emptyPlan(),
+      attempts: [toggleGrade(row({ expected: 11 }), null)],
+    }),
+  );
+});
+
+test('distinct actual and projected records remain independent with actual GPA precedence', () => {
+  const original = row({ actual: 7, expected: 9 });
+  const selected = toggleGrade(original, null);
+  assert.equal(selected.actual, 7);
+  assert.equal(selected.expected, 9);
+  assert.equal(gradeField(selected, null), 'expected');
+  assert.equal(
+    calculatePlan({ ...emptyPlan(), attempts: [selected] }).projected
+      .cumulativeAverage,
+    7,
+  );
+  assert.deepEqual(toggleGrade(selected, null), {
+    ...original,
+    gradeMode: 'actual',
+  });
+  assert.equal(withGrade(selected, 'expected', '8').actual, 7);
+  assert.equal(gradeField(row({ actual: 7 }), null), 'actual');
+});
+
+test('toggles preserve unknown credits, conditional records and retake aggregation', () => {
+  const unknown = row({
+    id: 'unknown',
+    credits: 0,
+    creditsUnknown: true,
+    expected: 9,
+  });
+  const conditional = row({
+    id: 'conditional',
+    courseCode: 'PE',
+    kind: 'conditional',
+    credits: 0,
+    result: 'passed',
+  });
+  assert.equal(toggleGrade(conditional, null), conditional);
+  const other = row({
+    id: 'other',
+    courseCode: 'OTHER',
+    semester: 2,
+    actual: 6,
+  });
+  const attempts = [
+    row({ actual: 4 }),
+    row({ id: 'repeat', semester: 2, expected: 8, attemptType: 'retake' }),
+    unknown,
+    conditional,
+    other,
+  ];
+  const next = attempts.map((a) =>
+    a.id === 'repeat' || a.id === 'unknown' ? toggleGrade(a, null) : a,
+  );
+  assert.equal(next[4], other);
+  const calculation = calculatePlan(
+    validatePlan({ ...emptyPlan(), attempts: next }),
+  );
+  assert.equal(calculation.actual.cumulativeAverage, 7);
+  assert.equal(calculation.actual.earnedCredits, 6);
+  assert.equal(calculation.incomplete, true);
+  assert.equal(next[2]!.actual, 9);
 });
 
 test('grade presentation prioritizes actual without moving or deleting the projected value', () => {

@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { api } from '@/lib/api';
-import { BookOpen } from 'lucide-react';
+import { GuideTrigger } from './guides/guide-trigger';
 import { PageHeading } from './ui';
 import { SemesterPlanner } from './semester-planner';
 import type { LegacyAcademicRecord } from './legacy-result-review';
@@ -41,33 +41,8 @@ export function AcademicWorkspace() {
         eyebrow="KẾ HOẠCH HỌC KỲ CỦA BẠN"
         title="Kế hoạch học tập"
         description="Sắp xếp môn học, cập nhật kết quả và dự kiến điểm trung bình tích lũy."
+        action={<GuideTrigger guide="academic" />}
       />
-      <section
-        className="panel academic-guide"
-        aria-labelledby="academic-guide-title"
-      >
-        <h2 id="academic-guide-title">
-          <BookOpen size={19} aria-hidden="true" />
-          Hướng dẫn sử dụng
-        </h2>
-        <p>
-          Thêm môn vào từng học kỳ bằng nút <strong>Thêm môn học</strong>. Tìm
-          trong danh mục UIT hoặc nhập thủ công.
-        </p>
-        <p>
-          Điểm thực tế là điểm của bạn, điểm dự kiến là điểm mà bạn đoán sẽ đạt
-          được của môn đó trong học kỳ.
-        </p>
-        <p>
-          Mục đích là phỏng đoán điểm trung bình tích lũy dựa vào điểm của các môn học
-          trong các học kỳ tới để từ đó lên kế hoạch học tập kĩ càng nhằm đạt điểm cao
-        </p>
-        <p>
-          Dữ liệu được lưu trên thiết bị này. Bấm <strong>Lưu kế hoạch</strong>{' '}
-          sau khi chỉnh sửa và sao lưu định kỳ trước khi xóa dữ liệu trình
-          duyệt.
-        </p>
-      </section>
       {error && (
         <div className="warning-callout" role="alert">
           <p>

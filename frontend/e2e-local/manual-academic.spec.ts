@@ -47,7 +47,7 @@ test('full catalog is available without profile and multi-selection survives sea
 }) => {
   await page.goto('/academic');
   await expect(
-    page.getByRole('heading', { name: 'Hướng dẫn sử dụng', exact: true }),
+    page.getByRole('button', { name: 'Hướng dẫn sử dụng', exact: true }),
   ).toBeVisible();
   await expect(
     page.getByRole('combobox', { name: /Ngành học|Chuyên ngành|Năm nhập học/ }),

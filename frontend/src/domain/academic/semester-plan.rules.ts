@@ -5,6 +5,8 @@ import type {
   TeachingSelection,
 } from './teaching-plan.types.ts';
 export interface PlanAttempt {
+  // Optional editor selection; legacy records infer it from their stored grades.
+  gradeMode?: 'actual' | 'expected';
   creditsUnknown?: boolean;
   teachingOrigin?: TeachingOrigin;
   id: string;
@@ -106,6 +108,8 @@ export function validatePlan(value: unknown): SemesterPlan {
   for (const a of plan.attempts) {
     if (
       !object(a) ||
+      (a.gradeMode !== undefined &&
+        !['actual', 'expected'].includes(a.gradeMode)) ||
       !text(a.id, 80) ||
       ids.has(a.id) ||
       !(
@@ -187,6 +191,7 @@ export function validatePlan(value: unknown): SemesterPlan {
     semesterCount: plan.semesterCount,
     target: plan.target,
     attempts: plan.attempts.map((a) => ({
+      ...(a.gradeMode !== undefined ? { gradeMode: a.gradeMode } : {}),
       ...(a.creditsUnknown !== undefined
         ? { creditsUnknown: a.creditsUnknown }
         : {}),

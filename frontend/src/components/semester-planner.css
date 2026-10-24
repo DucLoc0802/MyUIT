@@ -12,23 +12,6 @@
   margin-block: 20px;
   min-width: 0;
 }
-.academic-guide {
-  padding: 16px 18px;
-  border-color: var(--brand-line);
-  background: var(--brand-soft);
-  line-height: 1.6;
-}
-.academic-guide h2 {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  margin-bottom: 8px;
-}
-.academic-guide p {
-  margin-top: 5px;
-  font-size: 14px;
-}
 .semester-card .academic-course-code,
 .semester-card .academic-course-name {
   display: block;
@@ -219,14 +202,38 @@
   background: white;
 }
 .semester-card .semester-grade-type {
-  display: block;
-  font-size: 10px;
-  color: #315780;
-  padding: 3px 0;
-  text-align: left;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 28px;
+  margin-top: 3px;
+  border: 1px solid var(--accent-navy-border);
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+  color: var(--accent-navy);
+  background: var(--accent-navy-bg);
+  padding: 3px;
+  cursor: pointer;
+}
+.semester-card .semester-grade-type[data-mode='actual'] {
+  color: var(--accent-goals-solid);
+  background: var(--accent-goals-bg);
+  border-color: var(--accent-goals-border);
 }
 .semester-card .semester-grade-type:hover {
-  text-decoration: underline;
+  filter: brightness(0.92);
+}
+.semester-card .semester-grade-type:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.semester-card .semester-grade-type:disabled {
+  cursor: wait;
+  opacity: 0.6;
 }
 .semester-card .semester-grade-cell {
   padding-inline: 4px;

@@ -666,6 +666,11 @@
   color: var(--utility-text);
 }
 :root[data-theme='dark']
+  .semester-card
+  .semester-grade-type[data-mode='actual'] {
+  color: var(--success-text);
+}
+:root[data-theme='dark']
   :is(
     .semester-empty,
     .semester-average,

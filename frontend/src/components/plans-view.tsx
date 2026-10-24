@@ -33,6 +33,7 @@ import {
 } from '@/lib/registration-planner';
 import { useApp } from './app-provider';
 import { EmptyState, Modal } from './ui';
+import { GuideTrigger } from './guides/guide-trigger';
 import { SemesterTimetable } from './semester-timetable';
 import { semesterConflictIds } from '@/lib/semester-timetable';
 import { selectionValidation } from '@/lib/section-groups';
@@ -668,6 +669,7 @@ export function PlansView() {
             </Link>
             <h1>Đăng ký học phần</h1>
           </div>
+          <GuideTrigger guide="registration" />
         </header>
         <div className="planner-source-bar">
           <label>

@@ -6,6 +6,7 @@ export function gradeField(
   attempt: PlanAttempt,
   currentSemester: number | null,
 ): GradeField {
+  if (attempt.gradeMode) return attempt.gradeMode;
   if (attempt.actual !== null) return 'actual';
   if (attempt.expected !== null) return 'expected';
   return currentSemester !== null && attempt.semester < currentSemester
@@ -24,4 +25,25 @@ export function withGrade(
   value: string,
 ): PlanAttempt {
   return { ...attempt, [field]: value === '' ? null : Number(value) };
+}
+
+export function toggleGrade(
+  attempt: PlanAttempt,
+  currentSemester: number | null,
+): PlanAttempt {
+  if (attempt.kind !== 'numeric') return attempt;
+  const from = gradeField(attempt, currentSemester);
+  const to: GradeField = from === 'actual' ? 'expected' : 'actual';
+  // Two existing records are independent: select the other editor, never overwrite
+  // either score. The calculation engine continues to prioritize actual grades.
+  if (attempt.actual !== null && attempt.expected !== null)
+    return { ...attempt, gradeMode: to };
+  // A single score is reclassified, not copied into two competing records.
+  // This also retains an empty selection without manufacturing a grade.
+  return {
+    ...attempt,
+    [from]: null,
+    [to]: attempt[from] ?? attempt[to],
+    gradeMode: to,
+  };
 }

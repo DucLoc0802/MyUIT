@@ -408,7 +408,7 @@ test('manual catalog needs no program; cross-tab goals synchronize; resource lin
 }) => {
   await page.goto('/academic');
   await expect(
-    page.getByRole('heading', { name: 'Hướng dẫn sử dụng', exact: true }),
+    page.getByRole('button', { name: 'Hướng dẫn sử dụng', exact: true }),
   ).toBeVisible();
   await page
     .getByRole('button', { name: 'Thêm môn học', exact: true })

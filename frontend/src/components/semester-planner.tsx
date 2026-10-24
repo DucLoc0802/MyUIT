@@ -17,6 +17,7 @@ import { Modal, ValidatedForm } from './ui';
 import { useApp } from './app-provider';
 import {
   gradeField,
+  toggleGrade,
   withGrade,
   type GradeField,
 } from '@/lib/academic-grade-presentation';
@@ -438,19 +439,44 @@ export function SemesterPlanner({
                                       }
                                     />
                                     <button
+                                      type="button"
                                       className="semester-grade-type"
-                                      aria-label={
-                                        'Chọn loại điểm ' +
-                                        (a.courseCode || a.courseName)
+                                      disabled={pending}
+                                      data-mode={gradeField(a, currentSemester)}
+                                      aria-pressed={
+                                        gradeField(a, currentSemester) ===
+                                        'actual'
                                       }
-                                      onClick={() => editAttempt(a)}
+                                      aria-label={`Điểm ${gradeField(a, currentSemester) === 'actual' ? 'thực tế' : 'dự kiến'} ${a.courseCode || a.courseName} — nhấn để chuyển sang điểm ${gradeField(a, currentSemester) === 'actual' ? 'dự kiến' : 'thực tế'}`}
+                                      aria-describedby={
+                                        a.actual !== null && a.expected !== null
+                                          ? `grade-policy-${a.id}`
+                                          : undefined
+                                      }
+                                      onClick={() =>
+                                        update(toggleGrade(a, currentSemester))
+                                      }
                                     >
+                                      <span aria-hidden="true">
+                                        {gradeField(a, currentSemester) ===
+                                        'actual'
+                                          ? '✓'
+                                          : '◷'}
+                                      </span>{' '}
                                       {gradeField(a, currentSemester) ===
                                       'actual'
                                         ? 'Thực tế'
-                                        : 'Dự kiến'}{' '}
-                                      <span aria-hidden="true">⌄</span>
+                                        : 'Dự kiến'}
                                     </button>
+                                    {a.actual !== null &&
+                                      a.expected !== null && (
+                                        <small
+                                          id={`grade-policy-${a.id}`}
+                                          title={`Giữ cả hai điểm: thực tế ${a.actual}, dự kiến ${a.expected}. Nút đổi ô điểm đang xem; GPA vẫn ưu tiên điểm thực tế.`}
+                                        >
+                                          GPA ưu tiên thực tế
+                                        </small>
+                                      )}
                                   </td>
                                 )}
                                 <td>

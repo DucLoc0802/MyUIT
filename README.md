@@ -32,9 +32,11 @@ Hệ thống cung cấp đầy đủ các công cụ phục vụ đời sống h
    - **Tạo script đăng ký:** Tạo đoạn mã hỗ trợ đăng ký nhanh trên cổng đào tạo của trường.
 4. **Tra cứu môn học (Course Catalog):** Danh mục môn học chuẩn hóa với mã môn, số tín chỉ, môn tiên quyết/song hành, mô tả chi tiết và các thẻ công nghệ liên quan.
 5. **Tài liệu học tập (Study Resources):** Cổng liên kết chọn lọc đến các nguồn học liệu, bài giảng và tài nguyên công nghệ hữu ích.
-6. **Kế hoạch học tập (Academic Planner):** Tự thêm môn vào từng học kỳ từ danh mục hợp nhất 644 mã môn hoặc nhập thủ công, không cần chọn ngành hay thiết lập hồ sơ. Hỗ trợ tìm kiếm không dấu, chọn nhiều môn, sửa/chuyển/xóa môn, điểm thực tế/dự kiến và lần học lại có xác nhận. Những môn đã tạo theo ngành trước đây vẫn được giữ nguyên. Tín chỉ chưa rõ không được tự đoán hoặc dùng tính GPA; dữ liệu và điểm được lưu trên thiết bị sau khi bấm **Lưu kế hoạch**.
-7. **Mục tiêu học tập (Learning Goals):** Thiết lập mục tiêu học tập cá nhân, theo dõi chuỗi ngày chuyên cần (streak), ghi chú nhật ký học và đánh giá mức độ tiếp thu.
+6. **Kế hoạch học tập (Academic Planner):** Tự thêm môn vào từng học kỳ từ danh mục hợp nhất 644 mã môn hoặc nhập thủ công, không cần chọn ngành hay thiết lập hồ sơ. Hỗ trợ tìm kiếm không dấu, chọn nhiều môn, sửa/chuyển/xóa môn, điểm thực tế/dự kiến và lần học lại có xác nhận. Nút dưới ô điểm chuyển loại bằng một lần bấm và giữ giá trị; nếu đã có cả hai điểm riêng biệt, nút đổi điểm đang xem, giữ cả hai và GPA vẫn ưu tiên thực tế. Những môn đã tạo theo ngành trước đây vẫn được giữ nguyên. Tín chỉ chưa rõ không được tự đoán hoặc dùng tính GPA; dữ liệu, điểm và loại đang chọn được lưu trên thiết bị sau khi bấm **Lưu kế hoạch**.
+7. **Mục tiêu học tập (Learning Goals):** Thiết lập mục tiêu học tập cá nhân, theo dõi chuỗi ngày chuyên cần (streak), ghi chú nhật ký học và đánh giá cảm nhận buổi học.
 8. **Sao lưu & Khôi phục (Backup & Restore):** Xuất và nhập toàn bộ dữ liệu học tập dưới định dạng JSON hoặc chuỗi mã hóa TXT an toàn để chuyển đổi giữa các thiết bị.
+
+Ba trang **Đăng ký học phần**, **Kế hoạch học tập** và **Mục tiêu học tập** có nút **Hướng dẫn sử dụng** gần tiêu đề. Hướng dẫn gồm 5/5/4 bước với 14 ảnh thao tác, đọc bằng cách cuộn dọc; tiêu đề và nút **Đã hiểu** luôn hiển thị. Có thể mở ảnh đầy đủ trong thẻ mới để đọc chữ nhỏ. Hướng dẫn không thay đổi dữ liệu học tập.
 
 ![Thời khóa biểu](images/TKB.png)
 
@@ -127,6 +129,7 @@ MyUIT được tối ưu hóa để triển khai trên **[Vercel](https://vercel
 Vì toàn bộ dữ liệu nằm trong IndexedDB của trình duyệt, dữ liệu có thể bị xóa nếu bạn xóa dữ liệu trang web (Clear site data / Clear browsing data) hoặc dùng chế độ ẩn danh (Incognito/Private Mode).
 
 **Khuyến nghị:**
+
 - Hãy định kỳ xuất bản sao lưu qua menu **Cài đặt & Sao lưu**.
 - Bạn có thể tải về tệp `.json` hoặc sao chép chuỗi mã hóa `.txt` để lưu vào ghi chú cá nhân và khôi phục lại bất cứ khi nào cần.
 
