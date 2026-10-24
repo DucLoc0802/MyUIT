@@ -24,7 +24,7 @@ export const guides = {
         id: 'import',
         title: 'Nhập thời khóa biểu UIT',
         description:
-          'Truy cập trang Đăng ký học phần và nhấn Nhập tệp UIT. Chuẩn bị tệp thời khóa biểu Excel tải từ hệ thống của trường; MyUIT không tự tải thời khóa biểu.',
+          'Truy cập trang Đăng ký học phần và nhấn Nhập tệp UIT. Chuẩn bị tệp thời khóa biểu Excel tải từ hệ thống của trường.',
         imageSrc: '/guides/registration/DKHP-guide-1.png',
         imageAlt: 'Vị trí nút Nhập tệp UIT trên trang Đăng ký học phần',
       },
@@ -32,29 +32,29 @@ export const guides = {
         id: 'file',
         title: 'Chọn tệp thời khóa biểu',
         description:
-          'Chọn tệp Excel UIT (.xlsx, tối đa 2 MB) từ thiết bị. MyUIT đọc tệp ngay trong trình duyệt để hiển thị môn học và các lớp có thể lựa chọn.',
+          'Chọn tệp Excel UIT (.xlsx, tối đa 2 MB) từ thiết bị. MyUIT đọc tệp rồi hiển thị môn học và các lớp có thể lựa chọn.',
         imageSrc: '/guides/registration/DKHP-guide-2.png',
         imageAlt: 'Hộp thoại chọn tệp Excel thời khóa biểu UIT trên thiết bị',
-        note: 'Tệp được xử lý trên thiết bị, không tải lên máy chủ.',
+        note: 'Nếu gặp lỗi khi tải/đọc tệp, hãy thử reload lại trang',
       },
       {
         id: 'classes',
         title: 'Tìm môn học và chọn lớp',
         description:
-          'Tìm theo mã môn, tên môn, mã lớp hoặc giảng viên. Mở nhóm môn và chọn các lớp lý thuyết, thực hành phù hợp; kiểm tra tiết học, phòng và yêu cầu ghép nhóm LT/TH.',
+          'Tìm theo mã môn, tên môn, mã lớp hoặc giảng viên. Mở nhóm môn và chọn các lớp lý thuyết, thực hành phù hợp; kiểm tra tiết học, phòng và mã lớp Lý thuyết/Thực hành.',
         imageSrc: '/guides/registration/DKHP-guide-3.png',
         imageAlt:
           'Ô tìm kiếm và lựa chọn lớp lý thuyết, thực hành trong nhóm môn',
-        note: 'Lớp chưa có lịch cố định chưa được kiểm tra trùng lịch đầy đủ. Đối chiếu thêm với các hoạt động trong Lịch của tôi.',
+        note: 'Lớp chưa có lịch cố định sẽ được thày cô sắp xếp trong năm học',
       },
       {
         id: 'save',
         title: 'Lưu phương án đăng ký',
         description:
-          'Nhấn Lưu phương án để giữ danh sách lớp đã chọn trên thiết bị. Mở lại trong Phương án đã lưu khi cần xem hoặc chỉnh sửa.',
+          'Nhấn Lưu phương án để giữ danh sách lớp đã chọn. Mở lại trong Phương án đã lưu khi cần xem hoặc chỉnh sửa.',
         imageSrc: '/guides/registration/DKHP-guide-4.png',
         imageAlt: 'Nút Lưu phương án phía trên thời khóa biểu xem trước',
-        note: 'Nhớ lưu trước khi tải lại trang. Lưu phương án không đăng ký lớp trên hệ thống trường.',
+        note: 'Nhớ lưu trước khi tải lại trang. Có thể tạo thêm nhiều phương án khác để chuẩn bị cho việc đăng ký học phần.',
       },
       {
         id: 'confirm',
@@ -63,7 +63,7 @@ export const guides = {
           'Sau khi đăng ký thành công trên hệ thống trường, nhấn Xác nhận lớp đã đăng ký trong phương án đã lưu và chọn các nhóm lớp thực tế. Các buổi học có lịch của nhóm được xác nhận sẽ được thêm vào Lịch của tôi.',
         imageSrc: '/guides/registration/DKHP-guide-5.png',
         imageAlt: 'Nút Xác nhận lớp đã đăng ký bên dưới phương án học phần',
-        note: 'MyUIT hỗ trợ lập phương án và quản lý lịch học, không thực hiện đăng ký học phần thay bạn. Lớp chưa có giờ cố định vẫn cần tự đối chiếu.',
+        note: 'Sau khi xác nhận lớp, các buổi học sẽ được thêm vào lịch của tôi như thời khóa biểu của trường.',
       },
     ],
   },
@@ -76,7 +76,7 @@ export const guides = {
         id: 'semester',
         title: 'Chọn học kỳ muốn lập kế hoạch',
         description:
-          'Tìm học kỳ muốn sắp xếp môn học rồi nhấn Thêm môn học. Bạn tự tổ chức kế hoạch, không cần chọn ngành và không đăng ký chương trình chính thức qua thao tác này.',
+          'Tìm học kỳ muốn sắp xếp môn học rồi nhấn Thêm môn học. Chọn các môn học bạn đã/sẽ học trong kỳ.',
         imageSrc: '/guides/academic/DuDoan-guide-1.png',
         imageAlt: 'Nút Thêm môn học trong thẻ học kỳ đã chọn',
       },
@@ -84,7 +84,7 @@ export const guides = {
         id: 'search',
         title: 'Tìm môn trong danh mục UIT',
         description:
-          'Nhập mã môn hoặc tên môn, có thể tìm không dấu. Danh mục tham khảo hợp nhất không lọc theo ngành. Nếu không tìm thấy môn cần thiết, chọn Nhập môn thủ công.',
+          'Nhập mã môn hoặc tên môn. Nếu không tìm thấy môn cần thiết, chọn Nhập môn thủ công.',
         imageSrc: '/guides/academic/DuDoan-guide-2.png',
         imageAlt: 'Ô tìm môn theo mã hoặc tên trong hộp thoại Thêm môn học',
       },
@@ -101,19 +101,19 @@ export const guides = {
         id: 'grades',
         title: 'Nhập điểm và lưu kế hoạch',
         description:
-          'Nhập điểm từ 0 đến 10, tối đa một chữ số thập phân. Bấm nút dưới ô điểm để chuyển Dự kiến ↔ Thực tế bằng một lần bấm, giữ nguyên giá trị. Sau khi chỉnh sửa, nhấn Lưu kế hoạch.',
+          'Nhập điểm từ 0 đến 10, tối đa một chữ số thập phân. Sau khi chỉnh sửa, nhấn Lưu kế hoạch.',
         imageSrc: '/guides/academic/DuDoan-guide-4.png',
         imageAlt: 'Ô nhập điểm môn học và nút Lưu kế hoạch',
-        note: 'Ảnh chụp dùng giao diện nút cũ. Hiện nút chuyển ngay, không mở danh sách. Nếu đã lưu hai điểm riêng biệt, nút đổi điểm đang xem và giữ cả hai; GPA vẫn ưu tiên thực tế. Điểm thực tế do bạn nhập, điểm dự kiến dùng để mô phỏng.',
+        note: 'Nếu là các môn đã học, nhập điểm thật. Nếu là các môn chưa học, nhập điểm mà bạn dự đoán sẽ được',
       },
       {
         id: 'gpa',
         title: 'Theo dõi và mô phỏng GPA',
         description:
-          'Xem điểm trung bình thực tế, điểm dự kiến cuối kế hoạch và đặt mục tiêu điểm trung bình tích lũy. Điều chỉnh điểm dự kiến để xem kết quả mô phỏng thay đổi ngay.',
+          'Xem điểm trung bình thực tế, điểm dự kiến cuối kế hoạch và đặt mục tiêu điểm trung bình tích lũy. Điều chỉnh điểm dự kiến để xem kết quả dự đoán thay đổi ngay.',
         imageSrc: '/guides/academic/DuDoan-guide-5.png',
         imageAlt: 'Kết quả điểm trung bình dự kiến và ô mục tiêu điểm tích lũy',
-        note: 'Kết quả chỉ tham khảo theo dữ liệu và giả định bạn nhập, không phải bảng điểm chính thức hay xác nhận đủ điều kiện tốt nghiệp. Lưu kế hoạch và sao lưu định kỳ trước khi xóa dữ liệu trình duyệt.',
+        note: 'Kết quả chỉ là tham khảo, quan trọng là quá trình học bạn có đạt được số điểm đó hay không.',
       },
     ],
   },
@@ -126,7 +126,7 @@ export const guides = {
         id: 'create',
         title: 'Tạo mục tiêu học tập',
         description:
-          'Truy cập Mục tiêu học tập và nhấn Tạo mục tiêu ở đầu trang hoặc trong vùng chưa có mục tiêu để bắt đầu theo dõi việc học.',
+          'Truy cập Mục tiêu học tập và nhấn Tạo mục tiêu  để bắt đầu theo dõi việc học.',
         imageSrc: '/guides/goals/MucTieu-guide-1.png',
         imageAlt: 'Nút Tạo mục tiêu trên trang Mục tiêu học tập',
       },
@@ -138,7 +138,7 @@ export const guides = {
         imageSrc: '/guides/goals/MucTieu-guide-2.png',
         imageAlt:
           'Biểu mẫu tên, mô tả, ngày bắt đầu, ngày kết thúc và nhắc học',
-        note: 'Nhắc học chỉ hiển thị khi mở ứng dụng, không gửi thông báo nền. Mục tiêu không tự xuất hiện trong Lịch của tôi.',
+        note: 'Mục tiêu là do tự bạn đặt ra, không phải lộ trình học tập.',
       },
       {
         id: 'check-in',
@@ -148,7 +148,7 @@ export const guides = {
         imageSrc: '/guides/goals/MucTieu-guide-3.png',
         imageAlt:
           'Nút Điểm danh hôm nay và biểu tượng mở nhật ký trong thẻ mục tiêu',
-        note: 'Điểm danh và ghi chú là hai thao tác độc lập. Lưu ghi chú không tự điểm danh; bỏ điểm danh vẫn giữ ghi chú.',
+        note: 'Nếu bạn học thật thì điểm danh. Bạn học được gì, học hiểu quả ra sao thì viết nhật ký.',
       },
       {
         id: 'journal',
@@ -158,7 +158,7 @@ export const guides = {
         imageSrc: '/guides/goals/MucTieu-guide-4.png',
         imageAlt:
           'Nhật ký với ô ghi chú, mức độ hài lòng và nút Lưu ghi chú riêng',
-        note: 'Đánh giá 1–10 là cảm nhận cá nhân về buổi học, không phải điểm kiểm tra kiến thức.',
+        note: 'Đánh giá 1–10 là cảm nhận cá nhân về buổi học, đánh giá mức độ tự học của bạn để tự điều chỉnh.',
       },
     ],
   },
