@@ -122,6 +122,14 @@ MyUIT được tối ưu hóa để triển khai trên **[Vercel](https://vercel
 - **Output Directory:** Tự động quản lý bởi Next.js (`.next`)
 - **Biến môi trường:** Không yêu cầu bất kỳ biến môi trường bí mật hay chuỗi kết nối cơ sở dữ liệu máy chủ nào.
 
+### Thống kê khách truy cập
+
+MyUIT tích hợp **Vercel Web Analytics** trên bản production của Vercel. Để bắt đầu thu thập, mở dự án trên Vercel → **Analytics → Enable**, sau đó triển khai bản mã mới. Xem **Visitors** (khách truy cập ước tính) và **Page Views** (lượt xem trang) theo khoảng thời gian trong dashboard. Không cần thêm mã GA hay khóa bí mật. Bản local và preview không gửi thống kê.
+
+Số liệu chỉ có từ khi bật và triển khai, không khôi phục được lịch sử truy cập trước đó. Một người có thể được tính lại ở thời điểm hoặc thiết bị khác; đây không phải số người duy nhất tuyệt đối. Trình chặn quảng cáo cũng có thể làm thiếu lượt ghi nhận.
+
+Sự kiện chỉ thống kê trang truy cập: bỏ tham số URL, phần sau dấu `#` và thay mã mục tiêu/môn chi tiết bằng mẫu đường dẫn. Không gửi điểm số, ghi chú, nội dung mục tiêu hay tệp Excel từ bộ nhớ thiết bị; không thêm sự kiện theo dõi thao tác cá nhân. Xem [hướng dẫn chính thức](https://vercel.com/docs/analytics/quickstart) và [cách Vercel xác định khách truy cập](https://vercel.com/docs/analytics/privacy-policy). Việc bật dashboard và triển khai chưa được thực hiện tự động.
+
 ---
 
 ## 7. Sao lưu dữ liệu

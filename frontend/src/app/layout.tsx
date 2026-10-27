@@ -8,6 +8,7 @@ import { appearanceBootstrap } from '@/lib/appearance';
 import { AppearanceProvider } from '@/components/appearance-provider';
 import { StructuredData } from '@/components/structured-data';
 import { ROOT_METADATA } from '@/lib/seo-config';
+import { WebAnalytics } from '@/components/web-analytics';
 
 export const metadata: Metadata = ROOT_METADATA;
 
@@ -27,6 +28,7 @@ export default function RootLayout({
             <AppShell>{children}</AppShell>
           </AppProvider>
         </AppearanceProvider>
+        {process.env.VERCEL_ENV === 'production' && <WebAnalytics />}
       </body>
     </html>
   );

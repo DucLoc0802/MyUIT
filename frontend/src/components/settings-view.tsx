@@ -209,6 +209,16 @@ export function SettingsView() {
 
       {/* Section 2: Sao lưu & Khôi phục dữ liệu */}
       <section className="panel live-panel form-stack">
+        <h2>Thống kê truy cập</h2>
+        <p className="muted">
+          Bản chính thức trên Vercel dùng Vercel Web Analytics để thống kê khách
+          truy cập và lượt xem trang. Tham số URL và mã mục tiêu cá nhân được
+          loại bỏ khỏi địa chỉ gửi đi. Điểm số, ghi chú, nội dung mục tiêu và
+          tệp Excel không được gửi trong sự kiện thống kê. Dữ liệu học tập vẫn
+          được lưu trên thiết bị của bạn.
+        </p>
+      </section>
+      <section className="panel live-panel form-stack">
         <h2>Sao lưu & Khôi phục dữ liệu</h2>
         <p>
           Dữ liệu MyUIT được lưu trên trình duyệt hiện tại. Bạn có thể xuất bản
