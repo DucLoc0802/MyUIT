@@ -83,7 +83,10 @@ test('announcement uses session dismissal, per-release suppression, manual histo
   await expect(
     later.getByLabel('Không hiển thị lại thông báo này'),
   ).toBeChecked();
-  await later.getByRole('button', { name: 'Xem tất cả thay đổi' }).click();
+  await later.getByRole('button', { name: 'Đã hiểu', exact: true }).click();
+  await later
+    .getByRole('button', { name: 'Lịch sử cập nhật', exact: true })
+    .click();
   await expect(
     later.getByRole('dialog', { name: 'Lịch sử cập nhật' }),
   ).toBeVisible();

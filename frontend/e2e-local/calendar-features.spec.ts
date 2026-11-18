@@ -75,7 +75,9 @@ test('ICS preview, classification, import, reload, idempotency and revised file 
     await page
       .getByRole('button', { name: 'Nhập lịch ICS', exact: true })
       .click();
-    await page.getByLabel('Chọn tệp .ics', { exact: true }).setInputFiles({
+    const file = page.getByLabel('Chọn tệp .ics', { exact: true });
+    await expect(file).toBeEnabled();
+    await file.setInputFiles({
       name: 'synthetic.ics',
       mimeType: 'text/calendar',
       buffer: Buffer.from(text),

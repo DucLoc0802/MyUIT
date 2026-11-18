@@ -249,12 +249,6 @@ export function ReleaseExperience({ children }: { children: ReactNode }) {
                     );
                   })}
                 </ul>
-                <button
-                  className="release-history-link"
-                  onClick={() => setMode('history')}
-                >
-                  Xem tất cả thay đổi
-                </button>
               </>
             ) : (
               RELEASE_NOTES.map((release) => (

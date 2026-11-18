@@ -289,6 +289,9 @@ test('guide dismissal leaves import/save, course/grade and goal journal/check-in
   await page
     .getByRole('button', { name: 'Đã học hôm nay', exact: true })
     .click();
+  await expect(
+    page.getByRole('button', { name: 'Điểm danh hôm nay', exact: true }),
+  ).toBeVisible();
   const goal = (await snapshot(page)).goals![0] as {
     entries: { note: string; rating: number; checkedIn: boolean }[];
   };
