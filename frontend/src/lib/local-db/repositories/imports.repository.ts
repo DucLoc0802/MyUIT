@@ -14,7 +14,7 @@ function canonical(value: unknown): unknown {
 export class ImportsRepository {
   static async getLatestImport(): Promise<LocalTimetableImport | null> {
     const all =
-      await LocalDatabase.getAll<LocalTimetableImport>('timetable_imports');
+      (await LocalDatabase.getAll<LocalTimetableImport>('timetable_imports')).filter((item) => item.kind !== 'ics');
     if (all.length === 0) return null;
     all.sort(
       (a, b) =>

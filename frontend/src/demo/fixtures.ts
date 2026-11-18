@@ -1,4 +1,5 @@
 import { type Goal, shiftDate } from '@/lib/goals';
+import type { CalendarMetadata } from '../lib/calendar-model';
 import type { ImportedClass } from '../lib/personal-timetable';
 // Synthetic personal data, relative to the user's local date. Never official UIT data.
 export function createDemoGoals(today: string): Goal[] {
@@ -67,7 +68,7 @@ export function createDemoGoals(today: string): Goal[] {
     },
   ];
 }
-export interface DemoEvent {
+export interface DemoEvent extends CalendarMetadata {
   importedClass?: ImportedClass;
   id: string;
   title: string;

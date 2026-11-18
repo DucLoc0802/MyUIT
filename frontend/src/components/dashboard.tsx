@@ -19,6 +19,8 @@ import { Journal } from './journal';
 import './semester-planner.css';
 import './dashboard.css';
 import { dailyEditorial } from '@/lib/daily-editorial';
+import { UpcomingActivities } from './upcoming-activities';
+import { WinterMascot } from './seasonal-art';
 function subscribeClock(callback: () => void) {
   const timer = setInterval(callback, 60000);
   return () => clearInterval(timer);
@@ -67,7 +69,8 @@ export function Dashboard() {
   );
   return (
     <div className="overview-page">
-      <div className="overview-hero">
+      <div className="overview-hero winter-edge">
+        <WinterMascot />
         <PageHeading
           eyebrow={formatDate(today, {
             weekday: 'long',
@@ -77,7 +80,7 @@ export function Dashboard() {
           title="Kế hoạch hôm nay là gì?"
           description="Quản lý thời khóa biểu, lập phương án đăng ký học phần, tra cứu môn học và theo dõi kế hoạch học tập."
           action={
-            <Link href="/calendar" className="button primary">
+            <Link href="/calendar" className="button primary winter-button">
               <CalendarDays size={17} />
               Xem thời gian biểu
             </Link>
@@ -90,6 +93,7 @@ export function Dashboard() {
           <footer>-Lời nhắn của DuckLock-</footer>
         </blockquote>
       </div>
+      <UpcomingActivities />
       <div className="dashboard-grid">
         <section className="panel">
           <div className="panel-heading panel-heading-navy">

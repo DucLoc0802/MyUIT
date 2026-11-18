@@ -1,5 +1,12 @@
 'use client';
 import { useState, useEffect } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { ActivityCalendar } from './activity-calendar';
+import { ActivityDialog } from './activity-dialog';
+import { IcsImportDialog } from './ics-import-dialog';
+import { eventKind } from '@/lib/calendar-model';
+import { inferPeriods } from '@/lib/academic-periods';
+import './calendar-features.css';
 import {
   CalendarDays,
   ChevronLeft,
@@ -42,6 +49,7 @@ export function CalendarView() {
     loadEvents,
     eventsLoading,
     eventsError,
+    eventsWarnings,
     eventConflicts,
     user,
     busy,
@@ -49,8 +57,61 @@ export function CalendarView() {
     notify,
     cancelledEvents,
   } = useApp();
-  const [date, setDate] = useState(today);
-  const [view, setView] = useState<'week' | 'day' | 'month'>('week');
+  const query = useSearchParams();
+  const queryDate = query.get('date');
+  const initialDate =
+    queryDate &&
+    /^\d{4}-\d{2}-\d{2}$/.test(queryDate) &&
+    Number.isFinite(Date.parse(queryDate))
+      ? queryDate
+      : today;
+  const [date, setDate] = useState(initialDate);
+  const [view, setView] = useState<'week' | 'day' | 'month'>(
+    queryDate ? 'day' : 'week',
+  );
+  const [tab, setTab] = useState<'teaching' | 'activity'>(
+    query.get('view') === 'activity' ? 'activity' : 'teaching',
+  );
+  const [icsOpen, setIcsOpen] = useState(false);
+  const [activity, setActivity] = useState<{
+    event: DemoEvent;
+    existing: boolean;
+  } | null>(null);
+  const [requestedDismissed, setRequestedDismissed] = useState(false);
+  const requestedEvent = !requestedDismissed
+    ? events.find((e) => e.id === query.get('event'))
+    : undefined;
+  const activeActivity =
+    activity ??
+    (requestedEvent ? { event: requestedEvent, existing: true } : null);
+  function addActivity(day = date) {
+    setActivity({
+      existing: false,
+      event: {
+        id: crypto.randomUUID(),
+        title: '',
+        date: day,
+        start: '09:00',
+        end: '10:00',
+        location: '',
+        category: 'personal',
+        kind: 'personal',
+      },
+    });
+  }
+  function selectEvent(event: DemoEvent) {
+    if (eventKind(event) !== 'teaching' || event.ics)
+      setActivity({ event, existing: true });
+    else setSelected(event);
+  }
+  const teaching = events.filter((e) => eventKind(e) === 'teaching');
+  const activities = events.filter((e) => eventKind(e) !== 'teaching');
+  const outsidePeriods = teaching.filter(
+    (e) =>
+      !e.importedClass?.periods?.length &&
+      (!inferPeriods(e.start, e.end).length ||
+        (e.endDate && e.endDate !== e.date)),
+  );
   const [draft, setDraft] = useState<DemoEvent | null>(null);
   const [error, setError] = useState('');
   const [selected, setSelected] = useState<DemoEvent | null>(null);
@@ -105,7 +166,7 @@ export function CalendarView() {
             start: '07:30',
             end: '08:15',
             location: '',
-            category: 'personal',
+            category: 'class',
           },
     );
   }
@@ -146,7 +207,7 @@ export function CalendarView() {
           ? '23:59'
           : `${String(hour + 1).padStart(2, '0')}:${time.slice(3, 5)}`),
       location: '',
-      category: 'personal',
+      category: 'class',
     });
   }
   const conflictIds =
@@ -170,10 +231,43 @@ export function CalendarView() {
       <PageHeading
         eyebrow="SẮP XẾP THỜI GIAN"
         title="Lịch của tôi"
-        description="Theo dõi lớp học và hoạt động theo từng tuần, từng tiết."
-        action={<AddButton onClick={() => openEvent()}>Thêm sự kiện</AddButton>}
+        description="Thời khóa biểu theo tiết UIT và lịch hoạt động theo giờ thực tế."
+        action={
+          <AddButton
+            onClick={() => (tab === 'teaching' ? openEvent() : addActivity())}
+          >
+            {tab === 'teaching' ? 'Thêm buổi học' : 'Thêm hoạt động'}
+          </AddButton>
+        }
       />
-      {mode === 'api' && (
+      <div
+        className="segmented calendar-main-tabs"
+        role="tablist"
+        aria-label="Loại lịch"
+      >
+        <button
+          role="tab"
+          aria-selected={tab === 'teaching'}
+          className={tab === 'teaching' ? 'selected' : ''}
+          onClick={() => setTab('teaching')}
+        >
+          Thời khóa biểu
+        </button>
+        <button
+          role="tab"
+          aria-selected={tab === 'activity'}
+          className={tab === 'activity' ? 'selected' : ''}
+          onClick={() => setTab('activity')}
+        >
+          Lịch hoạt động
+        </button>
+      </div>
+      {tab === 'teaching' && (
+        <button className="button secondary" onClick={() => setIcsOpen(true)}>
+          Nhập lịch ICS
+        </button>
+      )}
+      {mode === 'api' && tab === 'teaching' && (
         <Link href="/registration-plans" className="button secondary">
           Kế hoạch đăng ký & nhập thời khóa biểu
         </Link>
@@ -256,7 +350,7 @@ export function CalendarView() {
       </div>
       <p className="calendar-zone">
         Múi giờ: {user?.timezone ?? 'Asia/Ho_Chi_Minh'} · Sự kiện bắt đầu và kết
-        thúc trong cùng ngày.
+        thúc theo giờ thực tế đã lưu.
       </p>
       {eventsError && (
         <div className="warning-callout" role="alert">
@@ -276,28 +370,71 @@ export function CalendarView() {
           Đang tải lịch…
         </p>
       )}
+      {eventsWarnings.map((message) => (
+        <p className="warning-callout" key={message} role="alert">
+          {message} Bản gốc vẫn được giữ; các sự kiện khác tiếp tục hiển thị.
+        </p>
+      ))}
       {!eventsError && conflictIds.length > 0 && (
         <p className="warning-callout">
           <Info size={16} />
-          Có sự kiện trùng giờ trong khoảng đang xem. Bạn vẫn có thể lưu lịch cá
-          nhân.
+          Có sự kiện trùng giờ giữa các lịch. Không sự kiện nào bị tự động thay
+          đổi.
+        </p>
+      )}
+      {!eventsError && eventConflicts.length > 0 && (
+        <details className="warning-callout">
+          <summary>Xem các khoảng giờ bị trùng</summary>
+          {eventConflicts.slice(0, 30).map((c) => {
+            const a = events.find((e) => e.id === c.first),
+              b = events.find((e) => e.id === c.second);
+            return a && b ? (
+              <p key={`${a.id}:${b.id}`}>
+                {a.date}: {a.title} ({a.start}–{a.end}) trùng {b.title} (
+                {b.start}–{b.end}).
+              </p>
+            ) : null;
+          })}
+        </details>
+      )}
+      {events.some((e) => e.endUnknown) && (
+        <p className="warning-callout">
+          Có sự kiện chưa rõ giờ kết thúc; chưa đủ dữ liệu để kiểm tra toàn bộ
+          xung đột.
         </p>
       )}
       {!eventsError &&
         !eventsLoading &&
-        !events.some((e) => days.includes(e.date)) && (
+        !(tab === 'teaching' ? teaching : activities).some((e) =>
+          days.includes(e.date),
+        ) && (
           <p className="calendar-empty" role="status">
-            Chưa có sự kiện trong khoảng này. Chọn một ô lịch hoặc «Thêm sự
-            kiện» để bắt đầu.
+            {tab === 'teaching'
+              ? 'Chưa có buổi học trong khoảng thời gian này.'
+              : 'Chưa có hoạt động nào. Hãy thêm lịch thi, deadline hoặc sự kiện cá nhân.'}
           </p>
         )}
-      {view !== 'month' ? (
+      {tab === 'activity' ? (
+        <ActivityCalendar
+          days={days}
+          date={date}
+          today={today}
+          events={eventsError ? [] : activities}
+          view={view}
+          onSelect={selectEvent}
+          onCreate={addActivity}
+        />
+      ) : view !== 'month' ? (
         <PersonalTimetable
           days={days}
           today={today}
-          events={eventsError ? [] : events}
+          events={
+            eventsError
+              ? []
+              : teaching.filter((e) => !outsidePeriods.includes(e))
+          }
           conflictIds={conflictIds}
-          onSelect={setSelected}
+          onSelect={selectEvent}
           onCreate={createAt}
         />
       ) : (
@@ -305,13 +442,47 @@ export function CalendarView() {
           days={days}
           month={date.slice(0, 7)}
           today={today}
-          events={eventsError ? [] : events}
+          events={eventsError ? [] : teaching}
           conflictIds={conflictIds}
           onSelect={(event) => {
             setError('');
-            setSelected(event);
+            selectEvent(event);
           }}
           onCreate={(day) => createAt(day, '09:00')}
+        />
+      )}
+      {tab === 'teaching' && outsidePeriods.length > 0 && (
+        <section className="activity-agenda">
+          <h3>Buổi học ngoài khung tiết</h3>
+          <p className="field-help">
+            Giữ nguyên giờ thực tế; không quy đổi sang số tiết.
+          </p>
+          {outsidePeriods.map((e) => (
+            <button
+              className="activity-entry kind-teaching"
+              key={e.id}
+              onClick={() => selectEvent(e)}
+            >
+              <strong>{e.title}</strong>
+              <span>
+                {formatDate(e.date)} ·{' '}
+                {e.allDay ? 'Cả ngày' : `${e.start}–${e.end}`} ·{' '}
+                {e.location || 'Chưa có địa điểm'}
+              </span>
+            </button>
+          ))}
+        </section>
+      )}
+      {icsOpen && <IcsImportDialog onClose={() => setIcsOpen(false)} />}
+      {activeActivity && (
+        <ActivityDialog
+          key={activeActivity.event.id}
+          initial={activeActivity.event}
+          existing={activeActivity.existing}
+          onClose={() => {
+            setActivity(null);
+            setRequestedDismissed(true);
+          }}
         />
       )}
       {!eventsError && cancelledEvents.some((e) => days.includes(e.date)) && (
@@ -392,9 +563,11 @@ export function CalendarView() {
       <div className="info-callout">
         <CalendarDays size={19} />
         <span>
-          {mode === 'demo'
-            ? 'Sự kiện trong bản trải nghiệm chỉ được giữ trong phiên hiện tại.'
-            : 'Sự kiện mới chỉ áp dụng cho các ngày đã chọn trong tuần đang xem. Lịch cũ và lớp từ tệp UIT vẫn giữ nguyên.'}
+          {tab === 'activity'
+            ? 'Lịch thi, deadline và hoạt động dùng giờ thực tế. Deadline là mốc đến hạn; hoàn thành không xóa lịch sử.'
+            : mode === 'demo'
+              ? 'Sự kiện trong bản trải nghiệm chỉ được giữ trong phiên hiện tại.'
+              : 'Sự kiện mới chỉ áp dụng cho các ngày đã chọn trong tuần đang xem. Lịch cũ và lớp từ tệp UIT vẫn giữ nguyên.'}
         </span>
       </div>
       {selected && (
@@ -703,12 +876,12 @@ export function CalendarView() {
               ? draft.editOccurrence
                 ? 'Sửa lần diễn ra'
                 : 'Chỉnh sửa sự kiện'
-              : 'Thêm sự kiện'
+              : 'Thêm buổi học'
           }
           description={
             mode === 'demo'
               ? 'Sự kiện minh họa được lưu trong bộ nhớ phiên.'
-              : 'Sự kiện được lưu vào tài khoản. Trùng giờ có cảnh báo và vẫn được phép lưu.'
+              : 'Buổi học được lưu trên thiết bị. Trùng giờ có cảnh báo và vẫn được phép lưu.'
           }
         >
           <WeeklyEventEditor

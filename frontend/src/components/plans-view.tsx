@@ -39,6 +39,8 @@ import { semesterConflictIds } from '@/lib/semester-timetable';
 import { selectionValidation } from '@/lib/section-groups';
 import { CourseCodeTools } from './course-code-tools';
 import { UitImportDialog } from './uit-import-dialog';
+import { PlanComparisonDialog } from './plan-comparison-dialog';
+import { useUpdateBlocker } from './use-update-blocker';
 import { localImportPreview } from '@/lib/uit-import';
 import { ConfirmationManagementDialog } from './confirmation-management-dialog';
 import { RegistrationConfirmationDialog } from './registration-confirmation-dialog';
@@ -129,6 +131,7 @@ export function PlansView() {
   const [tab, setTab] = useState<'selection' | 'calendar'>('selection');
   const [importOpen, setImportOpen] = useState(false),
     [savedOpen, setSavedOpen] = useState(false),
+    [comparisonOpen, setComparisonOpen] = useState(false),
     [confirmPlan, setConfirmPlan] = useState<SavedPlan | null>(null);
   const [toolsOpen, setToolsOpen] = useState(false);
   const [lifecycleTarget, setLifecycleTarget] =
@@ -195,6 +198,7 @@ export function PlansView() {
     sourceCredits = selectedSourceCredits(sections, codes),
     limit = source === 'imported' ? 30 : 50;
   const saved = !dirty && !!planId;
+  useUpdateBlocker(busy || dirty || importOpen || scheduleLoading || previewLoading);
   const confirmedCount = activePlan?.registeredCodes?.length ?? 0;
   const confirmed = confirmedCount > 0 || !!activePlan?.confirmed;
   const sourceId = source === 'imported' ? (imported?.id ?? '') : 'calendar',
@@ -1234,6 +1238,7 @@ export function PlansView() {
               </p>
             </div>
             <div className="planner-toolbar-actions">
+              <button className="button secondary" disabled={busy} onClick={() => setComparisonOpen(true)}>So sánh phương án</button>
               <button
                 className="button secondary"
                 disabled={busy}
@@ -1488,6 +1493,7 @@ export function PlansView() {
           }}
         />
       )}
+      {comparisonOpen && <PlanComparisonDialog onClose={() => setComparisonOpen(false)} />}
       <Modal
         pending={busy}
         open={savedOpen}

@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
+import { useUpdateBlocker } from './use-update-blocker';
 import { api } from '@/lib/api';
 import {
   searchAcademicCatalog,
@@ -99,6 +100,7 @@ export function SemesterPlanner({
   const [error, setError] = useState(''),
     [pending, setPending] = useState(false),
     [dirty, setDirty] = useState(false);
+  useUpdateBlocker(dirty || pending);
   const [retry, setRetry] = useState(0);
   const [picker, setPicker] = useState<number | null>(null),
     [query, setQuery] = useState(''),

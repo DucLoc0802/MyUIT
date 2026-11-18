@@ -46,6 +46,7 @@ interface AppState {
   cancelledEvents: DemoEvent[];
   eventsLoading: boolean;
   eventsError: string;
+  eventsWarnings: string[];
   eventConflicts: { first: string; second: string }[];
   displayName: string;
   academicProfile: boolean;
@@ -81,9 +82,12 @@ async function fetchWorkspace(from: string, to: string) {
   const profile = await ProfileRepository.getProfile();
   const [goals, events, workspace] = await Promise.all([
     api<Goal[]>('/goals'),
-    api<{ items: DemoEvent[]; cancelledOccurrences?: DemoEvent[] }>(
-      `/events?from=${from}&to=${to}`,
-    ),
+    api<{
+      items: DemoEvent[];
+      cancelledOccurrences?: DemoEvent[];
+      conflicts: { first: string; second: string }[];
+      warnings?: string[];
+    }>(`/events?from=${from}&to=${to}`),
     api<{ preferences: Preferences }>('/users/me/workspace'),
   ]);
   return {
@@ -92,6 +96,8 @@ async function fetchWorkspace(from: string, to: string) {
     goals,
     events: events.items,
     cancelledEvents: events.cancelledOccurrences ?? [],
+    conflicts: events.conflicts,
+    warnings: events.warnings ?? [],
   };
 }
 export function AppProvider({
@@ -124,6 +130,7 @@ export function AppProvider({
   const [notice, setNotice] = useState('');
   const [eventsLoading, setEventsLoading] = useState(false);
   const [eventsError, setEventsError] = useState('');
+  const [eventsWarnings, setEventsWarnings] = useState<string[]>([]);
   const [eventConflicts, setEventConflicts] = useState<
     { first: string; second: string }[]
   >([]);
@@ -147,6 +154,7 @@ export function AppProvider({
           items: DemoEvent[];
           cancelledOccurrences?: DemoEvent[];
           conflicts: { first: string; second: string }[];
+          warnings?: string[];
         }>(`/events?from=${from}&to=${to}`);
         if (
           generation === workspaceGeneration.current &&
@@ -155,6 +163,7 @@ export function AppProvider({
           setEvents(result.items);
           setCancelledEvents(result.cancelledOccurrences ?? []);
           setEventConflicts(result.conflicts);
+          setEventsWarnings(result.warnings ?? []);
         }
       } catch (issue) {
         if (
@@ -186,7 +195,8 @@ export function AppProvider({
       setGoals(data.goals);
       setEvents(data.events);
       setCancelledEvents(data.cancelledEvents);
-      setEventConflicts([]);
+      setEventConflicts(data.conflicts);
+      setEventsWarnings(data.warnings);
       setEventsError('');
     },
     [],
@@ -380,6 +390,7 @@ export function AppProvider({
         eventsLoading,
         cancelledEvents,
         eventsError,
+        eventsWarnings,
         eventConflicts,
         displayName,
         academicProfile,
@@ -500,7 +511,11 @@ export function AppProvider({
         </div>
       )}
       {!ready && (
-        <div className="data-loading-overlay" role="status" aria-label="Đang mở dữ liệu trên thiết bị">
+        <div
+          className="data-loading-overlay"
+          role="status"
+          aria-label="Đang mở dữ liệu trên thiết bị"
+        >
           <div className="empty-state">Đang mở dữ liệu trên thiết bị…</div>
         </div>
       )}

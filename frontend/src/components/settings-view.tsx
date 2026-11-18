@@ -16,6 +16,10 @@ import {
 import { FileJson, FileText, Download, Upload } from 'lucide-react';
 import { PreferencesRepository } from '@/lib/local-db/repositories/preferences.repository';
 import { MAX_BACKUP_BYTES } from '@/lib/backup-validation';
+import { useUpdateBlocker } from './use-update-blocker';
+import { PwaSettings } from './pwa-client';
+import { ReleaseSettings } from './release-experience';
+import { SeasonalSettings } from './seasonal-provider';
 
 function Toggle({
   label,
@@ -77,6 +81,7 @@ export function SettingsView() {
   } | null>(null);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
+  useUpdateBlocker(pending || !!restoreText || restoreModalOpen);
 
   useEffect(() => {
     if (mode !== 'api') return;
@@ -112,7 +117,14 @@ export function SettingsView() {
     await run(async () => {
       const next = { ...preferences, [key]: !preferences[key] };
       if (mode === 'demo') setDemoPreferences(next);
-      else {
+      else if (key === 'reducedMotion') {
+        // Local preferences also contain appearance/layout metadata. Persist only
+        // this flag instead of sending the whole record to the legacy validator.
+        await PreferencesRepository.updatePreferences({
+          reducedMotion: next.reducedMotion,
+        });
+        await reload();
+      } else {
         if (!workspace) return;
         const value = await api<WorkspaceResponse>(
           '/users/me/workspace/preferences',
@@ -156,6 +168,9 @@ export function SettingsView() {
         description="Tùy chọn giao diện, sao lưu phục hồi dữ liệu và kiểm soát thông tin cá nhân."
       />
 
+      <PwaSettings />
+      <ReleaseSettings />
+      <SeasonalSettings />
       {/* Section 1: Giao diện */}
       <section className="panel live-panel form-stack">
         <h2>Giao diện</h2>

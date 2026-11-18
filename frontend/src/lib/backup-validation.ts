@@ -1,4 +1,5 @@
 import type { BackupPayload } from './backup.ts';
+import { validateCalendarExtensions } from './calendar-validation.ts';
 import {
   emptyPlan,
   validatePlan,
@@ -126,6 +127,8 @@ export function validateBackupPayload(value: unknown): BackupPayload {
   const goals = records(data.goals, 'goals');
   const catalogs = new Map<string, Set<string>>();
   for (const catalog of imports) {
+    if (catalog.kind !== undefined && catalog.kind !== 'ics') fail('Loại nguồn lịch không hợp lệ.');
+    if (catalog.kind === 'ics' && (!Array.isArray(catalog.sections) || catalog.sections.length || typeof catalog.importedAt !== 'string' || !Number.isFinite(Date.parse(catalog.importedAt)) || catalog.warnings !== undefined && (!Array.isArray(catalog.warnings) || catalog.warnings.some((w) => typeof w !== 'string')))) fail('Nguồn ICS trong sao lưu không hợp lệ.');
     if (
       typeof catalog.fileName !== 'string' ||
       !Array.isArray(catalog.sections) ||
@@ -232,7 +235,7 @@ export function validateBackupPayload(value: unknown): BackupPayload {
   }
   for (const event of events) {
     if (
-      !['personal', 'study', 'meeting', 'class'].includes(
+      !['personal', 'study', 'meeting', 'class', 'academic'].includes(
         String(event.category),
       )
     )
@@ -242,11 +245,12 @@ export function validateBackupPayload(value: unknown): BackupPayload {
       !date(event.date) ||
       typeof event.start !== 'string' ||
       typeof event.end !== 'string' ||
-      !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.start) ||
-      !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.end) ||
-      event.start >= event.end
+      !(event.ics || event.schemaVersion === 2 ? /^([01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/ : /^([01]\d|2[0-3]):[0-5]\d$/).test(event.start) ||
+      !(event.ics || event.schemaVersion === 2 ? /^([01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/ : /^([01]\d|2[0-3]):[0-5]\d$/).test(event.end) ||
+      ((!event.kind && !event.ics) || (!event.endUnknown && event.kind !== 'deadline' && !event.ics && (!event.endDate || event.endDate === event.date))) && event.start >= event.end
     )
       fail('Ngày hoặc giờ sự kiện trong sao lưu không hợp lệ.');
+    validateCalendarExtensions(event as unknown as import('./local-db/types.ts').LocalEvent, data.timetableImports);
     if (
       event.registrationPlanId &&
       !planIds.has(String(event.registrationPlanId))

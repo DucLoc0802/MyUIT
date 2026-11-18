@@ -23,6 +23,7 @@ import { useApp } from './app-provider';
 import { SidebarHint } from './sidebar-hint';
 import { AppFooter } from './app-footer';
 import { UitLogo } from './uit-logo';
+import { LogoHat, SnowfallLayer } from './seasonal-art';
 import {
   setSidebarCollapsed,
   sidebarSnapshot,
@@ -65,7 +66,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           aria-label="MyUIT · Tổng quan"
           onClick={() => setMobile(false)}
         >
-          <UitLogo />
+          <span className="winter-logo"><UitLogo /><LogoHat /></span>
           <span className="sidebar-label">
             My<span className="brand-accent">UIT</span>
           </span>
@@ -151,6 +152,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </Dialog.Content>
         </Dialog.Portal>
         <div className="main-column">
+          <SnowfallLayer />
           <header className="topbar">
             <div className="breadcrumb">
               <Dialog.Trigger asChild>

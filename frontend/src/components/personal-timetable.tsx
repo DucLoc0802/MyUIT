@@ -49,9 +49,7 @@ export function PersonalTimetable({
       className={`personal-timetable ${days.length === 1 ? 'personal-day' : ''}`}
     >
       <p className="calendar-zone">
-        Lớp học và hoạt động trong cùng lịch. Vị trí theo khung tham chiếu; giờ
-        thực tế của hoạt động được ghi trên thẻ. Bấm ô trống để thêm, vuốt ngang
-        để xem đủ ngày.
+        Buổi học theo tiết UIT. Bấm ô trống để thêm buổi học, vuốt ngang để xem đủ ngày.
       </p>
       <div
         className="semester-scroll"

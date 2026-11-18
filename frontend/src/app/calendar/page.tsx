@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Suspense } from 'react';
 import { CalendarView } from '@/components/calendar-view';
 export const metadata: Metadata = {
   title: 'Quản lý thời khóa biểu UIT',
@@ -6,5 +7,5 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 export default function Page() {
-  return <CalendarView />;
+  return <Suspense fallback={<p>Đang mở lịch…</p>}><CalendarView /></Suspense>;
 }

@@ -1,4 +1,5 @@
 import type { StoreName } from './types';
+import { beginLocalWrite } from '../update-safety.ts';
 
 export const LOCAL_STORES: StoreName[] = [
   'profile',
@@ -122,6 +123,7 @@ export class LocalDatabase {
     const db = await openDB();
     return new Promise<T>((resolve, reject) => {
       const tx = db.transaction(stores, mode);
+      const release = mode === 'readwrite' ? beginLocalWrite() : () => {};
       let result: T, failure: unknown;
       const touched = new Set<StoreName>();
       const context: LocalTransaction = {
@@ -144,15 +146,18 @@ export class LocalDatabase {
         },
       };
       tx.oncomplete = () => {
+        release();
         resolve(result);
         touched.forEach(changed);
       };
-      tx.onabort = () =>
+      tx.onabort = () => {
+        release();
         reject(
           failure ??
             tx.error ??
             new Error('Giao dịch lưu bị hủy. Dữ liệu cũ được giữ nguyên.'),
         );
+      };
       tx.onerror = () => {
         failure ??= tx.error;
       };

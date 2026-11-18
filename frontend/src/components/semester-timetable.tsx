@@ -22,10 +22,14 @@ export function SemesterTimetable({
   sections,
   events,
   conflictIds,
+  includeSunday = false,
+  differentCodes = [],
 }: {
   sections: PlannerSection[];
   events: SemesterEvent[];
   conflictIds: string[];
+  includeSunday?: boolean;
+  differentCodes?: string[];
 }) {
   const [detailIds, setDetailIds] = useState<string[] | null>(null);
   const [sectionDetail, setSectionDetail] = useState<PlannerSection | null>(
@@ -57,6 +61,7 @@ export function SemesterTimetable({
         : undefined;
     return (
       <UniversityClassCard
+        className={differentCodes.includes(section.code) ? 'comparison-different' : ''}
         key={pattern.id}
         section={section}
         periods={pattern.periods}
@@ -99,16 +104,16 @@ export function SemesterTimetable({
           </caption>
           <colgroup>
             <col className="semester-period-column" />
-            {Array.from({ length: 6 }, (_, i) => (
+            {Array.from({ length: includeSunday ? 7 : 6 }, (_, i) => (
               <col key={i} />
             ))}
           </colgroup>
           <thead>
             <tr>
               <th scope="col">Tiết</th>
-              {Array.from({ length: 6 }, (_, i) => (
+              {Array.from({ length: includeSunday ? 7 : 6 }, (_, i) => (
                 <th scope="col" key={i}>
-                  Thứ {i + 2}
+                  {i === 6 ? 'Chủ nhật' : `Thứ ${i + 2}`}
                 </th>
               ))}
             </tr>
@@ -122,7 +127,7 @@ export function SemesterTimetable({
                 <th scope="row">
                   <AcademicPeriodLabel period={period} />
                 </th>
-                {Array.from({ length: 6 }, (_, i) => {
+                {Array.from({ length: includeSunday ? 7 : 6 }, (_, i) => {
                   const cluster = clusters.find(
                     (c) =>
                       c.weekday === i + 1 &&

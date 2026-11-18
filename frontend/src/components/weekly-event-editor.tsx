@@ -172,7 +172,7 @@ export function WeeklyEventEditor({
         Phân loại
         <select
           value={category}
-          disabled={!!draft.editOccurrence}
+          disabled={!!draft.editOccurrence || draft.category === 'class'}
           onChange={(e) => setCategory(e.target.value as DemoEvent['category'])}
         >
           <option value="personal">Cá nhân</option>

@@ -362,12 +362,14 @@ test('manual academic grades, term count and target survive save and reload', as
   ).toBeHidden();
 });
 
-test('weekly personal events persist across year boundaries and update the dashboard', async ({
+test('weekly teaching events persist across year boundaries and update the dashboard', async ({
   page,
 }) => {
   await page.goto('/calendar');
   await selectCalendarDate(page, '2026-12-30');
-  await page.getByRole('button', { name: 'Thêm sự kiện', exact: true }).click();
+  await page
+    .getByRole('button', { name: 'Thêm buổi học', exact: true })
+    .click();
   const dialog = page.getByRole('dialog');
   await dialog
     .getByLabel('Tên sự kiện')
@@ -478,6 +480,14 @@ test('saved registration survives closing and reopening an isolated browser prof
   try {
     const page = context.pages()[0]!;
     await page.goto('http://127.0.0.1:3410/registration-plans');
+    // This manually launched persistent profile does not inherit the ordinary
+    // post-announcement fixture. Complete the actual first-visit flow explicitly.
+    const announcement = page.getByRole('dialog', { name: 'MyUIT có gì mới?' });
+    await expect(announcement).toBeVisible();
+    await announcement.getByLabel('Không hiển thị lại thông báo này').check();
+    await announcement
+      .getByRole('button', { name: 'Đã hiểu', exact: true })
+      .click();
     await page
       .getByRole('button', { name: 'Nhập tệp UIT', exact: true })
       .click();

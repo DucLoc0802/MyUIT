@@ -4,7 +4,7 @@ export interface TimeInterval {
   end: string;
 }
 export const minutes = (time: string) =>
-  Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5));
+  Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5)) + Number(time.slice(6,8) || 0) / 60;
 // Presentation only: half-open wall-time intervals are arranged into lanes.
 // Recurrence expansion and authoritative conflict validation stay on the API.
 export function arrangeIntervals<T extends TimeInterval>(events: T[]) {

@@ -39,10 +39,13 @@ await cp(
   { recursive: true },
 );
 await mkdir(join(destination, 'scripts'), { recursive: true });
-await cp(
-  join(root, 'scripts', 'verify-frontend-source.mjs'),
-  join(destination, 'scripts', 'verify-frontend-source.mjs'),
-);
+for (const script of [
+  'verify-frontend-source.mjs',
+  'build-frontend.mjs',
+  'service-worker.js',
+]) {
+  await cp(join(root, 'scripts', script), join(destination, 'scripts', script));
+}
 const forbidden = [];
 async function scan(path) {
   for (const entry of await readdir(path, { withFileTypes: true })) {

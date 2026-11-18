@@ -1,0 +1,137 @@
+/* Generated with each production build. Only same-origin app resources are cached. */
+const VERSION = '__MYUIT_VERSION__';
+const CACHE = 'myuit-app-' + VERSION;
+const PRECACHE = /*__MYUIT_PRECACHE__*/ [];
+function preserveWorkerLocation(response, request) {
+  // Turbopack carries bootstrap configuration in the worker URL fragment.
+  // Cached Response.url lacks that fragment. A synthetic response has no URL,
+  // so the browser keeps the original worker URL including its configuration.
+  return request.destination === 'worker' ||
+    request.destination === 'sharedworker'
+    ? new Response(response.body, {
+        status: response.status,
+        statusText: response.statusText,
+        headers: response.headers,
+      })
+    : response;
+}
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    (async () => {
+      const cache = await caches.open(CACHE);
+      // A failed app shell prevents activation; no partial-success offline promise.
+      try {
+        for (const path of PRECACHE) {
+          const response = await fetch(new Request(path, { cache: 'reload' }));
+          if (!response.ok) throw new Error('Precache failed: ' + path);
+          await cache.put(path, response);
+        }
+      } catch (error) {
+        await caches.delete(CACHE);
+        throw error;
+      }
+    })(),
+  );
+});
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    (async () => {
+      // Keep one previous version for a tab still using its immutable chunks.
+      const keys = (await caches.keys()).filter((k) =>
+        k.startsWith('myuit-app-'),
+      );
+      const previous = keys.filter((k) => k !== CACHE).at(-1);
+      await Promise.all(
+        keys
+          .filter((k) => k !== CACHE && k !== previous)
+          .map((k) => caches.delete(k)),
+      );
+      await self.clients.claim();
+    })(),
+  );
+});
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'ACTIVATE_SAFELY')
+    event.waitUntil(
+      (async () => {
+        const clients = await self.clients.matchAll({
+          type: 'window',
+          includeUncontrolled: true,
+        });
+        // A page must first check its dirty state and outstanding writes. Other tabs
+        // must be closed, including uncontrolled tabs, before replacing this worker.
+        if (clients.length === 1) await self.skipWaiting();
+        else event.source?.postMessage({ type: 'UPDATE_BLOCKED' });
+      })(),
+    );
+});
+self.addEventListener('fetch', (event) => {
+  const request = event.request,
+    url = new URL(request.url);
+  if (
+    request.method !== 'GET' ||
+    url.origin !== self.location.origin ||
+    url.pathname === '/sw.js'
+  )
+    return;
+  const documentRequest = request.mode === 'navigate';
+  const staticRequest = url.pathname.startsWith('/_next/static/');
+  const rsc = request.headers.get('RSC') === '1';
+  const knownRoute =
+    PRECACHE.includes(url.pathname) && !url.pathname.includes('.');
+  const detailRoute = /^\/(?:goals|courses)\/[^/]+$/.test(url.pathname);
+  if (!documentRequest && !staticRequest && !rsc) return;
+  event.respondWith(
+    (async () => {
+      const cache = await caches.open(CACHE);
+      if (staticRequest) {
+        const cached = await cache.match(request);
+        if (cached) return preserveWorkerLocation(cached, request);
+        // An older tab may need a chunk from the previous build.
+        for (const key of (await caches.keys()).filter(
+          (k) => k.startsWith('myuit-app-') && k !== CACHE,
+        )) {
+          const old = await (await caches.open(key)).match(request);
+          if (old) return preserveWorkerLocation(old, request);
+        }
+      }
+      if (documentRequest && (knownRoute || detailRoute)) {
+        const cached = await cache.match(url.pathname);
+        if (cached) return cached;
+      }
+      try {
+        const response = await fetch(request);
+        if (
+          documentRequest &&
+          detailRoute &&
+          response.ok &&
+          response.headers.get('X-MyUIT-Build') === VERSION
+        ) {
+          await cache.put(url.pathname, response.clone());
+          const pages = (await cache.keys()).filter((r) =>
+            /^\/(?:goals|courses)\/[^/]+$/.test(new URL(r.url).pathname),
+          );
+          await Promise.all(
+            pages
+              .slice(0, Math.max(0, pages.length - 30))
+              .map((r) => cache.delete(r)),
+          );
+        }
+        // Never inject a different build's RSC tree into the currently running UI.
+        if (rsc && response.headers.get('X-MyUIT-Build') !== VERSION)
+          return Response.error();
+        return preserveWorkerLocation(response, request);
+      } catch {
+        if (documentRequest)
+          return new Response(
+            '<!doctype html><html lang="vi"><meta charset="utf-8"><title>MyUIT ngoại tuyến</title><h1>Trang này chưa có sẵn ngoại tuyến</h1><p>Hãy kết nối mạng để tải trang. Dữ liệu cục bộ của bạn vẫn được giữ.</p><a href="/">Về MyUIT</a></html>',
+            {
+              status: 503,
+              headers: { 'Content-Type': 'text/html; charset=utf-8' },
+            },
+          );
+        return Response.error();
+      }
+    })(),
+  );
+});

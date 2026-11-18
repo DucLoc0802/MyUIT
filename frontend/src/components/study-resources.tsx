@@ -29,8 +29,8 @@ export function StudyResources({
         </p>
       ) : (
         <ul className="study-resources-grid">
-          {ordered.map((resource) => (
-            <li key={resource.id} className="study-resource-item">
+          {ordered.map((resource, index) => (
+            <li key={resource.id} className={`study-resource-item${index === 0 || index === 3 ? ' winter-corner' : ''}`}>
               <a
                 className="study-resource-card"
                 href={resource.url}

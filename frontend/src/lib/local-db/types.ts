@@ -1,4 +1,5 @@
 import type { PlanAttempt } from '../../domain/academic/semester-plan.rules.ts';
+import type { CalendarMetadata } from '../calendar-model.ts';
 import type { DailyEntry, GoalStatus } from '../goals.ts';
 import type { PlannerSection, SavedPlan } from '../registration-planner.ts';
 import type { TimetableSourceSheet } from '../../domain/timetable/timetable-core.ts';
@@ -76,6 +77,8 @@ export interface LocalRegistrationPlan {
 }
 
 export interface LocalTimetableImport {
+  kind?: 'ics';
+  warnings?: string[];
   id: string;
   fileName: string;
   filename?: string;
@@ -88,7 +91,7 @@ export interface LocalTimetableImport {
   localSource?: TimetableSourceSheet[];
 }
 
-export interface LocalEvent {
+export interface LocalEvent extends CalendarMetadata {
   id: string;
   title: string;
   date: string;

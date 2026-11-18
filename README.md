@@ -23,18 +23,24 @@
 
 Hệ thống cung cấp đầy đủ các công cụ phục vụ đời sống học tập:
 
-1. **Tổng quan (Dashboard):** Xem nhanh lịch học hôm nay, các sự kiện sắp diễn ra, lời nhắn biên tập mỗi ngày và điểm danh mục tiêu học tập.
-2. **Lịch của tôi (Personal Timetable):** Thời khóa biểu trực quan theo 11 tiết học chuẩn UIT, quản lý môn học định kỳ và sự kiện cá nhân.
+1. **Tổng quan (Dashboard):** Xem nhanh lịch học hôm nay, lịch thi và deadline sắp tới; deadline quá hạn được tách riêng. Giữ lời nhắn mỗi ngày và điểm danh mục tiêu học tập.
+2. **Lịch của tôi:** Hai tab **Thời khóa biểu** (giữ lưới tiết 1–10 và Thứ Hai–Chủ nhật) và **Lịch hoạt động** (tháng/tuần/ngày theo giờ thực tế). Có lịch thi, deadline, hoạt động cá nhân, trạng thái hoàn thành và cảnh báo trùng giờ giữa hai lịch. Buổi học không khớp tiết có khu vực riêng, giữ nguyên giờ nguồn.
+   - **Nhập ICS:** Chọn tệp `.ics` tối đa 1 MB; đọc trong Web Worker, xem trước, phân loại rồi xác nhận lưu. Nhận diện lần nhập trùng/cập nhật bằng nguồn và UID, hỗ trợ lịch cách tuần, ngoại lệ, buổi đổi giờ và quản lý nguồn đã nhập. Không xuất ICS, không lấy tài khoản Portal, không tải tệp lên máy chủ. Chưa đối chiếu với tệp Portal UIT thực tế; cấu trúc chưa hỗ trợ được cảnh báo thay vì tự suy diễn.
 3. **Đăng ký học phần (Registration Planner):**
    - **Nhập Excel UIT:** Tự động đọc và phân tích tệp thời khóa biểu UIT (`.xlsx`, tối đa 2 MB) ngay trên trình duyệt bằng Web Worker.
    - **Chọn LT/TH:** Tự động nhận diện và ghép cặp các lớp lý thuyết và thực hành bắt buộc.
    - **Kiểm tra trùng lịch:** Cảnh báo xung đột thời gian, tuần học chẵn/lẻ (cách tuần) và trùng phòng học tức thời.
    - **Tạo script đăng ký:** Tạo đoạn mã hỗ trợ đăng ký nhanh trên cổng đào tạo của trường.
+   - **So sánh phương án:** Chọn hai phương án đã lưu và một tuần đánh giá chung. Bảng gồm số môn, tổng tín chỉ nguồn, số ngày học/tuần, số ngày học đúng hai môn, độ khó và độ thoải mái; LT/TH cùng môn chỉ tính một lần. Có số chỉ số đỏ và điểm tương đối /10 theo công thức cố định, màu kèm chữ/icon. Ba ưu tiên **Số ngày đến trường ít hơn / Học trễ hơn (tránh bắt đầu lúc 07:30) / Cân bằng** chỉ đổi khuyến nghị, không đổi điểm. Lịch cách tuần được tính theo buổi thực tế; khi thiếu lịch vẫn hiển thị phần đã biết và mã lớp còn thiếu. Thiếu lịch, tín chỉ hoặc trọng số thì chưa chấm đủ. Tín chỉ được tra thêm từ danh mục môn học nếu tệp lớp thiếu hoặc mâu thuẫn, ghi là ước tính, không dùng làm quy định UIT hay thay đổi GPA. Xung đột, ghép LT/TH và chênh lệch tải học có cảnh báo riêng. Hai thời khóa biểu toàn học kỳ vẫn đặt cạnh nhau trên desktop, chuyển A/B trên điện thoại. So sánh không sửa nháp, phương án hay xác nhận đăng ký.
 4. **Tra cứu môn học (Course Catalog):** Danh mục môn học chuẩn hóa với mã môn, số tín chỉ, môn tiên quyết/song hành, mô tả chi tiết và các thẻ công nghệ liên quan.
 5. **Tài liệu học tập (Study Resources):** Cổng liên kết chọn lọc đến các nguồn học liệu, bài giảng và tài nguyên công nghệ hữu ích.
 6. **Kế hoạch học tập (Academic Planner):** Tự thêm môn vào từng học kỳ từ danh mục hợp nhất 644 mã môn hoặc nhập thủ công, không cần chọn ngành hay thiết lập hồ sơ. Hỗ trợ tìm kiếm không dấu, chọn nhiều môn, sửa/chuyển/xóa môn, điểm thực tế/dự kiến và lần học lại có xác nhận. Nút dưới ô điểm chuyển loại bằng một lần bấm và giữ giá trị; nếu đã có cả hai điểm riêng biệt, nút đổi điểm đang xem, giữ cả hai và GPA vẫn ưu tiên thực tế. Những môn đã tạo theo ngành trước đây vẫn được giữ nguyên. Tín chỉ chưa rõ không được tự đoán hoặc dùng tính GPA; dữ liệu, điểm và loại đang chọn được lưu trên thiết bị sau khi bấm **Lưu kế hoạch**.
 7. **Mục tiêu học tập (Learning Goals):** Thiết lập mục tiêu học tập cá nhân, theo dõi chuỗi ngày chuyên cần (streak), ghi chú nhật ký học và đánh giá cảm nhận buổi học.
-8. **Sao lưu & Khôi phục (Backup & Restore):** Xuất và nhập toàn bộ dữ liệu học tập dưới định dạng JSON hoặc chuỗi mã hóa TXT an toàn để chuyển đổi giữa các thiết bị.
+8. **Sao lưu & Khôi phục (Backup & Restore):** Xuất và nhập dữ liệu dưới định dạng JSON hoặc TXT mã hóa Base64, gồm nguồn ICS, quy tắc lặp, chỉnh sửa từng buổi và trạng thái deadline. Base64 không phải mã hóa bảo mật. Bản sao lưu cũ vẫn được kiểm tra và khôi phục tương thích.
+9. **Cài ứng dụng và ngoại tuyến (PWA):** Bản production có manifest và service worker. Sau lần mở trực tuyến và chuẩn bị bộ nhớ đệm thành công, các trang công cụ chính dùng được với dữ liệu cục bộ; trang chi tiết mục tiêu/môn học cần từng được mở trực tuyến bằng điều hướng tải trang. Tài liệu bên ngoài vẫn cần mạng. Cài ứng dụng trong **Cài đặt** hoặc menu trình duyệt; Safari iOS có hướng dẫn thêm vào màn hình chính. Phiên bản mới có nút **Để sau / Cập nhật**, không tự tải lại; phải lưu thay đổi, đóng biểu mẫu và các tab MyUIT khác trước khi cập nhật. Đây không phải đồng bộ đám mây hay thông báo chính xác khi ứng dụng đóng.
+
+10. **Có gì mới & giao diện Noel:** Thông báo ngắn theo phiên bản nội dung, mở lại trong **Cài đặt → Có gì mới trong MyUIT** cùng lịch sử đi kèm ứng dụng. Chọn **Không hiển thị lại thông báo này** để ẩn riêng bản hiện tại; đóng khi chưa chọn chỉ ẩn trong phiên của tab, kể cả khi tải lại. Phiên trình duyệt mới có thể hiển thị lại. Thông báo hiện ngay khi ứng dụng tải dữ liệu xong, không đợi thêm để đọc nội dung trang; chỉ hoãn nếu đang có biểu mẫu/thao tác lưu hoặc cập nhật PWA.
+11. **Hiệu ứng theo mùa:** Trong **Cài đặt → Hiệu ứng theo mùa**, chọn **Chế độ Noel: Tự động / Bật / Tắt**. Mặc định ở chế độ Tự động: bật từ 15/11 đến hết 10/1 năm sau theo giờ Việt Nam, lặp lại hằng năm. Có thể bật/tắt riêng tuyết rơi và người tuyết; chế độ Tắt ẩn toàn bộ trang trí nhưng giữ các lựa chọn con. Tuyết dừng khi ẩn tab hoặc bật giảm chuyển động trong hệ thống/MyUIT. Tùy chọn giao diện lưu riêng trong trình duyệt, không nằm trong bản sao lưu học tập JSON/TXT; khi bộ nhớ bị chặn, lựa chọn chỉ giữ trong phiên đang mở.
 
 Ba trang **Đăng ký học phần**, **Kế hoạch học tập** và **Mục tiêu học tập** có nút **Hướng dẫn sử dụng** gần tiêu đề. Hướng dẫn gồm 5/5/4 bước với 14 ảnh thao tác, đọc bằng cách cuộn dọc; tiêu đề và nút **Đã hiểu** luôn hiển thị. Có thể mở ảnh đầy đủ trong thẻ mới để đọc chữ nhỏ. Hướng dẫn không thay đổi dữ liệu học tập.
 
@@ -88,6 +94,8 @@ npm run dev
 
 Mở trình duyệt tại địa chỉ `http://localhost:3000` để bắt đầu trải nghiệm.
 
+Chế độ phát triển cho phép `unsafe-eval` trong CSP để React dựng thông tin gỡ lỗi; bản production vẫn chặn quyền này. Sau khi thay đổi CSP, tải lại toàn bộ trang bằng **Ctrl+Shift+R** để nhận chính sách mới. Không cần xóa dữ liệu trình duyệt.
+
 ### Các lệnh kiểm thử và kiểm tra chất lượng
 
 ```sh
@@ -109,6 +117,21 @@ npm run start
 # Kiểm tra bản dựng độc lập không chứa bất kỳ mã nguồn backend nào
 npm run verify:frontend-source
 ```
+
+Kiểm tra riêng lỗi console khi tải trang chủ và điều hướng trong môi trường phát triển (desktop/mobile Chromium):
+
+```sh
+npm --workspace frontend run test:e2e:dev
+```
+
+Lệnh tự mở máy chủ kiểm thử ở cổng 3411 nếu chưa có máy chủ development. Nếu đang chạy `npm run dev`, dùng lại máy chủ đó bằng PowerShell để tránh tranh chấp khóa Next.js:
+
+```powershell
+$env:MYUIT_DEV_TEST_URL = 'http://localhost:3000'
+npm --workspace frontend run test:e2e:dev
+```
+
+Playwright cần có Chromium đã cài; nếu dùng thư mục trình duyệt riêng, đặt `PLAYWRIGHT_BROWSERS_PATH` thành đường dẫn tuyệt đối tới thư mục đó.
 
 ---
 
