@@ -1,5 +1,5 @@
 import { test, expect, chromium, type Page } from '@playwright/test';
-import { readFile, mkdtemp } from 'node:fs/promises';
+import { readFile, mkdtemp, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { createServer } from 'node:http';
 import { fileURLToPath } from 'node:url';
@@ -146,6 +146,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
   test.setTimeout(180000);
   // Chromium's persistent storage fails on deeply nested Windows profile paths.
   // Use a short, unique agent-owned profile; never reuse the owner's browser.
+  await mkdir(resolve('../.tools'), { recursive: true });
   const directory = await mkdtemp(resolve('../.tools/pwa-'));
   // After a persistent restart Chromium's SW target can retain real network
   // access despite page-level offline emulation. Also cut the origin connection.

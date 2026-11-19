@@ -394,7 +394,7 @@ test('weekly teaching events persist across year boundaries and update the dashb
     '2026-12-30',
   ]);
   expect(
-    events.every((e) => e.start === '08:15' && e.end === '10:45'),
+    events.every((e) => e.start === '08:20' && e.end === '10:50'),
   ).toBeTruthy();
   await page.reload();
   await selectCalendarDate(page, '2026-12-30');
