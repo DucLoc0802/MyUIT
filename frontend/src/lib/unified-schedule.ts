@@ -14,18 +14,31 @@ const gaps: ScheduleRow[] = [
   { key: 'early', start: '00:00', end: '07:30', label: 'Trước giờ học' },
   {
     key: 'morning-break',
-    start: '09:45',
-    end: '10:00',
+    start: '09:55',
+    end: '10:05',
     label: 'Giữa buổi sáng',
   },
-  { key: 'midday', start: '11:30', end: '13:00', label: 'Giữa ngày' },
+  { key: 'midday', start: '11:40', end: '13:00', label: 'Giữa ngày' },
   {
     key: 'afternoon-break',
-    start: '15:15',
-    end: '15:30',
+    start: '15:25',
+    end: '15:35',
     label: 'Giữa buổi chiều',
   },
-  { key: 'late', start: '17:00', end: '18:00', label: 'Cuối chiều' },
+  { key: 'late', start: '17:10', end: '18:00', label: 'Cuối chiều' },
+  ...ACADEMIC_PERIODS.slice(1).flatMap((period, index) => {
+    const previous = ACADEMIC_PERIODS[index]!;
+    return period.number !== 4 && period.number !== 6 && period.number !== 9
+      ? [
+          {
+            key: `break-${previous.number}`,
+            start: previous.end,
+            end: period.start,
+            label: 'Giải lao',
+          },
+        ]
+      : [];
+  }),
 ];
 const overlaps = (event: DemoEvent, row: Pick<ScheduleRow, 'start' | 'end'>) =>
   event.start < row.end && row.start < event.end;

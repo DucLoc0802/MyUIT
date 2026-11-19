@@ -11,6 +11,7 @@ import { TimetableRepository } from '@/lib/local-db/repositories/timetable.repos
 import type { LocalEvent, LocalTimetableImport } from '@/lib/local-db/types';
 import { kindLabels, type EventKind } from '@/lib/calendar-model';
 import type { IcsCandidate } from '@/lib/ics-calendar';
+import { LocalDatabase } from '@/lib/local-db/database';
 
 export function IcsImportDialog({ onClose }: { onClose: () => void }) {
   const { user, reload } = useApp();
@@ -80,6 +81,11 @@ export function IcsImportDialog({ onClose }: { onClose: () => void }) {
         warnings: [],
       };
       const raw = await file.text();
+      const catalog = (
+        await LocalDatabase.getAll<LocalTimetableImport>('timetable_imports')
+      )
+        .filter((s) => s.kind !== 'ics')
+        .flatMap((s) => s.sections);
       const candidates = await new Promise<IcsCandidate[]>(
         (resolve, reject) => {
           const worker = new Worker(
@@ -117,12 +123,39 @@ export function IcsImportDialog({ onClose }: { onClose: () => void }) {
             raw,
             sourceId: next.id,
             zone: user?.timezone ?? 'Asia/Ho_Chi_Minh',
+            catalog,
           });
         },
       );
+      const portal = candidates.some((c) => c.event.portalClass);
+      if (portal && !old) {
+        const matchingSources = [
+          ...new Set(
+            candidates.flatMap((c) =>
+              latestEvents
+                .filter(
+                  (e) =>
+                    e.ics?.uid === c.event.ics?.uid &&
+                    /@portal\.uit\.edu\.vn$/i.test(e.ics?.uid ?? ''),
+                )
+                .map((e) => e.ics!.sourceId),
+            ),
+          ),
+        ];
+        if (matchingSources.length === 1) next.id = matchingSources[0]!;
+      }
       for (const candidate of candidates) {
+        if (portal && candidate.event.ics) {
+          candidate.event.ics.sourceId = next.id;
+          candidate.event.id =
+            latestEvents.find(
+              (e) =>
+                e.ics?.sourceId === next.id &&
+                e.ics.uid === candidate.event.ics?.uid,
+            )?.id ?? `ics:${next.id}:${candidate.event.ics.uid}`;
+        }
         const oldEvent = latestEvents.find((e) => e.id === candidate.event.id);
-        if (oldEvent?.kind) {
+        if (oldEvent?.kind && !candidate.event.portalClass) {
           candidate.event.kind = oldEvent.kind;
           candidate.event.category =
             oldEvent.kind === 'teaching' ? 'class' : 'personal';
@@ -132,6 +165,24 @@ export function IcsImportDialog({ onClose }: { onClose: () => void }) {
       next.warnings = preview.flatMap((c) =>
         c.warnings.map((w) => `${c.event.title}: ${w}`),
       );
+      if (portal) {
+        for (const row of preview) {
+          if (!row.event.portalClass) {
+            row.action = 'skip';
+            next.warnings.push(
+              `${row.event.title}: Không nhận diện được lớp Portal UIT; đã giữ nguyên và bỏ qua mục này.`,
+            );
+          }
+        }
+        const counts = await IcsRepository.commit(next, preview);
+        setSource(next);
+        setResult(
+          `Đã lưu: thêm ${counts.added}, cập nhật ${counts.updated}, bỏ qua ${counts.skipped}. ${next.warnings.length} cảnh báo.`,
+        );
+        await load();
+        await reload();
+        return;
+      }
       setSource(next);
       setRows(preview);
     } catch (e) {
@@ -175,6 +226,7 @@ export function IcsImportDialog({ onClose }: { onClose: () => void }) {
             ))}
           </select>
         </label>
+        {working && <p role="status">Đang đọc, kiểm tra và lưu lịch…</p>}
         <label>
           Chọn tệp .ics
           <input
@@ -342,6 +394,13 @@ export function IcsImportDialog({ onClose }: { onClose: () => void }) {
           <p className="info-callout" role="status">
             {result}
           </p>
+        )}
+        {!!result && !!source?.warnings?.length && (
+          <ul>
+            {source.warnings.map((warning, index) => (
+              <li key={index}>{warning}</li>
+            ))}
+          </ul>
         )}
         {error && (
           <p className="form-error" role="alert">

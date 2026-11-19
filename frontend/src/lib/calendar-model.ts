@@ -2,6 +2,7 @@ import { DateTime } from 'luxon';
 
 export type EventKind = 'teaching' | 'exam' | 'deadline' | 'personal';
 export interface CalendarMetadata {
+  portalClass?: import('./uit-portal-ics.ts').PortalClass;
   schemaVersion?: 2;
   kind?: EventKind;
   endDate?: string;

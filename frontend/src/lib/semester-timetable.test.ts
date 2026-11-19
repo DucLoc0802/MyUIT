@@ -57,7 +57,7 @@ const event = (
 });
 test('ten reusable period references infer only exact clock boundaries and preserve imported clocks', () => {
   assert.equal(ACADEMIC_PERIODS.length, 10);
-  assert.deepEqual(inferPeriods('07:30', '09:45'), [1, 2, 3]);
+  assert.deepEqual(inferPeriods('07:30', '09:55'), [1, 2, 3]);
   assert.deepEqual(inferPeriods('09:00', '10:00'), []);
   assert.deepEqual(inferPeriods('10:45', '13:45'), []);
   const row = section('A', {
@@ -75,7 +75,7 @@ test('ten reusable period references infer only exact clock boundaries and prese
     [row],
     [event('a', 'A', '2026-09-08', '09:55', '11:25')],
   )[0]!;
-  assert.equal(referenceClock(pattern.periods), '10:00–11:30');
+  assert.equal(referenceClock(pattern.periods), '10:05–11:40');
   assert.equal(pattern.start, '09:55');
   assert.equal(pattern.events[0]?.end, '11:25');
 });

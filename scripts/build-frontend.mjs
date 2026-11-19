@@ -35,11 +35,15 @@ const result = spawnSync(
   },
 );
 if (result.status !== 0) process.exit(result.status ?? 1);
-const staticFiles = files(join(frontend, '.next/static')).map(
-  (p) =>
-    '/_next/static/' +
-    relative(join(frontend, '.next/static'), p).replaceAll('\\', '/'),
-);
+// Hosting providers can deny source maps (403). They are debugging artifacts,
+// never runtime dependencies; including them makes the whole SW install fail.
+const staticFiles = files(join(frontend, '.next/static'))
+  .filter((p) => !p.endsWith('.map'))
+  .map(
+    (p) =>
+      '/_next/static/' +
+      relative(join(frontend, '.next/static'), p).replaceAll('\\', '/'),
+  );
 const routes = [
   '/',
   '/calendar',

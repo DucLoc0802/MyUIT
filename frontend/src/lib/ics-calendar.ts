@@ -2,6 +2,10 @@ import ICAL from 'ical.js';
 import { DateTime } from 'luxon';
 import type { LocalEvent } from './local-db/types.ts';
 import type { EventKind } from './calendar-model.ts';
+import {
+  normalizePortalClasses,
+  type PortalCatalogEntry,
+} from './uit-portal-ics.ts';
 
 export const MAX_ICS_BYTES = 1024 * 1024;
 const MAX_STEPS = 20000;
@@ -212,6 +216,7 @@ export function parseIcs(
   raw: string,
   sourceId: string,
   zone = 'Asia/Ho_Chi_Minh',
+  catalog: PortalCatalogEntry[] = [],
 ): IcsCandidate[] {
   if (new TextEncoder().encode(raw).length > MAX_ICS_BYTES)
     throw new Error('Tệp ICS vượt giới hạn 1 MB.');
@@ -228,12 +233,11 @@ export function parseIcs(
   if (!components.length || components.length > 500)
     throw new Error('Lịch cần có từ 1 đến 500 VEVENT.');
   const groups = new Map<string, ICAL.Component[]>();
-  for (const c of components) {
-    const uid = text(c, 'uid');
-    if (!uid || uid.length > 500) throw new Error('Sự kiện thiếu UID hợp lệ.');
+  for (const [index, c] of components.entries()) {
+    const uid = text(c, 'uid') || `invalid-missing-uid-${index}`;
     groups.set(uid, [...(groups.get(uid) ?? []), c]);
   }
-  return [...groups].map(([uid, group]) => {
+  const candidates = [...groups].map(([uid, group]) => {
     const warnings: string[] = [];
     const master =
       group.find((c) => !c.hasProperty('recurrence-id')) ?? group[0]!;
@@ -241,6 +245,8 @@ export function parseIcs(
     const suggested = suggestKind(title);
     const calendar = new ICAL.Component('vcalendar');
     calendar.addPropertyWithValue('version', '2.0');
+    if (text(root, 'prodid'))
+      calendar.addPropertyWithValue('prodid', text(root, 'prodid'));
     root
       .getAllSubcomponents('vtimezone')
       .forEach((c) => calendar.addSubcomponent(new ICAL.Component(c.toJSON())));
@@ -267,6 +273,8 @@ export function parseIcs(
       },
     };
     try {
+      if (!text(master, 'uid') || text(master, 'uid').length > 500)
+        throw new Error('Sự kiện thiếu UID hợp lệ.');
       group.forEach((c) => checkComponent(c, root));
       if (group.filter((c) => !c.hasProperty('recurrence-id')).length !== 1)
         throw new Error('Cần đúng một sự kiện gốc cho mỗi UID.');
@@ -310,4 +318,15 @@ export function parseIcs(
     }
     return { event, suggested, warnings };
   });
+  const normalized = normalizePortalClasses(
+    candidates.map((c) => c.event),
+    catalog,
+  );
+  return candidates.map((candidate, index) => ({
+    ...candidate,
+    event: normalized[index]!,
+    suggested: normalized[index]!.portalClass
+      ? ('teaching' as const)
+      : candidate.suggested,
+  }));
 }

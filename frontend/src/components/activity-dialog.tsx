@@ -130,7 +130,7 @@ export function ActivityDialog({
       }
       description={
         event.ics
-          ? `Nguồn ICS: ${event.ics.sourceId} · UID: ${event.ics.uid}. Thay đổi chỉ áp dụng lần diễn ra này; nhập lại giữ chỉnh sửa cá nhân.`
+          ? `${event.portalClass ? 'Lớp học · Portal UIT · ICS' : 'Nguồn ICS'} · UID: ${event.ics.uid}. Thay đổi chỉ áp dụng lần diễn ra này; nhập lại giữ chỉnh sửa cá nhân.`
           : event.weekdays?.length && existing
             ? 'Chỉnh giờ, tiêu đề và địa điểm cho lần này. Ghi chú và môn học áp dụng cả chuỗi. Giữ nguyên ngày của lịch lặp cũ.'
             : 'Dữ liệu cá nhân chỉ lưu trên thiết bị này.'
@@ -143,6 +143,25 @@ export function ActivityDialog({
           void save();
         }}
       >
+        {event.portalClass && (
+          <p className="info-callout">
+            {event.portalClass.code} · {event.portalClass.name}
+            <br />
+            Giảng viên: {event.portalClass.lecturer || 'Chưa có thông tin'}
+            <br />
+            {event.portalClass.format || 'Chưa xác định LT/TH'}
+            {event.portalClass.evidence === 'paired-recurrence'
+              ? ' · Dựa trên cặp mã lớp và lịch cách tuần, chưa xác minh hình thức chính thức.'
+              : ''}
+            <br />
+            {event.portalClass.periods.length
+              ? `Tiết ${event.portalClass.periods[0]}–${event.portalClass.periods.at(-1)}`
+              : 'Tiết chưa xác định; hiển thị theo giờ thực tế.'}
+            {event.portalClass.interval > 1
+              ? ` · Cách ${event.portalClass.interval} tuần`
+              : ''}
+          </p>
+        )}
         {event.kind !== 'teaching' && (
           <label>
             Loại hoạt động

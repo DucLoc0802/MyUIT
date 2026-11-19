@@ -511,7 +511,7 @@ test('PWA waits for explicit update, blocks dirty grades and other tabs, then re
     const before = await records(page, 'academic_plans');
     await writeFile(
       swPath,
-      original.replace(/const VERSION = '([^']+)'/, "const VERSION = '$1-e2e'"),
+      original + '\n// e2e worker update; app artifacts and build identity stay unchanged.\n',
     );
     await page.evaluate(async () => {
       const registration = await navigator.serviceWorker.getRegistration();

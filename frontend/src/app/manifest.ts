@@ -5,6 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: 'MyUIT',
     description: 'Lịch học và kế hoạch cá nhân, lưu trên thiết bị.',
     lang: 'vi',
+    id: '/',
     start_url: '/',
     scope: '/',
     display: 'standalone',

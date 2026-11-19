@@ -71,6 +71,35 @@ export function validateCalendarExtensions(
     )
       fail();
     const parsed = parseIcs(ics.calendar, ics.sourceId, event.timezone);
+    if (event.portalClass !== undefined) {
+      const metadata = event.portalClass;
+      const actual = parsed[0]?.event.portalClass;
+      if (
+        !isObject(metadata) ||
+        !actual ||
+        metadata.code !== actual.code ||
+        metadata.courseCode !== actual.courseCode ||
+        !['name', 'lecturer', 'format', 'sourceStart', 'sourceEnd'].every(
+          (key) => typeof metadata[key as keyof typeof metadata] === 'string',
+        ) ||
+        !['lecture', 'practice', 'other'].includes(metadata.component) ||
+        !['explicit', 'catalog', 'paired-recurrence', 'unknown'].includes(
+          metadata.evidence,
+        ) ||
+        !Number.isInteger(metadata.interval) ||
+        metadata.interval < 0 ||
+        metadata.interval > 366 ||
+        !Array.isArray(metadata.periods) ||
+        !metadata.periods.every(
+          (p, i) =>
+            Number.isInteger(p) &&
+            p >= 1 &&
+            p <= 10 &&
+            (!i || p === metadata.periods[i - 1]! + 1),
+        )
+      )
+        fail();
+    }
     if (
       parsed.length !== 1 ||
       parsed[0]!.warnings.length ||

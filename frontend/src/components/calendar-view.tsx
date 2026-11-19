@@ -544,7 +544,7 @@ export function CalendarView() {
         <div>
           <span>
             <i className="dot timetable-lecture-dot" />
-            LT / lớp nhập tay
+            Lớp học / LT
           </span>
           <span>
             <i className="dot timetable-practice-dot" />

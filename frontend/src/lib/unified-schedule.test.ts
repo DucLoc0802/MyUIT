@@ -34,10 +34,10 @@ test('arbitrary clocks use touched periods without rounding actual intervals', (
 test('early, lunch, short breaks and late afternoon have integrated slots with half-open boundaries', () => {
   const cases = [
     event('early', '07:00', '07:30'),
-    event('break-am', '09:45', '10:00'),
+    event('break-am', '09:55', '10:05'),
     event('lunch', '12:00', '12:45'),
-    event('break-pm', '15:15', '15:30'),
-    event('late', '17:00', '18:00'),
+    event('break-pm', '15:25', '15:35'),
+    event('late', '17:10', '18:00'),
   ];
   const rows = scheduleRows(cases);
   assert.equal(rows.length, 15);
@@ -49,7 +49,7 @@ test('early, lunch, short breaks and late afternoon have integrated slots with h
       item.start >= rows[slot.first]!.start && item.end <= rows[slot.last]!.end,
     );
   }
-  const boundary = event('boundary', '08:15', '09:00');
+  const boundary = event('boundary', '08:20', '09:05');
   const position = schedulePlacement(boundary, rows)!;
   assert.equal(rows[position.first]!.number, 2);
   assert.equal(position.first, position.last);
@@ -117,7 +117,7 @@ test('imported source spans remain authoritative until actual clocks change, wit
   const changed = { ...source, start: '12:00', end: '12:30' };
   const rows = scheduleRows([
     source,
-    event('break', '09:45', '10:00'),
+    event('break', '09:55', '10:05'),
     changed,
   ]);
   const sourcePosition = schedulePlacement(source, rows)!;

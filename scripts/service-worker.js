@@ -2,6 +2,36 @@
 const VERSION = '__MYUIT_VERSION__';
 const CACHE = 'myuit-app-' + VERSION;
 const PRECACHE = /*__MYUIT_PRECACHE__*/ [];
+const APP_ROUTES = PRECACHE.filter((path) => !path.includes('.'));
+async function prepareCache(repair = false) {
+  const cache = await caches.open(CACHE);
+  for (const path of PRECACHE) {
+    if (repair && (await cache.match(path))) continue;
+    const response = await fetch(new Request(path, { cache: 'reload' }));
+    if (
+      !response.ok ||
+      (APP_ROUTES.includes(path) &&
+        (response.headers.get('X-MyUIT-Build') !== VERSION ||
+          !response.headers.get('Content-Type')?.includes('text/html')))
+    )
+      throw new Error('Precache failed or build mismatch: ' + path);
+    await cache.put(path, response);
+  }
+}
+async function offlineStatus() {
+  const cache = await caches.open(CACHE);
+  const missing = (
+    await Promise.all(
+      PRECACHE.map(async (path) => ((await cache.match(path)) ? null : path)),
+    )
+  ).filter(Boolean);
+  return {
+    type: 'OFFLINE_STATUS',
+    version: VERSION,
+    ready: missing.length === 0,
+    missing: missing.length,
+  };
+}
 function preserveWorkerLocation(response, request) {
   // Turbopack carries bootstrap configuration in the worker URL fragment.
   // Cached Response.url lacks that fragment. A synthetic response has no URL,
@@ -18,14 +48,9 @@ function preserveWorkerLocation(response, request) {
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CACHE);
       // A failed app shell prevents activation; no partial-success offline promise.
       try {
-        for (const path of PRECACHE) {
-          const response = await fetch(new Request(path, { cache: 'reload' }));
-          if (!response.ok) throw new Error('Precache failed: ' + path);
-          await cache.put(path, response);
-        }
+        await prepareCache();
       } catch (error) {
         await caches.delete(CACHE);
         throw error;
@@ -51,6 +76,25 @@ self.addEventListener('activate', (event) => {
   );
 });
 self.addEventListener('message', (event) => {
+  if (
+    event.data?.type === 'CHECK_OFFLINE' ||
+    event.data?.type === 'REPAIR_OFFLINE'
+  ) {
+    event.waitUntil(
+      (async () => {
+        let error = false;
+        if (event.data.type === 'REPAIR_OFFLINE') {
+          try {
+            await prepareCache(true);
+          } catch {
+            error = true;
+          }
+        }
+        const status = { ...(await offlineStatus()), error };
+        event.ports[0]?.postMessage(status);
+      })(),
+    );
+  }
   if (event.data?.type === 'ACTIVATE_SAFELY')
     event.waitUntil(
       (async () => {
@@ -122,6 +166,14 @@ self.addEventListener('fetch', (event) => {
           return Response.error();
         return preserveWorkerLocation(response, request);
       } catch {
+        if (documentRequest && detailRoute)
+          return Response.redirect(
+            self.location.origin +
+              '/' +
+              url.pathname.split('/')[1] +
+              '?offline-unavailable=1',
+            302,
+          );
         if (documentRequest)
           return new Response(
             '<!doctype html><html lang="vi"><meta charset="utf-8"><title>MyUIT ngoại tuyến</title><h1>Trang này chưa có sẵn ngoại tuyến</h1><p>Hãy kết nối mạng để tải trang. Dữ liệu cục bộ của bạn vẫn được giữ.</p><a href="/">Về MyUIT</a></html>',

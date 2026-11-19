@@ -146,6 +146,7 @@ export class IcsRepository {
               'Bản nhập cũ hơn dữ liệu hiện có; hãy bỏ qua sự kiện này.',
             );
           const event = {
+            ...current,
             ...row.event,
             ics: {
               ...row.event.ics!,

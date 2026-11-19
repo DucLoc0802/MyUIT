@@ -6,7 +6,7 @@ import { RegistrationRepository } from './local-db/repositories/registration.rep
 import { TimetableRepository } from './local-db/repositories/timetable.repository.ts';
 import { GoalsRepository } from './local-db/repositories/goals.repository.ts';
 import { ImportsRepository } from './local-db/repositories/imports.repository.ts';
-import type { LocalEvent, LocalGoal, LocalProfile } from './local-db/types.ts';
+import type { LocalEvent, LocalGoal, LocalProfile, LocalTimetableImport } from './local-db/types.ts';
 import { StaticCatalogService } from './static-catalog.ts';
 import { localImportPreview } from './uit-import.ts';
 import {
@@ -342,6 +342,9 @@ export async function handleLocalApi(
         from,
         to,
         await RegistrationRepository.getPlans(),
+        (await LocalDatabase.getAll<LocalTimetableImport>('timetable_imports'))
+          .filter((source) => source.kind !== 'ics')
+          .flatMap((source) => source.sections),
       );
     }
     if (method === 'POST')

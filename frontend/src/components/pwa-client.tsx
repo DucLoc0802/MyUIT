@@ -16,7 +16,9 @@ interface InstallEvent extends Event {
 }
 const InstallPanelContext = createContext<ReactNode>(null);
 const PwaNoticeContext = createContext(false);
-export function usePwaNoticeBlocked() { return useContext(PwaNoticeContext); }
+export function usePwaNoticeBlocked() {
+  return useContext(PwaNoticeContext);
+}
 export function PwaSettings() {
   return useContext(InstallPanelContext);
 }
@@ -41,6 +43,52 @@ export function PwaClient({ children }: { children: ReactNode }) {
     const status = () => {
       if (active) setOffline(!navigator.onLine);
     };
+    let checking = false;
+    const verify = async (repair = false) => {
+      const controller = navigator.serviceWorker.controller;
+      if (!controller || checking) return;
+      checking = true;
+      try {
+        const result = await new Promise<{ ready: boolean }>(
+          (resolve, reject) => {
+            const channel = new MessageChannel();
+            const timeout = setTimeout(
+              () => {
+                channel.port1.close();
+                reject(new Error('timeout'));
+              },
+              repair ? 60000 : 10000,
+            );
+            channel.port1.onmessage = (event) => {
+              clearTimeout(timeout);
+              channel.port1.close();
+              resolve(event.data);
+            };
+            controller.postMessage(
+              { type: repair ? 'REPAIR_OFFLINE' : 'CHECK_OFFLINE' },
+              [channel.port2],
+            );
+          },
+        );
+        if (active) {
+          setReady(result.ready);
+          setError(
+            result.ready
+              ? ''
+              : 'Bộ nhớ ngoại tuyến chưa đầy đủ. Kết nối mạng rồi chọn Chuẩn bị ngoại tuyến.',
+          );
+        }
+      } catch {
+        if (active) {
+          setReady(false);
+          setError(
+            'Chưa xác minh được tài nguyên ngoại tuyến. Hãy kết nối mạng và tải lại khi đã lưu dữ liệu.',
+          );
+        }
+      } finally {
+        checking = false;
+      }
+    };
     status();
     window.addEventListener('online', status);
     window.addEventListener('offline', status);
@@ -50,6 +98,7 @@ export function PwaClient({ children }: { children: ReactNode }) {
     };
     window.addEventListener('beforeinstallprompt', installPrompt);
     const changed = () => {
+      void verify();
       if (requested.current) {
         if (updateIsSafe() && !document.querySelector('[role="dialog"]'))
           window.location.reload();
@@ -82,6 +131,14 @@ export function PwaClient({ children }: { children: ReactNode }) {
           worker?.addEventListener('statechange', () => {
             if (
               active &&
+              worker.state === 'redundant' &&
+              !navigator.serviceWorker.controller
+            )
+              setError(
+                'Chưa tải đủ tài nguyên ngoại tuyến. Kết nối mạng rồi chọn Chuẩn bị ngoại tuyến để thử lại.',
+              );
+            if (
+              active &&
               worker.state === 'installed' &&
               navigator.serviceWorker.controller
             ) {
@@ -91,7 +148,7 @@ export function PwaClient({ children }: { children: ReactNode }) {
           });
         });
         void navigator.serviceWorker.ready.then(() => {
-          if (active) setReady(true);
+          if (active) void verify();
         });
       })
       .catch(() => {
@@ -102,7 +159,48 @@ export function PwaClient({ children }: { children: ReactNode }) {
       });
     const check = () => {
       if (navigator.onLine) void registration?.update().catch(() => {});
+      void verify();
     };
+    const reconnect = () => {
+      if (!navigator.serviceWorker.controller)
+        void registration?.update().catch(() => {});
+      else void verify(true);
+    };
+    window.addEventListener('online', reconnect);
+    const prepare = reconnect;
+    window.addEventListener('myuit:prepare-offline', prepare);
+    // Full documents are precached per build. Avoid uncached RSC requests on
+    // offline link navigation; this is explicit user navigation, never an update reload.
+    const navigateOffline = (event: MouseEvent) => {
+      if (
+        navigator.onLine ||
+        event.button !== 0 ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.altKey ||
+        event.defaultPrevented
+      )
+        return;
+      const link = (event.target as Element | null)?.closest?.(
+        'a[href]',
+      ) as HTMLAnchorElement | null;
+      if (!link || link.download || (link.target && link.target !== '_self'))
+        return;
+      const target = new URL(link.href, location.href);
+      if (
+        target.origin !== location.origin ||
+        target.hash ||
+        !/^\/(?:calendar|registration-plans|academic|goals(?:\/[^/]+)?|courses(?:\/[^/]+)?|study-resources|settings)?$/.test(
+          target.pathname,
+        )
+      )
+        return;
+      event.preventDefault();
+      event.stopPropagation();
+      location.assign(target.href);
+    };
+    document.addEventListener('click', navigateOffline, true);
     const timer = setInterval(check, 30 * 60000);
     window.addEventListener('focus', check);
     return () => {
@@ -112,6 +210,9 @@ export function PwaClient({ children }: { children: ReactNode }) {
       window.removeEventListener('offline', status);
       window.removeEventListener('beforeinstallprompt', installPrompt);
       window.removeEventListener('focus', check);
+      window.removeEventListener('online', reconnect);
+      window.removeEventListener('myuit:prepare-offline', prepare);
+      document.removeEventListener('click', navigateOffline, true);
       navigator.serviceWorker.removeEventListener('controllerchange', changed);
       navigator.serviceWorker.removeEventListener('message', message);
     };
@@ -129,6 +230,17 @@ export function PwaClient({ children }: { children: ReactNode }) {
           ? 'Đã chuẩn bị tài nguyên ứng dụng cho lần dùng ngoại tuyến.'
           : 'Cần mở ứng dụng trực tuyến để tải tài nguyên trước khi dùng ngoại tuyến.'}
       </p>
+      {!ready && (
+        <button
+          className="button secondary"
+          disabled={offline}
+          onClick={() =>
+            window.dispatchEvent(new Event('myuit:prepare-offline'))
+          }
+        >
+          Chuẩn bị ngoại tuyến
+        </button>
+      )}
       {install ? (
         <button
           className="button secondary"
@@ -159,63 +271,73 @@ export function PwaClient({ children }: { children: ReactNode }) {
   );
   return (
     <InstallPanelContext.Provider value={installPanel}>
-      <PwaNoticeContext.Provider value={!!waiting && !later || updating}>
-      {offline && (
-        <div className="offline-status" role="status">
-          Đang ngoại tuyến · dữ liệu vẫn lưu trên thiết bị. Trang và tài nguyên
-          chưa tải có thể không mở được; liên kết tài liệu bên ngoài cần mạng.
-        </div>
-      )}
-      {children}
-      {waiting && !later && (
-        <aside className="pwa-notice" aria-label="Cập nhật MyUIT">
-          <strong>Đã có phiên bản MyUIT mới</strong>
-          <p className="field-help">
-            Lưu mọi thay đổi và đóng các tab MyUIT khác trước khi cập nhật.
-          </p>
-          {error && (
-            <p role="alert" className="form-error">
-              {error}
+      <PwaNoticeContext.Provider value={(!!waiting && !later) || updating}>
+        {offline && (
+          <div className="offline-status" role="status">
+            Đang ngoại tuyến — dữ liệu được lưu trên thiết bị. Liên kết tài liệu
+            bên ngoài cần mạng.
+          </div>
+        )}
+        {offline &&
+          typeof window !== 'undefined' &&
+          new URLSearchParams(window.location.search).has(
+            'offline-unavailable',
+          ) && (
+            <p role="status" className="info-callout">
+              Trang chi tiết này chưa được tải để dùng ngoại tuyến. Đã mở danh
+              sách có sẵn; dữ liệu trên thiết bị vẫn được giữ.
             </p>
           )}
-          <div className="form-actions">
-            <button
-              className="button secondary"
-              disabled={updating}
-              onClick={() => setLater(true)}
-            >
-              Để sau
-            </button>
-            <button
-              className="button primary"
-              disabled={updating}
-              onClick={() => {
-                if (
-                  busy ||
-                  !updateIsSafe() ||
-                  document.querySelector('[role="dialog"]')
-                ) {
-                  setError(
-                    'Bạn đang chỉnh sửa hoặc lưu dữ liệu. Hãy lưu và đóng biểu mẫu trước khi cập nhật.',
-                  );
-                  return;
-                }
-                setError('');
-                requested.current = true;
-                setUpdating(true);
-                waiting.postMessage({ type: 'ACTIVATE_SAFELY' });
-              }}
-            >
-              Cập nhật
-            </button>
+        {children}
+        {waiting && !later && (
+          <aside className="pwa-notice" aria-label="Cập nhật MyUIT">
+            <strong>Đã có phiên bản MyUIT mới</strong>
+            <p className="field-help">
+              Lưu mọi thay đổi và đóng các tab MyUIT khác trước khi cập nhật.
+            </p>
+            {error && (
+              <p role="alert" className="form-error">
+                {error}
+              </p>
+            )}
+            <div className="form-actions">
+              <button
+                className="button secondary"
+                disabled={updating}
+                onClick={() => setLater(true)}
+              >
+                Để sau
+              </button>
+              <button
+                className="button primary"
+                disabled={updating}
+                onClick={() => {
+                  if (
+                    busy ||
+                    !updateIsSafe() ||
+                    document.querySelector('[role="dialog"]')
+                  ) {
+                    setError(
+                      'Bạn đang chỉnh sửa hoặc lưu dữ liệu. Hãy lưu và đóng biểu mẫu trước khi cập nhật.',
+                    );
+                    return;
+                  }
+                  setError('');
+                  requested.current = true;
+                  setUpdating(true);
+                  waiting.postMessage({ type: 'ACTIVATE_SAFELY' });
+                }}
+              >
+                Cập nhật
+              </button>
+            </div>
+          </aside>
+        )}
+        {updating && (
+          <div className="pwa-updating" role="status">
+            Đang cập nhật ứng dụng…
           </div>
-        </aside>
-      )}
-      {updating && (
-        <div className="pwa-updating" role="status">
-          Đang cập nhật ứng dụng…
-        </div>
-      )}
+        )}
       </PwaNoticeContext.Provider>
     </InstallPanelContext.Provider>
   );

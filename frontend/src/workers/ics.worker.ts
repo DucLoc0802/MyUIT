@@ -1,10 +1,16 @@
 import { parseIcs } from '../lib/ics-calendar';
+import type { PortalCatalogEntry } from '../lib/uit-portal-ics';
 self.onmessage = (
-  message: MessageEvent<{ raw: string; sourceId: string; zone: string }>,
+  message: MessageEvent<{
+    raw: string;
+    sourceId: string;
+    zone: string;
+    catalog?: PortalCatalogEntry[];
+  }>,
 ) => {
   try {
-    const { raw, sourceId, zone } = message.data;
-    self.postMessage({ candidates: parseIcs(raw, sourceId, zone) });
+    const { raw, sourceId, zone, catalog } = message.data;
+    self.postMessage({ candidates: parseIcs(raw, sourceId, zone, catalog) });
   } catch (error) {
     self.postMessage({
       error: error instanceof Error ? error.message : 'Không đọc được ICS.',

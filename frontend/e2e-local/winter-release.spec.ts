@@ -247,10 +247,7 @@ test('pending PWA update interrupts announcements and deferral returns through t
     await expect(release(page)).toBeVisible();
     await writeFile(
       swPath,
-      original.replace(
-        /const VERSION = '([^']+)'/,
-        "const VERSION = '$1-winter-e2e'",
-      ),
+      original + '\n// winter e2e worker update for the same app build.\n',
     );
     await page.evaluate(async () => {
       const r = await navigator.serviceWorker.getRegistration();

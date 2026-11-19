@@ -42,7 +42,7 @@ test('personal timetable respects actual events/dates and source periods without
     [],
   );
   assert.deepEqual(
-    eventPeriods({ ...event, start: '13:00', end: '15:15' }),
+    eventPeriods({ ...event, start: '13:00', end: '15:25' }),
     [6, 7, 8],
   );
   assert.equal(weekdayName('2026-10-12'), 'Thứ Hai');
@@ -85,7 +85,7 @@ test('a changed occurrence uses its actual period mapping without mutating prove
   const edited = {
     ...event,
     start: '13:00',
-    end: '15:15',
+    end: '15:25',
     importedClass: { ...source, confirmation },
   };
   const card = personalClassCardData(edited);

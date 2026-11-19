@@ -10,6 +10,11 @@ import { DateTime } from 'luxon';
 import { expandIcs } from './ics-calendar.ts';
 import type { CalendarMetadata } from './calendar-model.ts';
 import { shiftDate } from './goals.ts';
+import {
+  normalizePortalClasses,
+  type PortalCatalogEntry,
+} from './uit-portal-ics.ts';
+import type { ImportedClass } from './personal-timetable.ts';
 export function calendarSource(event: LocalEvent): ScheduledEvent {
   return {
     ...event,
@@ -34,16 +39,17 @@ export function expandLocalCalendar(
   from: string,
   to: string,
   plans: LocalRegistrationPlan[] = [],
+  catalog: PortalCatalogEntry[] = [],
 ) {
   range(from, to, 367);
   const items: (ReturnType<typeof expand>[number] &
       CalendarMetadata & {
-        importedClass?: ReturnType<typeof importedMetadata>;
+        importedClass?: ImportedClass;
       })[] = [],
     cancelledOccurrences = [];
   const warnings: string[] = [];
   const budget = { remaining: 10000 };
-  for (const event of events) {
+  for (const event of normalizePortalClasses(events, catalog)) {
     if (event.ics) {
       try {
         const expanded = expandIcs(
@@ -80,7 +86,22 @@ export function expandLocalCalendar(
             startsAt,
             endsAt,
             modified: !!event.ics.overrides?.[value.recurrenceKey!],
-            importedClass: undefined,
+            importedClass: value.portalClass
+              ? {
+                  importId: event.ics.sourceId,
+                  ...value.portalClass,
+                  periods:
+                    value.description === event.description
+                      ? value.portalClass.periods
+                      : [],
+                  start: value.portalClass.sourceStart,
+                  end: value.portalClass.sourceEnd,
+                  parentClassCode: null,
+                  sourceDate: event.date,
+                  startDate: event.date,
+                  endDate: event.date,
+                }
+              : undefined,
           });
         }
       } catch (error) {

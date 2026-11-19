@@ -33,7 +33,13 @@ export function TimetableEventCard({
         conflicting={conflicting}
         availablePeriods={availablePeriods}
         className={className}
-        note={!card.periods.length ? actualTime : undefined}
+        note={
+          event.portalClass
+            ? `Lớp học · Portal UIT · ICS · ${actualTime}`
+            : !card.periods.length
+              ? actualTime
+              : undefined
+        }
         label={`${card.label}${conflicting ? ' · Trùng giờ thực tế' : ''}`}
         onClick={() => onSelect(event)}
       />
