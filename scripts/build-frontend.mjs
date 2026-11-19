@@ -54,6 +54,7 @@ const routes = [
   '/study-resources',
   '/settings',
   '/manifest.webmanifest',
+  '/branding/uit-logo.svg',
   '/icons/myuit-192.png',
   '/icons/myuit-512.png',
 ];

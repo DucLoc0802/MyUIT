@@ -309,6 +309,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await expect(
       page.getByText('Đang ngoại tuyến —', { exact: false }),
     ).toBeVisible();
+    await expect.poll(() => page.getByAltText('Logo UIT').first().evaluate(node => (node as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     expect((await cacheStatus(page)).ready).toBe(true);
     const routes = [
       ['/calendar', 'Lịch của tôi'],

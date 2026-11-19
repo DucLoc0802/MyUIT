@@ -123,14 +123,17 @@ self.addEventListener('fetch', (event) => {
   const rsc = request.headers.get('RSC') === '1';
   const knownRoute =
     PRECACHE.includes(url.pathname) && !url.pathname.includes('.');
+  const precachedAsset = PRECACHE.includes(url.pathname) && !knownRoute;
   const detailRoute = /^\/(?:goals|courses)\/[^/]+$/.test(url.pathname);
-  if (!documentRequest && !staticRequest && !rsc) return;
+  if (!documentRequest && !staticRequest && !rsc && !precachedAsset) return;
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE);
-      if (staticRequest) {
-        const cached = await cache.match(request);
+      if (staticRequest || precachedAsset) {
+        const cached = await cache.match(precachedAsset ? url.pathname : request);
         if (cached) return preserveWorkerLocation(cached, request);
+      }
+      if (staticRequest) {
         // An older tab may need a chunk from the previous build.
         for (const key of (await caches.keys()).filter(
           (k) => k.startsWith('myuit-app-') && k !== CACHE,
