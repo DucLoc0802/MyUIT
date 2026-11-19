@@ -3,6 +3,7 @@ import { calendarEventTitle } from '@/lib/calendar-presentation';
 import { personalClassCardData } from '@/lib/personal-timetable';
 import { UniversityClassCard } from './university-class-card';
 import { TimetableCard } from './timetable-card';
+import { PortalClassCard } from './portal-class-card';
 
 const categories = {
   personal: 'Cá nhân',
@@ -24,6 +25,15 @@ export function TimetableEventCard({
   className?: string;
 }) {
   const actualTime = `${event.start}–${event.end}`;
+  if (event.portalClass)
+    return (
+      <PortalClassCard
+        event={event}
+        onSelect={onSelect}
+        conflicting={conflicting}
+        className={className}
+      />
+    );
   if (event.importedClass) {
     const card = personalClassCardData(event);
     return (
@@ -33,13 +43,7 @@ export function TimetableEventCard({
         conflicting={conflicting}
         availablePeriods={availablePeriods}
         className={className}
-        note={
-          event.portalClass
-            ? `Lớp học · Portal UIT · ICS · ${actualTime}`
-            : !card.periods.length
-              ? actualTime
-              : undefined
-        }
+        note={!card.periods.length ? actualTime : undefined}
         label={`${card.label}${conflicting ? ' · Trùng giờ thực tế' : ''}`}
         onClick={() => onSelect(event)}
       />

@@ -96,9 +96,59 @@ test('Portal one-click import shows nine classes in week and month; renamed reim
   await expect(page.locator('.personal-period-table')).not.toContainText(
     'Lớp học nhập tay',
   );
+  expect((await cards.allTextContents()).join('\n')).not.toMatch(
+    /Portal UIT|ICS|Lớp học|suy luận|Chưa rõ/,
+  );
+  for (const [code, period, room, lecturer] of [
+    ['SS003.R18', 'Tiết 4–5', 'B1.14', 'TS Phạm Thị Thu Hương'],
+    ['SS010.R15', 'Tiết 6–7', 'B9.02', 'ThS Trần Thị Châu'],
+    ['PE231.R117', 'Tiết 9–10', 'Sanbongro', 'Bùi Hoàng Phúc'],
+  ]) {
+    const card = page.locator(
+      `.personal-period-table [data-section="${code}"]`,
+    );
+    await expect(card.locator('.portal-meeting')).toHaveText(period!);
+    await expect(card.locator('.portal-room')).toHaveText(room!);
+    await expect(card.locator('.portal-lecturer')).toHaveText(lecturer!);
+    await expect(card.locator('.portal-lecturer')).toBeVisible();
+  }
+  await expect(
+    page.locator('[data-section="SE373.R11"] .portal-lecturer'),
+  ).toHaveText('Ngô Ngọc Đăng Khoa, Phạm Hoàng Hải, TS Đỗ Trọng Hợp');
+  const clipped = await cards.evaluateAll((nodes) =>
+    nodes.flatMap((node) => {
+      const card = node.getBoundingClientRect();
+      const cell = node.closest('td')!.getBoundingClientRect();
+      if (card.top < cell.top - 1 || card.bottom > cell.bottom + 1)
+        return [`${node.getAttribute('data-section')}: outside cell`];
+      return [...node.children]
+        .filter((child) => {
+          const rect = child.getBoundingClientRect();
+          return (
+            rect.top < card.top - 1 ||
+            rect.bottom > card.bottom + 1 ||
+            rect.left < card.left - 1 ||
+            rect.right > card.right + 1
+          );
+        })
+        .map(
+          (child) => `${node.getAttribute('data-section')}: ${child.className}`,
+        );
+    }),
+  );
+  expect(clipped).toEqual([]);
   const ids = await records(page);
   await page.screenshot({
     path: info.outputPath('portal-week.png'),
+    fullPage: true,
+  });
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(
+    page.locator('[data-section="SS003.R18"] .portal-lecturer'),
+  ).toBeVisible();
+  await page.screenshot({
+    path: info.outputPath('portal-week-dark.png'),
     fullPage: true,
   });
   await page
@@ -136,6 +186,55 @@ test('Portal one-click import shows nine classes in week and month; renamed reim
     dialog.getByRole('status').filter({ hasText: 'Đã lưu:' }),
   ).toContainText('thêm 0, cập nhật 0, bỏ qua 9');
   expect(await records(page)).toEqual(ids);
+});
+
+test('Portal one-period source cards wrap all source details without hiding or clipping', async ({
+  page,
+}, info) => {
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.goto('/calendar?date=2026-11-09');
+  await page
+    .getByRole('button', { name: 'Nhập lịch ICS', exact: true })
+    .click();
+  const file = page.getByLabel('Chọn tệp .ics', { exact: true });
+  await expect(file).toBeEnabled();
+  // Synthetic duration variation exercises the one-period layout; the real
+  // fixture/import regression above remains byte-for-byte unchanged.
+  const raw = (await readFile(fixture, 'utf8'))
+    .replace('Tiết 9-10', 'Tiết 9')
+    .replace('DTEND:20260911T170000', 'DTEND:20260911T161000');
+  await file.setInputFiles({
+    name: 'synthetic-one-period.ics',
+    mimeType: 'text/calendar',
+    buffer: Buffer.from(raw),
+  });
+  await expect(
+    page.getByRole('dialog').getByRole('status').filter({ hasText: 'Đã lưu:' }),
+  ).toContainText('thêm 9');
+  await page.getByRole('button', { name: 'Đóng', exact: true }).click();
+  await page.getByRole('button', { name: 'Tuần', exact: true }).click();
+  const card = page.locator('[data-section="PE231.R117"]');
+  await expect(card.locator('.portal-meeting')).toHaveText('Tiết 9');
+  await expect(card.locator('.portal-room')).toHaveText('Sanbongro');
+  await expect(card.locator('.portal-lecturer')).toHaveText('Bùi Hoàng Phúc');
+  expect(
+    await card.evaluate((node) => {
+      const box = node.getBoundingClientRect(),
+        cell = node.closest('td')!.getBoundingClientRect();
+      return (
+        [...node.children].every((child) => {
+          const part = child.getBoundingClientRect();
+          return part.top >= box.top - 1 && part.bottom <= box.bottom + 1;
+        }) &&
+        box.top >= cell.top - 1 &&
+        box.bottom <= cell.bottom + 1
+      );
+    }),
+  ).toBe(true);
+  await page.screenshot({
+    path: info.outputPath('portal-one-period-dark.png'),
+    fullPage: true,
+  });
 });
 
 test('offline cold browser restart loads principal routes, comparison, parsers and durable local editing', async ({}, info) => {
@@ -310,7 +409,14 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await expect(
       page.getByText('Đang ngoại tuyến —', { exact: false }),
     ).toBeVisible();
-    await expect.poll(() => page.getByAltText('Logo UIT').first().evaluate(node => (node as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    await expect
+      .poll(() =>
+        page
+          .getByAltText('Logo UIT')
+          .first()
+          .evaluate((node) => (node as HTMLImageElement).naturalWidth),
+      )
+      .toBeGreaterThan(0);
     expect((await cacheStatus(page)).ready).toBe(true);
     const routes = [
       ['/calendar', 'Lịch của tôi'],
