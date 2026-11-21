@@ -11,7 +11,8 @@ next-env.d.ts
 .tools/
 *.log
 dist/
-/docs/
+/docs/*
+!/docs/FRONTEND_ARCHITECTURE.md
 README_example.md
 data/
 
@@ -23,3 +24,9 @@ scripts/benchmark-timetable-import.mjs
 scripts/contract-smoke.mjs
 scripts/setup-local.mjs
 scripts/wait-for-api.mjs
+
+# Generated isolated GIS build; source remains under integrations/.
+/frontend/public/gis/
+
+# Panorama imagery is hosted separately; core metadata/model remain source.
+/assets/campus/tiles/

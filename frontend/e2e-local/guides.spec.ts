@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { fileURLToPath } from 'node:url';
-import { guides } from '../src/components/guides/guide-data';
+import { guides } from '../src/components/ui/guides/guide-data';
 
 async function snapshot(page: Page) {
   return page.evaluate(

@@ -1,10 +1,10 @@
 /// <reference lib="webworker" />
 import { readTimetableWorkbook } from '../domain/timetable/timetable-workbook.ts';
-import { annotateSections } from '../lib/section-groups';
+import { annotateSections } from '../domain/timetable/section-groups';
 import type {
   ImportWorkerRequest,
   ImportWorkerResponse,
-} from '../lib/uit-import';
+} from '../domain/timetable/uit-import';
 import { validateTimetableSource } from '../domain/timetable/normalized-import.ts';
 import { MAX_SOURCE_BYTES } from '../domain/timetable/workbook-limits.ts';
 const scope = self as unknown as DedicatedWorkerGlobalScope;

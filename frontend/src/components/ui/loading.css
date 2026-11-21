@@ -1,0 +1,40 @@
+.loading-state {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: var(--muted);
+}
+.loading-bar,
+.loading-block {
+  display: block;
+  height: 28px;
+  width: 60%;
+  background: #e8edf0;
+  border-radius: 6px;
+  animation: pulse 1.5s infinite;
+}
+.loading-bar.short {
+  width: 40%;
+  height: 16px;
+}
+.loading-block {
+  width: 100%;
+  height: 220px;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,4 +1,4 @@
-# MyUIT — Bộ công cụ học tập dành cho sinh viên UIT
+# MyUIT — Campus và công cụ học tập dành cho sinh viên UIT
 
 ![Next.js](https://img.shields.io/badge/NEXT.JS-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -14,6 +14,16 @@
 **MyUIT** là dự án phần mềm độc lập được xây dựng bởi sinh viên nhằm hỗ trợ các bạn sinh viên UIT tổ chức thông tin học tập, quản lý thời khóa biểu, chuẩn bị đăng ký học phần và theo dõi tiến độ đào tạo trong suốt các năm đại học.
 
 Ứng dụng hoạt động theo kiến trúc **Frontend-only & Local-First (ưu tiên dữ liệu cục bộ)**: Mọi dữ liệu học tập cá nhân được lưu trữ trực tiếp và an toàn trong trình duyệt của bạn (IndexedDB), không yêu cầu đăng nhập tài khoản hay kết nối cơ sở dữ liệu máy chủ bên ngoài.
+
+Trang chủ mới là **bản đồ campus 3D UIT iMap**. Dashboard học tập vẫn có tại **/dashboard**; các URL lịch, đăng ký, tra cứu, kế hoạch, mục tiêu và cài đặt được giữ nguyên. Menu trái và Quick Dock dùng chung điều hướng. Liên kết **/campus-map?room=B4.10** chọn tòa B, mở sơ đồ tầng 4 và thông tin phòng; không phải định vị 3D bên trong phòng.
+
+GIS chạy bằng bản build Vite/React riêng tại **/gis/**, nhúng cùng origin. Dữ liệu học tập vẫn nằm trong IndexedDB hiện có, không được chuyển qua bridge hoặc tải lên GIS backend. Không có gói tải bản đồ offline.
+
+**Glass Workspace (thử nghiệm):** trên bản đồ, sidebar và Quick Dock mở các công cụ học tập trong cửa sổ có thể thu nhỏ, mở rộng, khôi phục và đóng. Chỉ giữ một công cụ: mở công cụ mới sẽ đóng công cụ trước. Chỉ hỏi xác nhận khi công cụ trước có thay đổi chưa lưu hoặc đang ghi dữ liệu; công cụ đã lưu hoặc chỉ xem được chuyển ngay. Thu nhỏ vẫn giữ công cụ hiện tại trong phiên; tải lại trang không cam kết khôi phục bản nháp chưa lưu. Mở trang riêng trong chân cửa sổ để dùng URL học tập thông thường. Tắt **Giao diện cửa sổ thử nghiệm** trong Cài đặt để trở lại điều hướng bằng trang riêng.
+
+HUD trên bản đồ hiển thị lịch hôm nay, buổi học đang diễn ra hoặc tiếp theo trong 62 ngày, mục tiêu đang học và lịch thi/deadline. Dữ liệu lịch dùng API mở rộng hiện có, bao gồm lịch Portal ICS và ngoại lệ; không lấy lịch xem trước ĐKHP làm lịch thật. Điểm danh dùng cơ chế mục tiêu gốc và giữ ghi chú. Điện thoại dùng thanh tóm tắt và bottom sheet; chế độ giảm chuyển động tắt blur.
+
+Nút định vị chỉ gửi mã địa điểm qua bridge. Đã xác minh `B4.10`, `B3.02`, `B9.02`, alias `HTA` → Hội Trường A (tầng 3, phòng 16) và `Sanbongro` → hotspot sân bóng rổ EA. Mã chưa có trên bản đồ giữ nguyên và có thông báo tìm kiếm thủ công.
 
 ![Tổng Quan](images/TongQuan.png)
 
@@ -57,6 +67,8 @@ Hệ thống cung cấp đầy đủ các công cụ phục vụ đời sống h
 
 Ba trang **Đăng ký học phần**, **Kế hoạch học tập** và **Mục tiêu học tập** có nút **Hướng dẫn sử dụng** gần tiêu đề. Hướng dẫn gồm 5/5/4 bước với 14 ảnh thao tác, đọc bằng cách cuộn dọc; tiêu đề và nút **Đã hiểu** luôn hiển thị. Có thể mở ảnh đầy đủ trong thẻ mới để đọc chữ nhỏ. Hướng dẫn không thay đổi dữ liệu học tập.
 
+Cuối thanh điều hướng có hai thẻ viền nét đứt **Facebook · Lộc** và **GitHub · Duck Lock**, mở trang cá nhân trong thẻ mới. Khi thu gọn, thẻ giữ biểu tượng và có tên gợi ý; menu điện thoại vẫn hiển thị đầy đủ tên.
+
 ![Thời khóa biểu](images/TKB.png)
 
 ![Đăng ký học phần](images/DKHP.png)
@@ -95,7 +107,7 @@ Toàn bộ ứng dụng được xây dựng trên nền tảng công nghệ web
 
 ## 5. Cài đặt và chạy local
 
-Khuyến nghị sử dụng **Node.js 24** trở lên và **npm**:
+Sử dụng **Node.js 24.x** và **npm** để khớp CI và cấu hình production:
 
 ```sh
 # 1. Cài đặt các gói phụ thuộc (chỉ cài đặt frontend)
@@ -107,7 +119,19 @@ npm run dev
 
 Mở trình duyệt tại địa chỉ `http://localhost:3000` để bắt đầu trải nghiệm.
 
-Chế độ phát triển cho phép `unsafe-eval` trong CSP để React dựng thông tin gỡ lỗi; bản production vẫn chặn quyền này. Sau khi thay đổi CSP, tải lại toàn bộ trang bằng **Ctrl+Shift+R** để nhận chính sách mới. Không cần xóa dữ liệu trình duyệt.
+Chế độ phát triển cho phép `unsafe-eval` trong CSP để React dựng thông tin gỡ lỗi; trang học tập production vẫn chặn quyền này. Riêng tài liệu GIS cho phép WebAssembly và blob cần cho renderer, chỉ cho phép MyUIT cùng origin nhúng iframe. Sau khi thay đổi CSP, tải lại toàn bộ trang bằng **Ctrl+Shift+R** để nhận chính sách mới. Không cần xóa dữ liệu trình duyệt.
+
+### Build GIS và cấu hình dữ liệu
+
+`npm run build` build GIS trước rồi build Next.js. Dependency GIS được cài riêng từ lockfile, giữ React 18 độc lập với React 19. `npm run dev` cũng chuẩn bị GIS trước; sau khi sửa mã GIS, chạy lại `npm run gis:build`.
+
+Build mặc định đọc sáu JSON và `map.glb` từ `assets/campus/` trong repository. `CAMPUS_GIS_DATA_DIR` chỉ là override chủ động (đường dẫn tương đối tính từ root MyUIT hoặc đường dẫn tuyệt đối). Build kiểm tra dữ liệu, quan hệ ID và GLB trước khi tạo output có hash; không sử dụng thư mục iMap bên ngoài hay output cũ làm fallback.
+
+Panorama không bắt buộc cho bản đồ 3D. Chưa cấu hình kho ảnh sẽ hiện “Chế độ tham quan 360° chưa khả dụng.” và “Quay lại bản đồ 3D”. Không có route Node đọc tile từ filesystem. Có thể bổ sung `CAMPUS_GIS_TILE_BASE_URL` trỏ đến kho ảnh tĩnh HTTPS/CORS sau này; lịch phòng công khai dùng `CAMPUS_GIS_SCHEDULE_URL` tùy chọn. Giữ HDR ánh sáng trong public assets của GIS.
+
+`CAMPUS_GIS_SCHEDULE_URL` là cấu hình tùy chọn cho lịch phòng công cộng, không phải lịch cá nhân. Thời tiết và lịch phòng không chặn mở bản đồ. Chi tiết: [hướng dẫn tích hợp GIS](integrations/campus-gis/INTEGRATION.md).
+
+**Chưa công bố hoặc triển khai bản tích hợp.** Cần xác nhận quyền phân phối bộ ảnh, mô hình và dữ liệu trước khi xuất bản. MIT trong mã frontend GIS không tự xác nhận quyền đối với mọi tài nguyên.
 
 ### Các lệnh kiểm thử và kiểm tra chất lượng
 
@@ -146,14 +170,27 @@ npm --workspace frontend run test:e2e:dev
 
 Playwright cần có Chromium đã cài; nếu dùng thư mục trình duyệt riêng, đặt `PLAYWRIGHT_BROWSERS_PATH` thành đường dẫn tuyệt đối tới thư mục đó.
 
+Kiểm thử Glass Workspace/Phase 2 trên bản production (mở server riêng ở cổng 3411 trước, chạy các bộ kiểm thử trong terminal khác):
+
+```sh
+npm run start -- --hostname 127.0.0.1 --port 3411
+npm --workspace frontend run test:e2e:glass
+npm --workspace frontend run test:e2e:phase2-gis
+npm --workspace frontend run test:e2e:phase2-regression
+```
+
+Các bộ kiểm thử dùng thư mục kết quả riêng trong `.tools/campus-phase2`. Ảnh và dữ liệu trong các ca kiểm thử được tạo trong profile trình duyệt cô lập, không đọc profile cá nhân đang dùng.
+
 ---
 
 ## 6. Triển khai (Deployment)
 
+Bản tích hợp GIS tự build bằng dữ liệu trong repository; kho panorama là tùy chọn. Không đưa khoảng 649 MiB ảnh vào PWA precache; không tự triển khai trước khi xác nhận quyền phân phối.
+
 MyUIT được tối ưu hóa để triển khai trên **[Vercel](https://vercel.com/)** dưới dạng ứng dụng Next.js độc lập:
 
 - **Framework Preset:** Next.js
-- **Root Directory:** `./` (hoặc cấu hình root workspace trỏ đến `frontend`)
+- **Root Directory:** thư mục gốc MyUIT, bao gồm `frontend`, `integrations`, `shared` và `scripts`. Nếu hosting chọn riêng `frontend`, phải cho phép đưa các thư mục anh em vào build. Cần kiểm tra preview hosting trước khi phát hành.
 - **Build Command:** `npm run build`
 - **Output Directory:** Tự động quản lý bởi Next.js (`.next`)
 - **Biến môi trường:** Không yêu cầu bất kỳ biến môi trường bí mật hay chuỗi kết nối cơ sở dữ liệu máy chủ nào.
@@ -184,3 +221,23 @@ Vì toàn bộ dữ liệu nằm trong IndexedDB của trình duyệt, dữ li�
 > **MyUIT là dự án độc lập phục vụ mục đích hỗ trợ học tập, không phải hệ thống chính thức của Trường Đại học Công nghệ Thông tin — ĐHQG-HCM.**
 >
 > Ứng dụng không thay thế các cổng thông tin, hệ thống quản lý đào tạo hoặc hệ thống đăng ký học phần chính thức của Nhà trường. Mọi thông tin về môn học, điều kiện tiên quyết, thời khóa biểu và kết quả học tập cần được đối chiếu với thông báo chính thức từ UIT.
+
+### Triển khai MyUIT + GIS trên một Vercel Project
+
+Giữ Framework Next.js, Root Directory `frontend`, bật **Include source files outside of the Root Directory in the Build Step**, Build Command `npm run build`, Output Directory mặc định. Node.js được pin `24.x`, cùng major với CI. Giữ cài đặt dependency tự động nếu Vercel nhận đúng root workspace/lockfile; chỉ dùng `cd .. && npm ci --no-audit --no-fund` khi log xác nhận Install Command chạy trong `frontend/` và cài đặt tự động chưa đúng. Các thiết lập dashboard và artifact cloud chưa được xác minh.
+
+`CAMPUS_GIS_DATA_DIR` không bắt buộc; `CAMPUS_GIS_SITE_URL` đặt origin thật cho metadata. Không deploy backend GIS, không đổi route chi tiết course/goal, không bật static export. Next.js vẫn có thể tạo Functions cho các trang chi tiết động hiện có.
+
+Trước deploy phải đưa source GIS, shared contracts, scripts, campus/Glass components, tests và `assets/campus/` vào Git cùng các thay đổi liên quan. `npm run verify:frontend-source` kiểm tra bản source tách biệt, xuất manifest file và báo riêng các file chưa được Git theo dõi; source build thành công chưa có nghĩa checkout từ commit hiện tại đã sẵn sàng. Không commit output GIS, SW, cache, secret hoặc panorama tiles.
+
+### Kiến trúc frontend
+
+Source được tổ chức theo tính năng trong `frontend/src/features/`, phần ứng dụng chung trong `shell/`, quy tắc thuần trong `domain/` và IndexedDB trong `local-db/`. Xem [hướng dẫn kiến trúc frontend](docs/FRONTEND_ARCHITECTURE.md) để thêm module, kiểm tra ranh giới import và chạy các bộ kiểm thử.
+
+### Smart Campus — Phase 3
+
+- **Dịch vụ sinh viên:** tìm theo tên, viết tắt hoặc số phòng; lọc nhóm và mở phòng ban trên iMap. Vị trí được đối chiếu với dataset đi kèm, không phải xác minh giờ làm việc hiện tại. Tài chính giữ cả A111/A113 và chưa gán nơi tiếp nhận học phí.
+- **Ngày ở campus:** xem lịch thực tế theo ngày, buổi đang học/lớp tiếp theo, giờ trùng và địa điểm đã nhận diện. Dùng cùng bộ xử lý ICS của Lịch; phương án đăng ký dự kiến không trở thành buổi học.
+- **Địa điểm và dẫn đường:** mở từng phòng hoặc yêu cầu iMap kiểm tra chặng giữa hai buổi liền nhau. Thiếu cổng/graph không nối được sẽ có thông báo; không tự đoán đường, khoảng cách, thời gian đi bộ hoặc vị trí GPS.
+- Hai công cụ mở từ HUD/điều hướng trong Glass hiện có; cũng có trang riêng `/campus-day` và `/campus-services`. Mở phòng giữ trạng thái công cụ khi thu nhỏ. Trên điện thoại, hàng công cụ GIS nằm phía trên sheet.
+- Trang công cụ được bổ sung vào PWA core; dữ liệu học tập vẫn ở thiết bị. Gói GIS ngoại tuyến và ảnh panorama chưa được tải mặc định; đây là phạm vi Phase 4.

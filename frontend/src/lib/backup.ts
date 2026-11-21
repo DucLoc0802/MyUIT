@@ -2,10 +2,10 @@ import {
   validateBackupPayload,
   MAX_BACKUP_BYTES,
 } from './backup-validation.ts';
-import { LocalDatabase } from './local-db/database.ts';
-import { ProfileRepository } from './local-db/repositories/profile.repository.ts';
-import { PreferencesRepository } from './local-db/repositories/preferences.repository.ts';
-import { AcademicRepository } from './local-db/repositories/academic.repository.ts';
+import { LocalDatabase } from '../local-db/database.ts';
+import { ProfileRepository } from '../local-db/repositories/profile.repository.ts';
+import { PreferencesRepository } from '../local-db/repositories/preferences.repository.ts';
+import { AcademicRepository } from '../local-db/repositories/academic.repository.ts';
 import type {
   LocalProfile,
   LocalPreferences,
@@ -14,7 +14,7 @@ import type {
   LocalTimetableImport,
   LocalEvent,
   LocalGoal,
-} from './local-db/types.ts';
+} from '../local-db/types.ts';
 
 export const BACKUP_FORMAT = 'MYUIT_LOCAL_BACKUP';
 export const CURRENT_SCHEMA_VERSION = 1;

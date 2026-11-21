@@ -1,5 +1,5 @@
 import type { BackupPayload } from './backup.ts';
-import { validateCalendarExtensions } from './calendar-validation.ts';
+import { validateCalendarExtensions } from '../domain/calendar/calendar-validation.ts';
 import {
   emptyPlan,
   validatePlan,
@@ -250,7 +250,7 @@ export function validateBackupPayload(value: unknown): BackupPayload {
       ((!event.kind && !event.ics) || (!event.endUnknown && event.kind !== 'deadline' && !event.ics && (!event.endDate || event.endDate === event.date))) && event.start >= event.end
     )
       fail('Ngày hoặc giờ sự kiện trong sao lưu không hợp lệ.');
-    validateCalendarExtensions(event as unknown as import('./local-db/types.ts').LocalEvent, data.timetableImports);
+    validateCalendarExtensions(event as unknown as import('../local-db/types.ts').LocalEvent, data.timetableImports);
     if (
       event.registrationPlanId &&
       !planIds.has(String(event.registrationPlanId))

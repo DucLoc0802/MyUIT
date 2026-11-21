@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { guides } from '../components/guides/guide-data.ts';
+import { guides } from '../components/ui/guides/guide-data.ts';
 
 test('all fourteen guide images ship in numerical order at exact case-sensitive paths as full-HD PNGs', () => {
   const sets = [

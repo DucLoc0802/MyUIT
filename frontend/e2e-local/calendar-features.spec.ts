@@ -4,7 +4,7 @@ import type {
   LocalEvent,
   LocalRegistrationPlan,
   LocalTimetableImport,
-} from '../src/lib/local-db/types';
+} from '../src/local-db/types';
 
 async function records(page: Page, store: string) {
   return page.evaluate(
@@ -221,7 +221,7 @@ test('exam conflict, deadline completion, Dashboard details and reload are durab
     .getByRole('button', { name: 'Lưu sự kiện', exact: true })
     .click();
   await expect(dialog).toBeHidden();
-  await page.goto('/');
+  await page.goto('/dashboard');
   await expect(
     page.getByRole('heading', { name: 'Sắp đến hạn', exact: true }),
   ).toBeVisible();

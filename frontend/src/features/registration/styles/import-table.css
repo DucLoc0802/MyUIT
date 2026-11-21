@@ -1,0 +1,29 @@
+/* The source catalog scrolls inside its own region on narrow screens. */
+.timetable-table-scroll {
+  overflow: auto;
+  max-height: 560px;
+}
+.timetable-import-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+.timetable-import-table th,
+.timetable-import-table td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #e5e7eb;
+}
+.timetable-import-table th {
+  background: var(--background);
+  position: sticky;
+  top: 0;
+}
+.timetable-import-table p {
+  margin: 6px 0;
+}
+.timetable-import-table input[type='checkbox'] {
+  width: 22px;
+  height: 22px;
+}

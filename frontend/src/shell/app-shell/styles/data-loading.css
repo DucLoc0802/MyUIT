@@ -1,0 +1,15 @@
+/* Data loading overlay — shown while IndexedDB opens, does NOT block server HTML */
+.data-loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--background);
+  animation: fadeInOverlay 0.1s ease-out;
+}
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

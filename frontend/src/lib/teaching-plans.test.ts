@@ -16,8 +16,8 @@ import {
   validatePlan,
   calculatePlan,
 } from '../domain/academic/semester-plan.rules.ts';
-import { AcademicRepository } from './local-db/repositories/academic.repository.ts';
-import { LocalDatabase } from './local-db/database.ts';
+import { AcademicRepository } from '../local-db/repositories/academic.repository.ts';
+import { LocalDatabase } from '../local-db/database.ts';
 import { BackupService } from './backup.ts';
 
 beforeEach(async () => {

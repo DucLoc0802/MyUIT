@@ -104,7 +104,11 @@ self.addEventListener('message', (event) => {
         });
         // A page must first check its dirty state and outstanding writes. Other tabs
         // must be closed, including uncontrolled tabs, before replacing this worker.
-        if (clients.length === 1) await self.skipWaiting();
+        const independent = clients.filter((client) => {
+          const path = new URL(client.url).pathname;
+          return !(client.frameType === 'nested' && (path === '/gis' || path.startsWith('/gis/')));
+        });
+        if (independent.length === 1) await self.skipWaiting();
         else event.source?.postMessage({ type: 'UPDATE_BLOCKED' });
       })(),
     );

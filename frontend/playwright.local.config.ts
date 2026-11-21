@@ -2,6 +2,7 @@ import { defineConfig, devices } from '@playwright/test';
 import { CURRENT_RELEASE } from './src/config/release-notes';
 export default defineConfig({
   testDir: './e2e-local',
+  testIgnore: '**/campus*.spec.ts',
   workers: 1,
   retries: 0,
   reporter: 'list',

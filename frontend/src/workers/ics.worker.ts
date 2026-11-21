@@ -1,5 +1,5 @@
-import { parseIcs } from '../lib/ics-calendar';
-import type { PortalCatalogEntry } from '../lib/uit-portal-ics';
+import { parseIcs } from '../domain/calendar/ics-calendar';
+import type { PortalCatalogEntry } from '../domain/calendar/uit-portal-ics';
 self.onmessage = (
   message: MessageEvent<{
     raw: string;

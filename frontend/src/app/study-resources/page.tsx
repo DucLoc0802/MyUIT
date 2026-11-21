@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { StudyResources } from '@/components/study-resources';
+import { StudyResources } from '@/features/study-resources/study-resources';
 
 export const metadata: Metadata = {
   title: 'Tài liệu học tập',

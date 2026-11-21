@@ -1,0 +1,27 @@
+.dot,
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand);
+  flex-shrink: 0;
+}
+.dot.green {
+  background: #38804f;
+}
+.dot.red {
+  background: #b74548;
+}
+.dot.gray {
+  background: #9ba4ae;
+}
+.dot.blue {
+  background: #4679ab;
+}
+.dot.purple {
+  background: #8160aa;
+}
+.dot.amber {
+  background: #aa7c28;
+}

@@ -22,7 +22,7 @@ async function records(page: Page, store: string) {
     store,
   );
 }
-test.beforeEach(async ({ page }) => {
+test.beforeEach(async ({ page, baseURL }) => {
   const requests: string[] = [],
     errors: string[] = [];
   await page.route('**/*', (route) => {
@@ -30,7 +30,7 @@ test.beforeEach(async ({ page }) => {
     if (
       url.pathname.startsWith('/api/') ||
       (url.protocol.startsWith('http') &&
-        url.origin !== 'http://127.0.0.1:3410')
+        url.origin !== new URL(baseURL ?? 'http://127.0.0.1:3410').origin)
     ) {
       requests.push(url.origin + url.pathname);
       return route.abort();
@@ -479,7 +479,9 @@ test('saved registration survives closing and reopening an isolated browser prof
   let context = await launch();
   try {
     const page = context.pages()[0]!;
-    await page.goto('http://127.0.0.1:3410/registration-plans');
+    await page.goto(
+      `${testInfo.project.use.baseURL ?? 'http://127.0.0.1:3410'}/registration-plans`,
+    );
     // This manually launched persistent profile does not inherit the ordinary
     // post-announcement fixture. Complete the actual first-visit flow explicitly.
     const announcement = page.getByRole('dialog', { name: 'MyUIT có gì mới?' });
@@ -517,7 +519,9 @@ test('saved registration survives closing and reopening an isolated browser prof
     await context.close();
     context = await launch();
     const reopened = context.pages()[0]!;
-    await reopened.goto('http://127.0.0.1:3410/registration-plans');
+    await reopened.goto(
+      `${testInfo.project.use.baseURL ?? 'http://127.0.0.1:3410'}/registration-plans`,
+    );
     await expect(reopened.getByLabel('Tên kế hoạch')).toHaveValue(
       'Browser restart fixture',
     );

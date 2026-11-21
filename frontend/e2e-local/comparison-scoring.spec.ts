@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import type { PlannerSection } from '../src/lib/registration-planner';
+import type { PlannerSection } from '../src/domain/registration-plans/registration-planner';
 
 function section(
   code: string,

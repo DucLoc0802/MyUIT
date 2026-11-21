@@ -4,8 +4,8 @@ import type {
   CatalogOptions,
   CatalogQuery,
   CatalogResult,
-} from './catalog-rules.ts';
-import { searchCatalog } from './catalog-rules.ts';
+} from '../domain/course-catalog/catalog-source.ts';
+import { searchCatalog } from '../domain/course-catalog/catalog-source.ts';
 import {
   publicCurriculum,
   type CurriculumDetail,

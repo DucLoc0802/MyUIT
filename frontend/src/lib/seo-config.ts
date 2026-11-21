@@ -15,7 +15,7 @@ export interface RouteSeoPolicy {
 export const ROUTE_POLICIES: RouteSeoPolicy[] = [
   {
     path: '/',
-    title: 'MyUIT — Công cụ học tập dành cho sinh viên UIT',
+    title: 'MyUIT — Bản đồ campus và công cụ học tập UIT',
     description:
       'Quản lý thời khóa biểu, lập phương án đăng ký học phần, tra cứu môn học và theo dõi kế hoạch học tập với MyUIT.',
     policy: 'PUBLIC_INDEXABLE',
@@ -66,6 +66,16 @@ export const ROUTE_POLICIES: RouteSeoPolicy[] = [
     policy: 'PUBLIC_INDEXABLE',
     changeFrequency: 'monthly',
     priority: 0.5,
+  },
+  {
+    path: '/dashboard',
+    title: 'Tổng quan học tập',
+    policy: 'PRIVATE_NOINDEX',
+  },
+  {
+    path: '/campus-map',
+    title: 'Bản đồ UIT',
+    policy: 'UTILITY_NOINDEX',
   },
   {
     path: '/calendar',

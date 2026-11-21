@@ -256,7 +256,9 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
       return;
     }
     try {
-      const upstream = await fetch('http://127.0.0.1:3410' + request.url);
+      const upstream = await fetch(
+        (info.project.use.baseURL ?? 'http://127.0.0.1:3410') + request.url,
+      );
       const headers = Object.fromEntries(
         [...upstream.headers].filter(
           ([key]) =>
@@ -400,6 +402,12 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     page = context.pages()[0]!;
     page.on('pageerror', (error) => errors.push(error.message));
     await page.goto(origin + manifest.start_url + '?source=installed');
+    await expect(
+      page.getByRole('heading', { name: 'Bản đồ UIT', level: 1, exact: true }),
+    ).toBeVisible();
+    await page
+      .getByRole('link', { name: 'Mở tổng quan học tập', exact: true })
+      .click();
     await expect(
       page.getByRole('heading', {
         name: 'Kế hoạch hôm nay là gì?',
@@ -549,6 +557,7 @@ test('PWA readiness detects an evicted route and repairs only current-build app 
 
 test('hosting that denies source maps still installs a complete offline application shell', async ({
   browser,
+  baseURL,
 }) => {
   const denied: string[] = [];
   const server = createServer(async (request, response) => {
@@ -560,7 +569,7 @@ test('hosting that denies source maps still installs a complete offline applicat
       return;
     }
     try {
-      const upstream = await fetch('http://127.0.0.1:3410' + path);
+      const upstream = await fetch((baseURL ?? 'http://127.0.0.1:3410') + path);
       const headers = Object.fromEntries(
         [...upstream.headers].filter(
           ([key]) =>
@@ -603,6 +612,12 @@ test('hosting that denies source maps still installs a complete offline applicat
     await expect(announcement).toBeVisible();
     await announcement
       .getByRole('button', { name: 'Đã hiểu', exact: true })
+      .click();
+    await expect(
+      cold.getByRole('heading', { name: 'Bản đồ UIT', level: 1, exact: true }),
+    ).toBeVisible();
+    await cold
+      .getByRole('link', { name: 'Mở tổng quan học tập', exact: true })
       .click();
     await expect(
       cold.getByRole('heading', {
