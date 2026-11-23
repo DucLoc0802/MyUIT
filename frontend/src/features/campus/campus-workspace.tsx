@@ -31,6 +31,8 @@ import './styles/campus-workspace.css';
 
 // One small session snapshot, no hidden renderer and no personal database reads.
 let lastView: Extract<CampusMessage, { type: 'VIEW_CHANGED' }> | null = null;
+const utilityPath = (path: string) =>
+  /^\/(?:uit|imap|schedule|transport)$/.test(path);
 const subscribeMobile = (callback: () => void) => {
   const media = window.matchMedia('(max-width: 767px)');
   media.addEventListener('change', callback);
@@ -45,6 +47,7 @@ export function CampusWorkspace() {
   );
   const [hudCollapsed, setHudCollapsed] = useState<boolean | null>(null);
   const [gisSelection, setGisSelection] = useState(false);
+  const [gisUtilityOpen, setGisUtilityOpen] = useState(false);
   const [drawer, setDrawer] = useState(false);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>(
     'loading',
@@ -72,6 +75,7 @@ export function CampusWorkspace() {
   const post = (value: CampusMessage) =>
     iframe.current?.contentWindow?.postMessage(value, location.origin);
   const sendLocation = useCallback((code: string, start: string | null) => {
+    setGisSelection(true);
     const requestId = crypto.randomUUID();
     activeRoute.current = start ? requestId : '';
     iframe.current?.contentWindow?.postMessage(
@@ -105,8 +109,10 @@ export function CampusWorkspace() {
         if (desired.current) {
           sent.current = `${desiredFrom.current ?? ''}|${desired.current}`;
           sendLocation(desired.current, desiredFrom.current);
-        } else if (lastView && !alreadyReady)
+        } else if (lastView && !alreadyReady) {
+          setGisUtilityOpen(utilityPath(lastView.path));
           post({ ...lastView, type: 'RESTORE_VIEW' });
+        }
       } else if (
         value.type === 'ROUTE_RESULT' &&
         value.requestId === activeRoute.current
@@ -124,19 +130,23 @@ export function CampusWorkspace() {
         };
         setMessage(explanations[value.status]);
       } else if (value.type === 'GIS_ERROR') {
+        setGisSelection(false);
         setMessage(value.message);
       } else if (value.type === 'VIEW_CHANGED') {
         lastView = value;
+        setGisUtilityOpen(utilityPath(value.path));
         setGisSelection(value.path !== '/');
       } else if (value.type === 'LOCATION_CHANGED') {
         // A user GIS selection minimizes the academic window without discarding it.
         // Programmatic focus acknowledgements are already suppressed by the child.
         const selected = /^\/(hotspot|scene)\//.test(value.path);
+        const utility = utilityPath(value.path);
+        setGisUtilityOpen(utility);
         setGisSelection(selected);
         const next = new URL(location.href);
         next.searchParams.delete('from');
         desiredFrom.current = null;
-        if (selected) next.searchParams.delete('workspace');
+        if (selected || utility) next.searchParams.delete('workspace');
         if (value.roomCode) next.searchParams.set('room', value.roomCode);
         else next.searchParams.delete('room');
         desired.current = value.roomCode ?? null;
@@ -168,6 +178,7 @@ export function CampusWorkspace() {
       setMessage('');
       sendLocation(room, from);
     } else if (!room && sent.current) {
+      setGisSelection(false);
       sent.current = '';
       activeRoute.current = '';
       setMessage('');
@@ -303,17 +314,20 @@ export function CampusWorkspace() {
             </aside>
           )}
         </main>
-        {status === 'ready' && !glass.visible && (
-          <CampusHud
-            collapsed={(hudCollapsed ?? mobile) || gisSelection}
-            onToggle={() => {
-              setGisSelection(false);
-              setHudCollapsed(!((hudCollapsed ?? mobile) || gisSelection));
-            }}
-            launch={launchHref}
-            focus={focus}
-          />
-        )}
+        {status === 'ready' &&
+          !glass.visible &&
+          !gisUtilityOpen &&
+          !gisSelection && (
+            <CampusHud
+              collapsed={(hudCollapsed ?? mobile) || gisSelection}
+              onToggle={() => {
+                setGisSelection(false);
+                setHudCollapsed(!((hudCollapsed ?? mobile) || gisSelection));
+              }}
+              launch={launchHref}
+              focus={focus}
+            />
+          )}
         <GlassWorkspaces controller={glass} focus={focus} route={route} />
         <CampusDock
           glass={glass}

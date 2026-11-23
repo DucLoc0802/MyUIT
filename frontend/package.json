@@ -26,7 +26,8 @@
     "test:e2e:phase2-gis": "playwright test --config playwright.phase2-gis.config.ts",
     "test:e2e:phase2-regression": "playwright test --config playwright.phase2-regression.config.ts",
     "check:architecture": "node scripts/check-architecture.mjs",
-    "test:e2e:phase3": "playwright test --config playwright.phase3.config.ts"
+    "test:e2e:phase3": "playwright test --config playwright.phase3.config.ts",
+    "test:e2e:phase35": "playwright test --config playwright.phase35.config.ts"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "1.3.1",

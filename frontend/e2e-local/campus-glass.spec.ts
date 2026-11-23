@@ -33,7 +33,14 @@ async function openMap(page: Page, path = '/') {
   await expect(page.locator('.campus-loading')).toHaveCount(0, {
     timeout: 45000,
   });
-  await expect(page.locator('.hud-toggle')).toBeVisible({ timeout: 15000 });
+  if (new URL(page.url()).searchParams.has('room')) {
+    await expect(gis(page).locator('.gis-room-dialog')).toBeVisible({
+      timeout: 45000,
+    });
+    await expect(page.locator('.campus-hud')).toHaveCount(0);
+  } else {
+    await expect(page.locator('.hud-toggle')).toBeVisible({ timeout: 45000 });
+  }
 }
 async function launch(page: Page, label: string) {
   await page
@@ -367,9 +374,9 @@ test('real Portal ICS feeds HUD and location actions preserve exact stored sourc
   expect((stored.events as unknown[]).length).toBeGreaterThan(0);
   await openMap(page);
   await expect(page.locator('.campus-hud')).toContainText('Lịch hôm nay');
-  await expect(page.locator('.campus-hud .hud-row').first()).toContainText(
-    /Đang học|Lớp học tiếp theo/,
-  );
+  await expect(
+    page.locator('.campus-hud .next-class-status').first(),
+  ).toHaveText('Lớp tiếp theo hôm nay');
   const rawBefore = (await snapshot(page)).events;
   const locate = page.getByRole('button', { name: /Định vị phòng/ }).first();
   await expect(locate).toBeVisible();

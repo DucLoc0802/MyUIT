@@ -84,7 +84,7 @@ const SheetContent = React.forwardRef<
           ref={ref}
           className={cn(
             sheetVariants({ side }),
-            'bg-background text-foreground',
+            'gis-sheet bg-background text-foreground',
             className,
           )}
           {...props}

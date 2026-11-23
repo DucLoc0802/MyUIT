@@ -236,6 +236,8 @@ Source được tổ chức theo tính năng trong `frontend/src/features/`, ph�
 
 ### Smart Campus — Phase 3
 
+Phase 3.5 đồng bộ HUD, Calendar Glass và giao diện iMap bằng token sáng/tối dùng chung. Lịch hôm nay đếm các buổi thực tế của ngày hiện tại; lớp ở ngày khác có card riêng, ghi rõ ngày, giờ và phòng. Mục tiêu, hạn nộp và lối vào campus được phân biệt bằng nhãn, biểu tượng và màu. Noel xuất hiện trên viền công cụ, tối đa 8 hạt tuyết ở campus và tôn trọng tùy chọn giảm chuyển động. Kiểm thử bổ sung: `npm --workspace frontend run test:e2e:phase35` (cần production server tại `127.0.0.1:3411`).
+
 - **Dịch vụ sinh viên:** tìm theo tên, viết tắt hoặc số phòng; lọc nhóm và mở phòng ban trên iMap. Vị trí được đối chiếu với dataset đi kèm, không phải xác minh giờ làm việc hiện tại. Tài chính giữ cả A111/A113 và chưa gán nơi tiếp nhận học phí.
 - **Ngày ở campus:** xem lịch thực tế theo ngày, buổi đang học/lớp tiếp theo, giờ trùng và địa điểm đã nhận diện. Dùng cùng bộ xử lý ICS của Lịch; phương án đăng ký dự kiến không trở thành buổi học.
 - **Địa điểm và dẫn đường:** mở từng phòng hoặc yêu cầu iMap kiểm tra chặng giữa hai buổi liền nhau. Thiếu cổng/graph không nối được sẽ có thông báo; không tự đoán đường, khoảng cách, thời gian đi bộ hoặc vị trí GPS.

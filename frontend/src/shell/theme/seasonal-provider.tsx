@@ -172,7 +172,10 @@ export function SeasonalSettings() {
       <div className="seasonal-options">
         <label>
           <span>
-            Tuyết rơi<small>Một chút tuyết nhẹ ở nền trang.</small>
+            Tuyết rơi
+            <small>
+              Tuyết nhẹ trên viền công cụ ở campus và nền các trang học tập.
+            </small>
           </span>
           <input
             type="checkbox"

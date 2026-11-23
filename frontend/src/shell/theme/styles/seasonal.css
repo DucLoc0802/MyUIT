@@ -292,3 +292,61 @@ html[data-season='christmas'][data-season-mascot='true']
 html[data-reduced-motion='true'] .winter-snowfall {
   display: none;
 }
+/* Campus ornaments stay inside chrome; the map and all hit targets remain clear. */
+.winter-chrome-snow {
+  position: absolute;
+  inset: 0 8px auto;
+  height: 14px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  border-top: 2px solid var(--winter-snow);
+  border-radius: 12px 12px 0 0;
+}
+.winter-chrome-snow i {
+  position: absolute;
+  top: -4px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--winter-snow);
+  animation: winter-chrome-fall 9s linear infinite;
+  pointer-events: none;
+}
+.campus-hud .winter-chrome-snow {
+  --winter-snow: hsl(var(--campus-accent) / 0.45);
+}
+.glass-titlebar {
+  position: relative;
+}
+html[data-season='christmas'] .campus-dock {
+  border-top-color: var(--winter-snow);
+  box-shadow:
+    0 -2px 0 var(--winter-line),
+    0 4px 16px #102b5020;
+}
+.campus-brand .winter-logo-hat {
+  width: 27px;
+  height: 19px;
+  top: -9px;
+  left: 8px;
+}
+@keyframes winter-chrome-fall {
+  from {
+    transform: translate3d(0, -2px, 0);
+    opacity: 0.2;
+  }
+  45% {
+    opacity: 0.8;
+  }
+  to {
+    transform: translate3d(5px, 18px, 0);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .winter-chrome-snow i {
+    display: none;
+    animation: none;
+  }
+}

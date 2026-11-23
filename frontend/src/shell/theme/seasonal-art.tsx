@@ -88,3 +88,23 @@ export function SnowfallLayer() {
     </div>
   );
 }
+
+// A bounded ornament for campus chrome, never a layer over the WebGL canvas.
+const chromeFlakes = [12, 37, 65, 88].map(
+  (left, index) =>
+    ({
+      left: `${left}%`,
+      animationDelay: `${-index * 2.3}s`,
+      animationDuration: `${8 + index}s`,
+    }) as CSSProperties,
+);
+export function WinterChromeSnow() {
+  const { active, falling } = useSeasonal();
+  if (!active) return null;
+  return (
+    <span className="winter-chrome-snow" aria-hidden="true">
+      {falling &&
+        chromeFlakes.map((style, index) => <i key={index} style={style} />)}
+    </span>
+  );
+}

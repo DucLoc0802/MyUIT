@@ -282,11 +282,11 @@ test('goals are durable; backups preview before restore; theme round-trips', asy
   expect(await records(page, 'goals')).toHaveLength(1);
 });
 
-test('all main routes load without authentication or API requests', async ({
+test('all academic routes load without authentication or API requests', async ({
   page,
 }) => {
   for (const path of [
-    '/',
+    '/dashboard',
     '/academic',
     '/courses',
     '/study-resources',

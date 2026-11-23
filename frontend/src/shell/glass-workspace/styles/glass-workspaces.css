@@ -1,5 +1,4 @@
 .glass-window,
-.campus-hud,
 .glass-retained-notice {
   position: absolute;
   z-index: 26;
@@ -130,152 +129,6 @@ body:has(.campus-workspace) .toast {
   left: 50%;
   bottom: calc(100px + env(safe-area-inset-bottom));
 }
-.campus-hud {
-  top: 88px;
-  left: 20px;
-  width: 340px;
-  max-width: calc(100% - 110px);
-  overflow: hidden;
-  max-height: min(340px, calc(100dvh - 190px));
-  display: flex;
-  flex-direction: column;
-}
-.hud-campus-tools {
-  display: flex;
-  gap: 8px;
-  padding: 0 14px 10px;
-  flex-shrink: 0;
-}
-.hud-campus-tools button {
-  flex: 1;
-  min-height: 44px;
-  padding: 8px;
-  border: 1px solid #aecbf35c;
-  border-radius: 8px;
-  background: #17385b;
-  color: #ecf5ff;
-  font-size: 12px;
-  cursor: pointer;
-}
-.hud-campus-tools button:hover {
-  background: #254b79;
-}
-.hud-toggle {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 12px 14px;
-  color: inherit;
-  background: transparent;
-  border: 0;
-  cursor: pointer;
-  min-height: 46px;
-  flex-shrink: 0;
-  text-align: left;
-}
-.hud-toggle span {
-  font-size: 12px;
-  color: #c9def5;
-  flex: 1;
-}
-.hud-sections {
-  padding: 0 14px 12px;
-  overflow: auto;
-  overscroll-behavior: contain;
-}
-.hud-sections section {
-  border-top: 1px solid #aecbf334;
-  padding: 12px 0 0;
-  margin-top: 8px;
-}
-.hud-sections header {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  align-items: center;
-  margin-bottom: 8px;
-}
-.hud-sections h2 {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 14px;
-  color: inherit;
-  margin: 0;
-}
-.hud-sections p {
-  font-size: 14px;
-  line-height: 1.5;
-  margin: 6px 0;
-  color: #d2e1f1;
-}
-.hud-sections button {
-  color: #c6e4ff;
-  cursor: pointer;
-  background: transparent;
-  border: 0;
-  font: inherit;
-  font-size: 13px;
-  min-height: 30px;
-  border-radius: 6px;
-}
-.hud-sections button:hover {
-  background: #84b9f020;
-}
-.hud-sections button:disabled {
-  opacity: 0.65;
-  cursor: default;
-}
-.hud-row {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-.hud-event {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  text-align: left;
-  min-width: 0;
-  width: 100%;
-  padding: 8px 0;
-}
-.hud-event strong {
-  font-size: 14px;
-  font-weight: 650;
-  line-height: 1.4;
-  color: #fff;
-  overflow-wrap: anywhere;
-}
-.hud-event small,
-.hud-event span {
-  font-size: 12px;
-  line-height: 1.5;
-  color: #c9def5;
-}
-.hud-locate {
-  min-width: 40px;
-  min-height: 40px !important;
-  display: grid;
-  place-items: center;
-}
-.glass-calendar-summary .hud-sections {
-  padding: 0;
-}
-.glass-calendar-summary .hud-sections section {
-  border-color: #c0d3ea;
-}
-.glass-calendar-summary .hud-sections button {
-  color: #1258b5;
-}
-.glass-calendar-summary .hud-event strong {
-  color: #172d48;
-}
-.glass-calendar-summary .hud-event span,
-.glass-calendar-summary .hud-event small,
-.glass-calendar-summary p {
-  color: #53677f;
-}
 [data-theme='dark'] .glass-window {
   --surface: #12243d;
   --background: #0c1b30;
@@ -288,53 +141,24 @@ body:has(.campus-workspace) .toast {
 [data-theme='dark'] .glass-content {
   background: rgba(12, 27, 48, 0.97);
 }
-[data-theme='dark'] .glass-calendar-summary .hud-sections button {
-  color: #b9ddff;
-}
-[data-theme='dark'] .glass-calendar-summary .hud-event strong {
-  color: #edf5ff;
-}
-[data-theme='dark'] .glass-calendar-summary .hud-event span,
-[data-theme='dark'] .glass-calendar-summary .hud-event small,
-[data-theme='dark'] .glass-calendar-summary p {
-  color: #afc2dc;
-}
 @supports not (backdrop-filter: blur(1px)) {
-  .glass-window,
-  .campus-hud {
+  .glass-window {
     background: #0c213f;
   }
 }
-[data-reduced-motion='true'] .glass-window,
-[data-reduced-motion='true'] .campus-hud {
+[data-reduced-motion='true'] .glass-window {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
   background: #0c213f;
 }
 @media (prefers-reduced-motion: reduce) {
-  .glass-window,
-  .campus-hud {
+  .glass-window {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     background: #0c213f;
   }
 }
 @media (max-width: 767px) {
-  .campus-hud {
-    top: auto;
-    bottom: calc(86px + env(safe-area-inset-bottom));
-    left: 10px;
-    width: calc(100% - 20px);
-    max-width: none;
-    max-height: 45dvh;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-    background: rgba(8, 22, 46, 0.96);
-    border-radius: 16px;
-  }
-  .hud-toggle {
-    min-height: 44px;
-  }
   .glass-window,
   .glass-window[data-expanded='true'] {
     top: auto;
@@ -385,4 +209,30 @@ body:has(.campus-workspace) .toast {
   .glass-footer a {
     margin-left: auto;
   }
+}
+/* Shared campus chrome, with local content surfaces retaining their own theme. */
+.glass-window {
+  border-color: hsl(var(--campus-line) / 0.65);
+  border-radius: var(--campus-radius);
+  box-shadow: var(--campus-shadow);
+}
+.glass-titlebar {
+  background: hsl(var(--campus-chrome) / 0.94);
+  color: hsl(var(--campus-on-chrome));
+  gap: 4px;
+}
+.glass-titlebar h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.glass-titlebar button:focus-visible,
+.glass-footer a:focus-visible {
+  outline: 2px solid hsl(var(--campus-chrome-accent));
+  outline-offset: -2px;
+}
+.glass-content {
+  background: hsl(var(--campus-panel) / 0.98);
+}
+.glass-footer {
+  border-top: 1px solid hsl(var(--campus-line) / 0.4);
 }

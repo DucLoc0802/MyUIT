@@ -130,6 +130,7 @@ export default function Navbar() {
         {/* Giới thiệu iMap */}
         <Button
           id="imap-button"
+          aria-current={isImapOpen ? 'page' : undefined}
           variant="ghost"
           onClick={() => handleToggleRoute('/imap', isImapOpen)}
           className={cn(
@@ -150,6 +151,7 @@ export default function Navbar() {
         {/* Giới thiệu UIT */}
         <Button
           id="uit-button"
+          aria-current={isUitOpen ? 'page' : undefined}
           variant="ghost"
           onClick={() => handleToggleRoute('/uit', isUitOpen)}
           className={cn(
@@ -177,6 +179,7 @@ export default function Navbar() {
           ) : (
             <Button
               onClick={() => handleToggleRoute('/schedule', isScheduleOpen)}
+              aria-current={isScheduleOpen ? 'page' : undefined}
               variant="ghost"
               className={cn(
                 'w-full h-full flex flex-col items-center justify-center py-1 px-1 rounded-xl transition-all',
@@ -200,6 +203,7 @@ export default function Navbar() {
         {/* Tuyến Xe / Di Chuyển */}
         <Button
           id="transport-button"
+          aria-current={isTransportOpen ? 'page' : undefined}
           onClick={() => handleToggleRoute('/transport', isTransportOpen)}
           variant="ghost"
           className={cn(

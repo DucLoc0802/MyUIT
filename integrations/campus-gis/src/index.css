@@ -1,3 +1,4 @@
+@import '../../../shared/campus-visual.css';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

@@ -1,0 +1,125 @@
+/* Mapping only in the integrated document; native actions and layout remain native. */
+html[data-embedded='true'] {
+  --background: var(--campus-panel);
+  --foreground: var(--campus-ink);
+  --card: var(--campus-panel);
+  --card-foreground: var(--campus-ink);
+  --popover: var(--campus-panel);
+  --popover-foreground: var(--campus-ink);
+  --muted: var(--campus-panel-alt);
+  --muted-foreground: var(--campus-muted);
+  --border: var(--campus-line);
+  --input: var(--campus-line);
+  --primary: var(--campus-accent);
+  --ring: var(--campus-accent);
+  --accent: var(--campus-accent-soft);
+  --accent-foreground: var(--campus-accent);
+}
+html[data-embedded='true'] .gis-navbar {
+  background: hsl(var(--campus-chrome) / 0.97);
+  color: hsl(var(--campus-on-chrome));
+  border-color: hsl(var(--campus-line) / 0.45);
+  border-radius: var(--campus-radius);
+  box-shadow: var(--campus-shadow);
+}
+html[data-embedded='true'] .gis-navbar button {
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  gap: 4px;
+  font-family: var(--campus-font);
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+html[data-embedded='true'] .gis-navbar button svg {
+  width: 21px;
+  height: 21px;
+  color: inherit;
+  stroke-width: 1.8;
+  margin: 0;
+}
+html[data-embedded='true'] .gis-navbar button span {
+  font-size: 11px;
+  line-height: 1.25;
+  color: inherit;
+}
+html[data-embedded='true'] .gis-navbar button:hover:not(:disabled) {
+  background: hsl(var(--campus-chrome-selected) / 0.65);
+}
+html[data-embedded='true'] .gis-navbar button[aria-current='page'] {
+  background: hsl(var(--campus-chrome-selected));
+  color: hsl(var(--campus-chrome-accent));
+  border-color: hsl(var(--campus-chrome-accent) / 0.4);
+}
+html[data-embedded='true'] .gis-navbar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+html[data-embedded='true'] .gis-navbar button:focus-visible {
+  outline: 2px solid hsl(var(--campus-chrome-accent));
+  outline-offset: -3px;
+}
+html[data-embedded='true']
+  :is(.gis-dialog, .gis-sheet, .gis-direction, .gis-panorama-error) {
+  color: hsl(var(--campus-ink));
+  background: hsl(var(--campus-panel));
+  border: 1px solid hsl(var(--campus-line));
+  border-radius: var(--campus-radius);
+  box-shadow: var(--campus-shadow);
+  font-family: var(--campus-font);
+}
+html[data-embedded='true'] :is(.gis-detail, .gis-room-dialog) .card-header {
+  padding: 16px;
+  background: hsl(var(--campus-chrome));
+  color: hsl(var(--campus-on-chrome));
+}
+html[data-embedded='true'] .gis-direction {
+  gap: 10px;
+}
+html[data-embedded='true'] .gis-dialog {
+  max-height: calc(100dvh - 190px);
+}
+html[data-embedded='true'] .gis-floating #search-input {
+  background: hsl(var(--campus-panel));
+  border-color: hsl(var(--campus-line));
+  color: hsl(var(--campus-ink));
+}
+html[data-embedded='true'] #search-input > div.absolute {
+  border-radius: var(--campus-radius);
+  box-shadow: var(--campus-shadow);
+}
+html[data-embedded='true'] [data-search-result] {
+  min-height: 48px;
+  padding: 12px 16px;
+}
+html[data-embedded='true'] :is(input, select) {
+  accent-color: hsl(var(--campus-accent));
+}
+html[data-embedded='true'] :is(button, input, select, a):focus-visible {
+  outline: 2px solid hsl(var(--campus-accent));
+  outline-offset: 2px;
+}
+html[data-embedded='true'] :is(.gis-dialog, .gis-sheet) > button.absolute {
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  box-shadow: none;
+  border-radius: 9px;
+}
+html[data-embedded='true'] .gis-panorama-error button {
+  background: hsl(var(--campus-chrome));
+  color: hsl(var(--campus-on-chrome));
+  border-radius: 9px;
+}
+@media (max-width: 767px) {
+  html[data-embedded='true'] :is(.gis-dialog, .gis-sheet) {
+    border-radius: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-embedded='true'] .gis-navbar button {
+    transition: none;
+  }
+}

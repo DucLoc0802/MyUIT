@@ -6,6 +6,7 @@ import { Activity, useEffect, useRef, type MouseEvent } from 'react';
 import { Modal } from '../../components/ui';
 import { CampusHud } from '../../features/campus/campus-hud';
 import { campusIcons } from '../navigation/icons';
+import { WinterChromeSnow } from '../theme/seasonal-art';
 import { GlassLocation } from './glass-context';
 import type { GlassWorkspaceController } from './use-glass-workspaces';
 import { moduleFor } from './workspace.model';
@@ -152,6 +153,7 @@ export function GlassWorkspaces({
               onPointerDown={(e) => e.stopPropagation()}
             >
               <header className="glass-titlebar">
+                <WinterChromeSnow />
                 <Icon size={18} aria-hidden="true" />
                 <h2 ref={showing ? heading : undefined} tabIndex={-1}>
                   {entryModule.label}

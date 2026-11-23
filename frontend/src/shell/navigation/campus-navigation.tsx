@@ -8,6 +8,7 @@ import type { Dispatch, MouseEvent, RefObject, SetStateAction } from 'react';
 import { UitLogo } from '../../components/ui/uit-logo';
 import { campusIcons } from '../../shell/navigation/icons';
 import type { GlassWorkspaceController } from '../glass-workspace/use-glass-workspaces';
+import { LogoHat, WinterChromeSnow } from '../theme/seasonal-art';
 interface TriggerProps {
   triggerRef: RefObject<HTMLButtonElement | null>;
 }
@@ -21,6 +22,7 @@ interface DockProps {
 export function CampusHeader({ triggerRef }: TriggerProps) {
   return (
     <header className="campus-header">
+      <WinterChromeSnow />
       <Dialog.Trigger asChild>
         <button
           ref={triggerRef}
@@ -32,7 +34,10 @@ export function CampusHeader({ triggerRef }: TriggerProps) {
         </button>
       </Dialog.Trigger>
       <Link href="/" className="campus-brand" aria-label="MyUIT · Bản đồ UIT">
-        <UitLogo />
+        <span className="winter-logo">
+          <UitLogo />
+          <LogoHat />
+        </span>
         <span>
           <strong>
             My<span>UIT</span>

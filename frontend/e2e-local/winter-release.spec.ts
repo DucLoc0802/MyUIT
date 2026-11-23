@@ -73,7 +73,7 @@ test('announcement uses session dismissal, per-release suppression, manual histo
   const state = await page.context().storageState();
   const context = await browser.newContext({ storageState: state });
   const later = await context.newPage();
-  await later.goto(new URL('/settings',page.url()).href);
+  await later.goto(new URL('/settings', page.url()).href);
   await ready(later);
   await later.waitForTimeout(2300);
   await expect(release(later)).toBeHidden();
@@ -340,6 +340,7 @@ test('winter renders without overflow at 1440, 768 and 375 in both themes', asyn
       await page.goto('/dashboard');
       await ready(page);
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+      await expect(page.locator('.winter-mascot')).toHaveCount(1);
       await expect(page.locator('.winter-mascot')).toBeVisible();
       expect(
         await page.evaluate(

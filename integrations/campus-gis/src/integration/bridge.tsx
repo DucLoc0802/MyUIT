@@ -51,6 +51,7 @@ export default function CampusBridge() {
     hotspots.length > 0 &&
     modelReady;
   const latest = useRef({
+    pathname: route.pathname,
     rooms,
     initialized,
     navigate,
@@ -64,6 +65,7 @@ export default function CampusBridge() {
     setUsingMode,
   });
   latest.current = {
+    pathname: route.pathname,
     rooms,
     initialized,
     navigate,
@@ -163,7 +165,10 @@ export default function CampusBridge() {
         latest.current.setDirectionPath([]);
         latest.current.setUsingMode('default');
         if (value.path === '/') latest.current.setSelectedHotspot(null);
-        skipRoute.current = value.path;
+        // Navigating to the current route produces no route effect. Do not leave
+        // a stale suppression that could swallow the next user-initiated close.
+        skipRoute.current =
+          latest.current.pathname === value.path ? '' : value.path;
         latest.current.navigate(value.path);
         const viewer = document.querySelector('model-viewer');
         if (viewer)
