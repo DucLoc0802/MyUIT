@@ -4,6 +4,7 @@ import { useSearchParams } from 'next/navigation';
 export const GlassLocation = createContext<{
   search: string;
   update: (search: string) => void;
+  launch: (href: string) => boolean;
 } | null>(null);
 export function useModuleSearchParams() {
   const glass = useContext(GlassLocation);

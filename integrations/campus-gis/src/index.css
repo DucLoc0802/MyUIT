@@ -1,4 +1,5 @@
 @import '../../../shared/campus-visual.css';
+@import '../../../shared/interaction-motion.css';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -82,12 +83,37 @@
 
 @layer components {
   .btn-floating-bar {
-    @apply flex items-center justify-center bg-card text-card-foreground shadow-md rounded-full p-2 size-10 border border-border flex-shrink-0 transition-all duration-300 ease-out hover:bg-accent hover:text-accent-foreground cursor-pointer;
+    @apply flex items-center justify-center bg-card text-card-foreground shadow-md rounded-full p-2 size-10 border border-border flex-shrink-0 cursor-pointer;
   }
 
   .btn-floating-bar-active {
     @apply bg-primary text-primary-foreground ring-8 ring-primary/20 hover:bg-primary/90 hover:text-primary-foreground;
   }
+}
+
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button {
+  transition: background-color var(--motion-hover) var(--motion-ease-standard),
+    border-color var(--motion-hover) var(--motion-ease-standard),
+    color var(--motion-hover) var(--motion-ease-standard),
+    transform var(--motion-fast) var(--motion-ease-standard);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:hover:not(:disabled) {
+    outline: 1px solid hsl(var(--campus-accent) / .7);
+    outline-offset: -2px;
+    filter: brightness(1.12);
+  }
+  .btn-floating-bar:hover:not(:disabled):not(.btn-floating-bar-active) {
+    color: hsl(var(--campus-accent));
+    background: hsl(var(--campus-accent-soft));
+  }
+}
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:active:not(:disabled) {
+  filter: brightness(.9);
+}
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:focus-visible {
+  outline: 2px solid var(--campus-focus);
+  outline-offset: 2px;
 }
 
 /* Model viewer full-screen, no scroll */

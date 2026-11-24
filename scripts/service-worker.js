@@ -3,17 +3,31 @@ const VERSION = '__MYUIT_VERSION__';
 const CACHE = 'myuit-app-' + VERSION;
 const PRECACHE = /*__MYUIT_PRECACHE__*/ [];
 const APP_ROUTES = PRECACHE.filter((path) => !path.includes('.'));
+function usable(path, response) {
+  if (!response?.ok) return false;
+  const content = response.headers.get('Content-Type') || '';
+  if (APP_ROUTES.includes(path) || /^\/(?:goals|courses)\/[^/]+$/.test(path))
+    return (
+      response.headers.get('X-MyUIT-Build') === VERSION &&
+      content.includes('text/html')
+    );
+  const extension = path.split('.').at(-1);
+  const expected = {
+    js: 'javascript',
+    css: 'text/css',
+    webmanifest: 'json',
+    svg: 'image/svg+xml',
+    png: 'image/png',
+    woff2: 'woff2',
+  }[extension];
+  return expected ? content.includes(expected) : !content.includes('text/html');
+}
 async function prepareCache(repair = false) {
   const cache = await caches.open(CACHE);
   for (const path of PRECACHE) {
-    if (repair && (await cache.match(path))) continue;
+    if (repair && usable(path, await cache.match(path))) continue;
     const response = await fetch(new Request(path, { cache: 'reload' }));
-    if (
-      !response.ok ||
-      (APP_ROUTES.includes(path) &&
-        (response.headers.get('X-MyUIT-Build') !== VERSION ||
-          !response.headers.get('Content-Type')?.includes('text/html')))
-    )
+    if (!usable(path, response))
       throw new Error('Precache failed or build mismatch: ' + path);
     await cache.put(path, response);
   }
@@ -22,7 +36,9 @@ async function offlineStatus() {
   const cache = await caches.open(CACHE);
   const missing = (
     await Promise.all(
-      PRECACHE.map(async (path) => ((await cache.match(path)) ? null : path)),
+      PRECACHE.map(async (path) =>
+        usable(path, await cache.match(path)) ? null : path,
+      ),
     )
   ).filter(Boolean);
   return {
@@ -106,7 +122,10 @@ self.addEventListener('message', (event) => {
         // must be closed, including uncontrolled tabs, before replacing this worker.
         const independent = clients.filter((client) => {
           const path = new URL(client.url).pathname;
-          return !(client.frameType === 'nested' && (path === '/gis' || path.startsWith('/gis/')));
+          return !(
+            client.frameType === 'nested' &&
+            (path === '/gis' || path.startsWith('/gis/'))
+          );
         });
         if (independent.length === 1) await self.skipWaiting();
         else event.source?.postMessage({ type: 'UPDATE_BLOCKED' });
@@ -122,6 +141,11 @@ self.addEventListener('fetch', (event) => {
     url.pathname === '/sw.js'
   )
     return;
+  if (url.pathname === '/myuit-connectivity.txt') {
+    event.respondWith(fetch(request, { cache: 'no-store', redirect: 'error' }));
+    return;
+  }
+  if (url.pathname === '/gis' || url.pathname.startsWith('/gis/')) return;
   const documentRequest = request.mode === 'navigate';
   const staticRequest = url.pathname.startsWith('/_next/static/');
   const rsc = request.headers.get('RSC') === '1';
@@ -134,8 +158,11 @@ self.addEventListener('fetch', (event) => {
     (async () => {
       const cache = await caches.open(CACHE);
       if (staticRequest || precachedAsset) {
-        const cached = await cache.match(precachedAsset ? url.pathname : request);
-        if (cached) return preserveWorkerLocation(cached, request);
+        const cached = await cache.match(
+          precachedAsset ? url.pathname : request,
+        );
+        if (usable(url.pathname, cached))
+          return preserveWorkerLocation(cached, request);
       }
       if (staticRequest) {
         // An older tab may need a chunk from the previous build.
@@ -143,21 +170,17 @@ self.addEventListener('fetch', (event) => {
           (k) => k.startsWith('myuit-app-') && k !== CACHE,
         )) {
           const old = await (await caches.open(key)).match(request);
-          if (old) return preserveWorkerLocation(old, request);
+          if (usable(url.pathname, old))
+            return preserveWorkerLocation(old, request);
         }
       }
       if (documentRequest && (knownRoute || detailRoute)) {
         const cached = await cache.match(url.pathname);
-        if (cached) return cached;
+        if (usable(url.pathname, cached)) return cached;
       }
       try {
         const response = await fetch(request);
-        if (
-          documentRequest &&
-          detailRoute &&
-          response.ok &&
-          response.headers.get('X-MyUIT-Build') === VERSION
-        ) {
+        if (documentRequest && detailRoute && usable(url.pathname, response)) {
           await cache.put(url.pathname, response.clone());
           const pages = (await cache.keys()).filter((r) =>
             /^\/(?:goals|courses)\/[^/]+$/.test(new URL(r.url).pathname),
@@ -169,7 +192,11 @@ self.addEventListener('fetch', (event) => {
           );
         }
         // Never inject a different build's RSC tree into the currently running UI.
-        if (rsc && response.headers.get('X-MyUIT-Build') !== VERSION)
+        if (
+          rsc &&
+          (response.headers.get('X-MyUIT-Build') !== VERSION ||
+            !response.headers.get('Content-Type')?.includes('text/x-component'))
+        )
           return Response.error();
         return preserveWorkerLocation(response, request);
       } catch {

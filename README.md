@@ -236,10 +236,29 @@ Source được tổ chức theo tính năng trong `frontend/src/features/`, ph�
 
 ### Smart Campus — Phase 3
 
-Phase 3.5 đồng bộ HUD, Calendar Glass và giao diện iMap bằng token sáng/tối dùng chung. Lịch hôm nay đếm các buổi thực tế của ngày hiện tại; lớp ở ngày khác có card riêng, ghi rõ ngày, giờ và phòng. Mục tiêu, hạn nộp và lối vào campus được phân biệt bằng nhãn, biểu tượng và màu. Noel xuất hiện trên viền công cụ, tối đa 8 hạt tuyết ở campus và tôn trọng tùy chọn giảm chuyển động. Kiểm thử bổ sung: `npm --workspace frontend run test:e2e:phase35` (cần production server tại `127.0.0.1:3411`).
+Chọn **Học tập** trong Dock ở Bản đồ 3D, **Không gian học tập** trong Sidebar ở Tổng quan hoặc mở `/study` để dùng bốn tab **Công việc**, **Mục tiêu**, **Ghi chú** và **Tài liệu**. Công việc có thể đặt hạn, còn Deadline bắt buộc nhập hạn theo dạng `dd/mm/yy`. Tiến độ do bạn tự cập nhật. Nút **Hoàn thành** đưa tiến độ lên 100%. Các mục có hạn hiện trong **Lịch hoạt động** và các hạn đang chờ hiện trên bảng thông tin ở bản đồ.
 
-- **Dịch vụ sinh viên:** tìm theo tên, viết tắt hoặc số phòng; lọc nhóm và mở phòng ban trên iMap. Vị trí được đối chiếu với dataset đi kèm, không phải xác minh giờ làm việc hiện tại. Tài chính giữ cả A111/A113 và chưa gán nơi tiếp nhận học phí.
-- **Ngày ở campus:** xem lịch thực tế theo ngày, buổi đang học/lớp tiếp theo, giờ trùng và địa điểm đã nhận diện. Dùng cùng bộ xử lý ICS của Lịch; phương án đăng ký dự kiến không trở thành buổi học.
+Nút **Tổng quan** ở góc trên bản đồ đưa bạn về Dashboard và Sidebar MyUIT. Nút **Bản đồ 3D** ở thanh trên mở iMap, Quick Dock và Glass Workspace. MyUIT nhớ lựa chọn trên trình duyệt. Các liên kết phòng học mở bản đồ tạm thời và giữ lựa chọn trang chủ. **Giới thiệu tác giả** mở từ Sidebar hoặc mục **Khác** trên bản đồ.
+
+Tab **Ghi chú** gom ghi chú cá nhân, ghi chú công việc và nhật ký mục tiêu theo ngày, tuần hoặc tháng. Bạn có thể tải từng ghi chú hoặc khoảng đang xem dưới dạng TXT hoặc Markdown. Công việc và ghi chú lưu trong trình duyệt và có trong bản sao lưu toàn bộ MyUIT. Thu nhỏ hoặc đổi tab giữ bản nháp trong phiên. Đăng ký học phần và Kế hoạch học tập tiếp tục mở riêng.
+
+Phase 3.5 đồng bộ HUD, Calendar Glass và giao diện iMap bằng token sáng/tối dùng chung. Lịch hôm nay đếm các buổi thực tế của ngày hiện tại; lớp ở ngày khác có card riêng, ghi rõ ngày, giờ và phòng. Mục tiêu, hạn nộp và lối vào campus được phân biệt bằng nhãn, biểu tượng và màu. Noel xuất hiện trên viền công cụ, tuyết động trên thanh điều hướng và viền công cụ và tôn trọng tùy chọn giảm chuyển động. Kiểm thử bổ sung: `npm --workspace frontend run test:e2e:phase35` (cần production server tại `127.0.0.1:3411`).
+
+- **Dịch vụ sinh viên** mở từ thanh công cụ iMap hoặc `/campus-services`. Bạn có thể tìm theo tên, viết tắt hoặc số phòng, lọc nhóm và mở phòng ban trên iMap. Vị trí được đối chiếu với dữ liệu đi kèm. Danh mục Tài chính hiển thị cả A111 và A113.
 - **Địa điểm và dẫn đường:** mở từng phòng hoặc yêu cầu iMap kiểm tra chặng giữa hai buổi liền nhau. Thiếu cổng/graph không nối được sẽ có thông báo; không tự đoán đường, khoảng cách, thời gian đi bộ hoặc vị trí GPS.
-- Hai công cụ mở từ HUD/điều hướng trong Glass hiện có; cũng có trang riêng `/campus-day` và `/campus-services`. Mở phòng giữ trạng thái công cụ khi thu nhỏ. Trên điện thoại, hàng công cụ GIS nằm phía trên sheet.
-- Trang công cụ được bổ sung vào PWA core; dữ liệu học tập vẫn ở thiết bị. Gói GIS ngoại tuyến và ảnh panorama chưa được tải mặc định; đây là phạm vi Phase 4.
+- Liên kết cũ `/campus-day` chuyển đến Lịch của tôi và giữ ngày hợp lệ trong liên kết. Trên điện thoại, mở **Tiện ích campus** trên iMap để dùng **Dịch vụ sinh viên**, **Lịch phòng**, **Tuyến xe** và các mục giới thiệu, hướng dẫn.
+- Bản đồ 3D và ảnh panorama cần Internet. Khi mất kết nối, MyUIT mở Tổng quan hoặc tiếp tục trang học tập đang dùng. Nếu bạn đang sửa một biểu mẫu trong Glass, MyUIT giữ biểu mẫu để bạn lưu hoặc đóng trước khi chuyển trang.
+
+### Dùng MyUIT ngoại tuyến
+
+Mở MyUIT trực tuyến một lần và kiểm tra dòng **Sẵn sàng sử dụng ngoại tuyến** trong **Cài đặt → Cài MyUIT trên thiết bị**. Nếu báo thiếu tài nguyên, chọn **Chuẩn bị ngoại tuyến** khi có mạng.
+
+Bạn có thể xem Tổng quan, mở Lịch và nhập tệp ICS có sẵn, tra cứu môn học, chỉnh sửa kế hoạch đăng ký và kế hoạch học tập, dùng công việc, mục tiêu, ghi chú và sao lưu dữ liệu trên thiết bị. Mục Tài liệu vẫn hiển thị danh mục. Website, tệp từ các liên kết ngoài và các chức năng bản đồ cần Internet.
+
+Khi kết nối trở lại, MyUIT giữ trang và bản nháp đang mở. Chọn **Bản đồ 3D** khi muốn quay lại iMap. Nếu trình duyệt thu hồi bộ nhớ đã chuẩn bị, kết nối lại để tải tài nguyên ứng dụng.
+
+### Xem lịch trên điện thoại
+
+**Lịch của tôi** mở ở chế độ **Ngày** trên màn hình hẹp, chia lịch thành buổi sáng, chiều và tối theo giờ sự kiện đã lưu. Chọn **Tuần** để cuộn ngang giữa các ngày ngay trong bảng, hoặc **Tháng** để xem tổng quan. Phòng đã được đối chiếu với dữ liệu iMap có thể mở trực tiếp trên bản đồ khi có mạng. Số phòng đã lưu vẫn đọc được khi ngoại tuyến.
+
+Khung giờ tham chiếu dùng để xếp tiết trong lưới tuần được mô tả trong tài liệu kỹ thuật. Lịch ngày và tệp ICS tiếp tục dùng giờ thực tế của sự kiện. [Tài liệu kiến trúc và đối chiếu giờ tiết](docs/FRONTEND_ARCHITECTURE.md#mobile-calendar-and-campus-phase-41)

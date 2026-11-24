@@ -4,6 +4,8 @@ import { MonthCalendar } from '@/features/calendar/month-calendar';
 import { PersonalTimetable } from '@/features/calendar/personal-timetable';
 import type { CalendarWorkspaceState } from '@/features/calendar/hooks/useCalendarWorkspace';
 import { formatDate } from '@/domain/learning-goals/goals';
+import { MobileDaySchedule } from '../mobile-day-schedule';
+import { useMobileCalendar } from '../hooks/use-mobile-calendar';
 type Props = Pick<
   CalendarWorkspaceState,
   | 'tab'
@@ -37,6 +39,22 @@ export function CalendarViews({
   createAt,
   setError,
 }: Props) {
+  const mobile = useMobileCalendar();
+  if (view === 'day' && mobile)
+    return (
+      <MobileDaySchedule
+        date={date}
+        events={eventsError ? [] : tab === 'teaching' ? teaching : activities}
+        conflictIds={conflictIds}
+        onSelect={selectEvent}
+        onCreate={
+          tab === 'teaching'
+            ? () => createAt(date, '09:00')
+            : () => addActivity(date)
+        }
+        teaching={tab === 'teaching'}
+      />
+    );
   return (
     <>
       {tab === 'activity' ? (

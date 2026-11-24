@@ -557,12 +557,18 @@ export function SettingsView() {
                 <strong>{pendingRestore?.summary?.goalsCount ?? 0}</strong> mục
                 tiêu
               </li>
+              {pendingRestore?.summary?.studyTasksCount !== undefined && (
+                <li>Công việc: <strong>{pendingRestore.summary.studyTasksCount}</strong></li>
+              )}
+              {pendingRestore?.summary?.studyNotesCount !== undefined && (
+                <li>Ghi chú cá nhân: <strong>{pendingRestore.summary.studyNotesCount}</strong></li>
+              )}
             </ul>
           </div>
 
           <p className="field-help" style={{ color: 'var(--danger)' }}>
-            Lưu ý: Mọi dữ liệu hiện có trên thiết bị này sẽ bị thay thế hoàn
-            toàn. Hãy chắc chắn bạn đã sao lưu dữ liệu quan trọng trước đó.
+            Dữ liệu thuộc các mục có trong bản sao lưu sẽ được thay thế.
+            Hãy xuất một bản sao lưu trước nếu cần giữ dữ liệu hiện tại.
           </p>
 
           <div className="form-actions">

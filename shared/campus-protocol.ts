@@ -1,5 +1,8 @@
 /** Versioned boundary between the two isolated React applications. No student data. */
 export type CampusMessage =
+  | { version: 1; type: 'OPEN_CAMPUS_SERVICES' }
+  | { version: 1; type: 'GIS_RESOURCE_ERROR' }
+  | { version: 1; type: 'CAMPUS_SERVICES_STATE'; open: boolean }
   | { version: 1; type: 'GIS_READY' }
   | { version: 1; type: 'FOCUS_LOCATION'; requestId: string; roomCode: string }
   | {
@@ -21,6 +24,7 @@ export type CampusMessage =
         | 'unknown-location';
     }
   | { version: 1; type: 'SET_THEME'; theme: 'light' | 'dark' | 'system' }
+  | { version: 1; type: 'SET_REDUCED_MOTION'; reduced: boolean }
   | {
       version: 1;
       type: 'RESTORE_VIEW';
@@ -75,7 +79,11 @@ export function isCampusMessage(value: unknown): value is CampusMessage {
   if (m.version !== 1) return false;
   switch (m.type) {
     case 'GIS_READY':
+    case 'OPEN_CAMPUS_SERVICES':
+    case 'GIS_RESOURCE_ERROR':
       return true;
+    case 'CAMPUS_SERVICES_STATE':
+      return typeof m.open === 'boolean';
     case 'FOCUS_LOCATION':
       return text(m.requestId, 100) && text(m.roomCode, 120);
     case 'SHOW_ROUTE':
@@ -99,6 +107,8 @@ export function isCampusMessage(value: unknown): value is CampusMessage {
         typeof m.theme === 'string' &&
         ['light', 'dark', 'system'].includes(m.theme)
       );
+    case 'SET_REDUCED_MOTION':
+      return typeof m.reduced === 'boolean';
     case 'LOCATION_CHANGED':
       return (
         text(m.locationId, 120) &&

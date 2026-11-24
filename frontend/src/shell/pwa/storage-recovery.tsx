@@ -69,7 +69,7 @@ export function StorageRecovery({
               const summary = validation.summary;
               if (
                 !window.confirm(
-                  `Khôi phục ${summary?.attemptsCount ?? 0} môn học, ${summary?.registrationPlansCount ?? 0} phương án, ${summary?.eventsCount ?? 0} sự kiện và ${summary?.goalsCount ?? 0} mục tiêu? Toàn bộ dữ liệu hiện tại sẽ được thay thế. Hãy xuất sao lưu trước nếu cần giữ lại.`,
+                  `Khôi phục ${summary?.attemptsCount ?? 0} môn học, ${summary?.registrationPlansCount ?? 0} phương án, ${summary?.eventsCount ?? 0} sự kiện, ${summary?.goalsCount ?? 0} mục tiêu${summary?.studyTasksCount !== undefined ? `, ${summary.studyTasksCount} công việc` : ''}${summary?.studyNotesCount !== undefined ? `, ${summary.studyNotesCount} ghi chú cá nhân` : ''}? Dữ liệu thuộc các mục có trong bản sao lưu sẽ được thay thế.`,
                 )
               )
                 return;

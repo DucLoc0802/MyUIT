@@ -1,8 +1,17 @@
 import { useGisNavigate as useNavigate } from '@/integration/navigation';
 import { publicAsset } from '@/lib/apiConfig';
 import { cn } from '@/lib/utils';
-import { CalendarDays, Info, School, Bus } from 'lucide-react';
-import { useState } from 'react';
+import {
+  CalendarDays,
+  Info,
+  School,
+  Bus,
+  Building2,
+  Layers,
+  ChevronDown,
+} from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { embedded, notifyParent } from '@/integration/bridge';
 import { useLocation } from 'react-router-dom';
 import { EventSheet } from '@/components/main/navbar/event/EventSheet';
 import { TransportSheet } from '@/components/main/navbar/transport/TransportSheet';
@@ -53,7 +62,44 @@ export default function Navbar() {
   const { usingMode } = useMode();
   const { loading: eventLoading } = useEvent();
   const { loading: weatherLoading } = useWeather();
-  const { start } = useDriver();
+  const { driver, start } = useDriver();
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [utilitiesOpen, setUtilitiesOpen] = useState(false);
+  const utilities = useRef<HTMLElement>(null);
+  const utilityToggle = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!utilitiesOpen) return;
+    const closeOnOutside = (event: PointerEvent) => {
+      if (
+        !driver.isActive() &&
+        event.target instanceof Node &&
+        !utilities.current?.contains(event.target)
+      )
+        setUtilitiesOpen(false);
+    };
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape' || driver.isActive()) return;
+      event.stopPropagation();
+      setUtilitiesOpen(false);
+      utilityToggle.current?.focus();
+    };
+    document.addEventListener('pointerdown', closeOnOutside, true);
+    document.addEventListener('keydown', closeOnEscape, true);
+    return () => {
+      document.removeEventListener('pointerdown', closeOnOutside, true);
+      document.removeEventListener('keydown', closeOnEscape, true);
+    };
+  }, [driver, utilitiesOpen]);
+  const hasMyUITParent = embedded && window.parent !== window;
+  useEffect(() => {
+    if (!hasMyUITParent) return;
+    const sync = (event: Event) => {
+      if (event instanceof CustomEvent && typeof event.detail === 'boolean')
+        setServicesOpen(event.detail);
+    };
+    window.addEventListener('gis:campus-services', sync);
+    return () => window.removeEventListener('gis:campus-services', sync);
+  }, [hasMyUITParent]);
 
   const isImapOpen = location.pathname === '/imap';
   const isUitOpen = location.pathname === '/uit';
@@ -71,7 +117,7 @@ export default function Navbar() {
   const navItems = (
     <>
       {/* Container Logo: Giữ tỉ lệ hợp lý giữa mobile và desktop */}
-      <div className="hidden sm:flex md:flex-col items-center gap-2 justify-center mb-1 md:mb-2 ml-5 md:ml-0">
+      <div className="gis-nav-logos hidden sm:flex md:flex-col items-center gap-2 justify-center mb-1 md:mb-2 ml-5 md:ml-0">
         <NavbarLogo
           src="uit-logo.png"
           alt="UIT 20th"
@@ -87,7 +133,20 @@ export default function Navbar() {
       </div>
 
       {/* Các Action Buttons */}
-      <div className="flex flex-row md:flex-col items-center justify-center gap-1 md:gap-3">
+      <div
+        id="gis-utility-actions"
+        className="gis-utility-actions flex flex-row md:flex-col items-center justify-center gap-1 md:gap-3"
+        onClick={(event) => {
+          if (
+            !driver.isActive() &&
+            event.target instanceof Element &&
+            event.target.closest('button:not(:disabled)')
+          ) {
+            setUtilitiesOpen(false);
+            if (utilitiesOpen) utilityToggle.current?.focus();
+          }
+        }}
+      >
         {/* Mở hướng dẫn */}
         <div
           id="driver-trigger"
@@ -220,6 +279,28 @@ export default function Navbar() {
           />
           <span className="text-[10px] font-medium leading-none">Tuyến xe</span>
         </Button>
+        {hasMyUITParent && (
+          <Button
+            id="student-services-button"
+            variant="ghost"
+            aria-label="Dịch vụ sinh viên"
+            aria-pressed={servicesOpen}
+            onClick={() =>
+              notifyParent({ version: 1, type: 'OPEN_CAMPUS_SERVICES' })
+            }
+            className={cn(
+              'w-14 h-14 md:w-16 md:h-16 shrink-0 flex flex-col items-center justify-center py-1 px-1 rounded-xl transition-colors',
+              servicesOpen && 'bg-primary/10 text-primary',
+            )}
+          >
+            <Building2 className="size-5 md:size-6 mb-0.5" aria-hidden="true" />
+            <span className="font-medium leading-tight text-center whitespace-nowrap">
+              Dịch vụ
+              <br />
+              sinh viên
+            </span>
+          </Button>
+        )}
       </div>
     </>
   );
@@ -227,7 +308,26 @@ export default function Navbar() {
   return (
     <>
       {/* Navigation Bar: Responsive (Mobile Bottom Bar / Desktop Sidebar) */}
-      <nav className="gis-navbar fixed z-40 bg-card text-card-foreground flex items-center bottom-0 left-0 right-0 h-16 flex-row justify-around px-2 border-t border-border shadow-[0_-2px_10px_rgba(0,0,0,0.05)] md:top-0 md:bottom-auto md:left-auto md:right-0 md:h-full md:w-20 md:flex-col md:justify-start md:py-8 md:px-0 md:gap-6 md:border-l md:border-t-0 md:shadow-sm">
+      <nav
+        ref={utilities}
+        aria-label="Tiện ích campus"
+        data-expanded={utilitiesOpen}
+        className="gis-navbar fixed z-40 bg-card text-card-foreground flex items-center bottom-0 left-0 right-0 h-16 flex-row justify-around px-2 border-t border-border shadow-[0_-2px_10px_rgba(0,0,0,0.05)] md:top-0 md:bottom-auto md:left-auto md:right-0 md:h-full md:w-20 md:flex-col md:justify-start md:py-8 md:px-0 md:gap-6 md:border-l md:border-t-0 md:shadow-sm"
+      >
+        {hasMyUITParent && (
+          <button
+            ref={utilityToggle}
+            type="button"
+            className="gis-utility-toggle"
+            aria-expanded={utilitiesOpen}
+            aria-controls="gis-utility-actions"
+            onClick={() => setUtilitiesOpen((open) => !open)}
+          >
+            <Layers size={17} aria-hidden="true" />
+            <span>Tiện ích campus</span>
+            <ChevronDown size={16} aria-hidden="true" />
+          </button>
+        )}
         {navItems}
       </nav>
 

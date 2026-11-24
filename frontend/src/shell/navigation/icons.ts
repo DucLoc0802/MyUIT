@@ -9,6 +9,7 @@ import {
   LibraryBig,
   Settings,
   Building2,
+  UsersRound,
 } from 'lucide-react';
 export const campusIcons = {
   day: CalendarDays,
@@ -21,5 +22,7 @@ export const campusIcons = {
   goals: Target,
   dashboard: LayoutDashboard,
   resources: LibraryBig,
+  study: LibraryBig,
   settings: Settings,
+  authors: UsersRound,
 };

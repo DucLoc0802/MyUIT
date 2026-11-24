@@ -3,6 +3,9 @@ const gis = (page: Page) =>
   page.frameLocator('iframe[title="Bản đồ UIT iMap"]');
 async function open(page: Page) {
   await page.goto('/');
+  await expect(gis(page).locator('model-viewer')).toBeAttached({
+    timeout: 45000,
+  });
   await expect(page.locator('.campus-loading')).toHaveCount(0, {
     timeout: 45000,
   });
@@ -47,7 +50,7 @@ test('mobile synthesized touch rotates the real model; unavailable panorama and 
   await drag();
   await expect.poll(orbit).not.toBe(before);
   await gis(page)
-    .getByRole('button', { name: 'Bật/Tắt chế độ xem 360' })
+    .getByRole('button', { name: 'Xem 360°', exact: true })
     .click();
   await gis(page)
     .getByRole('button', { name: 'Mở ảnh 360° tại Cổng A', exact: true })

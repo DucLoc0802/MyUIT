@@ -89,22 +89,34 @@ export function SnowfallLayer() {
   );
 }
 
-// A bounded ornament for campus chrome, never a layer over the WebGL canvas.
-const chromeFlakes = [12, 37, 65, 88].map(
+// Stable coordinates for the chrome and the two narrow rails of the active window.
+const chromeFlakes = [8, 26, 43, 59, 76, 94].map(
   (left, index) =>
     ({
       left: `${left}%`,
-      animationDelay: `${-index * 2.3}s`,
-      animationDuration: `${8 + index}s`,
+      '--flake-size': `${index === 4 ? 8 : 4 + (index % 4)}px`,
+      '--flake-drift': `${index % 2 ? -4 : 5}px`,
+      animationDelay: `${-(index + 1) * 1.7}s`,
+      animationDuration: `${7 + (index % 4)}s`,
     }) as CSSProperties,
 );
-export function WinterChromeSnow() {
+const railFlakes = Array.from({ length: 16 }, (_, index) =>
+  ({
+    '--flake-size': `${index === 3 || index === 13 ? 9 : 4 + (index % 4)}px`,
+    '--flake-drift': `${index % 2 ? -3 : 4}px`,
+    '--flake-origin': `${(Math.floor(index / 2) * 13) % 100}%`,
+    animationDelay: `${-(index + 1) * 1.61}s`,
+    animationDuration: `${10 + (index % 5)}s`,
+  }) as CSSProperties,
+);
+
+export function WinterChromeSnow({ rails = false }: { rails?: boolean } = {}) {
   const { active, falling } = useSeasonal();
   if (!active) return null;
   return (
-    <span className="winter-chrome-snow" aria-hidden="true">
+    <span className={rails ? 'winter-chrome-snow winter-glass-rails' : 'winter-chrome-snow'} aria-hidden="true">
       {falling &&
-        chromeFlakes.map((style, index) => <i key={index} style={style} />)}
+        (rails ? railFlakes : chromeFlakes).map((style, index) => <i key={index} style={style} />)}
     </span>
   );
 }

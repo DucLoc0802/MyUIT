@@ -22,6 +22,7 @@ export function StudyResources({
           Khám phá các website, kho tài liệu và kênh chia sẻ kiến thức hữu ích
           cho sinh viên UIT.
         </p>
+        <p>Các đường dẫn bên ngoài MyUIT cần kết nối Internet.</p>
       </header>
       {ordered.length === 0 ? (
         <p className="study-resources-empty">

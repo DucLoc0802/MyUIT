@@ -2,9 +2,15 @@
 import { setGlassEnabled } from '@/shell/glass-workspace/glass-preference';
 import { dockRoutes, navigation } from '@/shell/navigation/routes';
 import * as Dialog from '@radix-ui/react-dialog';
-import { Menu, MoreHorizontal, X } from 'lucide-react';
+import {
+  LayoutDashboard,
+  Menu,
+  MoreHorizontal,
+  UsersRound,
+  X,
+} from 'lucide-react';
 import Link from 'next/link';
-import type { Dispatch, MouseEvent, RefObject, SetStateAction } from 'react';
+import type { MouseEvent, RefObject } from 'react';
 import { UitLogo } from '../../components/ui/uit-logo';
 import { campusIcons } from '../../shell/navigation/icons';
 import type { GlassWorkspaceController } from '../glass-workspace/use-glass-workspaces';
@@ -15,11 +21,16 @@ interface TriggerProps {
 interface DockProps {
   glass: GlassWorkspaceController;
   launch: (event: MouseEvent<HTMLAnchorElement>, href: string) => void;
-  setDrawer: Dispatch<SetStateAction<boolean>>;
+  setDrawer: (open: boolean) => void;
   hasOtherWorkspaces: boolean;
 }
 
-export function CampusHeader({ triggerRef }: TriggerProps) {
+export function CampusHeader({
+  triggerRef,
+  onSwitch,
+}: TriggerProps & {
+  onSwitch: () => void;
+}) {
   return (
     <header className="campus-header">
       <WinterChromeSnow />
@@ -45,6 +56,15 @@ export function CampusHeader({ triggerRef }: TriggerProps) {
           <small>Campus GIS</small>
         </span>
       </Link>
+      <button
+        type="button"
+        className="campus-mode-switch"
+        onClick={onSwitch}
+        aria-label="Chuyển sang giao diện tổng quan"
+      >
+        <LayoutDashboard size={18} aria-hidden="true" />
+        <span>Tổng quan</span>
+      </button>
     </header>
   );
 }
@@ -60,6 +80,7 @@ export function CampusDock({
       className="campus-dock"
       aria-label="Truy cập nhanh MyUIT"
     >
+      <WinterChromeSnow />
       {dockRoutes.map((href) => {
         const entry = navigation.find((n) => n.href === href)!;
         const Icon = campusIcons[entry.icon];
@@ -99,18 +120,29 @@ export function CampusDrawer({
   launch,
   setDrawer,
   triggerRef,
-}: Pick<DockProps, 'glass' | 'launch' | 'setDrawer'> & TriggerProps) {
+  onAuthors,
+  authorHandoff,
+}: Pick<DockProps, 'glass' | 'launch' | 'setDrawer'> &
+  TriggerProps & {
+    onAuthors: () => void;
+    authorHandoff: boolean;
+  }) {
+  const entries = navigation.filter(
+    (n) => n.href !== '/campus-services' && n.href !== '/study',
+  );
   return (
     <Dialog.Portal>
-      <Dialog.Overlay className="campus-drawer-overlay" />
+      {!authorHandoff && <Dialog.Overlay className="campus-drawer-overlay" />}
       <Dialog.Content
         className="campus-drawer"
+        inert={authorHandoff}
         onCloseAutoFocus={(e) => {
           e.preventDefault();
-          triggerRef.current?.focus();
+          if (!authorHandoff) triggerRef.current?.focus();
         }}
       >
         <div className="campus-drawer-heading">
+          <WinterChromeSnow />
           <Dialog.Title>Không gian MyUIT</Dialog.Title>
           <Dialog.Close aria-label="Đóng điều hướng MyUIT">
             <X size={22} />
@@ -131,10 +163,10 @@ export function CampusDrawer({
           </button>
         )}
         <nav aria-label="Điều hướng MyUIT">
-          {[...new Set(navigation.map((n) => n.group))].map((group) => (
+          {[...new Set(entries.map((n) => n.group))].map((group) => (
             <section key={group}>
               <h2>{group}</h2>
-              {navigation
+              {entries
                 .filter((n) => n.group === group)
                 .map((entry) => {
                   const Icon = campusIcons[entry.icon];
@@ -175,6 +207,17 @@ export function CampusDrawer({
                     </Link>
                   );
                 })}
+              {group === 'Ứng dụng' && (
+                <button
+                  type="button"
+                  className="campus-drawer-authors"
+                  aria-haspopup="dialog"
+                  onClick={onAuthors}
+                >
+                  <UsersRound size={20} aria-hidden="true" />
+                  <span>Giới thiệu tác giả</span>
+                </button>
+              )}
             </section>
           ))}
         </nav>

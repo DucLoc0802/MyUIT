@@ -153,4 +153,6 @@ export type StoreName =
   | 'registration_plans'
   | 'timetable_imports'
   | 'events'
-  | 'goals';
+  | 'goals'
+  | 'study_tasks'
+  | 'study_notes';

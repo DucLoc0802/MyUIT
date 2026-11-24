@@ -2,13 +2,7 @@
 import { WinterChromeSnow } from '@/shell/theme/seasonal-art';
 import { useEffect, useState } from 'react';
 import { DateTime } from 'luxon';
-import {
-  CalendarDays,
-  Target,
-  Clock3,
-  ChevronDown,
-  Building2,
-} from 'lucide-react';
+import { Target, Clock3, CalendarDays, ChevronDown } from 'lucide-react';
 import { api } from '@/lib/api';
 import { campusTeaching } from '@/features/campus/campus-academics';
 import { subscribeLocalData } from '@/local-db/database';
@@ -21,6 +15,13 @@ import { useApp } from '../../shell/app-shell/app-provider';
 import { useCalendarClock } from '../../shell/time/use-calendar-clock';
 import { TeachingSummary } from './components/teaching-summary';
 import { campusDueToday } from './campus-teaching.presentation';
+import {
+  datedTasks,
+  formatStudyDate,
+  studyTaskHref,
+} from '@/domain/study/study';
+import { useStudyTasks } from '@/features/study-workspace/use-study-records';
+import { useStudyDate } from '@/shell/time/use-study-date';
 import './styles/next-class.css';
 import './styles/academic-hud.css';
 
@@ -40,6 +41,8 @@ export function CampusHud({
   const { user, goals, today, mode, busy, updateEntry } = useApp();
   const zone = user?.timezone ?? 'Asia/Ho_Chi_Minh';
   const now = useCalendarClock();
+  const studyToday = useStudyDate();
+  const { rows: studyTasks } = useStudyTasks();
   const calendarDate = now
     ? DateTime.fromMillis(now, { zone }).toISODate()
     : today;
@@ -112,6 +115,18 @@ export function CampusHud({
         (e.kind === 'deadline' && !e.completedAt),
     )
     .sort((a, b) => eventInstant(a) - eventInstant(b));
+  const pendingTasks = datedTasks(studyTasks).filter(
+    (task) => !task.completedAt,
+  );
+  const overdueTasks = pendingTasks
+    .filter((task) => task.dueDate < studyToday)
+    .reverse();
+  const upcomingTasks = pendingTasks.filter(
+    (task) => task.dueDate >= studyToday,
+  );
+  const dueToday =
+    campusDueToday(upcoming, now, zone) +
+    upcomingTasks.filter((task) => task.dueDate === studyToday).length;
   return (
     <div
       className={`academic-awareness ${calendarOnly ? 'glass-calendar-summary' : 'campus-hud'}`}
@@ -142,28 +157,13 @@ export function CampusHud({
             </span>
             <span
               className="hud-count hud-count-deadline"
-              data-empty={!campusDueToday(upcoming, now, zone)}
-              aria-label={`Đến hạn hôm nay: ${campusDueToday(upcoming, now, zone)}`}
+              data-empty={!dueToday}
+              aria-label={`Đến hạn hôm nay: ${dueToday}`}
             >
-              {campusDueToday(upcoming, now, zone)} đến hạn hôm nay
+              {dueToday} đến hạn hôm nay
             </span>
           </span>
         </button>
-      )}
-      {!calendarOnly && (
-        <div className="hud-campus-tools">
-          <button onClick={() => launch('/campus-day')}>
-            <CalendarDays size={17} aria-hidden="true" />
-            <span>Ngày ở campus</span>
-          </button>
-          <button
-            className="hud-services-shortcut"
-            onClick={() => launch('/campus-services')}
-          >
-            <Building2 size={17} aria-hidden="true" />
-            <span>Dịch vụ sinh viên</span>
-          </button>
-        </div>
       )}
       {(!collapsed || calendarOnly) && (
         <div className="hud-sections">
@@ -247,15 +247,30 @@ export function CampusHud({
                 <header>
                   <h2>
                     <Clock3 size={16} />
-                    Sắp đến hạn · {deadlines.length}
+                    Sắp đến hạn · {deadlines.length + upcomingTasks.length}
                   </h2>
                   <button onClick={() => launch('/calendar?view=activity')}>
                     Mở lịch
                   </button>
                 </header>
-                {!deadlines.length && (
+                {!deadlines.length && !upcomingTasks.length && (
                   <p>Không có lịch thi hoặc deadline sắp tới.</p>
                 )}
+                {upcomingTasks.slice(0, 2).map((task) => (
+                  <button
+                    className="hud-event"
+                    key={task.id}
+                    type="button"
+                    onClick={() => launch(studyTaskHref(task.id))}
+                  >
+                    <strong>{task.title}</strong>
+                    <span>
+                      {task.dueDate === studyToday
+                        ? 'Đến hạn hôm nay'
+                        : `Hạn ${formatStudyDate(task.dueDate)}`}
+                    </span>
+                  </button>
+                ))}
                 {deadlines.slice(0, 2).map((e) => (
                   <button
                     className="hud-event"
@@ -276,6 +291,22 @@ export function CampusHud({
                     </span>
                   </button>
                 ))}
+                {!!overdueTasks.length && (
+                  <>
+                    <h3>Trễ hạn · {overdueTasks.length}</h3>
+                    {overdueTasks.slice(0, 2).map((task) => (
+                      <button
+                        className="hud-event"
+                        key={task.id}
+                        type="button"
+                        onClick={() => launch(studyTaskHref(task.id))}
+                      >
+                        <strong>{task.title}</strong>
+                        <span>Hạn {formatStudyDate(task.dueDate)}</span>
+                      </button>
+                    ))}
+                  </>
+                )}
               </section>
             </>
           )}

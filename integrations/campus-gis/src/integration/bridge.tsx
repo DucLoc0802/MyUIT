@@ -85,7 +85,9 @@ export default function CampusBridge() {
       (HTMLElement & { loaded?: boolean }) | null;
     if (model?.loaded) setModelReady(true);
     const loaded = () => setModelReady(true);
+    const modelFailed = () => notifyParent({ version: 1, type: 'GIS_RESOURCE_ERROR' });
     window.addEventListener('gis:model-ready', loaded);
+    window.addEventListener('gis:model-error', modelFailed);
     const focus = (
       command: Extract<
         CampusMessage,
@@ -160,6 +162,12 @@ export default function CampusBridge() {
         focus(event.data);
       if (event.data.type === 'SET_THEME')
         latest.current.setScreenMode(event.data.theme);
+      if (event.data.type === 'SET_REDUCED_MOTION')
+        document.documentElement.dataset.reducedMotion = String(event.data.reduced);
+      if (event.data.type === 'CAMPUS_SERVICES_STATE')
+        window.dispatchEvent(new CustomEvent('gis:campus-services', {
+          detail: event.data.open,
+        }));
       if (event.data.type === 'RESTORE_VIEW') {
         const value = event.data;
         latest.current.setDirectionPath([]);
@@ -192,22 +200,21 @@ export default function CampusBridge() {
     return () => {
       window.removeEventListener('message', message);
       window.removeEventListener('gis:model-ready', loaded);
+      window.removeEventListener('gis:model-error', modelFailed);
       window.removeEventListener('gis:data-ready', flush);
     };
   }, []);
   useEffect(() => {
     if (initialized) {
       window.dispatchEvent(new Event('gis:data-ready'));
-      notifyParent({ version: 1, type: 'GIS_READY' });
+      if (modelReady) notifyParent({ version: 1, type: 'GIS_READY' });
     }
-  }, [initialized]);
+  }, [initialized, modelReady]);
   useEffect(() => {
     if (roomsError || spotsError)
       notifyParent({
         version: 1,
-        type: 'GIS_ERROR',
-        message:
-          'Không tải được dữ liệu địa điểm. Hãy kiểm tra kết nối và thử tải lại bản đồ.',
+        type: 'GIS_RESOURCE_ERROR',
       });
   }, [roomsError, spotsError]);
   useEffect(() => {

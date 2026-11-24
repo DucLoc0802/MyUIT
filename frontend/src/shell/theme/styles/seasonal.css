@@ -31,14 +31,11 @@ html[data-season='christmas'] .winter-logo-hat {
 html[data-season='christmas'] .topbar {
   position: relative;
 }
-html[data-season='christmas'] .topbar::after,
 html[data-season='christmas'] .winter-edge::before,
 html[data-season='christmas'] .winter-corner::before,
 html[data-season='christmas'] .winter-surface::before,
 html[data-season='christmas'] .winter-surface::after,
-html[data-season='christmas'] .winter-control::before,
-html[data-season='christmas'] .goals-grid > :first-child::before,
-html[data-season='christmas'] .winter-button::before {
+html[data-season='christmas'] .goals-grid > :first-child::before {
   content: '';
   position: absolute;
   pointer-events: none;
@@ -71,13 +68,6 @@ html[data-season='christmas'] .winter-button::before {
     0 68%
   );
 }
-html[data-season='christmas'] .topbar::after {
-  left: 0;
-  right: 0;
-  bottom: -4px;
-  height: 7px;
-  opacity: 0.85;
-}
 html[data-season='christmas'] .page-heading h1,
 html[data-season='christmas'] .study-resources-heading h1 {
   text-decoration: underline;
@@ -106,12 +96,6 @@ html[data-season='christmas'] .goals-grid > :first-child::before {
   width: 57px;
   height: 8px;
 }
-html[data-season='christmas'] .winter-button::before {
-  top: -3px;
-  right: 5px;
-  width: 32px;
-  height: 6px;
-}
 html[data-season='christmas'] .winter-surface::before {
   top: 0;
   left: 16px;
@@ -130,12 +114,6 @@ html[data-season='christmas'] .winter-surface::after {
 }
 .winter-control > select {
   display: block;
-}
-html[data-season='christmas'] .winter-control::before {
-  top: -2px;
-  right: 30px;
-  width: 48px;
-  height: 7px;
 }
 html[data-season='christmas'][data-season-mascot='true'] .winter-mascot {
   display: block;
@@ -296,7 +274,7 @@ html[data-reduced-motion='true'] .winter-snowfall {
 .winter-chrome-snow {
   position: absolute;
   inset: 0 8px auto;
-  height: 14px;
+  height: 40px;
   overflow: hidden;
   pointer-events: none;
   z-index: 1;
@@ -306,8 +284,8 @@ html[data-reduced-motion='true'] .winter-snowfall {
 .winter-chrome-snow i {
   position: absolute;
   top: -4px;
-  width: 3px;
-  height: 3px;
+  width: var(--flake-size, 5px);
+  height: var(--flake-size, 5px);
   border-radius: 50%;
   background: var(--winter-snow);
   animation: winter-chrome-fall 9s linear infinite;
@@ -316,8 +294,30 @@ html[data-reduced-motion='true'] .winter-snowfall {
 .campus-hud .winter-chrome-snow {
   --winter-snow: hsl(var(--campus-accent) / 0.45);
 }
-.glass-titlebar {
+.glass-titlebar, .campus-drawer-heading {
   position: relative;
+}
+.campus-drawer-heading .winter-chrome-snow {
+  --winter-snow: hsl(var(--campus-accent) / .72);
+}
+.winter-chrome-snow.winter-glass-rails {
+  inset: 63px 0 26px;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  z-index: 2;
+}
+.winter-glass-rails i {
+  top: var(--flake-origin);
+  inset-inline-start: 3px;
+  background: hsl(var(--campus-accent) / .75);
+  animation-name: winter-rail-fall;
+}
+.winter-glass-rails i:nth-child(even) { inset-inline: auto 4px; }
+@keyframes winter-rail-fall {
+  0% { opacity: 0; transform: translate3d(0, -14px, 0); }
+  25%, 65% { opacity: .84; }
+  100% { opacity: 0; transform: translate3d(var(--flake-drift), 54px, 0); }
 }
 html[data-season='christmas'] .campus-dock {
   border-top-color: var(--winter-snow);
@@ -337,12 +337,16 @@ html[data-season='christmas'] .campus-dock {
     opacity: 0.2;
   }
   45% {
-    opacity: 0.8;
+    opacity: .93;
   }
   to {
-    transform: translate3d(5px, 18px, 0);
+    transform: translate3d(var(--flake-drift), 44px, 0);
     opacity: 0;
   }
+}
+@media (max-width: 767px) {
+  .winter-chrome-snow:not(.winter-glass-rails) i:nth-child(n + 5),
+  .winter-glass-rails i:nth-child(n + 9) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .winter-chrome-snow i {

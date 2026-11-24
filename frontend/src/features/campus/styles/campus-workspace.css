@@ -15,6 +15,25 @@
   height: 100%;
   border: 0;
 }
+.campus-workspace[data-connection-lost='true'] {
+  background: var(--page-background);
+}
+.campus-offline-protected {
+  margin: 0;
+  padding: max(12px, env(safe-area-inset-top)) 16px 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  font-size: 0.85rem;
+}
+.campus-workspace[data-connection-lost='true'] .glass-window {
+  top: 82px;
+  bottom: auto;
+  max-height: calc(100dvh - 96px);
+}
+.campus-workspace[data-connection-lost='true'] [data-window-action='minimize'] {
+  display: none;
+}
 .campus-header {
   position: absolute;
   z-index: 30;
@@ -70,6 +89,30 @@
   font-size: 12px;
   margin-top: 3px;
 }
+.campus-header .campus-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-inline: 10px;
+  margin-inline-start: 3px;
+  background: #193e69;
+  border: 1px solid #416a95;
+  color: #eff8ff;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.campus-header .campus-mode-switch:hover {
+  background: #2b5482;
+  border-color: #8dceff;
+}
+.campus-workspace[data-presentation='overview'] {
+  background: var(--background);
+}
+[data-presentation='overview'] .campus-header {
+  right: 16px;
+}
 .campus-dock {
   position: absolute;
   z-index: 30;
@@ -104,15 +147,17 @@
   cursor: pointer;
   white-space: nowrap;
 }
-.campus-dock-item:hover {
-  background: #234a77;
-  color: #fff;
+@media (hover: hover) and (pointer: fine) {
+  .campus-dock-item:hover {
+    background: #234a77;
+    color: #fff;
+  }
 }
 .campus-dock-item.active {
   background: #1769df;
   color: white;
 }
-.campus-workspace :focus-visible,
+.campus-workspace :focus-visible:not(.glass-titlebar h2),
 .campus-drawer :focus-visible {
   outline: 3px solid #72c5ff;
   outline-offset: 3px;
@@ -224,7 +269,7 @@
   color: var(--muted);
   margin: 0 0 6px 10px;
 }
-.campus-drawer nav a {
+.campus-drawer nav :is(a, .campus-drawer-authors) {
   display: flex;
   align-items: center;
   gap: 11px;
@@ -235,7 +280,7 @@
   border-radius: 9px;
   font-size: 14px;
 }
-.campus-drawer nav a:hover,
+.campus-drawer nav :is(a, .campus-drawer-authors):hover,
 .campus-drawer nav a[aria-current='page'] {
   background: var(--brand-soft);
   color: var(--brand);
@@ -249,13 +294,29 @@
 .campus-workspace[data-menu-open='true'] .campus-dock {
   visibility: hidden;
 }
-@media (max-width: 767px) {
+@media (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  [data-presentation='overview'] .campus-header {
+    right: 0;
+  }
+  [data-presentation='overview'] .campus-header {
+    height: calc(96px + env(safe-area-inset-top));
+    flex-wrap: wrap;
+    align-content: start;
+    gap: 1px 6px;
+    padding-bottom: 5px;
+  }
+  .campus-header .campus-mode-switch {
+    margin-inline-start: auto;
+  }
+  .campus-brand small {
+    display: none;
+  }
   .campus-header {
     top: 0;
     left: 0;
     right: 0;
     height: calc(52px + env(safe-area-inset-top));
-    padding-top: env(safe-area-inset-top);
+    padding: env(safe-area-inset-top) max(10px, env(safe-area-inset-right)) 0 max(10px, env(safe-area-inset-left));
     border-radius: 0;
     box-shadow: none;
   }
@@ -281,7 +342,7 @@
     bottom: 0;
     width: 100%;
     max-width: 100%;
-    padding: 6px 8px calc(8px + env(safe-area-inset-bottom));
+    padding: 6px max(9px, env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(9px, env(safe-area-inset-left));
     border-radius: 0;
     gap: 2px;
     overflow-x: auto;
@@ -304,6 +365,12 @@
     font-size: 13px;
   }
 }
+@media (max-width: 365px) {
+  .campus-header .campus-mode-switch {
+    padding-inline: 7px;
+    gap: 4px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .campus-spinner {
     animation: none;
@@ -317,9 +384,8 @@
   border-radius: 50%;
   padding: 2px;
 }
-@media (max-width: 767px) {
-  .campus-dock a[href='/academic'],
-  .campus-dock a[href='/goals'] {
+@media (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  .campus-dock a[href='/academic'] {
     display: none;
   }
   .campus-dock-item {

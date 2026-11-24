@@ -31,6 +31,8 @@ test('bridge validates versions, lengths, directions and safe GIS routes', () =>
     null,
     [],
     { version: 2, type: 'GIS_READY' },
+    { version: 2, type: 'OPEN_CAMPUS_SERVICES' },
+    { version: 1, type: 'CAMPUS_SERVICES_STATE', open: 'true' },
     { version: 1, type: 'FOCUS_LOCATION', requestId: 'a', roomCode: '' },
     { version: 1, type: 'SET_THEME', theme: 'bad' },
     { version: 1, type: 'RESTORE_VIEW', path: '//evil.test' },
@@ -46,14 +48,22 @@ test('bridge validates versions, lengths, directions and safe GIS routes', () =>
     assert.equal(isCampusMessage(v), false);
   assert.ok(isGisPath('/hotspot/B/138'));
   assert.ok(isGisPath('/scene/0-cng-a'));
+  assert.ok(isCampusMessage({ version: 1, type: 'OPEN_CAMPUS_SERVICES' }));
+  assert.ok(
+    isCampusMessage({ version: 1, type: 'CAMPUS_SERVICES_STATE', open: false }),
+  );
   assert.equal(isGisPath('/../../settings'), false);
 });
 test('one navigation registry resolves every dock action to existing pages', () => {
+  assert.ok(!navigation.some((n) => String(n.href) === '/campus-day'));
   for (const href of dockRoutes) {
     assert.ok(navigation.some((n) => n.href === href));
     assert.ok(
       readFileSync(
-        new URL(`../../app${href === '/' ? '' : href}/page.tsx`, import.meta.url),
+        new URL(
+          `../../app${href === '/' ? '' : href}/page.tsx`,
+          import.meta.url,
+        ),
         'utf8',
       ),
     );

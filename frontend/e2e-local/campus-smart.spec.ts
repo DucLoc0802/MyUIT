@@ -3,25 +3,6 @@ import { readFileSync } from 'node:fs';
 
 const windowOf = (page: Page) => page.locator('.glass-window:visible');
 const mapOf = (page: Page) => page.frameLocator('.campus-frame');
-async function putEvents(page: Page, rows: Record<string, unknown>[]) {
-  await page.evaluate(async (records) => {
-    const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const r = indexedDB.open('myuit_local_v1', 1);
-      r.onsuccess = () => resolve(r.result);
-      r.onerror = () => reject(r.error);
-    });
-    await new Promise<void>((resolve, reject) => {
-      const tx = db.transaction('events', 'readwrite');
-      for (const record of records) tx.objectStore('events').put(record);
-      tx.oncomplete = () => resolve();
-      tx.onabort = () => reject(tx.error);
-    });
-    db.close();
-    const channel = new BroadcastChannel('myuit_local_sync');
-    channel.postMessage({ store: 'events' });
-    channel.close();
-  }, rows);
-}
 async function open(page: Page, workspace = 'services') {
   await page.goto(`/campus-map?workspace=${workspace}`);
   await expect(page.locator('.campus-loading')).toHaveCount(0, {
@@ -41,7 +22,7 @@ async function launch(page: Page, label: string) {
 async function stored(page: Page) {
   return page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const r = indexedDB.open('myuit_local_v1', 1);
+      const r = indexedDB.open('myuit_local_v1');
       r.onsuccess = () => resolve(r.result);
       r.onerror = () => reject(r.error);
     });
@@ -64,7 +45,13 @@ test('services aliases and ambiguous finance open verified native rooms and pres
   page.on('request', (r) => {
     if (r.url().endsWith('/map.glb')) downloads++;
   });
-  await open(page);
+  await page.goto('/campus-map');
+  await expect(page.locator('.hud-toggle')).toBeVisible({ timeout: 45000 });
+  const toolbar = mapOf(page).getByRole('button', {
+    name: 'Dịch vụ sinh viên',
+  });
+  await toolbar.click();
+  await expect(toolbar).toHaveAttribute('aria-pressed', 'true');
   await windowOf(page).getByRole('searchbox').fill('CTSV');
   await windowOf(page)
     .getByRole('link', { name: 'Xem Công tác sinh viên tại A101 trên bản đồ' })
@@ -76,13 +63,6 @@ test('services aliases and ambiguous finance open verified native rooms and pres
   await expect(windowOf(page).getByRole('searchbox')).toHaveValue('CTSV');
   await page.goForward();
   await expect(mapOf(page).locator('.gis-room-dialog')).toContainText('A101');
-  await page.goBack();
-  await page.goForward();
-  await launch(page, 'Dịch vụ sinh viên');
-  await windowOf(page)
-    .getByRole('link', { name: 'Xem Công tác sinh viên tại A101 trên bản đồ' })
-    .click();
-  await expect(windowOf(page)).toHaveCount(0);
   await page.goBack();
   await windowOf(page).getByRole('searchbox').fill('hoc phi');
   await expect(windowOf(page)).toContainText('Có nhiều vị trí');
@@ -128,122 +108,37 @@ test('services narrow layout has usable input, scrolling, close and no page over
   await expect(page.locator('.campus-frame')).toBeVisible();
 });
 
-test('Campus Day empty state opens the existing ICS importer and standalone route works', async ({
+test('legacy Campus Day routes to Calendar and a stale workspace opens no tool', async ({
   page,
 }) => {
-  await page.clock.setFixedTime(new Date('2026-11-16T01:00:00Z'));
-  await open(page, 'day');
-  await expect(windowOf(page)).toContainText('Chưa có hoạt động trong ngày');
-  await windowOf(page)
-    .getByRole('link', { name: 'Nhập lịch ICS', exact: true })
-    .click();
-  await expect(
-    page.getByRole('dialog', { name: /Nhập lịch ICS/ }),
-  ).toBeVisible();
   await page.goto('/campus-day?date=2026-11-17');
-  await expect(page.getByLabel('Ngày xem lịch')).toHaveValue('2026-11-17');
+  await expect(page).toHaveURL(/\/calendar\?date=2026-11-17$/);
   await expect(
-    page.getByRole('heading', { name: 'Ngày ở campus', exact: true }),
+    page.getByRole('heading', { name: 'Lịch của tôi' }),
   ).toBeVisible();
-});
-
-test('Campus Day reads live saved events, keeps unknown text and opens B4.10 without losing day state', async ({
-  page,
-}, info) => {
-  await page.clock.setFixedTime(new Date('2026-11-16T01:00:00Z'));
-  await open(page, 'day');
-  await putEvents(page, [
-    {
-      id: 'day-b',
-      title: 'Lớp tại B',
-      date: '2026-11-16',
-      start: '07:30',
-      end: '09:00',
-      location: 'B4.10',
-      category: 'class',
-      kind: 'teaching',
-      timezone: 'Asia/Ho_Chi_Minh',
-    },
-    {
-      id: 'day-next',
-      title: 'Buổi tiếp theo',
-      date: '2026-11-16',
-      start: '09:30',
-      end: '11:00',
-      location: 'A101',
-      category: 'class',
-      kind: 'teaching',
-      timezone: 'Asia/Ho_Chi_Minh',
-    },
-    {
-      id: 'day-unknown',
-      title: 'Ngoài campus',
-      date: '2026-11-16',
-      start: '15:00',
-      end: '16:00',
-      location: 'B99.99',
-      category: 'personal',
-      kind: 'personal',
-    },
-    {
-      id: 'day-deadline',
-      title: 'Nộp bài',
-      date: '2026-11-16',
-      start: '18:00',
-      end: '19:00',
-      location: 'A103',
-      category: 'personal',
-      kind: 'deadline',
-    },
-  ]);
-  await expect(windowOf(page).locator('.campus-day-summary')).toContainText(
-    'Đang học · Lớp tại B',
-  );
-  await expect(windowOf(page)).toContainText('B99.99');
-  await expect(windowOf(page).locator('.campus-journey-stop')).toHaveCount(2);
-  await page.screenshot({ path: info.outputPath('campus-day-desktop.png') });
-  await windowOf(page)
-    .getByRole('link', { name: 'Xem B4.10 của Lớp tại B trên bản đồ' })
+  await page.goto('/campus-day?date=2026-02-30');
+  await expect(page).toHaveURL(/\/calendar$/);
+  await expect(page.locator('.app-shell')).toBeVisible();
+  await expect(page.locator('.campus-frame')).toHaveCount(0);
+  await page.goto('/campus-map?workspace=day');
+  await expect(page.locator('.hud-toggle')).toBeVisible({ timeout: 45000 });
+  await expect(windowOf(page)).toHaveCount(0);
+  await expect(page.locator('.hud-campus-tools')).toHaveCount(0);
+  await page
+    .getByRole('button', { name: 'Mở điều hướng MyUIT', exact: true })
     .click();
-  await expect(mapOf(page).locator('.gis-room-dialog')).toContainText('B4.10');
-  await page.goBack();
-  await expect(windowOf(page).getByLabel('Ngày xem lịch')).toHaveValue(
-    '2026-11-16',
-  );
-  await expect(windowOf(page)).toContainText('Lớp tại B');
+  await expect(
+    page.getByRole('navigation', { name: 'Điều hướng MyUIT', exact: true }),
+  ).not.toContainText('Ngày ở campus');
 });
 
 test('actual native route is shown for connected rooms and disconnected graph returns an honest fallback', async ({
   page,
 }) => {
-  await page.clock.setFixedTime(new Date('2026-11-16T01:00:00Z'));
-  await open(page, 'day');
-  await putEvents(page, [
-    {
-      id: 'from-a',
-      title: 'Điểm A101',
-      date: '2026-11-16',
-      start: '07:30',
-      end: '09:00',
-      location: 'A101',
-      category: 'class',
-      kind: 'teaching',
-    },
-    {
-      id: 'to-a',
-      title: 'Điểm A103',
-      date: '2026-11-16',
-      start: '09:30',
-      end: '11:00',
-      location: 'A103',
-      category: 'class',
-      kind: 'teaching',
-    },
-  ]);
-  await windowOf(page)
-    .getByRole('link', { name: 'Kiểm tra đường A101 → A103' })
-    .click();
-  await expect(mapOf(page).locator('.gis-direction')).toBeVisible();
+  await page.goto('/campus-map?room=A103&from=A101');
+  await expect(mapOf(page).locator('.gis-direction')).toBeVisible({
+    timeout: 45000,
+  });
   await expect(mapOf(page).locator('.gis-direction input').first()).toHaveValue(
     'A101',
   );
@@ -253,19 +148,17 @@ test('actual native route is shown for connected rooms and disconnected graph re
   await expect
     .poll(() => mapOf(page).locator('.direction-line-svg line').count())
     .toBeGreaterThan(0);
-  await page.goBack();
-  await expect(windowOf(page)).toContainText('Điểm A101');
-  await page.goForward();
-  await expect(mapOf(page).locator('.gis-direction')).toBeVisible();
-  await page.goBack();
   await page.route('**/gis/data/*/hotspot-edges.json', (route) =>
     route.fulfill({ json: [] }),
   );
   await page.goto('/campus-map?room=A103&from=A101');
+  await expect(page.locator('.campus-frame')).toHaveCount(1);
   await expect(page.locator('.campus-loading')).toHaveCount(0, {
     timeout: 45000,
   });
-  await expect(page.locator('.campus-message')).toContainText('chưa nối được');
+  await expect(page.locator('.campus-message')).toContainText('chưa nối được', {
+    timeout: 45000,
+  });
   await expect(mapOf(page).locator('.gis-direction')).toHaveCount(0);
 });
 
@@ -288,14 +181,12 @@ test('new tools retain one renderer and raw local data; protected drafts require
         const { theta, phi, radius } = view.getCameraOrbit();
         return { theta, phi, radius };
       });
+  await expect
+    .poll(async () => (await camera()).radius, { timeout: 45000 })
+    .toBeGreaterThan(0);
   const initial = await camera();
   await windowOf(page).getByRole('button', { name: 'Thu nhỏ cửa sổ' }).click();
-  await page
-    .locator('.hud-campus-tools')
-    .getByRole('button', { name: 'Ngày ở campus', exact: true })
-    .click();
-  await expect(windowOf(page)).toHaveAttribute('data-module', 'day');
-  await launch(page, 'Dịch vụ sinh viên');
+  await mapOf(page).getByRole('button', { name: 'Dịch vụ sinh viên' }).click();
   await expect(windowOf(page)).toHaveAttribute('data-module', 'services');
   await expect(
     page.getByRole('dialog', { name: 'Giữ lại công việc của bạn' }),
@@ -305,10 +196,7 @@ test('new tools retain one renderer and raw local data; protected drafts require
     .getByLabel('Tên kế hoạch', { exact: true })
     .fill('Nháp Phase 3 cần giữ');
   await windowOf(page).getByRole('button', { name: 'Thu nhỏ cửa sổ' }).click();
-  await page
-    .locator('.hud-campus-tools')
-    .getByRole('button', { name: 'Ngày ở campus', exact: true })
-    .click();
+  await mapOf(page).getByRole('button', { name: 'Dịch vụ sinh viên' }).click();
   await expect(
     page.getByRole('dialog', { name: 'Giữ lại công việc của bạn' }),
   ).toBeVisible();
@@ -335,46 +223,6 @@ test('new tools retain one renderer and raw local data; protected drafts require
     }),
     contentType: 'application/json',
   });
-});
-
-test('Campus Day consumes real Portal ICS through the existing importer without changing stored records', async ({
-  page,
-}, info) => {
-  await page.clock.setFixedTime(new Date('2026-11-09T01:00:00Z'));
-  await page.goto('/calendar?import=ics');
-  await page.locator('input[type=file]').setInputFiles({
-    name: 'Portal.ics',
-    mimeType: 'text/calendar',
-    buffer: readFileSync('../frontend/src/lib/fixtures/uit-portal-2026.ics'),
-  });
-  await expect(
-    page
-      .getByRole('dialog', { name: 'Nhập lịch ICS' })
-      .getByRole('status')
-      .filter({ hasText: 'Đã lưu:' }),
-  ).toBeVisible();
-  await page.keyboard.press('Escape');
-  const before = await stored(page);
-  await open(page, 'day');
-  await expect(windowOf(page).locator('.campus-day-timeline > li')).toHaveCount(
-    2,
-  );
-  await expect(windowOf(page)).toContainText('B4.10');
-  await page.setViewportSize({ width: 390, height: 844 });
-  await expect(page.locator('body')).toHaveJSProperty('scrollWidth', 390);
-  await page.screenshot({ path: info.outputPath('campus-day-mobile.png') });
-  await windowOf(page).getByLabel('Ngày xem lịch').fill('2026-11-16');
-  await expect(windowOf(page).locator('.campus-day-timeline > li')).toHaveCount(
-    1,
-  );
-  await expect(
-    windowOf(page).locator('.campus-day-timeline'),
-  ).not.toContainText('B3.02');
-  await windowOf(page).getByLabel('Ngày xem lịch').fill('2026-11-15');
-  await expect(windowOf(page).locator('.campus-day-timeline > li')).toHaveCount(
-    0,
-  );
-  expect(await stored(page)).toEqual(before);
 });
 
 test('mobile sheets leave native GIS controls reachable across viewport and theme changes', async ({
@@ -435,6 +283,7 @@ test('synthesized two-finger touch zoom works after minimizing a mobile workspac
   await page.setViewportSize({ width: 390, height: 844 });
   await open(page);
   await windowOf(page).getByRole('button', { name: 'Thu nhỏ cửa sổ' }).click();
+  await expect(windowOf(page)).toHaveCount(0);
   const session = await context.newCDPSession(page);
   await session.send('Emulation.setTouchEmulationEnabled', {
     enabled: true,

@@ -177,7 +177,7 @@ test('every Quick Dock action and every direct academic URL remains functional',
     ['ĐKHP', '/registration-plans'],
     ['Tra cứu', '/courses'],
     ['Kế hoạch', '/academic'],
-    ['Mục tiêu', '/goals'],
+    ['Học tập', '/study'],
   ];
   for (const [label, path] of items) {
     await openMap(page);
@@ -186,13 +186,20 @@ test('every Quick Dock action and every direct academic URL remains functional',
       .getByRole('link', { name: label, exact: true })
       .click();
     await expect(page).toHaveURL(new RegExp(path + '$'));
-    await expect(page.locator('h1')).toBeVisible();
+    await expect(
+      page.getByRole('main').getByRole('heading', { level: 1 }),
+    ).toBeVisible();
     await expect(page.locator('.campus-frame')).toHaveCount(0);
     await expect(page.locator('.campus-dock')).toHaveCount(0);
   }
-  for (const path of ['/dashboard', '/study-resources', '/settings']) {
+  for (const path of [
+    '/dashboard',
+    '/goals',
+    '/study-resources',
+    '/settings',
+  ]) {
     await page.goto(path);
-    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.getByRole('main').getByRole('heading', { level: 1 })).toBeVisible();
     await expect(page.locator('.desktop-sidebar')).toBeVisible();
   }
 });

@@ -7,6 +7,7 @@ import { AddButton, PageHeading } from '@/components/ui';
 import { useCalendarWorkspace } from '@/features/calendar/hooks/useCalendarWorkspace';
 import { CalendarDays, Info } from 'lucide-react';
 import Link from 'next/link';
+import { StudyDeadlines } from './study-deadlines';
 export function CalendarView() {
   const workspace = useCalendarWorkspace();
   const {
@@ -64,20 +65,17 @@ export function CalendarView() {
         </button>
       </div>
       {tab === 'teaching' && (
-        <button
-          className="button secondary winter-button"
-          onClick={() => setIcsOpen(true)}
-        >
-          Nhập lịch ICS
-        </button>
-      )}
-      {mode === 'api' && tab === 'teaching' && (
-        <Link
-          href="/registration-plans"
-          className="button secondary winter-button"
-        >
-          Kế hoạch đăng ký & nhập thời khóa biểu
-        </Link>
+        <div className="calendar-import-actions">
+          <button className="button secondary winter-button" onClick={() => setIcsOpen(true)}>
+            Nhập lịch ICS
+          </button>
+          {mode === 'api' && (
+            <Link href="/registration-plans" className="button secondary winter-button" aria-label="Kế hoạch đăng ký và nhập thời khóa biểu">
+              <span className="calendar-import-full">Kế hoạch đăng ký & nhập thời khóa biểu</span>
+              <span className="calendar-import-compact">Kế hoạch đăng ký</span>
+            </Link>
+          )}
+        </div>
       )}
       <CalendarToolbar {...workspace} />
       <p className="calendar-zone">
@@ -85,6 +83,7 @@ export function CalendarView() {
         thúc theo giờ thực tế đã lưu.
       </p>
       <CalendarStatus {...workspace} />
+      {tab === 'activity' && <StudyDeadlines days={workspace.days} />}
       <CalendarViews {...workspace} />
       {icsOpen && <IcsImportDialog onClose={() => setIcsOpen(false)} />}
       {activeActivity && (

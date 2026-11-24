@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import './dark-theme.css';
 @import '../../../shared/campus-visual.css';
+@import '../../../shared/interaction-motion.css';
 
 /* Ordered composition: selectors, specificity and responsive overrides are unchanged. */
 @import '../styles/tokens.css';

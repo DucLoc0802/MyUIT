@@ -18,7 +18,7 @@ export function CalendarToolbar({
 }: Props) {
   return (
     <>
-      <div className="calendar-toolbar winter-surface">
+      <div className="calendar-toolbar winter-surface" data-view={view}>
         <div className="calendar-date-nav">
           <button
             className="button secondary winter-button"
@@ -40,14 +40,20 @@ export function CalendarToolbar({
           >
             <ChevronRight size={19} />
           </button>
-          <h2>
+          <h2 aria-live="polite">
             {view === 'week'
               ? `${formatDate(start)} – ${formatDate(shiftDate(start, 6), { year: 'numeric' })}`
-              : formatDate(date, {
-                  month: 'long',
-                  year: 'numeric',
-                  day: view === 'day' ? 'numeric' : undefined,
-                })}
+              : view === 'day'
+                ? formatDate(date, {
+                    weekday: 'long',
+                    day: '2-digit',
+                    month: '2-digit',
+                    year: 'numeric',
+                  })
+                : formatDate(date, {
+                    month: 'long',
+                    year: 'numeric',
+                  })}
           </h2>
           <Popover.Root>
             <Popover.Trigger asChild>

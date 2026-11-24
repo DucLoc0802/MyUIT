@@ -3,6 +3,7 @@ import {
   MAX_BACKUP_BYTES,
 } from './backup-validation.ts';
 import { LocalDatabase } from '../local-db/database.ts';
+import type { PersonalStudyNote, StudyTask } from '../domain/study/study.ts';
 import { ProfileRepository } from '../local-db/repositories/profile.repository.ts';
 import { PreferencesRepository } from '../local-db/repositories/preferences.repository.ts';
 import { AcademicRepository } from '../local-db/repositories/academic.repository.ts';
@@ -17,7 +18,7 @@ import type {
 } from '../local-db/types.ts';
 
 export const BACKUP_FORMAT = 'MYUIT_LOCAL_BACKUP';
-export const CURRENT_SCHEMA_VERSION = 1;
+export const CURRENT_SCHEMA_VERSION = 2;
 export const APP_VERSION = '1.0.0';
 export const TXT_ENVELOPE_PREFIX = 'MYUIT-BACKUP-V1:';
 
@@ -34,6 +35,8 @@ export interface BackupPayload {
     timetableImports: LocalTimetableImport[];
     events: LocalEvent[];
     goals: LocalGoal[];
+    studyTasks?: StudyTask[];
+    studyNotes?: PersonalStudyNote[];
   };
 }
 
@@ -48,6 +51,8 @@ export interface ValidationResult {
     registrationPlansCount: number;
     eventsCount: number;
     goalsCount: number;
+    studyTasksCount?: number;
+    studyNotesCount?: number;
   };
 }
 
@@ -142,6 +147,8 @@ export class BackupService {
         timetableImports,
         events,
         goals,
+        studyTasks: snapshot.study_tasks as StudyTask[],
+        studyNotes: snapshot.study_notes as PersonalStudyNote[],
       },
     };
   }
@@ -201,7 +208,10 @@ export class BackupService {
       );
     }
 
-    if (obj.schemaVersion !== CURRENT_SCHEMA_VERSION) {
+    if (
+      obj.schemaVersion !== 1 &&
+      obj.schemaVersion !== CURRENT_SCHEMA_VERSION
+    ) {
       errors.push(`Phiên bản schema ${obj.schemaVersion} không được hỗ trợ.`);
     }
 
@@ -243,6 +253,8 @@ export class BackupService {
         registrationPlansCount: payload.data.registrationPlans?.length ?? 0,
         eventsCount: payload.data.events?.length ?? 0,
         goalsCount: payload.data.goals?.length ?? 0,
+        studyTasksCount: payload.data.studyTasks?.length,
+        studyNotesCount: payload.data.studyNotes?.length,
       },
     };
   }
@@ -266,6 +278,8 @@ export class BackupService {
         timetable_imports: payload.data.timetableImports,
         events: payload.data.events,
         goals: payload.data.goals,
+        study_tasks: payload.data.studyTasks,
+        study_notes: payload.data.studyNotes,
       });
       return { success: true };
     } catch (error) {

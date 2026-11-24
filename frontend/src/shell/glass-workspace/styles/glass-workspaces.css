@@ -37,6 +37,7 @@
   max-width: 1280px;
   height: calc(100dvh - 190px);
 }
+.glass-window[data-exiting] { pointer-events: none; }
 .glass-titlebar {
   display: flex;
   align-items: center;
@@ -51,6 +52,7 @@
   margin-top: 3px;
 }
 .glass-titlebar h2 {
+  outline: none;
   flex: 1;
   font-size: 16px;
   line-height: 1.4;
@@ -158,20 +160,22 @@ body:has(.campus-workspace) .toast {
     background: #0c213f;
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
   .glass-window,
   .glass-window[data-expanded='true'] {
-    top: auto;
-    bottom: calc(80px + env(safe-area-inset-bottom));
-    left: 6px;
-    width: calc(100% - 12px);
-    max-width: none;
-    max-height: max(
-      160px,
+    --glass-mobile-height: max(
+      128px,
       calc(
-        100dvh - 276px - env(safe-area-inset-top) - env(safe-area-inset-bottom)
+        100dvh - 258px - env(safe-area-inset-top) - env(safe-area-inset-bottom)
       )
     );
+    top: auto;
+    bottom: calc(80px + env(safe-area-inset-bottom));
+    left: max(6px, env(safe-area-inset-left));
+    right: max(6px, env(safe-area-inset-right));
+    width: auto;
+    max-width: none;
+    max-height: var(--glass-mobile-height);
     height: auto;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
@@ -179,12 +183,7 @@ body:has(.campus-workspace) .toast {
     background: #0c213f;
   }
   .glass-window[data-expanded='true'] {
-    height: max(
-      160px,
-      calc(
-        100dvh - 276px - env(safe-area-inset-top) - env(safe-area-inset-bottom)
-      )
-    );
+    height: var(--glass-mobile-height);
   }
   .glass-titlebar {
     padding: 6px 5px 6px 12px;

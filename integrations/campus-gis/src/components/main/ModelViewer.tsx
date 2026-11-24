@@ -60,11 +60,9 @@ const INITIAL_FOV = '20.11deg';
 
 const ModelViewer = forwardRef<ModelViewerHandle, ModelViewerProps>(
   ({ selectedHotspot, directionPath }, ref) => {
-    const initialOrbit = useRef(
-      window.matchMedia('(max-width: 767px)').matches
-        ? '-131.7deg 35deg 14m'
-        : INITIAL_ORBIT,
-    ).current;
+    const compact = useRef(window.matchMedia('(max-width: 767px)').matches).current;
+    const initialOrbit = compact ? '-131.7deg 56deg 26m' : INITIAL_ORBIT;
+    const initialFov = compact ? '26deg' : INITIAL_FOV;
     const { getDefaultHotspots } = useHotspots();
     const { showTourspots } = useMode();
     const { resolvedMode } = useScreenMode();
@@ -100,9 +98,11 @@ const ModelViewer = forwardRef<ModelViewerHandle, ModelViewerProps>(
           window.dispatchEvent(new Event('gis:model-ready'));
       };
 
-      const onError = () => {
+      const onError = (event: Event) => {
         setModelError(true);
         setIsLoadingEnv(false);
+        if (event instanceof CustomEvent && ['loadfailure', 'webglcontextlost'].includes(event.detail?.type))
+          window.dispatchEvent(new Event('gis:model-error'));
       };
 
       viewer.addEventListener('load', onLoad);
@@ -174,7 +174,7 @@ const ModelViewer = forwardRef<ModelViewerHandle, ModelViewerProps>(
         const mv = mvRef.current;
         if (!mv) return;
         mv.cameraOrbit = initialOrbit;
-        mv.fieldOfView = INITIAL_FOV;
+        mv.fieldOfView = initialFov;
         mv.cameraTarget = '0m 0m 0m';
       },
     }));
@@ -217,7 +217,7 @@ const ModelViewer = forwardRef<ModelViewerHandle, ModelViewerProps>(
           min-camera-orbit="auto 0deg auto"
           max-camera-orbit="auto 88deg auto"
           camera-orbit={initialOrbit}
-          field-of-view={INITIAL_FOV}
+          field-of-view={initialFov}
           interaction-prompt="none"
           style={{
             width: '100%',

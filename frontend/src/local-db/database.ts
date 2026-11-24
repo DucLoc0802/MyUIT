@@ -9,6 +9,8 @@ export const LOCAL_STORES: StoreName[] = [
   'timetable_imports',
   'events',
   'goals',
+  'study_tasks',
+  'study_notes',
 ];
 const listeners = new Set<
   (event: { store: StoreName; key?: string }) => void
@@ -48,7 +50,8 @@ function openDB() {
     );
   if (opening) return opening;
   opening = new Promise<IDBDatabase>((resolve, reject) => {
-    const request = indexedDB.open('myuit_local_v1', 1);
+    let blocked = false;
+    const request = indexedDB.open('myuit_local_v1', 2);
     request.onupgradeneeded = () => {
       const db = request.result;
       for (const name of LOCAL_STORES) {
@@ -68,6 +71,10 @@ function openDB() {
     };
     request.onsuccess = () => {
       const db = request.result;
+      if (blocked) {
+        db.close();
+        return;
+      }
       if (!LOCAL_STORES.every((name) => db.objectStoreNames.contains(name))) {
         db.close();
         opening = null;
@@ -85,10 +92,11 @@ function openDB() {
       resolve(db);
     };
     request.onerror = () => {
-      opening = null;
+      if (!blocked) opening = null;
       reject(request.error ?? new Error('Không mở được dữ liệu cục bộ.'));
     };
     request.onblocked = () => {
+      blocked = true;
       opening = null;
       reject(
         new Error(
@@ -204,13 +212,22 @@ export class LocalDatabase {
       return data;
     });
   }
-  static importAllData(data: Record<StoreName, unknown[]>) {
+  static importAllData(
+    data: Record<Exclude<StoreName, 'study_tasks' | 'study_notes'>, unknown[]> &
+      Partial<Record<'study_tasks' | 'study_notes', unknown[] | undefined>>,
+  ) {
     return this.transaction(LOCAL_STORES, 'readwrite', async (tx) => {
       for (const store of LOCAL_STORES) {
-        if (!Array.isArray(data[store]))
+        if (
+          (store === 'study_tasks' || store === 'study_notes') &&
+          data[store] === undefined
+        )
+          continue;
+        const records = data[store];
+        if (!Array.isArray(records))
           throw new Error('Thiếu kho dữ liệu trong bản sao lưu.');
         await tx.clear(store);
-        for (const value of data[store]) {
+        for (const value of records) {
           if (
             !value ||
             typeof value !== 'object' ||

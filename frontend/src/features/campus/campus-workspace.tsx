@@ -15,10 +15,20 @@ import {
 import * as Dialog from '@radix-ui/react-dialog';
 import { LoaderCircle, Map, RotateCcw, X } from 'lucide-react';
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
+import { Modal } from '@/components/ui';
+import {
+  localWriteIsPending,
+  subscribeUpdateSafety,
+  updateIsSafe,
+} from '@/lib/update-safety';
+import { useConnectivity } from '@/shell/pwa/connectivity';
+import { AuthorDialog } from '@/shell/navigation/author-dialog';
 import { useRouter, useSearchParams } from 'next/navigation';
 import {
   useCallback,
   useEffect,
+  useEffectEvent,
   useRef,
   useState,
   useSyncExternalStore,
@@ -27,28 +37,76 @@ import { GlassWorkspaces } from '../../shell/glass-workspace/glass-workspaces';
 import '../../shell/glass-workspace/styles/glass-workspaces.css';
 import { useAppearance } from '../../shell/theme/appearance-provider';
 import { CampusHud } from './campus-hud';
+import { setHomePresentation } from '@/shell/navigation/home-presentation';
+import { useApp } from '@/shell/app-shell/app-provider';
 import './styles/campus-workspace.css';
 
+const Services = dynamic(() =>
+  import('./campus-services').then((module) => module.CampusServices),
+);
 // One small session snapshot, no hidden renderer and no personal database reads.
 let lastView: Extract<CampusMessage, { type: 'VIEW_CHANGED' }> | null = null;
 const utilityPath = (path: string) =>
   /^\/(?:uit|imap|schedule|transport)$/.test(path);
+const compactMap = '(max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)';
 const subscribeMobile = (callback: () => void) => {
-  const media = window.matchMedia('(max-width: 767px)');
+  const media = window.matchMedia(compactMap);
   media.addEventListener('change', callback);
   return () => media.removeEventListener('change', callback);
 };
-export function CampusWorkspace() {
+export function CampusWorkspace({
+  connectionLost,
+  onOfflineExit,
+}: {
+  connectionLost: boolean;
+  onOfflineExit: (href: string | null) => void;
+}) {
+  const { busy, preferences } = useApp();
+  const { checkAgain } = useConnectivity();
+  const reduced = preferences.reducedMotion;
   const glass = useGlassWorkspaces();
+  const safe = useSyncExternalStore(
+    subscribeUpdateSafety,
+    () => updateIsSafe('glass-session'),
+    () => true,
+  );
+  const fallbackSent = useRef(false);
+  const retained = glass.entries[0];
+  const visible = glass.visible;
+  const finishOffline = useEffectEvent(() => {
+    if (fallbackSent.current) return;
+    if (busy || glass.hasUnsavedChanges()) {
+      if (retained && !visible) glass.revealRetained();
+      return;
+    }
+    fallbackSent.current = true;
+    onOfflineExit(
+      visible
+        ? visible.href + (visible.search ? '?' + visible.search : '')
+        : null,
+    );
+  });
+  useEffect(() => {
+    if (connectionLost) finishOffline();
+  }, [connectionLost, safe, busy, retained, visible]);
   const mobile = useSyncExternalStore(
     subscribeMobile,
-    () => window.matchMedia('(max-width: 767px)').matches,
+    () => window.matchMedia(compactMap).matches,
     () => true,
   );
   const [hudCollapsed, setHudCollapsed] = useState<boolean | null>(null);
   const [gisSelection, setGisSelection] = useState(false);
   const [gisUtilityOpen, setGisUtilityOpen] = useState(false);
-  const [drawer, setDrawer] = useState(false);
+  const [overlay, setOverlay] = useState<
+    'navigation' | 'authors' | 'authors-closed' | null
+  >(null);
+  const drawer = overlay === 'navigation';
+  const authors = overlay === 'authors';
+  const setDrawer = (open: boolean) =>
+    setOverlay((active) =>
+      open ? 'navigation' : active === 'navigation' ? null : active,
+    );
+  const [services, setServices] = useState(false);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>(
     'loading',
   );
@@ -67,10 +125,15 @@ export function CampusWorkspace() {
   const activeRoute = useRef('');
   const theme = useAppearance();
   const currentTheme = useRef(theme);
+  const currentReduced = useRef(reduced);
+  const servicesOpen = services || glass.visible?.id === 'services';
+  const currentServicesOpen = useRef(servicesOpen);
   useEffect(() => {
     desired.current = room;
     desiredFrom.current = from;
     currentTheme.current = theme;
+    currentReduced.current = reduced;
+    currentServicesOpen.current = servicesOpen;
   });
   const post = (value: CampusMessage) =>
     iframe.current?.contentWindow?.postMessage(value, location.origin);
@@ -91,7 +154,13 @@ export function CampusWorkspace() {
       location.origin,
     );
   }, []);
+  const openServices = useEffectEvent(() => {
+    if (glass.enabled) glass.launch('/campus-services');
+    else setServices(true);
+  });
+  const verifyAfterFailure = useEffectEvent(() => checkAgain());
   useEffect(() => {
+    if (connectionLost) return;
     const receive = (event: MessageEvent) => {
       if (
         event.origin !== location.origin ||
@@ -106,6 +175,16 @@ export function CampusWorkspace() {
         setStatus('ready');
         setMessage('');
         post({ version: 1, type: 'SET_THEME', theme: currentTheme.current });
+        post({
+          version: 1,
+          type: 'SET_REDUCED_MOTION',
+          reduced: currentReduced.current,
+        });
+        post({
+          version: 1,
+          type: 'CAMPUS_SERVICES_STATE',
+          open: currentServicesOpen.current,
+        });
         if (desired.current) {
           sent.current = `${desiredFrom.current ?? ''}|${desired.current}`;
           sendLocation(desired.current, desiredFrom.current);
@@ -129,10 +208,20 @@ export function CampusWorkspace() {
             'Dữ liệu bản đồ hiện tại chưa nối được hai địa điểm. Hãy mở từng phòng; chưa có tuyến đường được xác minh.',
         };
         setMessage(explanations[value.status]);
+      } else if (value.type === 'OPEN_CAMPUS_SERVICES' && ready.current) {
+        openServices();
+      } else if (value.type === 'GIS_RESOURCE_ERROR') {
+        ready.current = false;
+        setStatus('error');
+        setMessage(
+          'Chưa tải được tài nguyên Bản đồ 3D. Bạn có thể thử lại hoặc mở Tổng quan.',
+        );
+        verifyAfterFailure();
       } else if (value.type === 'GIS_ERROR') {
         setGisSelection(false);
         setMessage(value.message);
       } else if (value.type === 'VIEW_CHANGED') {
+        if (!ready.current) return;
         lastView = value;
         setGisUtilityOpen(utilityPath(value.path));
         setGisSelection(value.path !== '/');
@@ -160,6 +249,7 @@ export function CampusWorkspace() {
     const timer = setTimeout(() => {
       if (!ready.current) {
         setStatus('error');
+        verifyAfterFailure();
         setMessage(
           'Chưa tải được bản đồ. Kiểm tra kết nối rồi thử lại; các công cụ học tập vẫn sử dụng được.',
         );
@@ -168,8 +258,11 @@ export function CampusWorkspace() {
     return () => {
       window.removeEventListener('message', receive);
       clearTimeout(timer);
+      ready.current = false;
+      sent.current = '';
+      activeRoute.current = '';
     };
-  }, [attempt, router, sendLocation]);
+  }, [attempt, connectionLost, router, sendLocation]);
   useEffect(() => {
     if (!ready.current) return;
     const key = `${from ?? ''}|${room ?? ''}`;
@@ -188,6 +281,14 @@ export function CampusWorkspace() {
   useEffect(() => {
     if (ready.current) post({ version: 1, type: 'SET_THEME', theme });
   }, [theme]);
+  useEffect(() => {
+    if (ready.current)
+      post({ version: 1, type: 'SET_REDUCED_MOTION', reduced });
+  }, [reduced]);
+  useEffect(() => {
+    if (ready.current)
+      post({ version: 1, type: 'CAMPUS_SERVICES_STATE', open: servicesOpen });
+  }, [servicesOpen]);
   const retry = () => {
     ready.current = false;
     sent.current = '';
@@ -214,6 +315,7 @@ export function CampusWorkspace() {
     glass.launch(href);
   };
   const focus = (code: string) => {
+    if (connectionLost) return;
     // Location + minimization form one history entry; Back restores the tool.
     glass.prepareMinimize();
     setHudCollapsed(true);
@@ -233,6 +335,7 @@ export function CampusWorkspace() {
       });
   };
   const route = (start: string, destination: string) => {
+    if (connectionLost) return;
     glass.prepareMinimize();
     setHudCollapsed(true);
     setGisSelection(true);
@@ -250,6 +353,15 @@ export function CampusWorkspace() {
     else if (glass.entries.length) glass.leave(() => router.push(href));
     else router.push(href);
   };
+  function switchHome() {
+    if (busy || localWriteIsPending()) return;
+    glass.leave(() => {
+      if (localWriteIsPending()) return;
+      if (location.pathname === '/') window.history.replaceState(null, '', '/');
+      else router.replace('/', { scroll: false });
+      setHomePresentation('overview');
+    });
+  }
   const hasOtherWorkspaces = glass.entries.some(
     (e) =>
       !dockRoutes.some(
@@ -258,22 +370,39 @@ export function CampusWorkspace() {
   );
   return (
     <Dialog.Root open={drawer} onOpenChange={setDrawer}>
-      <div className="campus-workspace" data-menu-open={drawer}>
-        <a className="skip-link" href="#campus-navigation">
-          Đến điều hướng MyUIT
-        </a>
-        <CampusHeader triggerRef={trigger} />
+      <div
+        className="campus-workspace"
+        data-menu-open={drawer}
+        data-presentation="map"
+        data-connection-lost={connectionLost}
+      >
+        {!connectionLost && (
+          <a className="skip-link" href="#campus-navigation">
+            Đến điều hướng MyUIT
+          </a>
+        )}
+        {!connectionLost && (
+          <CampusHeader triggerRef={trigger} onSwitch={switchHome} />
+        )}
         <main className="campus-stage" aria-label="Bản đồ campus UIT">
           <h1 className="sr-only">Bản đồ UIT</h1>
-          <iframe
-            ref={iframe}
-            key={attempt}
-            title="Bản đồ UIT iMap"
-            src="/gis/?embedded=1"
-            className="campus-frame"
-            allow="fullscreen"
-          />
-          {status !== 'ready' && (
+          {!connectionLost && (
+            <iframe
+              ref={iframe}
+              key={attempt}
+              title="Bản đồ UIT iMap"
+              src="/gis/?embedded=1"
+              className="campus-frame"
+              allow="fullscreen"
+            />
+          )}
+          {connectionLost && (
+            <p className="campus-offline-protected" role="status">
+              Bản đồ 3D đã tạm dừng. Hãy lưu hoặc đóng bản nháp để tiếp tục
+              trong Tổng quan.
+            </p>
+          )}
+          {!connectionLost && status !== 'ready' && (
             <div className="campus-loading" role="status">
               <div>
                 <Map size={32} />
@@ -301,7 +430,7 @@ export function CampusWorkspace() {
               </div>
             </div>
           )}
-          {status === 'ready' && message && (
+          {!connectionLost && status === 'ready' && message && (
             <aside className="campus-message" role="alert">
               <p>{message}</p>
               <span>Dùng ô tìm kiếm trên bản đồ để chọn địa điểm khác.</span>
@@ -314,7 +443,8 @@ export function CampusWorkspace() {
             </aside>
           )}
         </main>
-        {status === 'ready' &&
+        {!connectionLost &&
+          status === 'ready' &&
           !glass.visible &&
           !gisUtilityOpen &&
           !gisSelection && (
@@ -328,19 +458,53 @@ export function CampusWorkspace() {
               focus={focus}
             />
           )}
-        <GlassWorkspaces controller={glass} focus={focus} route={route} />
-        <CampusDock
-          glass={glass}
-          launch={launch}
-          setDrawer={setDrawer}
-          hasOtherWorkspaces={hasOtherWorkspaces}
+        <GlassWorkspaces
+          controller={glass}
+          focus={focus}
+          route={route}
+          protectedOffline={connectionLost}
         />
-        <CampusDrawer
-          launch={launch}
-          glass={glass}
-          setDrawer={setDrawer}
-          triggerRef={trigger}
+        {!connectionLost && (
+          <CampusDock
+            glass={glass}
+            launch={launch}
+            setDrawer={setDrawer}
+            hasOtherWorkspaces={hasOtherWorkspaces}
+          />
+        )}
+        {!connectionLost && (
+          <CampusDrawer
+            launch={launch}
+            glass={glass}
+            setDrawer={setDrawer}
+            triggerRef={trigger}
+            onAuthors={() => setOverlay('authors')}
+            authorHandoff={authors || overlay === 'authors-closed'}
+          />
+        )}
+        <AuthorDialog
+          open={authors && !connectionLost}
+          onOpenChange={(open) =>
+            setOverlay(open ? 'authors' : 'authors-closed')
+          }
+          trigger={trigger}
         />
+        <Modal
+          open={services && !connectionLost}
+          onOpenChange={setServices}
+          title="Dịch vụ sinh viên"
+          description="Tìm phòng ban và mở địa điểm trong bản đồ UIT."
+        >
+          {services && (
+            <Services
+              embedded
+              onFocus={(code) => {
+                setServices(false);
+                focus(code);
+              }}
+            />
+          )}
+        </Modal>
       </div>
     </Dialog.Root>
   );

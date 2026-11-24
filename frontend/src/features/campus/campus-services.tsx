@@ -3,7 +3,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { MapPin, Search } from 'lucide-react';
 import { campusHref } from '@/shell/navigation/routes';
-import { useCampusLocations } from './hooks/use-campus-locations';
+import { useConnectivity } from '@/shell/pwa/connectivity';
+import { useCampusLocations } from './use-campus-locations';
 import {
   searchCampusServices,
   serviceCategories,
@@ -11,20 +12,30 @@ import {
 } from './services/service-registry';
 import './styles/smart-campus.css';
 
-export function CampusServices() {
+export function CampusServices({
+  embedded = false,
+  onFocus,
+}: {
+  embedded?: boolean;
+  onFocus?: (room: string) => void;
+}) {
   const [query, setQuery] = useState(''),
     [category, setCategory] = useState('');
-  const locations = useCampusLocations();
+  const { state } = useConnectivity();
+  const locations = useCampusLocations(state === 'online');
   const services = searchCampusServices(query, category);
   return (
     <section
       className="smart-campus campus-services"
-      aria-labelledby="services-title"
+      aria-labelledby={embedded ? undefined : 'services-title'}
+      aria-label={embedded ? 'Danh mục dịch vụ sinh viên' : undefined}
     >
-      <header className="smart-campus-heading">
-        <h1 id="services-title">Dịch vụ sinh viên</h1>
-        <p>Tìm phòng ban và mở địa điểm trong bản đồ UIT.</p>
-      </header>
+      {!embedded && (
+        <header className="smart-campus-heading">
+          <h1 id="services-title">Dịch vụ sinh viên</h1>
+          <p>Tìm phòng ban và mở địa điểm trong bản đồ UIT.</p>
+        </header>
+      )}
       <div className="campus-service-filters">
         <label>
           <span>Tìm phòng ban hoặc địa điểm</span>
@@ -55,6 +66,11 @@ export function CampusServices() {
       </div>
       {locations.status === 'loading' && (
         <p role="status">Đang đối chiếu vị trí với bản đồ…</p>
+      )}
+      {locations.status === 'unavailable' && (
+        <p className="campus-data-note">
+          Mở vị trí trên Bản đồ 3D cần kết nối Internet.
+        </p>
       )}
       {locations.status === 'error' && (
         <p role="alert">
@@ -96,11 +112,12 @@ export function CampusServices() {
                   {serviceCategories[service.category]}
                 </span>
                 <p>{service.description}</p>
-                {service.verificationStatus === 'ambiguous' && (
-                  <p className="campus-data-note">
-                    Có nhiều vị trí — hãy chọn phòng cần xem.
-                  </p>
-                )}
+                {service.verificationStatus === 'ambiguous' &&
+                  rooms.length > 0 && (
+                    <p className="campus-data-note">
+                      Có nhiều vị trí — hãy chọn phòng cần xem.
+                    </p>
+                  )}
                 {locations.status === 'ready' &&
                   (!rooms.length ||
                     rooms.length !== service.locations.length) && (
@@ -115,6 +132,18 @@ export function CampusServices() {
                     className="button secondary"
                     key={room.id}
                     href={campusHref(room.name)}
+                    onClick={(event) => {
+                      if (
+                        !onFocus ||
+                        event.ctrlKey ||
+                        event.metaKey ||
+                        event.shiftKey ||
+                        event.altKey
+                      )
+                        return;
+                      event.preventDefault();
+                      onFocus(room.name);
+                    }}
                     aria-label={`Xem ${service.name} tại ${room.name} trên bản đồ`}
                   >
                     <MapPin size={17} aria-hidden="true" />

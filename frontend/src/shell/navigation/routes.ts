@@ -9,13 +9,6 @@ export type { CampusMessage } from '../../../../shared/campus-protocol.ts';
 
 export const navigation = [
   {
-    href: '/campus-day',
-    label: 'Ngày ở campus',
-    short: 'Campus hôm nay',
-    icon: 'day',
-    group: 'Campus của tôi',
-  },
-  {
     href: '/campus-services',
     label: 'Dịch vụ sinh viên',
     short: 'Dịch vụ',
@@ -72,6 +65,13 @@ export const navigation = [
     group: 'Tự học & Phát triển',
   },
   { href: '/settings', label: 'Cài đặt', icon: 'settings', group: 'Ứng dụng' },
+  {
+    href: '/study',
+    label: 'Không gian học tập',
+    short: 'Học tập',
+    icon: 'study',
+    group: 'Tự học & Phát triển',
+  },
 ] as const;
 export const dockRoutes = [
   '/',
@@ -79,7 +79,5 @@ export const dockRoutes = [
   '/registration-plans',
   '/courses',
   '/academic',
-  '/goals',
+  '/study',
 ] as const;
-export const isCampusRoute = (path: string) =>
-  path === '/' || path === '/campus-map';

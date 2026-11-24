@@ -3,6 +3,7 @@ import { AppProvider } from '@/shell/app-shell/app-provider';
 import { AppShell } from '@/shell/app-shell/app-shell';
 import { localDate } from '@/domain/learning-goals/goals';
 import './globals.css';
+import '../styles/interactions.css';
 import { sidebarBootstrap } from '@/shell/navigation/sidebar-preference';
 import { appearanceBootstrap } from '@/shell/theme/appearance';
 import { AppearanceProvider } from '@/shell/theme/appearance-provider';
@@ -10,6 +11,7 @@ import { StructuredData } from '@/shell/app-shell/structured-data';
 import { ROOT_METADATA } from '@/lib/seo-config';
 import { WebAnalytics } from '@/shell/app-shell/web-analytics';
 import { PwaClient } from '@/shell/pwa/pwa-client';
+import { ConnectivityProvider } from '@/shell/pwa/connectivity';
 import { ReleaseExperience } from '@/shell/theme/release-experience';
 import { SeasonalProvider } from '@/shell/theme/seasonal-provider';
 import { seasonalBootstrap } from '@/shell/theme/seasonal';
@@ -31,11 +33,13 @@ export default function RootLayout({
         <AppearanceProvider>
           <AppProvider today={localDate()}>
             <SeasonalProvider>
-              <PwaClient>
-                <ReleaseExperience>
-                  <AppShell>{children}</AppShell>
-                </ReleaseExperience>
-              </PwaClient>
+              <ConnectivityProvider>
+                <PwaClient>
+                  <ReleaseExperience>
+                    <AppShell>{children}</AppShell>
+                  </ReleaseExperience>
+                </PwaClient>
+              </ConnectivityProvider>
             </SeasonalProvider>
           </AppProvider>
         </AppearanceProvider>

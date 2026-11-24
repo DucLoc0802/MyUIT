@@ -63,7 +63,7 @@ async function setup(page: Page) {
   await page.evaluate(
     ({ sections, plans }) =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result,
             tx = db.transaction(
@@ -102,7 +102,7 @@ async function snapshot(page: Page) {
   return page.evaluate(
     () =>
       new Promise<unknown>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result,
             names = [...db.objectStoreNames],
@@ -270,7 +270,7 @@ test('catalog fallback resolves IS207 credits and incomplete metrics identify th
   await page.evaluate(
     (sections) =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result,
             tx = db.transaction(

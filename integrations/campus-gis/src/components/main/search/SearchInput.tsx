@@ -27,7 +27,7 @@ const SearchInput = forwardRef<HTMLInputElement, SearchInputProps>(
       onClickRes = (_res: Room | Hotspot) => {},
       defaultRoom = null,
       initText = '',
-      placeholder = 'Tìm phòng hoặc địa điểm...',
+      placeholder = 'Tìm phòng, địa điểm…',
     },
     ref,
   ) => {

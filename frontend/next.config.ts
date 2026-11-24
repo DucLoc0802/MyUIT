@@ -61,6 +61,10 @@ const config: NextConfig = {
         ],
       },
       {
+        source: '/myuit-connectivity.txt',
+        headers: [{ key: 'Cache-Control', value: 'no-store' }],
+      },
+      {
         source: '/sw.js',
         headers: [
           {

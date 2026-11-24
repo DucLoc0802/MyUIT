@@ -257,7 +257,7 @@ test('Marzipano WebGL initialization failure is caught', async ({ page }) => {
     } as typeof original;
   });
   await gis(page)
-    .getByRole('button', { name: 'Bật/Tắt chế độ xem 360' })
+    .getByRole('button', { name: 'Xem 360°', exact: true })
     .click();
   await gis(page)
     .getByRole('button', { name: 'Mở ảnh 360° tại Cổng A', exact: true })

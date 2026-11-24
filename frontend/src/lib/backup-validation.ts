@@ -1,4 +1,5 @@
 import type { BackupPayload } from './backup.ts';
+import { isStudyTask, isPersonalStudyNote } from '../domain/study/study.ts';
 import { validateCalendarExtensions } from '../domain/calendar/calendar-validation.ts';
 import {
   emptyPlan,
@@ -62,7 +63,7 @@ export function validateBackupPayload(value: unknown): BackupPayload {
   if (
     !object(value) ||
     value.format !== 'MYUIT_LOCAL_BACKUP' ||
-    value.schemaVersion !== 1 ||
+    (value.schemaVersion !== 1 && value.schemaVersion !== 2) ||
     !object(value.data)
   )
     fail(
@@ -70,6 +71,10 @@ export function validateBackupPayload(value: unknown): BackupPayload {
     );
   const payload = structuredClone(value) as unknown as BackupPayload;
   const data = payload.data;
+  if ((value.schemaVersion === 2 || data.studyTasks !== undefined) && !records(data.studyTasks, 'studyTasks').every(isStudyTask))
+    fail('Công việc trong bản sao lưu không hợp lệ.');
+  if ((value.schemaVersion === 2 || data.studyNotes !== undefined) && !records(data.studyNotes, 'studyNotes').every(isPersonalStudyNote))
+    fail('Ghi chú cá nhân trong bản sao lưu không hợp lệ.');
   if (
     !object(data.profile) ||
     data.profile.id !== 'current' ||

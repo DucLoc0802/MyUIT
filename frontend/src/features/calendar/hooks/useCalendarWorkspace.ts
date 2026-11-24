@@ -9,6 +9,7 @@ import { eventKind } from '@/domain/calendar/calendar-model';
 import { shiftDate } from '@/domain/learning-goals/goals';
 import type { LifecycleTarget } from '@/domain/registration-plans/registration-lifecycle';
 import { useEffect, useState } from 'react';
+import { useMobileCalendar } from './use-mobile-calendar';
 export function useCalendarWorkspace() {
   const {
     today,
@@ -34,9 +35,9 @@ export function useCalendarWorkspace() {
       ? queryDate
       : today;
   const [date, setDate] = useState(initialDate);
-  const [view, setView] = useState<'week' | 'day' | 'month'>(
-    queryDate ? 'day' : 'week',
-  );
+  const mobile = useMobileCalendar();
+  const [chosenView, setView] = useState<'week' | 'day' | 'month' | null>(null);
+  const view = chosenView ?? (queryDate || mobile ? 'day' : 'week');
   const [tab, setTab] = useState<'teaching' | 'activity'>(
     query.get('view') === 'activity' ? 'activity' : 'teaching',
   );

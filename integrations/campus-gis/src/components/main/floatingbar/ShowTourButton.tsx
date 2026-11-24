@@ -19,8 +19,11 @@ export default function ShowTourButton({
         className,
       )}
       title="Bật/Tắt chế độ xem 360"
+      aria-label="Xem 360°"
+      aria-pressed={showTourspots}
     >
-      <Rotate3d className="size-5" />
+      <Rotate3d className="size-5" aria-hidden="true" />
+      <span className="gis-control-label">Xem 360°</span>
     </button>
   );
 }

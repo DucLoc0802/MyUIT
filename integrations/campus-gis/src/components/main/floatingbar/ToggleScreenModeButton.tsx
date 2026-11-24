@@ -1,25 +1,14 @@
 import { useScreenMode } from '@/contexts/screenModeContext';
 import { cn } from '@/lib/utils';
-import { Sun, Moon, Monitor } from 'lucide-react';
+import { Sun, Moon } from 'lucide-react';
 
 export default function ToggleScreenModeButton({
   className = '',
 }: {
   className?: string;
 }) {
-  const { screenMode, toggleScreenMode } = useScreenMode();
-
-  const renderIcon = () => {
-    switch (screenMode) {
-      case 'light':
-        return <Sun className="size-5" />;
-      case 'dark':
-        return <Moon className="size-5" />;
-      case 'system':
-      default:
-        return <Monitor className="size-5" />;
-    }
-  };
+  const { screenMode, resolvedMode, toggleScreenMode } = useScreenMode();
+  const Icon = resolvedMode === 'dark' ? Moon : Sun;
 
   const getTitle = () => {
     switch (screenMode) {
@@ -41,7 +30,8 @@ export default function ToggleScreenModeButton({
       title={getTitle()}
       aria-label={getTitle()}
     >
-      {renderIcon()}
+      <span className="gis-control-label">{resolvedMode === 'dark' ? 'Tối' : 'Sáng'}</span>
+      <Icon className="size-5" aria-hidden="true" />
     </button>
   );
 }

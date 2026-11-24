@@ -8,7 +8,7 @@ async function put(
   await page.evaluate(
     async ({ store, values }) => {
       const db = await new Promise<IDBDatabase>((res, rej) => {
-        const r = indexedDB.open('myuit_local_v1', 1);
+        const r = indexedDB.open('myuit_local_v1');
         r.onsuccess = () => res(r.result);
         r.onerror = () => rej(r.error);
       });
@@ -123,9 +123,8 @@ test('HUD counters, semantic groups and one scroll region preserve goals and dea
   await expect(hud.locator('.hud-goals')).toContainText(
     'Thêm mục tiêu học tập',
   );
-  await hud.getByRole('button', { name: 'Ngày ở campus', exact: true }).click();
-  await expect(panel(page)).toHaveAttribute('data-module', 'day');
-  await panel(page).getByRole('button', { name: 'Thu nhỏ cửa sổ' }).click();
+  await expect(hud.getByRole('button', { name: 'Ngày ở campus', exact: true })).toHaveCount(0);
+  await expect(hud.getByRole('button', { name: 'Dịch vụ sinh viên', exact: true })).toHaveCount(0);
   await page.locator('.hud-toggle').click();
   await expect(hud).toHaveAttribute('data-collapsed', 'true');
   await page.locator('.hud-toggle').click();
@@ -282,22 +281,23 @@ test('Christmas is bounded to chrome and follows settings and reduced motion', a
   await page.getByRole('checkbox', { name: 'Tuyết rơi', exact: true }).check();
   await page.goto('/');
   await expect(page.locator('.hud-toggle')).toBeVisible({ timeout: 45000 });
-  await expect(page.locator('.winter-chrome-snow i')).toHaveCount(8);
+  await expect(page.locator('.winter-chrome-snow i')).toHaveCount(18);
   await expect(page.locator('.winter-logo-hat')).toBeVisible();
   for (const layer of await page.locator('.winter-chrome-snow').all()) {
     expect(
       await layer.evaluate((el) => el.getBoundingClientRect().height),
-    ).toBeLessThanOrEqual(16);
+    ).toBeLessThanOrEqual(40);
     expect(
       await layer.evaluate((el) => getComputedStyle(el).pointerEvents),
     ).toBe('none');
   }
   await page.getByRole('link', { name: 'Lịch học', exact: true }).click();
-  await expect(panel(page).locator('.winter-chrome-snow')).toBeVisible();
-  await expect(page.locator('.winter-chrome-snow i')).toHaveCount(8);
+  await expect(panel(page).locator('.winter-glass-rails')).toBeVisible();
+  await expect(page.locator('.winter-chrome-snow i')).toHaveCount(34);
+  await expect(panel(page).locator('.winter-glass-rails i')).toHaveCount(16);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await expect(page.locator('.winter-chrome-snow i')).toHaveCount(0);
-  await expect(panel(page).locator('.winter-chrome-snow')).toBeVisible();
+  await expect(panel(page).locator('.glass-titlebar .winter-chrome-snow')).toBeVisible();
   await page.goto('/settings');
   await page
     .getByRole('combobox', { name: 'Chế độ Noel', exact: true })

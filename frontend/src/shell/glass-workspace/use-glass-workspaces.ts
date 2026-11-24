@@ -1,5 +1,5 @@
 'use client';
-import { updateIsSafe } from '@/lib/update-safety';
+import { localWriteIsPending, updateIsSafe } from '@/lib/update-safety';
 import {
   glassEnabled,
   subscribeGlass,
@@ -16,6 +16,12 @@ import {
 } from 'react';
 import { useUpdateBlocker } from '../pwa/use-update-blocker';
 import { expandedByDefault, moduleFor, type Entry } from './workspace.model';
+
+export type WorkspaceExit = (
+  kind: 'close' | 'minimize',
+  done: () => void,
+) => (() => void) | undefined;
+
 export function useGlassWorkspaces() {
   const enabled = useSyncExternalStore(
     subscribeGlass,
@@ -32,6 +38,31 @@ export function useGlassWorkspaces() {
   const visible = entries.find((e) => e.id === active);
   const launcher = useRef<HTMLElement | null>(null);
   const minimizedDirty = useRef(false);
+  const exit = useRef<(() => void) | undefined>(undefined);
+  const cancelExit = () => {
+    exit.current?.();
+    exit.current = undefined;
+  };
+  useEffect(
+    () => () => {
+      exit.current?.();
+      exit.current = undefined;
+    },
+    [active],
+  );
+  const finishAfterExit = (
+    kind: 'close' | 'minimize',
+    proceed: () => void,
+    animate?: WorkspaceExit,
+  ) => {
+    cancelExit();
+    const cancel = animate?.(kind, () => {
+      exit.current = undefined;
+      proceed();
+    });
+    if (cancel) exit.current = cancel;
+    else proceed();
+  };
   const hasUnsavedChanges = () =>
     minimizedDirty.current || !updateIsSafe('glass-session');
   const returnFocus = () => {
@@ -73,6 +104,7 @@ export function useGlassWorkspaces() {
     const url = new URL(href, location.origin),
       entryModule = moduleFor(url.pathname);
     if (!entryModule) return false;
+    cancelExit();
     launcher.current =
       document.activeElement instanceof HTMLElement
         ? document.activeElement
@@ -146,14 +178,18 @@ export function useGlassWorkspaces() {
     active,
     entries,
     visible,
+    hasUnsavedChanges,
+    revealRetained: () => {
+      if (entries[0]) updateUrl(entries[0].id, true);
+    },
     confirmation,
     setConfirmation,
     cancelConfirmation,
     launch,
     prepareMinimize,
-    minimize: () => {
+    minimize: (animate?: WorkspaceExit) => {
       prepareMinimize();
-      updateUrl(null);
+      finishAfterExit('minimize', () => updateUrl(null), animate);
     },
     toggleSize: () =>
       setEntries((previous) =>
@@ -165,12 +201,20 @@ export function useGlassWorkspaces() {
       setEntries((previous) =>
         previous.map((e) => (e.id === id ? { ...e, search } : e)),
       ),
-    close: () => {
+    close: (animate?: WorkspaceExit) => {
+      if (localWriteIsPending()) return;
       const proceed = () => {
-        setEntries([]);
-        minimizedDirty.current = false;
-        updateUrl(null);
-        returnFocus();
+        if (localWriteIsPending()) return;
+        finishAfterExit(
+          'close',
+          () => {
+            setEntries([]);
+            minimizedDirty.current = false;
+            updateUrl(null);
+            returnFocus();
+          },
+          animate,
+        );
       };
       if (hasUnsavedChanges())
         setConfirmation({

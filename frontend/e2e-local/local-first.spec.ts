@@ -6,7 +6,7 @@ async function records(page: Page, store: string) {
   return page.evaluate(
     (name) =>
       new Promise<Record<string, unknown>[]>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const db = open.result,
@@ -554,7 +554,7 @@ test('inconsistent stored references remain exportable and can be recovered with
   await page.evaluate(
     () =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result,
             tx = db.transaction('registration_plans', 'readwrite');

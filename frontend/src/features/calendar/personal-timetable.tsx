@@ -1,9 +1,12 @@
 'use client';
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ACADEMIC_PERIODS } from '@/domain/timetable/academic-periods';
 import type { CalendarEvent } from '../../domain/calendar/calendar-event.types.ts';
 import { weekdayName, shortDate } from '@/domain/timetable/personal-timetable';
-import { scheduleRows, scheduleClusters } from '@/features/calendar/unified-schedule';
+import {
+  scheduleRows,
+  scheduleClusters,
+} from '@/features/calendar/unified-schedule';
 import { AcademicPeriodLabel } from '../../components/ui/academic-period-label';
 import { AcademicTimetableCell } from '../../components/ui/academic-timetable-cell';
 import { TimetableEventCard } from './timetable-event-card';
@@ -33,6 +36,23 @@ export function PersonalTimetable({
   onCreateEvening?: (date?: string) => void;
 }) {
   const [expanded, setExpanded] = useState<CalendarEvent[] | null>(null);
+  const viewport = useRef<HTMLDivElement>(null);
+  const weekStart = days.length > 1 ? days[0] : undefined;
+  const currentWeek = days.length > 1 && days.includes(today);
+  useEffect(() => {
+    const area = viewport.current;
+    if (
+      !area ||
+      !currentWeek ||
+      !window.matchMedia('(max-width: 767px)').matches
+    )
+      return;
+    const day = area.querySelector('thead th.current');
+    const boundary = area.getBoundingClientRect();
+    const cell = day?.getBoundingClientRect();
+    if (cell && cell.right > boundary.right)
+      area.scrollLeft += cell.right - boundary.right;
+  }, [weekStart, currentWeek]);
   const shown = events.filter((event) => days.includes(event.date));
   const rows = scheduleRows(shown);
   const columns = new Map(
@@ -49,16 +69,21 @@ export function PersonalTimetable({
       className={`personal-timetable ${days.length === 1 ? 'personal-day' : ''}`}
     >
       <p className="calendar-zone">
-        Buổi học theo tiết UIT. Bấm ô trống để thêm buổi học, vuốt ngang để xem đủ ngày.
+        Buổi học theo tiết UIT. Bấm ô trống để thêm buổi học, vuốt ngang để xem
+        đủ ngày.
       </p>
       <div
+        ref={viewport}
         className="semester-scroll"
         tabIndex={0}
         role="region"
         aria-label="Lịch cá nhân thống nhất, có thể cuộn ngang"
         style={
           {
-            '--academic-grid-min-width': days.length === 1 ? '340px' : '1080px',
+            '--academic-grid-min-width':
+              days.length === 1
+                ? '340px'
+                : 'var(--personal-week-width, 1080px)',
           } as CSSProperties
         }
       >

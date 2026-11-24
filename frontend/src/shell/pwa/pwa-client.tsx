@@ -3,12 +3,14 @@ import {
   createContext,
   useContext,
   useEffect,
+  useEffectEvent,
   useRef,
   useState,
   type ReactNode,
 } from 'react';
 import { useApp } from '../app-shell/app-provider';
 import { updateIsSafe } from '@/lib/update-safety';
+import { connectionUnavailable, useConnectivity } from './connectivity';
 import '../../features/calendar/calendar-features.css';
 interface InstallEvent extends Event {
   prompt: () => Promise<void>;
@@ -24,8 +26,11 @@ export function PwaSettings() {
 }
 export function PwaClient({ children }: { children: ReactNode }) {
   const { busy } = useApp();
-  const [offline, setOffline] = useState(false);
+  const { state: connection } = useConnectivity();
+  const offline = connectionUnavailable(connection);
+  const isOffline = useEffectEvent(() => offline);
   const [ready, setReady] = useState(false);
+  const [preparing, setPreparing] = useState(false);
   const [waiting, setWaiting] = useState<ServiceWorker | null>(null);
   const [later, setLater] = useState(false);
   const [updating, setUpdating] = useState(false);
@@ -40,14 +45,13 @@ export function PwaClient({ children }: { children: ReactNode }) {
       return;
     let active = true;
     let registration: ServiceWorkerRegistration | null = null;
-    const status = () => {
-      if (active) setOffline(!navigator.onLine);
-    };
+    let registering = false;
     let checking = false;
     const verify = async (repair = false) => {
       const controller = navigator.serviceWorker.controller;
       if (!controller || checking) return;
       checking = true;
+      if (repair) setPreparing(true);
       try {
         const result = await new Promise<{ ready: boolean }>(
           (resolve, reject) => {
@@ -87,11 +91,9 @@ export function PwaClient({ children }: { children: ReactNode }) {
         }
       } finally {
         checking = false;
+        if (active) setPreparing(false);
       }
     };
-    status();
-    window.addEventListener('online', status);
-    window.addEventListener('offline', status);
     const installPrompt = (e: Event) => {
       e.preventDefault();
       setInstall(e as InstallEvent);
@@ -120,51 +122,79 @@ export function PwaClient({ children }: { children: ReactNode }) {
     };
     navigator.serviceWorker.addEventListener('controllerchange', changed);
     navigator.serviceWorker.addEventListener('message', message);
-    void navigator.serviceWorker
-      .register('/sw.js', { scope: '/', updateViaCache: 'none' })
-      .then((r) => {
-        if (!active) return;
-        registration = r;
-        if (r.waiting) setWaiting(r.waiting);
-        r.addEventListener('updatefound', () => {
-          const worker = r.installing;
-          worker?.addEventListener('statechange', () => {
-            if (
-              active &&
-              worker.state === 'redundant' &&
-              !navigator.serviceWorker.controller
-            )
-              setError(
-                'Chưa tải đủ tài nguyên ngoại tuyến. Kết nối mạng rồi chọn Chuẩn bị ngoại tuyến để thử lại.',
-              );
-            if (
-              active &&
-              worker.state === 'installed' &&
-              navigator.serviceWorker.controller
-            ) {
-              setWaiting(r.waiting ?? worker);
-              setLater(false);
-            }
+    const register = () => {
+      if (registering || !active) return;
+      registering = true;
+      if (!navigator.serviceWorker.controller) setPreparing(true);
+      void navigator.serviceWorker
+        .register('/sw.js', { scope: '/', updateViaCache: 'none' })
+        .then((r) => {
+          if (!active) return;
+          registration = r;
+          if (r.waiting) setWaiting(r.waiting);
+          if (r.installing && !navigator.serviceWorker.controller)
+            setPreparing(true);
+          else setPreparing(false);
+          r.addEventListener('updatefound', () => {
+            const worker = r.installing;
+            if (!navigator.serviceWorker.controller) setPreparing(true);
+            worker?.addEventListener('statechange', () => {
+              if (
+                active &&
+                (worker.state === 'redundant' || worker.state === 'activated')
+              )
+                setPreparing(false);
+              if (
+                active &&
+                worker.state === 'redundant' &&
+                !navigator.serviceWorker.controller
+              )
+                setError(
+                  'Chưa tải đủ tài nguyên ngoại tuyến. Kết nối mạng rồi chọn Chuẩn bị ngoại tuyến để thử lại.',
+                );
+              if (
+                active &&
+                worker.state === 'redundant' &&
+                navigator.serviceWorker.controller
+              )
+                setError(
+                  'Chưa tải được phiên bản mới. Phiên bản hiện tại vẫn sử dụng được.',
+                );
+              if (
+                active &&
+                worker.state === 'installed' &&
+                navigator.serviceWorker.controller
+              ) {
+                setWaiting(r.waiting ?? worker);
+                setLater(false);
+              }
+            });
           });
+          void navigator.serviceWorker.ready.then(() => {
+            if (active) void verify();
+          });
+        })
+        .catch(() => {
+          if (active) {
+            setPreparing(false);
+            setError(
+              'Chưa chuẩn bị được bộ nhớ ngoại tuyến. Hãy thử lại khi có mạng.',
+            );
+          }
+        })
+        .finally(() => {
+          registering = false;
         });
-        void navigator.serviceWorker.ready.then(() => {
-          if (active) void verify();
-        });
-      })
-      .catch(() => {
-        if (active)
-          setError(
-            'Chưa chuẩn bị được bộ nhớ ngoại tuyến. Hãy thử lại khi có mạng.',
-          );
-      });
+    };
+    register();
     const check = () => {
-      if (navigator.onLine) void registration?.update().catch(() => {});
+      if (!isOffline()) void registration?.update().catch(() => {});
       void verify();
     };
     const reconnect = () => {
-      if (!navigator.serviceWorker.controller)
-        void registration?.update().catch(() => {});
-      else void verify(true);
+      if (navigator.serviceWorker.controller) void verify(true);
+      else if (registration) void registration.update().catch(register);
+      else register();
     };
     window.addEventListener('online', reconnect);
     const prepare = reconnect;
@@ -173,7 +203,7 @@ export function PwaClient({ children }: { children: ReactNode }) {
     // offline link navigation; this is explicit user navigation, never an update reload.
     const navigateOffline = (event: MouseEvent) => {
       if (
-        navigator.onLine ||
+        !isOffline() ||
         event.button !== 0 ||
         event.ctrlKey ||
         event.metaKey ||
@@ -191,10 +221,12 @@ export function PwaClient({ children }: { children: ReactNode }) {
       if (
         target.origin !== location.origin ||
         target.hash ||
-        !/^\/(?:dashboard|campus-map|calendar|registration-plans|academic|goals(?:\/[^/]+)?|courses(?:\/[^/]+)?|study-resources|settings)?$/.test(
+        !/^\/(?:dashboard|campus-map|campus-services|calendar|registration-plans|academic|goals(?:\/[^/]+)?|courses(?:\/[^/]+)?|study|study-resources|settings)?$/.test(
           target.pathname,
         )
       )
+        return;
+      if (link.closest('.glass-window') && !updateIsSafe('glass-session'))
         return;
       event.preventDefault();
       event.stopPropagation();
@@ -206,8 +238,6 @@ export function PwaClient({ children }: { children: ReactNode }) {
     return () => {
       active = false;
       clearInterval(timer);
-      window.removeEventListener('online', status);
-      window.removeEventListener('offline', status);
       window.removeEventListener('beforeinstallprompt', installPrompt);
       window.removeEventListener('focus', check);
       window.removeEventListener('online', reconnect);
@@ -225,15 +255,17 @@ export function PwaClient({ children }: { children: ReactNode }) {
           Xem phiên bản mới đang chờ
         </button>
       )}
-      <p>
+      <p role="status">
         {ready
-          ? 'Đã chuẩn bị tài nguyên ứng dụng cho lần dùng ngoại tuyến.'
-          : 'Cần mở ứng dụng trực tuyến để tải tài nguyên trước khi dùng ngoại tuyến.'}
+          ? 'Sẵn sàng sử dụng ngoại tuyến. Bản đồ 3D vẫn cần Internet.'
+          : preparing
+            ? 'Đang chuẩn bị tài nguyên học tập…'
+            : 'Cần mở ứng dụng trực tuyến để tải tài nguyên trước khi dùng ngoại tuyến.'}
       </p>
       {!ready && (
         <button
           className="button secondary"
-          disabled={offline}
+          disabled={connection !== 'online' || preparing}
           onClick={() =>
             window.dispatchEvent(new Event('myuit:prepare-offline'))
           }
@@ -272,12 +304,6 @@ export function PwaClient({ children }: { children: ReactNode }) {
   return (
     <InstallPanelContext.Provider value={installPanel}>
       <PwaNoticeContext.Provider value={(!!waiting && !later) || updating}>
-        {offline && (
-          <div className="offline-status" role="status">
-            Đang ngoại tuyến — dữ liệu được lưu trên thiết bị. Liên kết tài liệu
-            bên ngoài cần mạng.
-          </div>
-        )}
         {offline &&
           typeof window !== 'undefined' &&
           new URLSearchParams(window.location.search).has(
