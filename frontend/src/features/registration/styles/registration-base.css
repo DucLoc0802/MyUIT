@@ -1,0 +1,32 @@
+.plans-workspace {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 24px;
+  margin: 24px 0;
+  align-items: start;
+}
+.plans-workspace > .live-panel {
+  margin: 0;
+}
+.class-choice {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 12px;
+}
+.class-choice:has(input:checked) {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+}
+.plan-preview {
+  padding: 20px;
+}
+
+.plan-preview > .muted {
+  font-size: 13px;
+}
+.plan-stage {
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  color: var(--muted);
+  font-weight: 600;
+}

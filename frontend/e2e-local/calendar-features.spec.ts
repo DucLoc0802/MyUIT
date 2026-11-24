@@ -4,13 +4,13 @@ import type {
   LocalEvent,
   LocalRegistrationPlan,
   LocalTimetableImport,
-} from '../src/lib/local-db/types';
+} from '../src/local-db/types';
 
 async function records(page: Page, store: string) {
   return page.evaluate(
     (name) =>
       new Promise<Record<string, unknown>[]>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const db = open.result,
@@ -38,7 +38,7 @@ async function seed(
   await page.evaluate(
     (payload) =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result;
           const tx = db.transaction(
@@ -65,12 +65,16 @@ const fixture = (start = '073000') =>
   `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nUID:synthetic-class\r\nDTSTART:20261116T${start}\r\nDTEND:20261116T090000\r\nSUMMARY:Buổi học synthetic\r\nRRULE:FREQ=WEEKLY;INTERVAL=2;COUNT=3\r\nEXDATE:20261130T${start}\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:synthetic-exam\r\nDTSTART:20261117T190000\r\nDTEND:20261117T200000\r\nSUMMARY:Thi synthetic\r\nEND:VEVENT\r\nEND:VCALENDAR`;
 test('ICS preview, classification, import, reload, idempotency and revised file preserve both calendars', async ({
   page,
-}) => {
+}, info) => {
   await page.goto('/calendar?date=2026-11-16');
+  const mobile = info.project.name === 'mobile';
+  const schedule = page.getByRole('region', { name: 'Lịch học theo ngày' });
   await expect(
     page.getByRole('tab', { name: 'Thời khóa biểu', exact: true }),
   ).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('.personal-period-table')).toBeVisible();
+  await expect(
+    mobile ? schedule : page.locator('.personal-period-table'),
+  ).toBeVisible();
   async function openFile(text: string) {
     await page
       .getByRole('button', { name: 'Nhập lịch ICS', exact: true })
@@ -121,14 +125,20 @@ test('ICS preview, classification, import, reload, idempotency and revised file 
     page.getByRole('dialog').getByRole('status').filter({ hasText: 'Đã lưu:' }),
   ).toContainText('cập nhật 1');
   await page.getByRole('button', { name: 'Đóng', exact: true }).click();
-  await expect(
-    page.getByRole('heading', {
-      name: 'Buổi học ngoài khung tiết',
-      exact: true,
-    }),
-  ).toBeVisible();
+  if (mobile) await expect(schedule).toContainText('08:00');
+  else
+    await expect(
+      page.getByRole('heading', {
+        name: 'Buổi học ngoài khung tiết',
+        exact: true,
+      }),
+    ).toBeVisible();
   await page.getByRole('tab', { name: 'Lịch hoạt động', exact: true }).click();
-  await expect(page.locator('.activity-calendar')).toBeVisible();
+  await expect(
+    mobile
+      ? page.getByRole('region', { name: 'Hoạt động theo ngày' })
+      : page.locator('.activity-calendar'),
+  ).toBeVisible();
   await page.screenshot({
     path: `test-results/calendar-activity-${test.info().project.name}.png`,
     fullPage: true,
@@ -159,6 +169,7 @@ test('exam conflict, deadline completion, Dashboard details and reload are durab
   await page.reload();
   const dialog = page.getByRole('dialog');
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm hoạt động', exact: true })
     .click();
   await dialog.getByLabel('Loại hoạt động').selectOption('exam');
@@ -179,6 +190,7 @@ test('exam conflict, deadline completion, Dashboard details and reload are durab
     .click();
   await expect(dialog).toBeHidden();
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm hoạt động', exact: true })
     .click();
   await dialog.getByLabel('Loại hoạt động').selectOption('deadline');
@@ -221,7 +233,7 @@ test('exam conflict, deadline completion, Dashboard details and reload are durab
     .getByRole('button', { name: 'Lưu sự kiện', exact: true })
     .click();
   await expect(dialog).toBeHidden();
-  await page.goto('/');
+  await page.goto('/dashboard');
   await expect(
     page.getByRole('heading', { name: 'Sắp đến hạn', exact: true }),
   ).toBeVisible();
@@ -390,9 +402,10 @@ test('PWA warm cache opens local calendar offline and persists a new activity af
     page.getByRole('tab', { name: 'Lịch hoạt động', exact: true }),
   ).toHaveAttribute('aria-selected', 'true');
   await expect(
-    page.getByText('Đang ngoại tuyến', { exact: false }),
+    page.getByText('Ngoại tuyến', { exact: true }),
   ).toBeVisible();
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm hoạt động', exact: true })
     .click();
   const dialog = page.getByRole('dialog');
@@ -543,6 +556,46 @@ test('PWA waits for explicit update, blocks dirty grades and other tabs, then re
       page.getByLabel('ĐTBCTL mục tiêu', { exact: true }),
     ).toHaveValue('8');
     expect((await records(page, 'academic_plans'))[0]?.target).toBe(8);
+  } finally {
+    await writeFile(swPath, original);
+  }
+});
+
+test('a failed PWA update leaves the current offline shell and IndexedDB usable', async ({ page, context }) => {
+  const swPath = new URL('../public/sw.js', import.meta.url);
+  const original = await readFile(swPath, 'utf8');
+  const match = original.match(/const VERSION = '([^']+)'/);
+  expect(match).not.toBeNull();
+  const failed = original.replace(match![1]!, match![1]! + '-failed-e2e')
+    .replace('const PRECACHE = [', 'const PRECACHE = ["/missing-phase4-e2e.js",');
+  expect(failed).not.toBe(original);
+
+  try {
+    await page.goto('/settings');
+    await expect(page.getByText(/Sẵn sàng sử dụng ngoại tuyến/)).toBeVisible({ timeout: 60000 });
+    const originalController = await page.evaluateHandle(() => navigator.serviceWorker.controller);
+    const before = await records(page, 'academic_plans');
+    await writeFile(swPath, failed);
+    const state = await page.evaluate(async () => {
+      const registration = (await navigator.serviceWorker.getRegistration())!;
+      const changed = new Promise<string>((resolve) => {
+        registration.addEventListener('updatefound', () => {
+          const installing = registration.installing;
+          installing?.addEventListener('statechange', () => {
+            if (installing.state === 'redundant') resolve(installing.state);
+          });
+        }, { once: true });
+      });
+      await registration.update();
+      return Promise.race([changed, new Promise<string>((resolve) => setTimeout(() => resolve('timeout'), 15000))]);
+    });
+    expect(state).toBe('redundant');
+    expect(await page.evaluate((originalWorker) => navigator.serviceWorker.controller === originalWorker, originalController)).toBe(true);
+    expect(await page.evaluate(async () => (await caches.keys()).some((key) => key.endsWith('-failed-e2e')))).toBe(false);
+    await context.setOffline(true);
+    await page.goto('/academic');
+    await expect(page.getByLabel('ĐTBCTL mục tiêu', { exact: true })).toBeVisible();
+    expect(await records(page, 'academic_plans')).toEqual(before);
   } finally {
     await writeFile(swPath, original);
   }

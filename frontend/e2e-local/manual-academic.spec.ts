@@ -17,7 +17,7 @@ async function stored(page: Page) {
         }[];
         semesterCount: number;
       }>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const db = open.result,
@@ -108,7 +108,7 @@ test('all twelve legacy generated plans and conflicting old profiles remain unch
     await page.evaluate(
       (value) =>
         new Promise<void>((resolve, reject) => {
-          const open = indexedDB.open('myuit_local_v1', 1);
+          const open = indexedDB.open('myuit_local_v1');
           open.onsuccess = () => {
             const db = open.result,
               tx = db.transaction(['academic_plans', 'profile'], 'readwrite'),

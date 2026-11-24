@@ -1,0 +1,258 @@
+/* Only this isolated document receives GIS styling. MyUIT CSS never enters it. */
+html[data-embedded='true'] .gis-floating {
+  left: 334px;
+  right: 100px;
+  top: 14px;
+  transform: none;
+  width: auto;
+  gap: 10px;
+}
+html[data-embedded='true'] .gis-floating > div:first-child {
+  flex: 1;
+  flex-direction: row;
+}
+html[data-embedded='true'] .gis-floating #search-input {
+  width: min(360px, 100%);
+  height: 46px;
+  flex: 1;
+  font-size: 15px;
+}
+html[data-embedded='true'] .gis-floating > div:last-child {
+  flex-direction: row;
+}
+html[data-embedded='true'] .gis-weather {
+  width: clamp(186px, 14vw, 198px);
+  max-width: 198px;
+  padding-inline: 8px;
+}
+.gis-weather #weather-bar { gap: 5px; }
+.gis-weather #weather-bar :is(img, .size-10) { width: 30px; height: 30px; }
+.gis-weather #crowd-bar { gap: 4px; padding-inline-start: 1px; }
+#tour-button, #toggle-screen-mode-button {
+  width: auto;
+  gap: 6px;
+  padding-inline: 11px;
+  white-space: nowrap;
+}
+.gis-control-label { font-size: .8rem; font-weight: 650; }
+html[data-embedded='true'] .gis-navbar {
+  left: auto;
+  right: 12px;
+  top: 84px;
+  bottom: auto;
+  width: 66px;
+  height: auto;
+  max-height: calc(100dvh - 108px);
+  padding: 8px 2px;
+  border-radius: 14px;
+  border: 1px solid hsl(var(--border));
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+  box-shadow: 0 4px 18px #102b5015;
+}
+html[data-embedded='true'] .gis-navbar > .gis-nav-logos {
+  display: none;
+}
+html[data-embedded='true'] .gis-navbar > .gis-utility-actions {
+  flex-direction: column;
+  gap: 3px;
+}
+.gis-navbar .gis-utility-toggle { display: none; }
+html[data-embedded='true'] .gis-navbar button,
+html[data-embedded='true'] .gis-navbar #driver-trigger,
+html[data-embedded='true'] .gis-navbar #schedule-button {
+  width: 58px;
+  height: 58px;
+  min-height: 44px;
+}
+html[data-embedded='true'] .gis-navbar button span {
+  font-size: 11px;
+  line-height: 1.25;
+}
+html[data-embedded='true'] .gis-navbar #student-services-button span {
+  font-size: 10px;
+}
+html[data-embedded='true'] .gis-detail {
+  top: 80px;
+  bottom: 105px;
+  left: 16px;
+  height: auto;
+  width: min(620px, calc(100% - 116px));
+  border-radius: 14px;
+  overflow: hidden;
+}
+html[data-embedded='true'] .gis-direction {
+  left: 240px;
+  right: 96px;
+  top: 14px;
+  width: auto;
+  transform: none;
+}
+.gis-floor-scroll {
+  overflow: auto;
+  max-width: 100%;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.gis-status-error {
+  padding: 12px 16px;
+  background: hsl(var(--muted));
+  color: hsl(var(--foreground));
+  font-size: 14px;
+  border-radius: 8px;
+}
+.gis-panorama-error {
+  position: fixed;
+  inset: 35% 12px auto;
+  z-index: 100;
+  max-width: 420px;
+  margin: auto;
+  padding: 22px;
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #0005;
+  text-align: center;
+}
+.gis-panorama-error button {
+  padding: 10px 16px;
+  min-height: 44px;
+  margin-top: 10px;
+  background: #12315c;
+  color: #fff;
+}
+.gis-panorama-error button:hover {
+  background: #1e4472;
+}
+@media (max-width: 1199px) {
+  html[data-embedded='true'] .gis-weather {
+    display: none;
+  }
+}
+@media (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  html[data-embedded='true'] .gis-floating {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    gap: 7px;
+  }
+  html[data-embedded='true'] .gis-floating #search-input {
+    min-width: 0;
+    height: 44px;
+    padding-left: 12px;
+  }
+  html[data-embedded='true'] .gis-floating > div:last-child {
+    gap: 5px;
+  }
+  html[data-embedded='true'] .gis-floating > div:last-child button {
+    width: 40px;
+    height: 44px;
+  }
+  .gis-control-label { display: none; }
+  html[data-embedded='true'] .gis-navbar {
+    top: 76px;
+    right: 8px;
+    width: 58px;
+    max-height: calc(100dvh - 90px);
+    padding: 4px 0;
+  }
+  html[data-embedded='true'] .gis-navbar button,
+  html[data-embedded='true'] .gis-navbar #driver-trigger,
+  html[data-embedded='true'] .gis-navbar #schedule-button {
+    width: 54px;
+    height: 54px;
+  }
+  html[data-embedded='true'] .gis-detail {
+    top: 74px;
+    bottom: 8px;
+    left: 8px;
+    width: calc(100% - 80px);
+  }
+  html[data-embedded='true'] .gis-direction {
+    top: 10px;
+    left: 8px;
+    right: 8px;
+    padding: 9px;
+    gap: 6px;
+  }
+  html[data-embedded='true'] .gis-direction input {
+    font-size: 14px;
+  }
+  html[data-embedded='true'] .gis-direction #search-input {
+    width: 100%;
+  }
+  .gis-room-dialog {
+    width: calc(100vw - 24px) !important;
+    max-height: 90dvh !important;
+  }
+  .gis-floor-scroll button {
+    font-size: 12px !important;
+  }
+  .gis-navbar img {
+    max-width: 32px;
+  }
+  .gis-panorama header {
+    gap: 0;
+  }
+  .gis-panorama header > div:last-child {
+    gap: 4px;
+    padding-right: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gis-panorama,
+  .gis-detail {
+    transition: none !important;
+  }
+}
+/* Keep native GIS actions above MyUIT's mobile sheet, in this document only. */
+@media (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  html[data-embedded='true'] .gis-navbar {
+    top: 64px;
+    left: auto;
+    right: 8px;
+    bottom: auto;
+    width: max-content;
+    height: auto;
+    max-width: calc(100% - 16px);
+    max-height: calc(100% - 78px);
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 4px;
+    overflow: auto;
+  }
+  html[data-embedded='true'] .gis-navbar .gis-utility-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: auto;
+    height: 44px;
+    padding-inline: 10px;
+  }
+  html[data-embedded='true'] .gis-navbar .gis-utility-toggle span { font-size: 12px; }
+  html[data-embedded='true'] .gis-navbar[data-expanded='false'] .gis-utility-actions { display: none; }
+  html[data-embedded='true'] .gis-navbar[data-expanded='true'] .gis-utility-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(72px, 1fr));
+    gap: 4px;
+  }
+  html[data-embedded='true'] .gis-navbar .gis-utility-actions :is(button, #driver-trigger, #schedule-button) {
+    width: 100%;
+    height: 54px;
+  }
+  html[data-embedded='true'] .gis-detail {
+    top: 116px;
+  }
+  html[data-embedded='true'] .gis-floating > div:last-child button {
+    width: 44px;
+    min-width: 44px;
+  }
+  html[data-embedded='true'] .gis-floating input {
+    font-size: 16px;
+  }
+  html[data-embedded='true']:has(.gis-direction) .gis-navbar {
+    visibility: hidden;
+  }
+}

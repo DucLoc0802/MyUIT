@@ -1,6 +1,6 @@
-import { type Goal, shiftDate } from '@/lib/goals';
-import type { CalendarMetadata } from '../lib/calendar-model';
-import type { ImportedClass } from '../lib/personal-timetable';
+import { type Goal, shiftDate } from '@/domain/learning-goals/goals';
+import type { CalendarEvent } from '../domain/calendar/calendar-event.types.ts';
+export type { CalendarEvent as DemoEvent } from '../domain/calendar/calendar-event.types.ts';
 // Synthetic personal data, relative to the user's local date. Never official UIT data.
 export function createDemoGoals(today: string): Goal[] {
   return [
@@ -68,27 +68,8 @@ export function createDemoGoals(today: string): Goal[] {
     },
   ];
 }
-export interface DemoEvent extends CalendarMetadata {
-  importedClass?: ImportedClass;
-  id: string;
-  title: string;
-  date: string;
-  start: string;
-  end: string;
-  location: string;
-  category: 'personal' | 'study' | 'meeting' | 'class';
-  description?: string;
-  seriesId?: string;
-  occurrenceDate?: string;
-  weekdays?: number[];
-  recurrenceEnd?: string | null;
-  timezone?: string;
-  editOccurrence?: boolean;
-  startsAt?: string;
-  endsAt?: string;
-  modified?: boolean;
-}
-export function createDemoEvents(today: string): DemoEvent[] {
+
+export function createDemoEvents(today: string): CalendarEvent[] {
   return [
     {
       id: 'event-1',

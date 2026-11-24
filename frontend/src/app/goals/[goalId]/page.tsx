@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { GoalDetail } from '@/components/goals-view';
+import { GoalDetail } from '@/features/learning-goals/goals-view';
 
 export const metadata: Metadata = {
   title: 'Chi tiết mục tiêu học tập',

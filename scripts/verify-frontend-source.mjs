@@ -31,6 +31,26 @@ await cp(join(root, 'frontend'), join(destination, 'frontend'), {
           'test-results',
           'playwright-report',
         ].includes(part),
+      ) &&
+    !path.split(/[/\\]/).some((part) => part.startsWith('.env')) &&
+    !path.endsWith('.tsbuildinfo') &&
+    !['next-env.d.ts', 'sw.js'].includes(path.split(/[/\\]/).at(-1)) &&
+    !path.replaceAll('\\', '/').includes('/public/gis'),
+});
+await cp(join(root, 'assets/campus'), join(destination, 'assets/campus'), {
+  recursive: true,
+});
+await cp(join(root, 'shared'), join(destination, 'shared'), {
+  recursive: true,
+});
+await cp(join(root, 'integrations'), join(destination, 'integrations'), {
+  recursive: true,
+  filter: (path) =>
+    !path
+      .split(/[/\\]/)
+      .some(
+        (part) =>
+          ['node_modules', 'dist'].includes(part) || part.startsWith('.env'),
       ) && !path.endsWith('.tsbuildinfo'),
 });
 await cp(
@@ -42,6 +62,11 @@ await mkdir(join(destination, 'scripts'), { recursive: true });
 for (const script of [
   'verify-frontend-source.mjs',
   'build-frontend.mjs',
+  'build-campus-gis.mjs',
+  'campus-dataset.mjs',
+  'campus-dataset.test.mjs',
+  'pwa-artifact.mjs',
+  'pwa-artifact.test.mjs',
   'service-worker.js',
 ]) {
   await cp(join(root, 'scripts', script), join(destination, 'scripts', script));
@@ -82,8 +107,67 @@ const npmCli = process.env.npm_execpath;
 if (!npmCli)
   throw new Error('Run this verification with npm run verify:frontend-source.');
 const results = [];
+// The candidate source snapshot includes local untracked work deliberately.
+// Passing this build must never be confused with a tracked-only Git checkout.
+const git = (args) =>
+  spawnSync(
+    'git',
+    [
+      '--no-optional-locks',
+      '-c',
+      `safe.directory=${root.replaceAll('\\', '/')}`,
+      ...args,
+    ],
+    { cwd: root, encoding: 'utf8' },
+  );
+const trackedResult = git(['ls-files', '-z']);
+const untrackedResult = git([
+  'ls-files',
+  '--others',
+  '--exclude-standard',
+  '-z',
+]);
+if (trackedResult.status !== 0 || untrackedResult.status !== 0)
+  throw new Error('Cannot verify Git source representation');
+const tracked = new Set(trackedResult.stdout.split('\0'));
+const untracked = new Set(untrackedResult.stdout.split('\0'));
+const candidateFiles = [];
+async function inventory(directory, prefix = '') {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const name = prefix + entry.name;
+    if (entry.isDirectory())
+      await inventory(join(directory, entry.name), name + '/');
+    else candidateFiles.push(name);
+  }
+}
+await inventory(destination);
+const requiredUntracked = candidateFiles.filter(
+  (file) => !tracked.has(file) && untracked.has(file),
+);
+const ignoredSource = candidateFiles.filter(
+  (file) => !tracked.has(file) && !untracked.has(file),
+);
+if (ignoredSource.length)
+  throw new Error(
+    `Candidate source is ignored by Git: ${ignoredSource.join(', ')}`,
+  );
+await writeFile(
+  join(destination, 'deployable-files.json'),
+  JSON.stringify(
+    {
+      candidateFiles,
+      requiredUntracked,
+      gitCheckoutReady: requiredUntracked.length === 0,
+    },
+    null,
+    2,
+  ),
+);
 for (const args of commands) {
   const environment = { ...process.env, NEXT_TELEMETRY_DISABLED: '1' };
+  delete environment.CAMPUS_GIS_DATA_DIR;
+  delete environment.CAMPUS_GIS_TILE_BASE_URL;
+  delete environment.CAMPUS_GIS_SCHEDULE_URL;
   delete environment.NODE_ENV;
   const result = spawnSync(process.execPath, [npmCli, ...args], {
     cwd: destination,
@@ -107,11 +191,25 @@ for (const args of commands) {
 await writeFile(
   join(destination, 'verification.json'),
   JSON.stringify(
-    { destination, backendPresent: false, sourceScan: forbidden, results },
+    {
+      destination,
+      backendPresent: false,
+      externalDatasetOverride: false,
+      sourceScan: forbidden,
+      candidateSourceBuildPassed:
+        results.length === commands.length &&
+        results.every((r) => r.exitCode === 0),
+      gitCheckoutReady: requiredUntracked.length === 0,
+      requiredUntracked,
+      results,
+    },
     null,
     2,
   ),
 );
 console.log(`Source evidence: ${destination}`);
+console.log(
+  `Git checkout readiness: ${requiredUntracked.length ? 'BLOCKED: required source is untracked' : 'tracked source represented'} (${requiredUntracked.length} required untracked files)`,
+);
 if (results.length !== commands.length || results.some((r) => r.exitCode !== 0))
   process.exitCode = 1;

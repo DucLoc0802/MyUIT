@@ -1,5 +1,7 @@
 const trackedPages = new Set([
   '/',
+  '/dashboard',
+  '/campus-map',
   '/academic',
   '/calendar',
   '/courses',

@@ -1,0 +1,116 @@
+.app-shell .topbar {
+  position: relative;
+  z-index: 3;
+  height: auto;
+  min-height: 64px;
+  padding-block: 10px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.sidebar .sidebar-authors {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: start;
+}
+.overview-mode-switch {
+  white-space: nowrap;
+}
+.overview-mode-switch[aria-disabled='true'] {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+.overview-connection:not(:empty) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 8px clamp(16px, 3vw, 32px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.overview-connection strong {
+  color: var(--text);
+}
+.app-shell .campus-overview-search {
+  position: relative;
+  display: flex;
+  flex: 1;
+  gap: 8px;
+  align-items: center;
+  min-width: 180px;
+  min-height: 40px;
+  max-width: 440px;
+  padding-inline: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--muted);
+}
+.campus-overview-search > svg {
+  flex: none;
+}
+.app-shell .campus-overview-search input[type='search'] {
+  width: 100%;
+  min-width: 0;
+  padding-inline: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+}
+.campus-overview-search input::placeholder {
+  color: var(--muted);
+}
+.campus-search-results {
+  position: absolute;
+  inset: calc(100% + 6px) 0 auto;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 8px 24px rgba(13, 28, 52, 0.16);
+}
+.campus-search-results button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+  padding-inline: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+}
+.campus-search-results button:hover {
+  background: var(--brand-soft);
+  color: var(--brand-deep);
+}
+.campus-search-results p {
+  margin: 7px;
+  font-size: 0.82rem;
+}
+@media (max-width: 720px) {
+  .app-shell .topbar {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .app-shell .topbar > .breadcrumb {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .app-shell .campus-overview-search {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .overview-mode-switch {
+    flex: none;
+    min-height: 44px;
+  }
+}

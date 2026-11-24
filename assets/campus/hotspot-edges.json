@@ -1,0 +1,562 @@
+[
+  {
+    "first": "cA",
+    "second": "BQ"
+  },
+  {
+    "first": "CV",
+    "second": "AB"
+  },
+  {
+    "first": "AB",
+    "second": "AC"
+  },
+  {
+    "first": "AC",
+    "second": "AI"
+  },
+  {
+    "first": "AF",
+    "second": "AG"
+  },
+  {
+    "first": "AG",
+    "second": "AH"
+  },
+  {
+    "first": "AH",
+    "second": "AC"
+  },
+  {
+    "first": "AD",
+    "second": "AE"
+  },
+  {
+    "first": "AE",
+    "second": "AF"
+  },
+  {
+    "first": "AE",
+    "second": "BN"
+  },
+  {
+    "first": "BN",
+    "second": "BM"
+  },
+  {
+    "first": "BM",
+    "second": "BQ"
+  },
+  {
+    "first": "BK",
+    "second": "BL"
+  },
+  {
+    "first": "BK",
+    "second": "BP"
+  },
+  {
+    "first": "BP",
+    "second": "BL"
+  },
+  {
+    "first": "BP",
+    "second": "CH"
+  },
+  {
+    "first": "BP",
+    "second": "BO"
+  },
+  {
+    "first": "BP",
+    "second": "BN"
+  },
+  {
+    "first": "BO",
+    "second": "AE"
+  },
+  {
+    "first": "BO",
+    "second": "AJ"
+  },
+  {
+    "first": "AJ",
+    "second": "AH"
+  },
+  {
+    "first": "AJ",
+    "second": "AL"
+  },
+  {
+    "first": "AL",
+    "second": "AM"
+  },
+  {
+    "first": "AL",
+    "second": "AK"
+  },
+  {
+    "first": "CH",
+    "second": "AJ"
+  },
+  {
+    "first": "BL",
+    "second": "CH"
+  },
+  {
+    "first": "CH",
+    "second": "BJ"
+  },
+  {
+    "first": "BJ",
+    "second": "CI"
+  },
+  {
+    "first": "CI",
+    "second": "CW"
+  },
+  {
+    "first": "CW",
+    "second": "CJ"
+  },
+  {
+    "first": "CJ",
+    "second": "CK"
+  },
+  {
+    "first": "AM",
+    "second": "AN"
+  },
+  {
+    "first": "AN",
+    "second": "AO"
+  },
+  {
+    "first": "AO",
+    "second": "BA"
+  },
+  {
+    "first": "BA",
+    "second": "BB"
+  },
+  {
+    "first": "BB",
+    "second": "BG"
+  },
+  {
+    "first": "BG",
+    "second": "CF"
+  },
+  {
+    "first": "CF",
+    "second": "CX"
+  },
+  {
+    "first": "CX",
+    "second": "CE"
+  },
+  {
+    "first": "CE",
+    "second": "CG"
+  },
+  {
+    "first": "CF",
+    "second": "CG"
+  },
+  {
+    "first": "CX",
+    "second": "CG"
+  },
+  {
+    "first": "BG",
+    "second": "BF"
+  },
+  {
+    "first": "BF",
+    "second": "BH"
+  },
+  {
+    "first": "CE",
+    "second": "BI"
+  },
+  {
+    "first": "BI",
+    "second": "CW"
+  },
+  {
+    "first": "BI",
+    "second": "BH"
+  },
+  {
+    "first": "BF",
+    "second": "BE"
+  },
+  {
+    "first": "BE",
+    "second": "CY"
+  },
+  {
+    "first": "CY",
+    "second": "DA"
+  },
+  {
+    "first": "CY",
+    "second": "CK"
+  },
+  {
+    "first": "CK",
+    "second": "DB"
+  },
+  {
+    "first": "DA",
+    "second": "CK"
+  },
+  {
+    "first": "DA",
+    "second": "CU"
+  },
+  {
+    "first": "CU",
+    "second": "DC"
+  },
+  {
+    "first": "DC",
+    "second": "BX"
+  },
+  {
+    "first": "CU",
+    "second": "CD"
+  },
+  {
+    "first": "CD",
+    "second": "CZ"
+  },
+  {
+    "first": "CY",
+    "second": "CZ"
+  },
+  {
+    "first": "BE",
+    "second": "CC"
+  },
+  {
+    "first": "CZ",
+    "second": "CC"
+  },
+  {
+    "first": "CC",
+    "second": "BZ"
+  },
+  {
+    "first": "BY",
+    "second": "BZ"
+  },
+  {
+    "first": "BZ",
+    "second": "cB"
+  },
+  {
+    "first": "DD",
+    "second": "cB"
+  },
+  {
+    "first": "DD",
+    "second": "BZ"
+  },
+  {
+    "first": "BY",
+    "second": "BX"
+  },
+  {
+    "first": "BX",
+    "second": "BW"
+  },
+  {
+    "first": "BW",
+    "second": "CT"
+  },
+  {
+    "first": "CT",
+    "second": "BV"
+  },
+  {
+    "first": "BV",
+    "second": "BU"
+  },
+  {
+    "first": "BU",
+    "second": "BS"
+  },
+  {
+    "first": "BS",
+    "second": "BT"
+  },
+  {
+    "first": "CT",
+    "second": "CS"
+  },
+  {
+    "first": "CS",
+    "second": "CR"
+  },
+  {
+    "first": "CR",
+    "second": "CQ"
+  },
+  {
+    "first": "CP",
+    "second": "CQ"
+  },
+  {
+    "first": "CP",
+    "second": "BT"
+  },
+  {
+    "first": "CQ",
+    "second": "CO"
+  },
+  {
+    "first": "CO",
+    "second": "CN"
+  },
+  {
+    "first": "CM",
+    "second": "CL"
+  },
+  {
+    "first": "CL",
+    "second": "DB"
+  },
+  {
+    "first": "CL",
+    "second": "CK"
+  },
+  {
+    "first": "BD",
+    "second": "BC"
+  },
+  {
+    "first": "BC",
+    "second": "BB"
+  },
+  {
+    "first": "AO",
+    "second": "AP"
+  },
+  {
+    "first": "AP",
+    "second": "AX"
+  },
+  {
+    "first": "AX",
+    "second": "AY"
+  },
+  {
+    "first": "AV",
+    "second": "AU"
+  },
+  {
+    "first": "AU",
+    "second": "AT"
+  },
+  {
+    "first": "AT",
+    "second": "AP"
+  },
+  {
+    "first": "AP",
+    "second": "AQ"
+  },
+  {
+    "first": "AQ",
+    "second": "AS"
+  },
+  {
+    "first": "AS",
+    "second": "AR"
+  },
+  {
+    "first": "AV",
+    "second": "AW"
+  },
+  {
+    "first": "AW",
+    "second": "AZ"
+  },
+  {
+    "first": "AM",
+    "second": "AJ"
+  },
+  {
+    "first": "AB",
+    "second": "DH"
+  },
+  {
+    "first": "DH",
+    "second": "DG"
+  },
+  {
+    "first": "DG",
+    "second": "DF"
+  },
+  {
+    "first": "DF",
+    "second": "AX"
+  },
+  {
+    "first": "BK",
+    "second": "BR"
+  },
+  {
+    "first": "CM",
+    "second": "BL"
+  },
+  {
+    "first": "AK",
+    "second": "DI"
+  },
+  {
+    "first": "DI",
+    "second": "CE"
+  },
+  {
+    "first": "DJ",
+    "second": "CX"
+  },
+  {
+    "first": "DK",
+    "second": "CF"
+  },
+  {
+    "first": "DK",
+    "second": "BA"
+  },
+  {
+    "first": "DK",
+    "second": "DJ"
+  },
+  {
+    "first": "DJ",
+    "second": "DI"
+  },
+  {
+    "first": "DM",
+    "second": "CR"
+  },
+  {
+    "first": "DM",
+    "second": "CT"
+  },
+  {
+    "first": "BQ",
+    "second": "DL"
+  },
+  {
+    "first": "DL",
+    "second": "AD"
+  },
+  {
+    "first": "DL",
+    "second": "CV"
+  },
+  {
+    "first": "cA",
+    "second": "AA"
+  },
+  {
+    "first": "AA",
+    "second": "AB"
+  },
+  {
+    "first": "CV",
+    "second": "AA"
+  },
+  {
+    "first": "BT",
+    "second": "DE"
+  },
+  {
+    "first": "DE",
+    "second": "DN"
+  },
+  {
+    "first": "DN",
+    "second": "BR"
+  },
+  {
+    "first": "DO",
+    "second": "BR"
+  },
+  {
+    "first": "DO",
+    "second": "DP"
+  },
+  {
+    "first": "DP",
+    "second": "DQ"
+  },
+  {
+    "first": "CN",
+    "second": "DQ"
+  },
+  {
+    "first": "DQ",
+    "second": "CM"
+  },
+  {
+    "first": "CL",
+    "second": "DR"
+  },
+  {
+    "first": "DR",
+    "second": "DM"
+  },
+  {
+    "first": "DR",
+    "second": "CR"
+  },
+  {
+    "first": "BS",
+    "second": "DT"
+  },
+  {
+    "first": "DT",
+    "second": "BM"
+  },
+  {
+    "first": "BM",
+    "second": "DS"
+  },
+  {
+    "first": "DS",
+    "second": "BK"
+  },
+  {
+    "first": "DT",
+    "second": "DS"
+  },
+  {
+    "first": "BE",
+    "second": "DX"
+  },
+  {
+    "first": "DX",
+    "second": "BD"
+  },
+  {
+    "first": "ED",
+    "second": "BM"
+  },
+  {
+    "first": "DS",
+    "second": "ED"
+  },
+  {
+    "first": "DT",
+    "second": "ED"
+  },
+  {
+    "first": "BB",
+    "second": "EC"
+  }
+]

@@ -76,6 +76,8 @@ test('BackupService validates valid backup payload and preserves records', async
       },
       registrationPlans: [],
       timetableImports: [],
+      studyTasks: [],
+      studyNotes: [],
       events: [
         {
           id: 'ev-1',

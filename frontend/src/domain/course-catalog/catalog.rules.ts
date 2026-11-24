@@ -84,7 +84,7 @@ export function normalizeCourseText(value: string) {
 
 // Explicit projection keeps internal source references and any stored metadata private.
 export function publicCourse(
-  course: CatalogDataset['courses'][number],
+  course: CatalogCourse,
 ): CatalogCourse {
   return {
     code: course.code,
@@ -121,8 +121,8 @@ export function publicCourse(
   };
 }
 
-export function searchCatalog(
-  data: CatalogDataset,
+export function searchCatalogRows(
+  data: CatalogSourceDataset,
   query: CatalogQuery,
 ): CatalogResult {
   const { programId, major, knowledgeGroup } = query;
@@ -174,15 +174,18 @@ export function searchCatalog(
       return Number(bExact) - Number(aExact) || a.code.localeCompare(b.code);
     });
   return {
-    items: items
-      .slice((page - 1) * pageSize, page * pageSize)
-      .map(publicCourse),
+    items: items.slice((page - 1) * pageSize, page * pageSize),
     total: items.length,
     catalogCount: data.courses.length,
     page,
     pageSize,
     contextRequired,
   };
+}
+
+export function searchCatalog(data: CatalogDataset, query: CatalogQuery): CatalogResult {
+ const result = searchCatalogRows(data, query);
+ return { ...result, items: result.items.map(publicCourse) };
 }
 
 // Curator input is validated as a closed format, not trusted as a TypeScript cast.
@@ -433,3 +436,10 @@ export function parseCatalog(value: unknown): CatalogDataset {
   unique(courses.map((c) => c.code));
   return { version: 1, programs, courses };
 }
+
+// Browser-local source rows retain verified enrichment; public projection remains separate.
+export interface CatalogSourceDataset {
+ version: 1; programs: CatalogProgram[];
+ courses: (CatalogCourse & { sourceReference?: string; creditsSource?: string | null; descriptionSource?: string })[];
+}
+export interface CatalogOptions { programs: CatalogProgram[]; recommendedProgramId: string | null; }

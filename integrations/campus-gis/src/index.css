@@ -1,0 +1,421 @@
+@import '../../../shared/campus-visual.css';
+@import '../../../shared/interaction-motion.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 196 98% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 201 78% 85%;
+    --secondary-foreground: 201 50% 20%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 196 30% 92%;
+    --accent-foreground: 196 98% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 196 98% 46%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 9.8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 9.8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 196 98% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 196 98% 46%;
+  }
+
+  * {
+    @apply border-border;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-floating-bar {
+    @apply flex items-center justify-center bg-card text-card-foreground shadow-md rounded-full p-2 size-10 border border-border flex-shrink-0 cursor-pointer;
+  }
+
+  .btn-floating-bar-active {
+    @apply bg-primary text-primary-foreground ring-8 ring-primary/20 hover:bg-primary/90 hover:text-primary-foreground;
+  }
+}
+
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button {
+  transition: background-color var(--motion-hover) var(--motion-ease-standard),
+    border-color var(--motion-hover) var(--motion-ease-standard),
+    color var(--motion-hover) var(--motion-ease-standard),
+    transform var(--motion-fast) var(--motion-ease-standard);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:hover:not(:disabled) {
+    outline: 1px solid hsl(var(--campus-accent) / .7);
+    outline-offset: -2px;
+    filter: brightness(1.12);
+  }
+  .btn-floating-bar:hover:not(:disabled):not(.btn-floating-bar-active) {
+    color: hsl(var(--campus-accent));
+    background: hsl(var(--campus-accent-soft));
+  }
+}
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:active:not(:disabled) {
+  filter: brightness(.9);
+}
+:is(.gis-floating, .gis-navbar, .gis-detail, .gis-direction, .gis-panorama) button:focus-visible {
+  outline: 2px solid var(--campus-focus);
+  outline-offset: 2px;
+}
+
+/* Model viewer full-screen, no scroll */
+model-viewer {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Hotspot buttons inside model-viewer */
+.hotspot-btn {
+  position: relative;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+}
+
+/* Invisible anchor hotspots for SVG line drawing */
+.hotspot-anchor {
+  display: none;
+}
+
+/* SVG line overlay inside model-viewer */
+.direction-line-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Loading screen */
+.loading-bg {
+  background: linear-gradient(135deg, hsl(196, 98%, 10%), hsl(201, 78%, 20%));
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(196, 98%, 70%);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(196, 98%, 46%);
+}
+
+/* Ensure no overflow on root */
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Header Bento Card with sky-400 to blue-500 gradient and square grid overlay */
+.card-header {
+  background-color: oklch(74.6% 0.16 232.661);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(
+      135deg,
+      oklch(74.6% 0.16 232.661),
+      oklch(54.6% 0.245 262.881)
+    );
+  background-size:
+    20px 20px,
+    20px 20px,
+    100% 100%;
+}
+
+/* Sticker border filter based on SVG filter */
+.sticker-border {
+  filter: url(#sticker-outline);
+}
+
+/* Driver Guide Overlay & Animations for #model-viewer */
+.driver-guide-overlay,
+.driver-guide-overlay * {
+  pointer-events: none !important;
+}
+
+.driver-guide-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  transform: scale(1.25);
+  transform-origin: center;
+}
+
+.driver-guide-badge {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 16rem;
+  height: 9rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+}
+
+.driver-guide-dot {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background-color: rgba(30, 41, 59, 0.65);
+  border: 4px solid rgba(203, 213, 225, 0.9);
+}
+
+.driver-guide-dot::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.5);
+  animation: driver-dot-ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes driver-dot-ping {
+  75%,
+  100% {
+    transform: scale(2.25);
+    opacity: 0;
+  }
+}
+
+@keyframes driver-rotate-slide {
+  0% {
+    transform: translateX(-50px);
+  }
+  50% {
+    transform: translateX(50px);
+  }
+  100% {
+    transform: translateX(-50px);
+  }
+}
+
+@keyframes driver-zoom-top {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-28px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes driver-zoom-bottom {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(28px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes driver-pan-left {
+  0% {
+    transform: translate(-50px, -14px);
+  }
+  50% {
+    transform: translate(50px, -14px);
+  }
+  100% {
+    transform: translate(-50px, -14px);
+  }
+}
+
+@keyframes driver-pan-right {
+  0% {
+    transform: translate(-50px, 14px);
+  }
+  50% {
+    transform: translate(50px, 14px);
+  }
+  100% {
+    transform: translate(-50px, 14px);
+  }
+}
+
+.animate-driver-rotate-dot {
+  animation: driver-rotate-slide 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.animate-driver-zoom-top {
+  animation: driver-zoom-top 2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.animate-driver-zoom-bottom {
+  animation: driver-zoom-bottom 2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.animate-driver-pan-dot1 {
+  animation: driver-pan-left 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.animate-driver-pan-dot2 {
+  animation: driver-pan-right 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Driver Popover Customization matching Dialog styles */
+.driver-popover {
+  @apply border border-border bg-card p-4  shadow-lg rounded-xl text-foreground;
+  max-width: 380px;
+}
+
+.driver-popover-title {
+  @apply text-lg font-semibold leading-snug tracking-tight text-foreground mb-2;
+}
+
+.driver-popover-description {
+  @apply text-sm text-muted-foreground leading-relaxed;
+}
+
+.driver-popover-footer {
+  @apply flex items-center justify-between;
+}
+
+.driver-popover-progress-text {
+  @apply text-xs font-medium text-muted-foreground;
+}
+
+.driver-popover-navigation-btns {
+  @apply flex items-center gap-2;
+}
+
+.driver-popover-next-btn {
+  @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-main text-main-foreground hover:bg-main/90 h-9 px-4 py-2 border-0 cursor-pointer shadow-sm;
+}
+
+.driver-popover-prev-btn {
+  @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors border border-input bg-background text-foreground hover:bg-accent hover:text-accent-foreground h-9 px-3 py-2 cursor-pointer;
+}
+
+.driver-popover-next-btn:disabled,
+.driver-popover-prev-btn:disabled,
+.driver-popover-btn-disabled {
+  @apply opacity-50 pointer-events-none cursor-not-allowed;
+}
+
+.driver-popover-close-btn {
+  @apply absolute right-3 top-3 z-50 rounded-full p-0 shadow-md transition-all border border-border focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer flex items-center justify-center text-center leading-none text-base;
+  width: 1.75rem !important;
+  height: 1.75rem !important;
+  color: hsl(var(--card-foreground)) !important;
+  background-color: hsl(var(--card)) !important;
+}
+
+.driver-popover-close-btn:hover,
+.driver-popover-close-btn:focus {
+  color: hsl(var(--accent-foreground)) !important;
+  background-color: hsl(var(--accent)) !important;
+}
+
+.driver-popover-close-btn svg {
+  @apply h-4 w-4;
+  display: block;
+  stroke: currentColor !important;
+  fill: none;
+}
+
+.driver-popover-close-btn svg * {
+  stroke: currentColor !important;
+}
+
+/* Driver Popover Arrows matching theme background */
+.driver-popover-arrow-side-top {
+  border-top-color: hsl(var(--card)) !important;
+}
+
+.driver-popover-arrow-side-bottom {
+  border-bottom-color: hsl(var(--card)) !important;
+}
+
+.driver-popover-arrow-side-left {
+  border-left-color: hsl(var(--card)) !important;
+}
+
+.driver-popover-arrow-side-right {
+  border-right-color: hsl(var(--card)) !important;
+}

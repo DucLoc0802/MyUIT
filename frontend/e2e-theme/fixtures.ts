@@ -1,12 +1,12 @@
 import { type Page } from '@playwright/test';
-import { localDate, shiftDate, type Goal } from '../src/lib/goals';
+import { localDate, shiftDate, type Goal } from '../src/domain/learning-goals/goals';
 import {
   calculatePlan,
   defaultPreferences,
   type SemesterPlan,
 } from '../src/domain/academic/semester-plan.rules.ts';
-import { type CatalogCourse } from '../src/lib/course-catalog';
-import { type PlannerSection } from '../src/lib/registration-planner';
+import { type CatalogCourse } from '../src/features/course-catalog/course-catalog.presentation';
+import { type PlannerSection } from '../src/domain/registration-plans/registration-planner';
 
 // Browser-only synthetic responses. These are never persisted or official UIT data.
 export async function mockThemeWorkspace(page: Page) {

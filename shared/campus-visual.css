@@ -1,0 +1,40 @@
+/* Static visual contract, shared by isolated Next and Vite documents. HSL tuples. */
+:root {
+  --campus-panel: 214 100% 99%;
+  --campus-panel-alt: 214 65% 95%;
+  --campus-ink: 214 51% 19%;
+  --campus-muted: 214 24% 39%;
+  --campus-line: 214 35% 80%;
+  --campus-accent: 214 78% 36%;
+  --campus-accent-soft: 214 85% 95%;
+  --campus-goal: 163 70% 25%;
+  --campus-goal-soft: 163 45% 94%;
+  --campus-deadline: 34 88% 28%;
+  --campus-deadline-soft: 38 80% 94%;
+  --campus-service: 258 53% 43%;
+  --campus-service-soft: 258 65% 96%;
+  --campus-chrome: 214 67% 19%;
+  --campus-on-chrome: 210 100% 98%;
+  --campus-chrome-accent: 207 100% 82%;
+  --campus-chrome-selected: 214 52% 32%;
+  --campus-radius: 14px;
+  --campus-shadow: 0 10px 28px hsl(215 70% 9% / 0.2);
+  --campus-focus: hsl(var(--campus-accent));
+  --campus-font: 'Segoe UI', Arial, sans-serif;
+}
+:root[data-theme='dark'],
+:root.dark {
+  --campus-panel: 214 50% 15%;
+  --campus-panel-alt: 214 44% 19%;
+  --campus-ink: 210 80% 95%;
+  --campus-muted: 214 40% 78%;
+  --campus-line: 214 32% 34%;
+  --campus-accent: 207 95% 78%;
+  --campus-accent-soft: 214 52% 22%;
+  --campus-goal: 161 55% 70%;
+  --campus-goal-soft: 165 32% 19%;
+  --campus-deadline: 39 73% 72%;
+  --campus-deadline-soft: 35 28% 20%;
+  --campus-service: 258 80% 83%;
+  --campus-service-soft: 254 35% 23%;
+}

@@ -1,12 +1,12 @@
 import { test, expect, type Page } from '@playwright/test';
 import { fileURLToPath } from 'node:url';
-import { guides } from '../src/components/guides/guide-data';
+import { guides } from '../src/components/ui/guides/guide-data';
 
 async function snapshot(page: Page) {
   return page.evaluate(
     () =>
       new Promise<Record<string, unknown[]>>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const db = open.result,

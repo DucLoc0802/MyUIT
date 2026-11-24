@@ -1,0 +1,71 @@
+/* Goal-specific emphasis keeps calendar and semester semantic colors intact. */
+.goal-actions .icon-button,
+.goal-card-tags .icon-button {
+  width: 40px;
+  height: 40px;
+  background: var(--section-background);
+  border-color: var(--utility-border);
+  color: var(--utility-text);
+}
+.goal-actions .icon-button:hover,
+.goal-card-tags .icon-button:hover {
+  background: var(--brand-soft);
+  border-color: var(--outline-border);
+}
+.goal-stats > div:first-child > span svg {
+  color: var(--streak);
+}
+.goal-stats > div:first-child strong,
+.goal-stats > div:first-child small {
+  color: var(--streak-text);
+}
+.week-cell.studied,
+.calendar-day.studied,
+.legend-swatch.studied {
+  background: var(--rating-bg);
+  color: var(--rating-text);
+  border: 1px solid var(--rating-border);
+}
+.week-cell.missed,
+.calendar-day.missed,
+.legend-swatch.missed {
+  background: var(--rating-low-bg);
+  color: var(--rating-low-text);
+}
+.week-cell.studied.rating-low,
+.calendar-day.studied.rating-low {
+  border: 2px solid var(--rating-low-text);
+}
+.week-cell:disabled {
+  opacity: 1;
+}
+.week-cell:hover:not(:disabled),
+.calendar-day:hover:not(:disabled) {
+  outline: 1px solid currentColor;
+  outline-offset: -3px;
+}
+.calendar-day.is-today {
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+.calendar-legend {
+  flex-wrap: wrap;
+  gap: 7px 12px;
+}
+.legend-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  border-radius: 3px;
+}
+.daily-notes {
+  width: 100%;
+  min-height: 132px;
+  resize: vertical;
+  padding: 12px;
+}
+.daily-notes:focus {
+  border-color: var(--brand);
+}

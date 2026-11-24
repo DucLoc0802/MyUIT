@@ -1,0 +1,77 @@
+@theme {
+  --color-brand: #1646c8;
+  --font-sans: 'Segoe UI', Arial, sans-serif;
+}
+:root {
+  color-scheme: light;
+  --background: #f8fafc;
+  --surface: #fff;
+  --text: #111827;
+  --muted: #53657e;
+  --line: #dce5f1;
+  --brand: #1646c8;
+  --brand-deep: #15386d;
+  --brand-hover: #123dae;
+  --brand-soft: #e8f0ff;
+  --brand-line: #b9d2ff;
+  --focus: #3971e6;
+  --brand-active: #0e3595;
+  --page-background: #f4f8ff;
+  --section-background: #f1f6ff;
+  --section-border: #dce8f8;
+  --outline-border: #9bb7f0;
+  --utility-text: #315ca8;
+  --utility-border: #c7d9f8;
+  --success: #23815b;
+  --success-hover: #1d6b4b;
+  --success-active: #17643f;
+  --streak: #d97706;
+  --streak-text: #92400e;
+  --rating-low-bg: #fee2e2;
+  --rating-low-text: #b91c1c;
+  --rating-low-border: #fca5a5;
+  --rating-medium-bg: #fef3c7;
+  --rating-medium-text: #92400e;
+  --rating-medium-border: #fcd34d;
+  --rating-medium-solid: #b45309;
+  --rating-high-bg: #dcfce7;
+  --rating-high-text: #166534;
+  --rating-high-border: #86efac;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --studied-bg: #e4f2e8;
+  --studied-text: #26653d;
+  --studied-line: #b8d6c2;
+  --radius: 10px;
+  --sidebar-width: 240px;
+  --danger-text: #a52e37;
+  --danger-soft: #fff1f1;
+
+  /* Module Semantic Accents */
+  --accent-registration: #0891b2;
+  --accent-registration-bg: #ecfeff;
+  --accent-registration-border: #a5f3fc;
+  --accent-registration-solid: #0e7490;
+
+  --accent-catalog: #7c3aed;
+  --accent-catalog-bg: #f5f3ff;
+  --accent-catalog-border: #ddd6fe;
+  --accent-catalog-solid: #6d28d9;
+
+  --accent-goals: #15803d;
+  --accent-goals-bg: #f0fdf4;
+  --accent-goals-border: #bbf7d0;
+  --accent-goals-solid: #166534;
+
+  --accent-academic: #b45309;
+  --accent-academic-bg: #fffbeb;
+  --accent-academic-border: #fde68a;
+  --accent-academic-solid: #92400e;
+
+  --accent-navy: #15386d;
+  --accent-navy-bg: #eaf1fb;
+  --accent-navy-border: #bcd0ee;
+}
+:root[data-sidebar-collapsed='true'] {
+  --sidebar-width: 72px;
+}

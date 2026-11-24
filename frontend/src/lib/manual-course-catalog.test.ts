@@ -12,8 +12,8 @@ import {
   validatePlan,
   emptyPlan,
 } from '../domain/academic/semester-plan.rules.ts';
-import { LocalDatabase } from './local-db/database.ts';
-import { AcademicRepository } from './local-db/repositories/academic.repository.ts';
+import { LocalDatabase } from '../local-db/database.ts';
+import { AcademicRepository } from '../local-db/repositories/academic.repository.ts';
 import { BackupService } from './backup.ts';
 import type { CatalogDataset } from '../domain/course-catalog/catalog.rules.ts';
 import type { TeachingDataset } from '../domain/academic/teaching-plan.types.ts';

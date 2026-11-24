@@ -1,0 +1,55 @@
+.academic-hero {
+  padding: 36px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 18px;
+}
+.academic-hero-icon {
+  color: var(--brand);
+}
+.academic-hero h2 {
+  font-size: 26px;
+}
+.academic-hero p {
+  color: var(--muted);
+  max-width: 650px;
+}
+.academic-hero small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.academic-requirements {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+.academic-requirements > .panel {
+  padding: 24px;
+}
+.academic-requirements svg {
+  color: var(--brand);
+}
+.academic-requirements h3 {
+  margin: 14px 0 8px;
+}
+.academic-requirements p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.analysis-placeholder {
+  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.analysis-placeholder .muted {
+  font-size: 13px;
+  margin-top: 8px;
+}
+.analysis-placeholder > .field-help {
+  width: 100%;
+}
