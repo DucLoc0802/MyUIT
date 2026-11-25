@@ -1,11 +1,15 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { synchronizeWorkerArtifact } from './pwa-artifact.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const frontend = join(root, 'frontend');
+const nextCli = createRequire(join(frontend, 'package.json')).resolve(
+  'next/dist/bin/next',
+);
 function files(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? files(join(dir, e.name)) : [join(dir, e.name)],
@@ -67,7 +71,7 @@ const writeWorker = (assets) =>
 writeWorker([]);
 const result = spawnSync(
   process.execPath,
-  [join(root, 'node_modules/next/dist/bin/next'), 'build'],
+  [nextCli, 'build'],
   {
     cwd: frontend,
     stdio: 'inherit',
