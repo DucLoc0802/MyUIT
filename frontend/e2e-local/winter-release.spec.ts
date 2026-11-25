@@ -101,6 +101,7 @@ test('announcement waits for focused editing and an open dialog', async ({
   await ready(page);
   await page.getByRole('tab', { name: 'Lịch hoạt động', exact: true }).click();
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm hoạt động', exact: true })
     .click();
   await showDocument(page);

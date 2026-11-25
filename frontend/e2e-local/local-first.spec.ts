@@ -112,6 +112,7 @@ test('Excel → durable plan → reload → LT/TH confirmation → timetable →
     ),
   ).toBeTruthy();
   await page.goto('/calendar');
+  await page.getByRole('button', { name: 'Tuần', exact: true }).click();
   await selectCalendarDate(page, '2026-10-07');
   await expect(
     page.locator(
@@ -368,6 +369,7 @@ test('weekly teaching events persist across year boundaries and update the dashb
   await page.goto('/calendar');
   await selectCalendarDate(page, '2026-12-30');
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm buổi học', exact: true })
     .click();
   const dialog = page.getByRole('dialog');

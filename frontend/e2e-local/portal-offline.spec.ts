@@ -540,7 +540,11 @@ test('offline study opens cold and saves tasks and notes across reloads', async 
   await expect(study.getByRole('button', { name: /Ghi chú khi mất mạng/ })).toBeVisible();
 });
 
-test('overview opens offline from the saved homepage setting without a GIS request', async ({ page, context }) => {
+test('overview opens offline from the saved homepage setting without a GIS request', async ({
+  page,
+  context,
+  isMobile,
+}) => {
   await page.goto('/settings');
   await expect.poll(async () => (await cacheStatus(page)).ready, { timeout: 60_000 }).toBe(true);
   await page.evaluate(() => localStorage.setItem('myuit.home-presentation.v1', 'overview'));
@@ -552,7 +556,14 @@ test('overview opens offline from the saved homepage setting without a GIS reque
   await page.goto('/');
   await expect(page.locator('.app-shell .overview-hero')).toBeVisible();
   await expect(page.locator('.campus-frame')).toHaveCount(0);
-  await page.locator('.desktop-sidebar').getByRole('link', { name: 'Không gian học tập', exact: true }).click();
+  if (isMobile)
+    await page.getByRole('button', { name: 'Mở điều hướng', exact: true }).click();
+  const navigation = isMobile
+    ? page.getByRole('dialog', { name: 'Điều hướng MyUIT', exact: true })
+    : page.locator('.desktop-sidebar');
+  await navigation
+    .getByRole('link', { name: 'Không gian học tập', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/study$/);
   await expect(page.getByRole('tab', { name: 'Công việc', exact: true })).toBeVisible();
   expect(gisRequests).toEqual([]);
