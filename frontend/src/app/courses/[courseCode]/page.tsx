@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { CourseDetail } from '@/components/course-catalog';
+import { CourseDetail } from '@/features/course-catalog/course-catalog';
 
 export const metadata: Metadata = {
   title: 'Thông tin môn học',

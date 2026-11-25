@@ -1,0 +1,32 @@
+.table-scroll {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+}
+th,
+td {
+  text-align: left;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+th {
+  font-weight: 600;
+  background: #f5f7f9;
+  color: #4a5865;
+}
+td:nth-child(2) {
+  min-width: 180px;
+  white-space: normal;
+}
+td > .button {
+  min-height: 34px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+.table-scroll:focus-visible {
+  outline-offset: -3px;
+}

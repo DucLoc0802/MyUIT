@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="%BASE_URL%favicon.ico" />
+    <title>UIT iMap</title>
+    <meta property="og:title" content="UIT iMap" />
+    <meta property="og:site_name" content="UIT iMap" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UIT iMap" />
+    <meta name="twitter:description" content="Bản đồ 3D tương tác UIT" />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/gis/1200x630-og-image.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bản đồ 3D trường Đại học Công nghệ thông tin (UIT) kết hợp với ảnh 360 độ toàn cảnh. Cho phép tra cứu phòng học, tòa nhà, chỉ đường nhanh cho học sinh, sinh viên và khách tham quan"
+    />
+    <meta
+      property="og:description"
+      content="Bản đồ 3D trường Đại học Công nghệ thông tin (UIT) kết hợp với ảnh 360 độ toàn cảnh. Cho phép tra cứu phòng học, tòa nhà, chỉ đường nhanh cho học sinh, sinh viên và khách tham quan"
+    />
+    <meta
+      name="author"
+      content="Trường Đại học Công nghệ thông tin - ĐHQG-HCM (UIT), info@uit.edu.vn"
+    />
+    <!-- Ảnh ngang (1200×630) -->
+    <meta property="og:image" content="%VITE_SITE_URL%/gis/1200x630-og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+
+    <!-- Ảnh vuông (1200×1200) -->
+    <meta
+      property="og:image"
+      content="%VITE_SITE_URL%/gis/1200x1200-og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:type" content="image/png" />
+
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:type" content="website" />
+    <meta name="og:email" content="info@uit.edu.vn" />
+    <meta name="og:phone_number" content="028-372-52002" />
+    <meta name="og:fax_number" content="028-372-52148" />
+    <meta
+      name="og:street-address"
+      content="Khu phố 34, Phường Linh Xuân, Thành phố Hồ Chí Minh"
+    />
+    <meta name="og:locality" content="Thành phố Hồ Chí Minh" />
+    <meta name="og:country-name" content="Vietnam" />
+    <meta
+      name="keywords"
+      content="Map, 3D, UIT 360, UIT, Trường Đại học Công nghệ thông tin, University of Information technology, ĐHQG-HCM, VNU-HCM"
+    />
+    <meta
+      name="news_keywords"
+      content="Map, 3D, UIT 360, UIT, Trường Đại học Công nghệ thông tin, University of Information technology, ĐHQG-HCM, VNU-HCM"
+    />
+    <meta
+      name="copyright"
+      content="Trường Đại học Công nghệ thông tin - ĐHQG-HCM (UIT)"
+    />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <style>
+      * {
+        font-family: "Segoe UI", Arial, sans-serif;
+        box-sizing: border-box;
+      }
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+      model-viewer {
+        width: 100%;
+        height: 100%;
+        display: block;
+        --poster-color: transparent;
+      }
+      model-viewer::part(default-progress-bar) {
+        display: none;
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org/",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Trang chủ",
+            "item": "%VITE_SITE_URL%/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Giới thiệu UIT iMap",
+            "item": "%VITE_SITE_URL%/gis/imap"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Giới thiệu về Trường Đại học Công nghệ Thông tin",
+            "item": "%VITE_SITE_URL%/gis/uit"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lịch phòng",
+            "item": "%VITE_SITE_URL%/gis/schedule"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Tuyến xe kết nối đến UIT",
+            "item": "%VITE_SITE_URL%/gis/transport"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="mdl-js">
+    <main id="root"></main>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

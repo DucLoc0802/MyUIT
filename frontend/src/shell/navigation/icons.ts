@@ -1,0 +1,28 @@
+import {
+  Map,
+  CalendarDays,
+  NotebookPen,
+  BookOpen,
+  GraduationCap,
+  Target,
+  LayoutDashboard,
+  LibraryBig,
+  Settings,
+  Building2,
+  UsersRound,
+} from 'lucide-react';
+export const campusIcons = {
+  day: CalendarDays,
+  services: Building2,
+  map: Map,
+  calendar: CalendarDays,
+  registration: NotebookPen,
+  courses: BookOpen,
+  academic: GraduationCap,
+  goals: Target,
+  dashboard: LayoutDashboard,
+  resources: LibraryBig,
+  study: LibraryBig,
+  settings: Settings,
+  authors: UsersRound,
+};

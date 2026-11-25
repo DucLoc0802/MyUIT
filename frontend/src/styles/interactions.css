@@ -1,0 +1,151 @@
+:is(
+  .button,
+  .nav-link,
+  .sidebar-toggle,
+  .campus-header button,
+  .campus-dock-item,
+  .campus-drawer a,
+  .glass-titlebar button,
+  .icon-button,
+  .segmented button,
+  .study-workspace [role='tab'],
+  .study-section button,
+  .activity-entry,
+  .catalog-card a,
+  .goal-title,
+  .study-resource-card,
+  .journal-history-entry,
+  .campus-service-filters button,
+  .calendar-week-popover button,
+  .hud-event
+) {
+  transition:
+    background-color var(--motion-hover) var(--motion-ease-standard),
+    color var(--motion-hover) var(--motion-ease-standard),
+    border-color var(--motion-hover) var(--motion-ease-standard),
+    box-shadow var(--motion-hover) var(--motion-ease-standard),
+    filter var(--motion-hover) var(--motion-ease-standard),
+    transform var(--motion-fast) var(--motion-ease-standard);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(
+      .button,
+      .nav-link,
+      .campus-dock-item,
+      .campus-drawer a,
+      .glass-titlebar button,
+      .campus-header button,
+      .icon-button,
+      .segmented button,
+      .study-section button,
+      .study-workspace [role='tab'],
+      .activity-entry,
+      .catalog-card a,
+      .goal-title,
+      .study-resource-card,
+      .journal-history-entry,
+      .campus-service-filters button,
+      .hud-event
+    ):hover:not(:disabled):not([aria-disabled='true']) {
+    box-shadow: inset 0 0 0 1px hsl(var(--campus-accent) / 0.53);
+  }
+  .button.primary:hover:not(:disabled) {
+    filter: brightness(1.12);
+  }
+  :is(.button.danger, .button.danger-text):hover:not(:disabled) {
+    box-shadow: inset 0 0 0 1px var(--danger);
+  }
+  .glass-titlebar button[data-window-action='minimize']:hover {
+    background: #21537a;
+  }
+  .glass-titlebar button[data-window-action='resize']:hover {
+    background: #24447e;
+  }
+  .glass-titlebar button[data-window-action='close']:hover {
+    background: #8b3449;
+    box-shadow: inset 0 0 0 1px #f0a4b7;
+  }
+}
+
+:is(
+    .button,
+    .nav-link,
+    .campus-dock-item,
+    .campus-drawer a,
+    .glass-titlebar button,
+    .campus-header button,
+    .icon-button,
+    .segmented button,
+    .study-section button,
+    .study-workspace [role='tab'],
+    .activity-entry
+  ):active:not(:disabled):not([aria-disabled='true']) {
+  filter: brightness(0.91);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-reduced-motion='true'])
+    :is(
+      .button,
+      .nav-link,
+      .campus-dock-item,
+      .campus-drawer a,
+      .glass-titlebar button,
+      .campus-header button,
+      .icon-button,
+      .segmented button,
+      .study-section button,
+      .study-workspace [role='tab'],
+      .activity-entry
+    ):active:not(:disabled):not([aria-disabled='true']) {
+    transform: scale(0.98);
+  }
+}
+
+:is(.campus-drawer, .mobile-drawer)[data-state='open'] {
+  animation: myuit-drawer-in var(--motion-panel) var(--motion-ease-out) both;
+}
+:is(.campus-drawer, .mobile-drawer)[data-state='closed'] {
+  animation: myuit-drawer-out var(--motion-exit) var(--motion-ease-in) both;
+  pointer-events: none;
+}
+:is(.campus-drawer-overlay, .navigation-overlay)[data-state='open'] {
+  animation: myuit-fade-in var(--motion-panel) ease-out both;
+}
+:is(.campus-drawer-overlay, .navigation-overlay)[data-state='closed'] {
+  animation: myuit-fade-out var(--motion-exit) ease-in both;
+  pointer-events: none;
+}
+:is(.dialog-content, .study-export-options)[data-state='open'] {
+  animation: myuit-fade-in var(--motion-hover) ease-out both;
+}
+@keyframes myuit-drawer-in {
+  from {
+    transform: translateX(-28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes myuit-drawer-out {
+  to {
+    transform: translateX(-22px);
+    opacity: 0;
+  }
+}
+@keyframes myuit-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes myuit-fade-out {
+  to {
+    opacity: 0;
+  }
+}

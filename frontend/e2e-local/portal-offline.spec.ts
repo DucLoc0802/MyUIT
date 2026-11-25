@@ -12,7 +12,7 @@ async function records(page: Page, store = 'events') {
   return page.evaluate(
     (name) =>
       new Promise<Record<string, unknown>[]>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onsuccess = () => {
           const db = open.result,
             tx = db.transaction(name),
@@ -158,7 +158,7 @@ test('Portal one-click import shows nine classes in week and month; renamed reim
   await expect(dialog).toContainText('Lớp học · Portal UIT · ICS');
   await expect(dialog).toContainText('Cách 2 tuần');
   await expect(dialog).toContainText('chưa xác minh hình thức chính thức');
-  await expect(dialog.getByLabel('Tiêu đề', { exact: true })).toHaveValue(
+  await expect(dialog.getByRole('textbox', { name: 'Tiêu đề', exact: true })).toHaveValue(
     'Phát triển ứng dụng web (IS207.R11.2)',
   );
   await dialog.getByRole('button', { name: 'Đóng', exact: true }).click();
@@ -256,7 +256,9 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
       return;
     }
     try {
-      const upstream = await fetch('http://127.0.0.1:3410' + request.url);
+      const upstream = await fetch(
+        (info.project.use.baseURL ?? 'http://127.0.0.1:3410') + request.url,
+      );
       const headers = Object.fromEntries(
         [...upstream.headers].filter(
           ([key]) =>
@@ -317,7 +319,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await page.evaluate(
       () =>
         new Promise<void>((resolve, reject) => {
-          const open = indexedDB.open('myuit_local_v1', 1);
+          const open = indexedDB.open('myuit_local_v1');
           open.onsuccess = () => {
             const db = open.result,
               tx = db.transaction(
@@ -400,6 +402,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     page = context.pages()[0]!;
     page.on('pageerror', (error) => errors.push(error.message));
     await page.goto(origin + manifest.start_url + '?source=installed');
+    await expect(page.locator('.campus-frame')).toHaveCount(0);
     await expect(
       page.getByRole('heading', {
         name: 'Kế hoạch hôm nay là gì?',
@@ -407,7 +410,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
       }),
     ).toBeVisible();
     await expect(
-      page.getByText('Đang ngoại tuyến —', { exact: false }),
+      page.getByText('Ngoại tuyến', { exact: true }),
     ).toBeVisible();
     await expect
       .poll(() =>
@@ -459,7 +462,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await page.locator('[data-section="IS207.R11.2"]').click();
     dialog = page.getByRole('dialog', { name: 'Chi tiết và chỉnh sửa' });
     await dialog
-      .getByLabel('Tiêu đề', { exact: true })
+      .getByRole('textbox', { name: 'Tiêu đề', exact: true })
       .fill('Buổi thực hành đã sửa offline');
     await dialog
       .getByRole('button', { name: 'Lưu sự kiện', exact: true })
@@ -470,7 +473,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
       page.locator('.personal-period-table [data-section="IS207.R11.2"]'),
     ).toHaveCount(1);
     await page.locator('[data-section="IS207.R11.2"]').click();
-    await expect(page.getByLabel('Tiêu đề', { exact: true })).toHaveValue(
+    await expect(page.getByRole('textbox', { name: 'Tiêu đề', exact: true })).toHaveValue(
       'Buổi thực hành đã sửa offline',
     );
     await page.getByRole('button', { name: 'Đóng', exact: true }).click();
@@ -501,7 +504,7 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await context.setOffline(false);
     await page.goto(origin + '/settings');
     await expect(
-      page.getByText('Đã chuẩn bị tài nguyên ứng dụng', { exact: false }),
+      page.getByText('Sẵn sàng sử dụng ngoại tuyến', { exact: false }),
     ).toBeVisible();
     expect(errors).toEqual([]);
     await page.screenshot({
@@ -512,6 +515,58 @@ test('offline cold browser restart loads principal routes, comparison, parsers a
     await context.close();
     await new Promise<void>((resolve) => server.close(() => resolve()));
   }
+});
+
+test('offline study opens cold and saves tasks and notes across reloads', async ({ page, context }) => {
+  await page.goto('/settings');
+  await expect.poll(async () => (await cacheStatus(page)).ready, { timeout: 60_000 }).toBe(true);
+  await context.setOffline(true);
+  await page.goto('/study');
+  const study = page.locator('.study-workspace');
+  const showCreation = study.getByRole('button', { name: 'Thêm hoạt động', exact: true, expanded: false });
+  if (await showCreation.isVisible()) await showCreation.click();
+  await study.getByRole('textbox', { name: 'Tên hoạt động', exact: true }).fill('Đọc lại chương ba');
+  await study.getByRole('button', { name: 'Thêm hoạt động', exact: true }).click();
+  await expect(study.getByRole('button', { name: /Đọc lại chương ba/ })).toBeVisible();
+  await study.getByRole('tab', { name: 'Ghi chú', exact: true }).click();
+  await study.getByRole('button', { name: 'Ghi chú mới', exact: true }).click();
+  await study.getByRole('textbox', { name: 'Tiêu đề', exact: true }).fill('Ghi chú khi mất mạng');
+  await study.getByRole('textbox', { name: 'Nội dung', exact: true }).fill('Dòng đầu\nDòng hai');
+  await study.getByRole('button', { name: 'Xong', exact: true }).click();
+  await expect(study.locator('.study-note-text')).toHaveText('Dòng đầu\nDòng hai');
+  await page.reload();
+  await expect(study.getByRole('button', { name: /Đọc lại chương ba/ })).toBeVisible();
+  await study.getByRole('tab', { name: 'Ghi chú', exact: true }).click();
+  await expect(study.getByRole('button', { name: /Ghi chú khi mất mạng/ })).toBeVisible();
+});
+
+test('overview opens offline from the saved homepage setting without a GIS request', async ({
+  page,
+  context,
+  isMobile,
+}) => {
+  await page.goto('/settings');
+  await expect.poll(async () => (await cacheStatus(page)).ready, { timeout: 60_000 }).toBe(true);
+  await page.evaluate(() => localStorage.setItem('myuit.home-presentation.v1', 'overview'));
+  const gisRequests: string[] = [];
+  page.on('request', (request) => {
+    if (new URL(request.url()).pathname.startsWith('/gis/')) gisRequests.push(request.url());
+  });
+  await context.setOffline(true);
+  await page.goto('/');
+  await expect(page.locator('.app-shell .overview-hero')).toBeVisible();
+  await expect(page.locator('.campus-frame')).toHaveCount(0);
+  if (isMobile)
+    await page.getByRole('button', { name: 'Mở điều hướng', exact: true }).click();
+  const navigation = isMobile
+    ? page.getByRole('dialog', { name: 'Điều hướng MyUIT', exact: true })
+    : page.locator('.desktop-sidebar');
+  await navigation
+    .getByRole('link', { name: 'Không gian học tập', exact: true })
+    .click();
+  await expect(page).toHaveURL(/\/study$/);
+  await expect(page.getByRole('tab', { name: 'Công việc', exact: true })).toBeVisible();
+  expect(gisRequests).toEqual([]);
 });
 
 test('PWA readiness detects an evicted route and repairs only current-build app resources', async ({
@@ -535,7 +590,7 @@ test('PWA readiness detects an evicted route and repairs only current-build app 
     .getByRole('button', { name: 'Chuẩn bị ngoại tuyến', exact: true })
     .click();
   await expect(
-    page.getByText('Đã chuẩn bị tài nguyên ứng dụng', { exact: false }),
+    page.getByText('Sẵn sàng sử dụng ngoại tuyến', { exact: false }),
   ).toBeVisible();
   expect((await cacheStatus(page)).ready).toBe(true);
   expect(await records(page, 'profile')).toEqual(before);
@@ -549,6 +604,7 @@ test('PWA readiness detects an evicted route and repairs only current-build app 
 
 test('hosting that denies source maps still installs a complete offline application shell', async ({
   browser,
+  baseURL,
 }) => {
   const denied: string[] = [];
   const server = createServer(async (request, response) => {
@@ -560,7 +616,7 @@ test('hosting that denies source maps still installs a complete offline applicat
       return;
     }
     try {
-      const upstream = await fetch('http://127.0.0.1:3410' + path);
+      const upstream = await fetch((baseURL ?? 'http://127.0.0.1:3410') + path);
       const headers = Object.fromEntries(
         [...upstream.headers].filter(
           ([key]) =>
@@ -604,6 +660,7 @@ test('hosting that denies source maps still installs a complete offline applicat
     await announcement
       .getByRole('button', { name: 'Đã hiểu', exact: true })
       .click();
+    await expect(cold.locator('.campus-frame')).toHaveCount(0);
     await expect(
       cold.getByRole('heading', {
         name: 'Kế hoạch hôm nay là gì?',

@@ -54,7 +54,7 @@ test('one-click grade toggles preserve scores, GPA, empty mode and independent r
   await page.evaluate(
     (value) =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('myuit_local_v1', 1);
+        const open = indexedDB.open('myuit_local_v1');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const db = open.result,

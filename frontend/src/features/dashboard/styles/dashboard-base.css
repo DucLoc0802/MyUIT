@@ -1,0 +1,100 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.schedule-list,
+.dashboard-goals {
+  padding: 0 22px;
+}
+.schedule-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.schedule-row:last-child {
+  border-bottom: 0;
+}
+.schedule-time {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-row strong,
+.dashboard-goal strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.schedule-row small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.schedule-row > svg {
+  margin-left: auto;
+  color: #6b7a85;
+}
+.schedule-line {
+  height: 40px;
+  width: 3px;
+  background: #5c9772;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+.schedule-line.study {
+  background: #6288b3;
+}
+.schedule-line.meeting {
+  background: #8c70ac;
+}
+.schedule-line.class {
+  background: #ad893f;
+}
+.dashboard-goal {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dashboard-goal:last-child {
+  border: 0;
+}
+.dashboard-goal > div {
+  flex: 1;
+  min-width: 0;
+}
+.mini-streak {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+.mini-check {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+}
+.panel-bottom {
+  padding: 14px 22px;
+  color: var(--muted);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+}

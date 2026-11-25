@@ -41,7 +41,7 @@ test('announcement uses session dismissal, per-release suppression, manual histo
   page,
   browser,
 }) => {
-  await page.goto('/');
+  await page.goto('/dashboard');
   await ready(page);
   await expect(release(page)).toBeVisible({ timeout: 1000 });
   await expect(
@@ -73,7 +73,7 @@ test('announcement uses session dismissal, per-release suppression, manual histo
   const state = await page.context().storageState();
   const context = await browser.newContext({ storageState: state });
   const later = await context.newPage();
-  await later.goto('http://127.0.0.1:3410/settings');
+  await later.goto(new URL('/settings', page.url()).href);
   await ready(later);
   await later.waitForTimeout(2300);
   await expect(release(later)).toBeHidden();
@@ -101,6 +101,7 @@ test('announcement waits for focused editing and an open dialog', async ({
   await ready(page);
   await page.getByRole('tab', { name: 'Lịch hoạt động', exact: true }).click();
   await page
+    .locator('.page-heading')
     .getByRole('button', { name: 'Thêm hoạt động', exact: true })
     .click();
   await showDocument(page);
@@ -284,7 +285,7 @@ test('decorations have bounded animations and stable post-hydration layout', asy
   page,
 }, testInfo) => {
   await quiet(page);
-  await page.goto('/');
+  await page.goto('/dashboard');
   await ready(page);
   const metrics = await page.evaluate(async () => {
     let shifts = 0,
@@ -322,8 +323,8 @@ test('decorations have bounded animations and stable post-hydration layout', asy
     };
   });
   expect(metrics.shifts).toBe(0);
-  expect(metrics.particles).toBe(12);
-  expect(metrics.animatedParticles).toBeLessThanOrEqual(12);
+  expect(metrics.particles).toBe(24);
+  expect(metrics.animatedParticles).toBeLessThanOrEqual(24);
   await testInfo.attach('winter-performance', {
     body: JSON.stringify(metrics, null, 2),
     contentType: 'application/json',
@@ -337,9 +338,10 @@ test('winter renders without overflow at 1440, 768 and 375 in both themes', asyn
     for (const theme of ['light', 'dark']) {
       await page.setViewportSize({ width, height: 900 });
       await page.emulateMedia({ colorScheme: theme as 'light' | 'dark' });
-      await page.goto('/');
+      await page.goto('/dashboard');
       await ready(page);
       await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+      await expect(page.locator('.winter-mascot')).toHaveCount(1);
       await expect(page.locator('.winter-mascot')).toBeVisible();
       expect(
         await page.evaluate(
@@ -347,7 +349,7 @@ test('winter renders without overflow at 1440, 768 and 375 in both themes', asyn
         ),
       ).toBe(true);
       expect(await page.locator('.winter-snowfall i:visible').count()).toBe(
-        width > 1023 ? 12 : width > 600 ? 6 : 3,
+        width > 1023 ? 24 : width > 600 ? 12 : 6,
       );
       await page.screenshot({
         path: testInfo.outputPath(`winter-${width}-${theme}.png`),
