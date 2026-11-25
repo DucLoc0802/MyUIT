@@ -32,28 +32,25 @@ const lock = createHash('sha256')
   .update(readFileSync(join(source, 'package-lock.json')))
   .digest('hex');
 const stamp = join(source, 'node_modules/.myuit-lock');
-if (!existsSync(stamp) || readFileSync(stamp, 'utf8') !== lock) {
+const tsc = join(source, 'node_modules/typescript/bin/tsc');
+const vite = join(source, 'node_modules/vite/bin/vite.js');
+if (
+  !existsSync(stamp) ||
+  readFileSync(stamp, 'utf8') !== lock ||
+  !existsSync(tsc) ||
+  !existsSync(vite)
+) {
   const npm = process.env.npm_execpath;
   if (!npm)
     throw Error(
       'Use npm run gis:build (or npm run build) to install GIS dependencies from the lockfile.',
     );
-  run([npm, 'ci', '--no-audit', '--no-fund']);
+  run([npm, 'ci', '--include=dev', '--no-audit', '--no-fund']);
   writeFileSync(stamp, lock);
 }
-run([
-  join(source, 'node_modules/typescript/bin/tsc'),
-  '--noEmit',
-  '-p',
-  'tsconfig.app.json',
-]);
-run([
-  join(source, 'node_modules/typescript/bin/tsc'),
-  '--noEmit',
-  '-p',
-  'tsconfig.node.json',
-]);
-run([join(source, 'node_modules/vite/bin/vite.js'), 'build'], source, {
+run([tsc, '--noEmit', '-p', 'tsconfig.app.json']);
+run([tsc, '--noEmit', '-p', 'tsconfig.node.json']);
+run([vite, 'build'], source, {
   ...process.env,
   VITE_BASE_PATH: '/gis/',
   VITE_API_URL: `/gis/data/${version}`,
